@@ -1,0 +1,1631 @@
+{
+  "security": {
+    "id": "06049.HK",
+    "name": "保利物业",
+    "ticker": "06049.HK"
+  },
+  "demo": false,
+  "mode": "first_visit",
+  "window": {
+    "label": "近 30 天研究动态",
+    "currentStart": "2026-08-20T08:30:00+00:00",
+    "currentEnd": "2026-09-19T08:30:00+00:00",
+    "lastViewedAt": null
+  },
+  "summary": {
+    "primaryEventCount": 17,
+    "dataChangeCount": 0,
+    "latestUpdatedAt": "2026-12-23T09:17:36.879012+00:00"
+  },
+  "headerText": "近 30 天研究动态：17 个独立事件 · 0 项数据更新",
+  "latestUpdatedText": "2026-12-23 17:17",
+  "materialSummaries": [
+    {
+      "text": "公司披露董事会 / 股东大会相关治理文件。",
+      "eventId": "em:AN202612151832739267",
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/06049/AN202612151832739267.html"
+    }
+  ],
+  "snapshot": {
+    "available": true,
+    "maxFields": 8,
+    "financial": [],
+    "market": [],
+    "actions": [
+      {
+        "fieldId": "dividend",
+        "label": "最近现金分红",
+        "value": "保利物业 分红公告：2025末期 每股 1.401 人民币/股",
+        "period": null,
+        "asOf": "2026-06-02",
+        "source": "公司公告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      }
+    ],
+    "fields": [
+      {
+        "fieldId": "dividend",
+        "label": "最近现金分红",
+        "value": "保利物业 分红公告：2025末期 每股 1.401 人民币/股",
+        "period": null,
+        "asOf": "2026-06-02",
+        "source": "公司公告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      }
+    ]
+  },
+  "supportingMaterials": [
+    {
+      "id": "filing",
+      "label": "公司原始披露",
+      "count": 11,
+      "moreCount": 8,
+      "items": [
+        {
+          "eventId": "em:AN202612151832741344",
+          "date": "12-15",
+          "title": "展示文件",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/06049/AN202612151832741344.html"
+        },
+        {
+          "eventId": "em:AN202612151832739267",
+          "date": "12-15",
+          "title": "临时股东大会通知",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/06049/AN202612151832739267.html"
+        },
+        {
+          "eventId": "em:AN202612151832739000",
+          "date": "12-15",
+          "title": "临时股东大会通知",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/06049/AN202612151832739000.html"
+        }
+      ]
+    },
+    {
+      "id": "financial",
+      "label": "定期报告",
+      "count": 3,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "local:保利物业_06049_2024年报.pdf",
+          "date": "10-20",
+          "title": "年度报告披露",
+          "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0428/2025042802401_c.pdf"
+        },
+        {
+          "eventId": "local:保利物业HK_06049_2024年报.pdf",
+          "date": "09-30",
+          "title": "年度报告披露",
+          "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0428/2025042802401_c.pdf"
+        },
+        {
+          "eventId": "local:保利物业_06049_2026年中期报告.pdf",
+          "date": "09-21",
+          "title": "半年度报告披露",
+          "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500220_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "label": "相关报道",
+      "count": 1,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "emnews:202611133931001127",
+          "date": "11-14",
+          "title": "与保利发展控股签订2027至2029年度框架协议",
+          "sourceUrl": "http://finance.eastmoney.com/a/202611133931001127.html"
+        }
+      ]
+    },
+    {
+      "id": "echo",
+      "label": "ABC 材料",
+      "count": 3,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "local:保利物业HK_月报_2026年10月.pdf",
+          "date": "10-30",
+          "title": "保利物业 2026年10月跟踪月报",
+          "sourceUrl": "保利物业HK_月报_2026年10月.pdf"
+        },
+        {
+          "eventId": "local:保利物业HK_月报_2026年9月.pdf",
+          "date": "10-12",
+          "title": "保利物业 2026年9月跟踪月报",
+          "sourceUrl": "保利物业HK_月报_2026年9月.pdf"
+        },
+        {
+          "eventId": "local:保利物业HK_月报_2026年8月.pdf",
+          "date": "09-21",
+          "title": "保利物业 2026年8月跟踪月报",
+          "sourceUrl": "保利物业HK_月报_2026年8月.pdf"
+        }
+      ]
+    }
+  ],
+  "supportingTotal": 18,
+  "excludedMarketTrading": [],
+  "dataUpdates": [],
+  "dataUpdatesHidden": 0,
+  "hotTopics": [
+    {
+      "id": "governance",
+      "name": "公司治理",
+      "eventCount": 5,
+      "sourceCount": 1,
+      "rangeStart": "2026-11-13",
+      "rangeEnd": "2026-12-15",
+      "status": null,
+      "detail": "5 事件 · 1 来源 · 11-13 ~ 12-15"
+    },
+    {
+      "id": "financial_results",
+      "name": "业绩披露",
+      "eventCount": 3,
+      "sourceCount": 2,
+      "rangeStart": "2026-09-21",
+      "rangeEnd": "2026-10-20",
+      "status": null,
+      "detail": "3 事件 · 2 来源 · 09-21 ~ 10-20"
+    }
+  ],
+  "sourceFilters": [
+    {
+      "id": "all",
+      "name": "全部",
+      "count": 17
+    },
+    {
+      "id": "filing",
+      "name": "公司公告",
+      "count": 10
+    },
+    {
+      "id": "financial",
+      "name": "财报",
+      "count": 3
+    },
+    {
+      "id": "news",
+      "name": "新闻",
+      "count": 1
+    },
+    {
+      "id": "echo",
+      "name": "ABC",
+      "count": 3
+    }
+  ],
+  "timeline": [
+    {
+      "eventId": "em:AN202612151832741344",
+      "clusterId": "em:AN202612151832741344",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "展示文件",
+      "originalTitle": "[展示文件] 展示文件",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-15T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.878881+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878881+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/06049/AN202612151832741344.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612151832739267",
+      "clusterId": "em:AN202612151832739267",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "临时股东大会通知",
+      "originalTitle": "[委任代表表格] 2026年第二次临时股东大会之代表委任表格",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-15T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.878901+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878901+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/06049/AN202612151832739267.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202612151832739000",
+      "clusterId": "em:AN202612151832739000",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "临时股东大会通知",
+      "originalTitle": "[股東特別大會通告] 2026年第二次临时股东大会通告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-15T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.878913+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878913+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/06049/AN202612151832739000.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202612151832738037",
+      "clusterId": "em:AN202612151832738037",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "临时股东大会通知",
+      "originalTitle": "[持續關連交易] (1) 持续关连交易(2) 主要及持续关连交易(3) 选举董事及(4) 2026年第二次临时股东大会通告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-15T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.878925+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878925+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/06049/AN202612151832738037.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202612091832532300",
+      "clusterId": "em:AN202612091832532300",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "暂停办理股份过户登记",
+      "originalTitle": "[暫停辦理過戶登記手續或更改暫停辦理過戶日期] 暂停办理股份过户登记",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-09",
+      "publishedAt": "2026-12-09T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.878938+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878938+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/06049/AN202612091832532300.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612021832301847",
+      "clusterId": "em:AN202612021832301847",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "截至二零二六年十一月三十日止股份发行人的证券变动月报表",
+      "originalTitle": "[月報表] 截至二零二六年十一月三十日止股份发行人的证券变动月报表",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-02",
+      "publishedAt": "2026-12-02T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.878961+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878961+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/06049/AN202612021832301847.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611133931001127",
+      "clusterId": "emnews:202611133931001127",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "与保利发展控股签订2027至2029年度框架协议",
+      "originalTitle": "保利物业：与保利发展控股签订2027至2029年度框架协议",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-14",
+      "publishedAt": "2026-11-13T22:13:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.878867+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878867+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611133931001127.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202611131831702832",
+      "clusterId": "em:AN202611131831702832",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "董事名单与其角色和职能",
+      "originalTitle": "[董事名單和他們的地位和作用] 董事名单与其角色和职能",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-13",
+      "publishedAt": "2026-11-13T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.878974+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878974+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/06049/AN202611131831702832.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202611131831704080",
+      "clusterId": "em:AN202611131831704080",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "主要及持续关连交易",
+      "originalTitle": "[持續關連交易] 主要及持续关连交易",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-13",
+      "publishedAt": "2026-11-13T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.878986+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878986+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/06049/AN202611131831704080.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202611131831703409",
+      "clusterId": "em:AN202611131831703409",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "持续关连交易 《2027至2029年度框架协议》",
+      "originalTitle": "[持續關連交易] 持续关连交易 《2027至2029年度框架协议》",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-13",
+      "publishedAt": "2026-11-13T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.878998+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878998+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/06049/AN202611131831703409.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202611131831702678",
+      "clusterId": "em:AN202611131831702678",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "(1) 建议变更董事(2) 董事辞任",
+      "originalTitle": "[更換董事或重要行政職能或職責的變更] (1) 建议变更董事(2) 董事辞任",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-13",
+      "publishedAt": "2026-11-13T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.879012+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.879012+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/06049/AN202611131831702678.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "local:保利物业HK_月报_2026年10月.pdf",
+      "clusterId": "cluster:保利物业HK_月报_2026年10月.pdf",
+      "isNew": false,
+      "sourceType": "echo",
+      "sourceLabel": "ABC",
+      "sourceName": "ABC 月报",
+      "title": "保利物业 2026年10月跟踪月报",
+      "originalTitle": "保利物业 2026年10月跟踪月报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "10-30",
+      "publishedAt": "2026-10-30T10:42:06.360260+00:00",
+      "availableAt": "2026-10-30T10:42:06.360260+00:00",
+      "ingestedAt": "2026-10-30T10:42:06.360260+00:00",
+      "lateIngest": false,
+      "sourceUrl": "保利物业HK_月报_2026年10月.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:保利物业_06049_2024年报.pdf",
+      "clusterId": "cluster:保利物业_06049_2024年报.pdf",
+      "isNew": false,
+      "sourceType": "financial",
+      "sourceLabel": "财报",
+      "sourceName": "年度报告（本地归档）",
+      "title": "年度报告披露",
+      "originalTitle": "保利物业 2024年报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "10-20",
+      "publishedAt": "2026-10-20T05:08:11.426993+00:00",
+      "availableAt": "2026-10-20T05:08:11.426993+00:00",
+      "ingestedAt": "2026-10-20T05:08:11.426993+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0428/2025042802401_c.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "financial_results"
+      ],
+      "topics": [
+        {
+          "id": "financial_results",
+          "name": "业绩披露"
+        }
+      ]
+    },
+    {
+      "eventId": "local:保利物业HK_月报_2026年9月.pdf",
+      "clusterId": "cluster:保利物业HK_月报_2026年9月.pdf",
+      "isNew": false,
+      "sourceType": "echo",
+      "sourceLabel": "ABC",
+      "sourceName": "ABC 月报",
+      "title": "保利物业 2026年9月跟踪月报",
+      "originalTitle": "保利物业 2026年9月跟踪月报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "10-12",
+      "publishedAt": "2026-10-11T22:53:08.109734+00:00",
+      "availableAt": "2026-10-11T22:53:08.109734+00:00",
+      "ingestedAt": "2026-10-11T22:53:08.109734+00:00",
+      "lateIngest": false,
+      "sourceUrl": "保利物业HK_月报_2026年9月.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:保利物业HK_06049_2024年报.pdf",
+      "clusterId": "cluster:保利物业HK_06049_2024年报.pdf",
+      "isNew": false,
+      "sourceType": "financial",
+      "sourceLabel": "财报",
+      "sourceName": "年度报告（本地归档）",
+      "title": "年度报告披露",
+      "originalTitle": "保利物业 2024年报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "09-30",
+      "publishedAt": "2026-09-30T00:18:28.012995+00:00",
+      "availableAt": "2026-09-30T00:18:28.012995+00:00",
+      "ingestedAt": "2026-09-30T00:18:28.012995+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0428/2025042802401_c.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "financial_results"
+      ],
+      "topics": [
+        {
+          "id": "financial_results",
+          "name": "业绩披露"
+        }
+      ]
+    },
+    {
+      "eventId": "local:保利物业_06049_2026年中期报告.pdf",
+      "clusterId": "cluster:保利物业_06049_2026年中期报告.pdf",
+      "isNew": false,
+      "sourceType": "financial",
+      "sourceLabel": "财报",
+      "sourceName": "定期报告（本地归档）",
+      "title": "半年度报告披露",
+      "originalTitle": "保利物业 2026年中期报告",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "09-21",
+      "publishedAt": "2026-09-21T12:36:16.368457+00:00",
+      "availableAt": "2026-09-21T12:36:16.368457+00:00",
+      "ingestedAt": "2026-09-21T12:36:16.368457+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500220_c.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "financial_results"
+      ],
+      "topics": [
+        {
+          "id": "financial_results",
+          "name": "业绩披露"
+        }
+      ]
+    },
+    {
+      "eventId": "local:保利物业HK_月报_2026年8月.pdf",
+      "clusterId": "cluster:保利物业HK_月报_2026年8月.pdf",
+      "isNew": false,
+      "sourceType": "echo",
+      "sourceLabel": "ABC",
+      "sourceName": "ABC 月报",
+      "title": "保利物业 2026年8月跟踪月报",
+      "originalTitle": "保利物业 2026年8月跟踪月报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "09-21",
+      "publishedAt": "2026-09-21T12:36:16.365457+00:00",
+      "availableAt": "2026-09-21T12:36:16.365457+00:00",
+      "ingestedAt": "2026-09-21T12:36:16.365457+00:00",
+      "lateIngest": false,
+      "sourceUrl": "保利物业HK_月报_2026年8月.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    }
+  ],
+  "newBoundaryIndex": null,
+  "importantUpdates": [
+    {
+      "eventId": "em:AN202612151832738037",
+      "title": "临时股东大会通知",
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/06049/AN202612151832738037.html",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "date": "12-15"
+    },
+    {
+      "eventId": "em:AN202611131831704080",
+      "title": "主要及持续关连交易",
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/06049/AN202611131831704080.html",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "date": "11-13"
+    },
+    {
+      "eventId": "em:AN202611131831703409",
+      "title": "持续关连交易 《2027至2029年度框架协议》",
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/06049/AN202611131831703409.html",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "date": "11-13"
+    },
+    {
+      "eventId": "local:保利物业_06049_2024年报.pdf",
+      "title": "年度报告披露",
+      "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0428/2025042802401_c.pdf",
+      "sourceLabel": "财报",
+      "sourceName": "年度报告（本地归档）",
+      "date": "10-20"
+    },
+    {
+      "eventId": "local:保利物业HK_06049_2024年报.pdf",
+      "title": "年度报告披露",
+      "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0428/2025042802401_c.pdf",
+      "sourceLabel": "财报",
+      "sourceName": "年度报告（本地归档）",
+      "date": "09-30"
+    },
+    {
+      "eventId": "local:保利物业_06049_2026年中期报告.pdf",
+      "title": "半年度报告披露",
+      "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500220_c.pdf",
+      "sourceLabel": "财报",
+      "sourceName": "定期报告（本地归档）",
+      "date": "09-21"
+    }
+  ],
+  "recentReports": [],
+  "topicNames": {
+    "financial_results": "业绩披露",
+    "buyback_dividend": "回购与分红",
+    "governance": "公司治理",
+    "equity_incentive": "股权激励与员工持股",
+    "capital_operations": "融资与资本运作",
+    "operations": "经营进展",
+    "regulation_litigation": "监管与诉讼",
+    "management_communication": "管理层沟通"
+  },
+  "sourceNames": {
+    "filing": "公司公告",
+    "financial": "财报",
+    "call": "业绩会",
+    "echo": "ABC",
+    "report": "研报",
+    "news": "新闻",
+    "repost": "转载"
+  },
+  "filters": {
+    "topic": null,
+    "source": null
+  },
+  "icp": {
+    "title": "公司 ICP",
+    "subtitle": "信息与事实画像",
+    "subtitleEn": "Company Information & Context Profile",
+    "sections": [
+      {
+        "id": "icp-business-objects",
+        "no": 1,
+        "kind": "business_objects",
+        "title": "关键业务对象",
+        "objects": [
+          {
+            "object_id": "POLY-CORE",
+            "label": "保利物业 · 核心业务追踪",
+            "source": "2025 年报 + 2026 H1 业绩说明会",
+            "fields": [
+              {
+                "field_id": "managed_area_2025",
+                "label": "2025 在管面积",
+                "value": 7.5,
+                "unit": "亿平方米",
+                "yoy_pct": 12,
+                "note": ""
+              },
+              {
+                "field_id": "revenue_2025",
+                "label": "2025 收入",
+                "value": 150,
+                "unit": "亿元",
+                "yoy_pct": 8,
+                "note": ""
+              },
+              {
+                "field_id": "payout_2025",
+                "label": "2025 派息率",
+                "value": 40,
+                "unit": "%",
+                "yoy_pct": null,
+                "note": ""
+              }
+            ]
+          }
+        ],
+        "factory_source": "v1.5.11 ICPUpdater"
+      },
+      {
+        "id": "icp-overview",
+        "no": 2,
+        "kind": "overview",
+        "title": "公司与披露概览",
+        "facts": [
+          {
+            "k": "证券",
+            "v": "06049.HK 保利物业"
+          },
+          {
+            "k": "市场",
+            "v": "港股"
+          },
+          {
+            "k": "本窗口",
+            "v": "17 个独立事件 · 0 项数据更新"
+          },
+          {
+            "k": "最近更新",
+            "v": "2026-12-23 17:17"
+          }
+        ],
+        "boundary": [
+          "本页仅按公司公告与定期报告披露的事实进行组织，不含评级、目标价、买卖建议、收益预测、护城河判断、资本配置判断或“1 美元测试”结论。",
+          "未披露的字段仅显示「公司未单独披露」，不做推断。"
+        ]
+      },
+      {
+        "id": "icp-stock-finance",
+        "kind": "static_finance_capital",
+        "title": "财务事实（6 期）",
+        "periods": [
+          "2025 年报",
+          "2024 年报",
+          "2023 年报",
+          "2022 年报",
+          "2021 年报",
+          "2020 年报"
+        ],
+        "rows": [],
+        "table": [
+          {
+            "label": "营业收入",
+            "key": "revenue",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 171.26068,
+                "display": "171.26 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 163.42312,
+                "display": "163.42 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 150.61858,
+                "display": "150.62 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 136.86662,
+                "display": "136.87 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 107.82549,
+                "display": "107.83 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 80.37156,
+                "display": "80.37 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "归母净利润",
+            "key": "net_income_parent",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 15.4945,
+                "display": "15.49 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 14.7385,
+                "display": "14.74 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 13.8014,
+                "display": "13.80 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 11.12933,
+                "display": "11.13 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 8.45693,
+                "display": "8.46 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 6.73525,
+                "display": "6.74 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "基本每股收益",
+            "key": "eps",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 2.81,
+                "display": "2.81 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 2.68,
+                "display": "2.68 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 2.51,
+                "display": "2.51 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 2.01,
+                "display": "2.01 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 1.53,
+                "display": "1.53 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 1.22,
+                "display": "1.22 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "每股净资产",
+            "key": "bps",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 19.072362159956,
+                "display": "19.07 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 17.531950899765,
+                "display": "17.53 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 15.758862559173,
+                "display": "15.76 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 13.898716397745,
+                "display": "13.90 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 12.263250329729,
+                "display": "12.26 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 11.152238415393,
+                "display": "11.15 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "ROE（净资产收益率）",
+            "key": "roe",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 15.299893766235,
+                "display": "15.30%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 16.001916082471,
+                "display": "16.00%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 16.820176851094,
+                "display": "16.82%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 15.375942316712,
+                "display": "15.38%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 13.054270836453,
+                "display": "13.05%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 11.998956387862,
+                "display": "12.00%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "毛利率",
+            "key": "gross_margin",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 17.430083776381,
+                "display": "17.43%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 18.261222769459,
+                "display": "18.26%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 19.606419075256,
+                "display": "19.61%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 18.805491068604,
+                "display": "18.81%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 18.684264731837,
+                "display": "18.68%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 18.651634981329,
+                "display": "18.65%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "销售净利率",
+            "key": "net_margin",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 9.1547984044,
+                "display": "9.15%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 9.1139858302,
+                "display": "9.11%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 9.2763190305,
+                "display": "9.28%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 8.2806823168,
+                "display": "8.28%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 8.0767914897,
+                "display": "8.08%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 8.6612105078,
+                "display": "8.66%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "投入资本回报率",
+            "key": "roic",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 22.173812090377,
+                "display": "22.17%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 28.263376275409,
+                "display": "28.26%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 35.809740870156,
+                "display": "35.81%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 30.311641773809,
+                "display": "30.31%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 32.128373231681,
+                "display": "32.13%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 46.196793780297,
+                "display": "46.20%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "资产负债率",
+            "key": "debt_ratio",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 41.1651313374,
+                "display": "41.17%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 41.176279198,
+                "display": "41.18%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 40.3348749034,
+                "display": "40.33%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 40.1593740496,
+                "display": "40.16%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 38.1503894398,
+                "display": "38.15%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 33.8557960869,
+                "display": "33.86%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "每股经营现金流",
+            "key": "ocf_per_share",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 3.302085144327,
+                "display": "3.30 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 4.161606727517,
+                "display": "4.16 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 4.366161522149,
+                "display": "4.37 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 2.664352088632,
+                "display": "2.66 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 2.619113539866,
+                "display": "2.62 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 0.991864940739,
+                "display": "0.99 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          }
+        ],
+        "boundary": [
+          "数据源：交易所披露的定期报告（akshare 结构化整理）；单位为人民币亿元/元与百分比。",
+          "未披露字段显示「公司未单独披露」，不推测、不插值。"
+        ],
+        "meta": {
+          "fetched_at": "2026-12-23",
+          "source": "akshare 财务摘要"
+        },
+        "no": 3
+      },
+      {
+        "id": "icp-stock-valuation",
+        "kind": "market_capital",
+        "title": "估值事实（当前 vs 近五年分位）",
+        "fields": [
+          {
+            "fieldId": "valuation:市盈率(TTM)",
+            "label": "PE（TTM）",
+            "value": "7.89倍（近5年分位 1.6%）｜区间 7.63~37.24",
+            "period": null,
+            "asOf": "2026-12-22",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 913 个交易日"
+          },
+          {
+            "fieldId": "valuation:市净率",
+            "label": "PB",
+            "value": "1.17倍（近5年分位 1.6%）｜区间 1.13~4.43",
+            "period": null,
+            "asOf": "2026-12-22",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 913 个交易日"
+          },
+          {
+            "fieldId": "valuation:总市值",
+            "label": "总市值",
+            "value": "144.64亿元（近5年分位 5.1%）｜区间 135.29~342.24",
+            "period": null,
+            "asOf": "2026-12-22",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 913 个交易日"
+          }
+        ],
+        "boundary": [
+          "分位 = 当前值在近五年日度样本中的百分位（数值越低，表示当前值相对自身历史处于更低的分位区间）。这是事实描述，不构成评级或买卖建议。"
+        ],
+        "meta": {
+          "fetched_at": "2026-12-23"
+        },
+        "no": 4
+      },
+      {
+        "id": "icp-period-facts",
+        "no": 5,
+        "kind": "period_facts",
+        "title": "本期事实更新",
+        "items": [
+          {
+            "text": "公司披露董事会 / 股东大会相关治理文件。",
+            "eventId": "em:AN202612151832739267",
+            "sourceUrl": "https://data.eastmoney.com/notices/detail/06049/AN202612151832739267.html"
+          }
+        ]
+      },
+      {
+        "id": "icp-market-capital",
+        "no": 6,
+        "kind": "market_capital",
+        "title": "市场与资本事实",
+        "fields": [
+          {
+            "fieldId": "dividend",
+            "label": "最近现金分红",
+            "value": "保利物业 分红公告：2025末期 每股 1.401 人民币/股",
+            "period": null,
+            "asOf": "2026-06-02",
+            "source": "公司公告",
+            "sourceKind": "company_disclosure",
+            "freshness": "fresh",
+            "basis": null
+          }
+        ]
+      },
+      {
+        "id": "icp-topics",
+        "no": 7,
+        "kind": "topics",
+        "title": "近期主题",
+        "topics": [
+          {
+            "id": "governance",
+            "name": "公司治理",
+            "eventCount": 5,
+            "sourceCount": 1,
+            "rangeStart": "2026-11-13",
+            "rangeEnd": "2026-12-15",
+            "status": null,
+            "detail": "5 事件 · 1 来源 · 11-13 ~ 12-15"
+          },
+          {
+            "id": "financial_results",
+            "name": "业绩披露",
+            "eventCount": 3,
+            "sourceCount": 2,
+            "rangeStart": "2026-09-21",
+            "rangeEnd": "2026-10-20",
+            "status": null,
+            "detail": "3 事件 · 2 来源 · 09-21 ~ 10-20"
+          }
+        ]
+      },
+      {
+        "id": "icp-timeline",
+        "no": 8,
+        "kind": "timeline",
+        "title": "动态事实记录"
+      }
+    ],
+    "toc": [
+      {
+        "id": "icp-business-objects",
+        "no": 1,
+        "label": "关键业务对象"
+      },
+      {
+        "id": "icp-overview",
+        "no": 2,
+        "label": "公司与披露概览"
+      },
+      {
+        "id": "icp-stock-finance",
+        "no": 3,
+        "label": "财务事实（6 期）"
+      },
+      {
+        "id": "icp-stock-valuation",
+        "no": 4,
+        "label": "估值事实（当前 vs 近五年分位）"
+      },
+      {
+        "id": "icp-period-facts",
+        "no": 5,
+        "label": "本期事实更新"
+      },
+      {
+        "id": "icp-market-capital",
+        "no": 6,
+        "label": "市场与资本事实"
+      },
+      {
+        "id": "icp-topics",
+        "no": 7,
+        "label": "近期主题"
+      },
+      {
+        "id": "icp-timeline",
+        "no": 8,
+        "label": "动态事实记录"
+      }
+    ]
+  }
+}

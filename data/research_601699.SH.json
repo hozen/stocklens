@@ -1,0 +1,4026 @@
+{
+  "security": {
+    "id": "601699.SH",
+    "name": "潞安环能",
+    "ticker": "601699.SH"
+  },
+  "demo": false,
+  "mode": "first_visit",
+  "window": {
+    "label": "近 30 天研究动态",
+    "currentStart": "2026-08-20T08:30:00+00:00",
+    "currentEnd": "2026-09-19T08:30:00+00:00",
+    "lastViewedAt": null
+  },
+  "summary": {
+    "primaryEventCount": 54,
+    "dataChangeCount": 3,
+    "latestUpdatedAt": "2026-12-23T09:17:36.843384+00:00"
+  },
+  "headerText": "近 30 天研究动态：54 个独立事件 · 3 项数据更新",
+  "latestUpdatedText": "2026-12-23 17:17",
+  "materialSummaries": [
+    {
+      "text": "公司披露投资者活动 / 业绩说明会材料（2026-11-30）。",
+      "eventId": "emnews:202611303942833544",
+      "sourceUrl": "http://stock.eastmoney.com/a/202611303942833544.html"
+    },
+    {
+      "text": "公司披露董事会 / 股东大会相关治理文件。",
+      "eventId": "em:AN202612141832703528",
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601699/AN202612141832703528.html"
+    },
+    {
+      "text": "公司披露融资或资本运作相关材料。",
+      "eventId": "em:AN202612181832878748",
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601699/AN202612181832878748.html"
+    }
+  ],
+  "snapshot": {
+    "available": true,
+    "maxFields": 8,
+    "financial": [
+      {
+        "fieldId": "revenue",
+        "label": "营业收入",
+        "value": "150.096 亿元",
+        "period": "2026 H1",
+        "asOf": null,
+        "source": "公司定期报告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      },
+      {
+        "fieldId": "net_income",
+        "label": "归母净利润",
+        "value": "17.7789 亿元",
+        "period": "2026 H1",
+        "asOf": null,
+        "source": "公司定期报告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      }
+    ],
+    "market": [],
+    "actions": [
+      {
+        "fieldId": "buyback",
+        "label": "最近回购进展",
+        "value": "多家公司回购增持进行时 中际旭创首次回购超5000万元",
+        "period": null,
+        "asOf": "2026-12-01",
+        "source": "公司公告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      }
+    ],
+    "fields": [
+      {
+        "fieldId": "revenue",
+        "label": "营业收入",
+        "value": "150.096 亿元",
+        "period": "2026 H1",
+        "asOf": null,
+        "source": "公司定期报告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      },
+      {
+        "fieldId": "net_income",
+        "label": "归母净利润",
+        "value": "17.7789 亿元",
+        "period": "2026 H1",
+        "asOf": null,
+        "source": "公司定期报告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      },
+      {
+        "fieldId": "buyback",
+        "label": "最近回购进展",
+        "value": "多家公司回购增持进行时 中际旭创首次回购超5000万元",
+        "period": null,
+        "asOf": "2026-12-01",
+        "source": "公司公告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      }
+    ]
+  },
+  "supportingMaterials": [
+    {
+      "id": "filing",
+      "label": "公司原始披露",
+      "count": 11,
+      "moreCount": 8,
+      "items": [
+        {
+          "eventId": "em:AN202612181832878748",
+          "date": "12-19",
+          "title": "潞安环能关于控股股东非公开发行可交换公司债券到期兑付暨摘牌并拟解除股票质押",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/601699/AN202612181832878748.html"
+        },
+        {
+          "eventId": "em:AN202612141832703528",
+          "date": "12-15",
+          "title": "董事会会议决议公告",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/601699/AN202612141832703528.html"
+        },
+        {
+          "eventId": "em:AN202612141832703524",
+          "date": "12-15",
+          "title": "潞安环能关于预计2027年度日常关联交易",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/601699/AN202612141832703524.html"
+        }
+      ]
+    },
+    {
+      "id": "financial",
+      "label": "定期报告",
+      "count": 2,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "local:潞安环能_601699_2026年半年度报告.pdf",
+          "date": "09-21",
+          "title": "半年度报告披露",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225506133.PDF"
+        },
+        {
+          "eventId": "local:潞安环能_2025年报.pdf",
+          "date": "09-21",
+          "title": "年度报告披露",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-04-27/1225197387.PDF"
+        }
+      ]
+    },
+    {
+      "id": "report",
+      "label": "机构材料",
+      "count": 1,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "emreport:AP202611031831346363",
+          "date": "11-03",
+          "title": "Q3产量拖累，看好后市量增补涨空间",
+          "sourceUrl": "https://data.eastmoney.com/report/info/AP202611031831346363.html"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "label": "相关报道",
+      "count": 26,
+      "moreCount": 23,
+      "items": [
+        {
+          "eventId": "emnews:202612213960237320",
+          "date": "12-22",
+          "title": "截至12月18日最新股东户数6.80万户，较上期增加6.25%",
+          "sourceUrl": "https://stock.eastmoney.com/a/202612213960237320.html"
+        },
+        {
+          "eventId": "emnews:202612183959257269",
+          "date": "12-19",
+          "title": "控股股东非公开发行可交换公司债券到期兑付暨摘牌并拟解除股票质押",
+          "sourceUrl": "https://bond.eastmoney.com/a/202612183959257269.html"
+        },
+        {
+          "eventId": "emnews:202612173957342169",
+          "date": "12-17",
+          "title": "12月17日每日研选 | 迎峰度冬催化 煤炭板块迎来旺季窗口",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612173957342169.html"
+        }
+      ]
+    },
+    {
+      "id": "echo",
+      "label": "ABC 材料",
+      "count": 4,
+      "moreCount": 1,
+      "items": [
+        {
+          "eventId": "local:潞安环能_月报_2026年10月.pdf",
+          "date": "10-30",
+          "title": "潞安环能 2026年10月跟踪月报",
+          "sourceUrl": "潞安环能_月报_2026年10月.pdf"
+        },
+        {
+          "eventId": "local:潞安环能_月报_特刊_20261015.pdf",
+          "date": "10-15",
+          "title": "潞安环能 20261015 ICP深度版特刊",
+          "sourceUrl": "潞安环能_月报_特刊_20261015.pdf"
+        },
+        {
+          "eventId": "local:潞安环能_月报_2026年9月.pdf",
+          "date": "10-12",
+          "title": "潞安环能 2026年9月跟踪月报",
+          "sourceUrl": "潞安环能_月报_2026年9月.pdf"
+        }
+      ]
+    }
+  ],
+  "supportingTotal": 44,
+  "excludedMarketTrading": [
+    "emnews:202612233961773479",
+    "emnews:202612223960786650",
+    "emnews:202612193959555587",
+    "emnews:202612183958442181",
+    "emnews:202612173957324421",
+    "emnews:202612163956315729",
+    "emnews:202612153955208375",
+    "emnews:202612123954007968",
+    "emnews:202612113952900546",
+    "emnews:202612103951653398",
+    "emnews:202612093950554990",
+    "emnews:202612083949443556",
+    "emnews:202612053948303365",
+    "emnews:202612043947132526",
+    "emnews:202612033945999268",
+    "emnews:202612023944734416",
+    "emnews:202612013943431936",
+    "emnews:202611303942691414",
+    "emnews:202611303942697017",
+    "emnews:202611283942294977",
+    "emnews:202611273941132113",
+    "emnews:202611263940088149",
+    "emnews:202611253938949397",
+    "emnews:202611243937797126",
+    "emnews:202611213936629693",
+    "emnews:202611203935565615",
+    "emnews:202611193934446687",
+    "emnews:202611183933395121",
+    "emnews:202611173932309977",
+    "emnews:202611143931129169",
+    "emnews:202611133930173013",
+    "emnews:202611123929011683",
+    "emnews:202611113927794355",
+    "emnews:202611103926776113"
+  ],
+  "dataUpdates": [
+    {
+      "metricId": "revenue",
+      "metricName": "营业收入",
+      "periodLabel": "2026 H1",
+      "valueText": "150.096 亿元",
+      "comparisonText": "上年同期 140.692 亿元 · 同比 +6.68%",
+      "publishedAt": "2026-09-21T12:36:16.850459+00:00",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225506133.PDF",
+      "sourceDocumentId": "local:潞安环能_601699_2026年半年度报告.pdf"
+    },
+    {
+      "metricId": "net_income",
+      "metricName": "归母净利润",
+      "periodLabel": "2026 H1",
+      "valueText": "17.7789 亿元",
+      "comparisonText": "上年同期 13.484 亿元 · 同比 +31.85%",
+      "publishedAt": "2026-09-21T12:36:16.850459+00:00",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225506133.PDF",
+      "sourceDocumentId": "local:潞安环能_601699_2026年半年度报告.pdf"
+    },
+    {
+      "metricId": "eps",
+      "metricName": "基本每股收益",
+      "periodLabel": "2026 H1",
+      "valueText": "0.59 元",
+      "comparisonText": "上年同期 0.45 元 · 同比 +31.11%",
+      "publishedAt": "2026-09-21T12:36:16.850459+00:00",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225506133.PDF",
+      "sourceDocumentId": "local:潞安环能_601699_2026年半年度报告.pdf"
+    }
+  ],
+  "dataUpdatesHidden": 0,
+  "hotTopics": [
+    {
+      "id": "governance",
+      "name": "公司治理",
+      "eventCount": 7,
+      "sourceCount": 2,
+      "rangeStart": "2026-11-15",
+      "rangeEnd": "2026-12-15",
+      "status": null,
+      "detail": "7 事件 · 2 来源 · 11-15 ~ 12-15"
+    },
+    {
+      "id": "financial_results",
+      "name": "业绩披露",
+      "eventCount": 5,
+      "sourceCount": 4,
+      "rangeStart": "2026-09-21",
+      "rangeEnd": "2026-11-30",
+      "status": null,
+      "detail": "5 事件 · 4 来源 · 09-21 ~ 11-30"
+    },
+    {
+      "id": "management_communication",
+      "name": "管理层沟通",
+      "eventCount": 4,
+      "sourceCount": 2,
+      "rangeStart": "2026-11-16",
+      "rangeEnd": "2026-11-30",
+      "status": null,
+      "detail": "4 事件 · 2 来源 · 11-16 ~ 11-30"
+    }
+  ],
+  "sourceFilters": [
+    {
+      "id": "all",
+      "name": "全部",
+      "count": 54
+    },
+    {
+      "id": "filing",
+      "name": "公司公告",
+      "count": 12
+    },
+    {
+      "id": "financial",
+      "name": "财报",
+      "count": 2
+    },
+    {
+      "id": "report",
+      "name": "研报",
+      "count": 3
+    },
+    {
+      "id": "news",
+      "name": "新闻",
+      "count": 33
+    },
+    {
+      "id": "echo",
+      "name": "ABC",
+      "count": 4
+    }
+  ],
+  "timeline": [
+    {
+      "eventId": "emnews:202612213960237320",
+      "clusterId": "emnews:202612213960237320",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "截至12月18日最新股东户数6.80万户，较上期增加6.25%",
+      "originalTitle": "潞安环能：截至12月18日最新股东户数6.80万户，较上期增加6.25%",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T16:19:17+00:00",
+      "availableAt": "2026-12-23T09:17:36.842230+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.842230+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://stock.eastmoney.com/a/202612213960237320.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612181832878748",
+      "clusterId": "em:AN202612181832878748",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "潞安环能关于控股股东非公开发行可交换公司债券到期兑付暨摘牌并拟解除股票质押",
+      "originalTitle": "[股份质押、冻结] 潞安环能:潞安环能关于控股股东非公开发行可交换公司债券到期兑付暨摘牌并拟解除股票质押的公告",
+      "summary": "公司披露融资或资本运作相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-19",
+      "publishedAt": "2026-12-19T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.843206+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.843206+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601699/AN202612181832878748.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "capital_operations"
+      ],
+      "topics": [
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612183959257269",
+      "clusterId": "emnews:202612183959257269",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "控股股东非公开发行可交换公司债券到期兑付暨摘牌并拟解除股票质押",
+      "originalTitle": "潞安环能：控股股东非公开发行可交换公司债券到期兑付暨摘牌并拟解除股票质押",
+      "summary": "公司披露融资或资本运作相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-19",
+      "publishedAt": "2026-12-18T19:41:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.842254+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.842254+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://bond.eastmoney.com/a/202612183959257269.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "capital_operations"
+      ],
+      "topics": [
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612173957342169",
+      "clusterId": "emnews:202612173957342169",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "12月17日每日研选 | 迎峰度冬催化 煤炭板块迎来旺季窗口",
+      "originalTitle": "12月17日每日研选 | 迎峰度冬催化 煤炭板块迎来旺季窗口",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-17T07:53:46+00:00",
+      "availableAt": "2026-12-23T09:17:36.842298+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.842298+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612173957342169.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612141832703524",
+      "clusterId": "em:AN202612141832703524",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "潞安环能关于预计2027年度日常关联交易",
+      "originalTitle": "[关联交易] 潞安环能:潞安环能关于预计2027年度日常关联交易的公告",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-15T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.843219+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.843219+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601699/AN202612141832703524.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612141832703528",
+      "clusterId": "em:AN202612141832703528",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "董事会会议决议公告",
+      "originalTitle": "[董事会决议公告] 潞安环能:潞安环能第八届董事会第十八次会议决议公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-15T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.843231+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.843231+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601699/AN202612141832703528.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202612141832703526",
+      "clusterId": "em:AN202612141832703526",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "潞安环能2026年第五次临时股东会会议资料",
+      "originalTitle": "[股东大会资料] 潞安环能:潞安环能2026年第五次临时股东会会议资料",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-15T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.843244+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.843244+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601699/AN202612141832703526.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202612141832703516",
+      "clusterId": "em:AN202612141832703516",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "潞安环能关于为控股子公司提供财务资助",
+      "originalTitle": "[获得补贴（资助）] 潞安环能:潞安环能关于为控股子公司提供财务资助的公告",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-15T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.843256+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.843256+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601699/AN202612141832703516.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612141832703518",
+      "clusterId": "em:AN202612141832703518",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "独立董事2026年第四次专门会议",
+      "originalTitle": "[其他] 潞安环能:独立董事2026年第四次专门会议",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-15T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.843271+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.843271+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601699/AN202612141832703518.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202612141832703517",
+      "clusterId": "em:AN202612141832703517",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "潞安环能关于召开2026年第五次临时股东会的",
+      "originalTitle": "[召开股东大会通知] 潞安环能:潞安环能关于召开2026年第五次临时股东会的通知",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-15T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.843285+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.843285+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601699/AN202612141832703517.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612143954410147",
+      "clusterId": "emnews:202612143954410147",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "缓攻稳守迎收官 公募主动权益十强角逐“最后一公里”",
+      "originalTitle": "缓攻稳守迎收官 公募主动权益十强角逐“最后一公里”",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-14",
+      "publishedAt": "2026-12-14T03:56:55+00:00",
+      "availableAt": "2026-12-23T09:17:36.842364+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.842364+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612143954410147.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612133954341981",
+      "clusterId": "emnews:202612133954341981",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "最高赚92%，你买的基金今年收益如何？",
+      "originalTitle": "最高赚92%，你买的基金今年收益如何？",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-14",
+      "publishedAt": "2026-12-14T00:55:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.842382+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.842382+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612133954341981.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612133954332265",
+      "clusterId": "emnews:202612133954332265",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "年内收益已超92%！今年公募冠军能否跑出“翻倍基”？",
+      "originalTitle": "年内收益已超92%！今年公募冠军能否跑出“翻倍基”？",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-14",
+      "publishedAt": "2026-12-13T17:17:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.842403+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.842403+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612133954332265.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612103952716633",
+      "clusterId": "emnews:202612103952716633",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "暂居年度收益第一的基金经理，没有重仓AI",
+      "originalTitle": "暂居年度收益第一的基金经理，没有重仓AI",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-11",
+      "publishedAt": "2026-12-11T01:12:18+00:00",
+      "availableAt": "2026-12-23T09:17:36.842447+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.842447+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612103952716633.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612103952465335",
+      "clusterId": "emnews:202612103952465335",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "杨宗昌果断调仓，暂居第一；重仓AI基金经理回撤明显，对板块依旧乐观；原油基金业绩亮眼",
+      "originalTitle": "基金收益排位赛进入冲刺期：杨宗昌果断调仓，暂居第一；重仓AI基金经理回撤明显，对板块依旧乐观；原油基金业绩亮眼",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-11",
+      "publishedAt": "2026-12-10T19:07:46+00:00",
+      "availableAt": "2026-12-23T09:17:36.842462+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.842462+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612103952465335.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612013944013790",
+      "clusterId": "emnews:202612013944013790",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "截至11月30日最新股东户数6.40万户，较上期增加4.92%",
+      "originalTitle": "潞安环能：截至11月30日最新股东户数6.40万户，较上期增加4.92%",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-01",
+      "publishedAt": "2026-12-01T15:41:14+00:00",
+      "availableAt": "2026-12-23T09:17:36.842560+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.842560+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://stock.eastmoney.com/a/202612013944013790.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612013943296928",
+      "clusterId": "emnews:202612013943296928",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "拟不超12亿元加码光电半导体领域",
+      "originalTitle": "源杰科技：拟不超12亿元加码光电半导体领域",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-01",
+      "publishedAt": "2026-12-01T00:03:40+00:00",
+      "availableAt": "2026-12-23T09:17:36.842584+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.842584+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202612013943296928.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612013943331780",
+      "clusterId": "emnews:202612013943331780",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "首次实施股份回购",
+      "originalTitle": "多家公司回购增持进行时 中际旭创首次回购超5000万元",
+      "summary": "公司披露股份回购相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-01",
+      "publishedAt": "2026-12-01T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.842596+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.842596+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202612013943331780.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202611301832215824",
+      "clusterId": "em:AN202611301832215824",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "潞安环能关于控股股东首次增持公司股份暨增持计划",
+      "originalTitle": "[股东/实际控制人股份增持] 潞安环能:潞安环能关于控股股东首次增持公司股份暨增持计划的公告",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-01",
+      "publishedAt": "2026-12-01T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.843301+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.843301+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601699/AN202611301832215824.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611303943183583",
+      "clusterId": "emnews:202611303943183583",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "11月30日晚间重要公告集锦",
+      "originalTitle": "11月30日晚间重要公告集锦",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-01",
+      "publishedAt": "2026-11-30T22:01:36+00:00",
+      "availableAt": "2026-12-23T09:17:36.842610+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.842610+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611303943183583.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611303943167752",
+      "clusterId": "emnews:202611303943167752",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "股份回购公告",
+      "originalTitle": "回购，增持！又有多家公司出手",
+      "summary": "公司披露股份回购相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-01",
+      "publishedAt": "2026-11-30T21:42:42+00:00",
+      "availableAt": "2026-12-23T09:17:36.842624+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.842624+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611303943167752.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202611303943174615",
+      "clusterId": "emnews:202611303943174615",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "股份回购公告",
+      "originalTitle": "今夜利好！300308，最高40亿元回购，启动！",
+      "summary": "公司披露股份回购相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-01",
+      "publishedAt": "2026-11-30T21:41:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.842636+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.842636+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611303943174615.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202611303943159089",
+      "clusterId": "emnews:202611303943159089",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "控股股东拟斥资5000万至1亿元增持公司股份",
+      "originalTitle": "潞安环能：控股股东拟斥资5000万至1亿元增持公司股份",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-01",
+      "publishedAt": "2026-11-30T21:33:55+00:00",
+      "availableAt": "2026-12-23T09:17:36.842647+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.842647+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611303943159089.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611303943192025",
+      "clusterId": "emnews:202611303943192025",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "控股股东首次增持公司股份暨增持计划",
+      "originalTitle": "潞安环能：关于控股股东首次增持公司股份暨增持计划的公告",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-01",
+      "publishedAt": "2026-11-30T21:33:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.842658+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.842658+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611303943192025.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611303943152058",
+      "clusterId": "emnews:202611303943152058",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "源杰科技子公司拟投建半导体项目丨公告精选",
+      "originalTitle": "源杰科技子公司拟投建半导体项目丨公告精选",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-01",
+      "publishedAt": "2026-11-30T21:25:23+00:00",
+      "availableAt": "2026-12-23T09:17:36.842669+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.842669+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611303943152058.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611303943131262",
+      "clusterId": "emnews:202611303943131262",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "股份回购公告",
+      "originalTitle": "中际旭创今日回购股份；源杰科技子公司拟投建半导体项目丨公告精选",
+      "summary": "公司披露股份回购相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-01",
+      "publishedAt": "2026-11-30T20:57:23+00:00",
+      "availableAt": "2026-12-23T09:17:36.842683+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.842683+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611303943131262.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202611303942983811",
+      "clusterId": "emnews:202611303942983811",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "晚间公告丨11月30日这些公告有看头",
+      "originalTitle": "晚间公告丨11月30日这些公告有看头",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-01",
+      "publishedAt": "2026-11-30T18:19:55+00:00",
+      "availableAt": "2026-12-23T09:17:36.842695+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.842695+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611303942983811.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611303942947667",
+      "clusterId": "emnews:202611303942947667",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "潞安集团拟不低于5000.00万元且不超过1.00亿元增持股份",
+      "originalTitle": "潞安环能：潞安集团拟不低于5000.00万元且不超过1.00亿元增持股份",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-01",
+      "publishedAt": "2026-11-30T17:29:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.842706+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.842706+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611303942947667.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611303942939314",
+      "clusterId": "emnews:202611303942939314",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "控股股东拟增持5000万元至1亿元股份",
+      "originalTitle": "潞安环能：控股股东拟增持5000万元至1亿元股份",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-01",
+      "publishedAt": "2026-11-30T17:27:47+00:00",
+      "availableAt": "2026-12-23T09:17:36.842717+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.842717+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611303942939314.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611303942833544",
+      "clusterId": "emnews:202611303942833544",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "潞安环能接待投资者调研",
+      "originalTitle": "【调研快报】潞安环能接待投资者调研",
+      "summary": "公司披露业绩说明会活动记录。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-30",
+      "publishedAt": "2026-11-30T15:46:29+00:00",
+      "availableAt": "2026-12-23T09:17:36.842732+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.842732+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://stock.eastmoney.com/a/202611303942833544.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "management_communication"
+      ],
+      "topics": [
+        {
+          "id": "management_communication",
+          "name": "管理层沟通"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202611303942821662",
+      "clusterId": "emnews:202611303942821662",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "沪指涨1.89%，创指涨4.02%，两市成交2.3万亿元",
+      "originalTitle": "A股放量大涨：沪指涨1.89%，创指涨4.02%，两市成交2.3万亿元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-30",
+      "publishedAt": "2026-11-30T15:23:20+00:00",
+      "availableAt": "2026-12-23T09:17:36.842744+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.842744+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611303942821662.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611303942716877",
+      "clusterId": "emnews:202611303942716877",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "创业板指探底回升涨近3%，华为算力概念持续走强，机器人概念股反复活跃",
+      "originalTitle": "【午报】创业板指探底回升涨近3%，华为算力概念持续走强，机器人概念股反复活跃",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-30",
+      "publishedAt": "2026-11-30T12:23:55+00:00",
+      "availableAt": "2026-12-23T09:17:36.842757+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.842757+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611303942716877.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611303942704417",
+      "clusterId": "emnews:202611303942704417",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "刚刚，集体大涨！韩国出手！",
+      "originalTitle": "刚刚，集体大涨！韩国出手！",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-30",
+      "publishedAt": "2026-11-30T11:52:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.842778+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.842778+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611303942704417.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202611301832209405",
+      "clusterId": "em:AN202611301832209405",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "半年度业绩说明会活动记录",
+      "originalTitle": "[调研活动] 潞安环能:2026年第三季度业绩说明会投资者关系活动记录表",
+      "summary": "公司披露业绩说明会活动记录。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-30",
+      "publishedAt": "2026-11-30T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.843315+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.843315+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601699/AN202611301832209405.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "financial_results",
+        "management_communication"
+      ],
+      "topics": [
+        {
+          "id": "financial_results",
+          "name": "业绩披露"
+        },
+        {
+          "id": "management_communication",
+          "name": "管理层沟通"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202611263940485319",
+      "clusterId": "emnews:202611263940485319",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "正在为资源储备和产能扩张进行战略布局",
+      "originalTitle": "潞安环能：正在为资源储备和产能扩张进行战略布局",
+      "summary": "公司披露经营进展相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-26",
+      "publishedAt": "2026-11-26T12:26:55+00:00",
+      "availableAt": "2026-12-23T09:17:36.842844+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.842844+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611263940485319.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "operations"
+      ],
+      "topics": [
+        {
+          "id": "operations",
+          "name": "经营进展"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202611233937285665",
+      "clusterId": "emnews:202611233937285665",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "截至11月20日最新股东户数6.10万户，较上期减少1.61%",
+      "originalTitle": "潞安环能：截至11月20日最新股东户数6.10万户，较上期减少1.61%",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-24",
+      "publishedAt": "2026-11-23T16:16:12+00:00",
+      "availableAt": "2026-12-23T09:17:36.842910+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.842910+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://stock.eastmoney.com/a/202611233937285665.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611193935356944",
+      "clusterId": "emnews:202611193935356944",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "千家A股公司股价已低于“924”价位，沪指却高出两成半，指数与个股“裂口”为何走阔？",
+      "originalTitle": "千家A股公司股价已低于“924”价位，沪指却高出两成半，指数与个股“裂口”为何走阔？",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-20",
+      "publishedAt": "2026-11-19T22:01:04+00:00",
+      "availableAt": "2026-12-23T09:17:36.842959+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.842959+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611193935356944.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202611161831753471",
+      "clusterId": "em:AN202611161831753471",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "半年度业绩说明会活动记录",
+      "originalTitle": "[其他] 潞安环能:潞安环能关于召开2026年第三季度业绩说明会的公告",
+      "summary": "公司披露业绩说明会活动记录。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-17",
+      "publishedAt": "2026-11-17T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.843328+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.843328+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601699/AN202611161831753471.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "financial_results",
+        "management_communication"
+      ],
+      "topics": [
+        {
+          "id": "financial_results",
+          "name": "业绩披露"
+        },
+        {
+          "id": "management_communication",
+          "name": "管理层沟通"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202611161831753470",
+      "clusterId": "em:AN202611161831753470",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "国浩律师(太原)事务所关于潞安环能2026年第四次临时股东会之法律意见书",
+      "originalTitle": "[法律意见书] 潞安环能:国浩律师(太原)事务所关于潞安环能2026年第四次临时股东会之法律意见书",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-17",
+      "publishedAt": "2026-11-17T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.843363+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.843363+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601699/AN202611161831753470.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202611161831753469",
+      "clusterId": "em:AN202611161831753469",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "董事会会议决议公告",
+      "originalTitle": "[股东大会决议公告] 潞安环能:潞安环能2026年第四次临时股东会决议公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-17",
+      "publishedAt": "2026-11-17T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.843384+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.843384+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601699/AN202611161831753469.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202611163931976796",
+      "clusterId": "emnews:202611163931976796",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "董事会会议决议公告",
+      "originalTitle": "潞安环能：2026年第四次临时股东会决议公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-17",
+      "publishedAt": "2026-11-16T19:27:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.843011+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.843011+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611163931976796.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202611163931976288",
+      "clusterId": "emnews:202611163931976288",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "半年度业绩说明会活动记录",
+      "originalTitle": "潞安环能：关于召开2026年第三季度业绩说明会的公告",
+      "summary": "公司披露业绩说明会活动记录。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-17",
+      "publishedAt": "2026-11-16T19:27:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.843022+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.843022+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611163931976288.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "financial_results",
+        "management_communication"
+      ],
+      "topics": [
+        {
+          "id": "financial_results",
+          "name": "业绩披露"
+        },
+        {
+          "id": "management_communication",
+          "name": "管理层沟通"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202611153931430147",
+      "clusterId": "emnews:202611153931430147",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "临时股东大会通知",
+      "originalTitle": "潞安环能：将于2026年11月16日召开2026年第四次临时股东大会",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-16",
+      "publishedAt": "2026-11-15T16:00:52+00:00",
+      "availableAt": "2026-12-23T09:17:36.843034+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.843034+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://stock.eastmoney.com/a/202611153931430147.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202611113928387049",
+      "clusterId": "emnews:202611113928387049",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "截至11月10日最新股东户数6.20万户，较上期增加10.71%",
+      "originalTitle": "潞安环能：截至11月10日最新股东户数6.20万户，较上期增加10.71%",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-11",
+      "publishedAt": "2026-11-11T15:47:39+00:00",
+      "availableAt": "2026-12-23T09:17:36.843090+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.843090+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://stock.eastmoney.com/a/202611113928387049.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611113927714091",
+      "clusterId": "emnews:202611113927714091",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "迎峰度冬 煤炭板块迎旺季行情",
+      "originalTitle": "迎峰度冬 煤炭板块迎旺季行情",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-11",
+      "publishedAt": "2026-11-11T07:45:30+00:00",
+      "availableAt": "2026-12-23T09:17:36.843103+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.843103+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611113927714091.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emreport:AP202611031831346363",
+      "clusterId": "emreport:AP202611031831346363",
+      "isNew": false,
+      "sourceType": "report",
+      "sourceLabel": "研报",
+      "sourceName": "国盛证券",
+      "title": "Q3产量拖累，看好后市量增补涨空间",
+      "originalTitle": "Q3产量拖累，看好后市量增补涨空间",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-03",
+      "publishedAt": "2026-11-03T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.843147+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.843147+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202611031831346363.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emreport:AP202611021831319603",
+      "clusterId": "emreport:AP202611021831319603",
+      "isNew": false,
+      "sourceType": "report",
+      "sourceLabel": "研报",
+      "sourceName": "山西证券",
+      "title": "业绩稳步增长，煤价回升吨煤毛利改善",
+      "originalTitle": "业绩稳步增长，煤价回升吨煤毛利改善",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-02",
+      "publishedAt": "2026-11-02T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.843180+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.843180+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202611021831319603.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:潞安环能_月报_2026年10月.pdf",
+      "clusterId": "cluster:潞安环能_月报_2026年10月.pdf",
+      "isNew": false,
+      "sourceType": "echo",
+      "sourceLabel": "ABC",
+      "sourceName": "ABC 月报",
+      "title": "潞安环能 2026年10月跟踪月报",
+      "originalTitle": "潞安环能 2026年10月跟踪月报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "10-30",
+      "publishedAt": "2026-10-30T10:47:28.664285+00:00",
+      "availableAt": "2026-10-30T10:47:28.664285+00:00",
+      "ingestedAt": "2026-10-30T10:47:28.664285+00:00",
+      "lateIngest": false,
+      "sourceUrl": "潞安环能_月报_2026年10月.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emreport:AP202610291831182178",
+      "clusterId": "emreport:AP202610291831182178",
+      "isNew": false,
+      "sourceType": "report",
+      "sourceLabel": "研报",
+      "sourceName": "开源证券",
+      "title": "公司信息更新报告：煤价上涨支撑盈利改善，资源投入持续推进",
+      "originalTitle": "公司信息更新报告：煤价上涨支撑盈利改善，资源投入持续推进",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "10-29",
+      "publishedAt": "2026-10-29T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.843193+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.843193+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202610291831182178.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:潞安环能_月报_特刊_20261015.pdf",
+      "clusterId": "cluster:潞安环能_月报_特刊_20261015.pdf",
+      "isNew": false,
+      "sourceType": "echo",
+      "sourceLabel": "ABC",
+      "sourceName": "ABC 月报",
+      "title": "潞安环能 20261015 ICP深度版特刊",
+      "originalTitle": "潞安环能 20261015 ICP深度版特刊",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "10-15",
+      "publishedAt": "2026-10-15T10:29:18.573143+00:00",
+      "availableAt": "2026-10-15T10:29:18.573143+00:00",
+      "ingestedAt": "2026-10-15T10:29:18.573143+00:00",
+      "lateIngest": false,
+      "sourceUrl": "潞安环能_月报_特刊_20261015.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:潞安环能_月报_2026年9月.pdf",
+      "clusterId": "cluster:潞安环能_月报_2026年9月.pdf",
+      "isNew": false,
+      "sourceType": "echo",
+      "sourceLabel": "ABC",
+      "sourceName": "ABC 月报",
+      "title": "潞安环能 2026年9月跟踪月报",
+      "originalTitle": "潞安环能 2026年9月跟踪月报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "10-12",
+      "publishedAt": "2026-10-11T22:53:15.210748+00:00",
+      "availableAt": "2026-10-11T22:53:15.210748+00:00",
+      "ingestedAt": "2026-10-11T22:53:15.210748+00:00",
+      "lateIngest": false,
+      "sourceUrl": "潞安环能_月报_2026年9月.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:潞安环能_月报_2026年8月.pdf",
+      "clusterId": "cluster:潞安环能_月报_2026年8月.pdf",
+      "isNew": false,
+      "sourceType": "echo",
+      "sourceLabel": "ABC",
+      "sourceName": "ABC 月报",
+      "title": "潞安环能 2026年8月跟踪月报",
+      "originalTitle": "潞安环能 2026年8月跟踪月报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "09-21",
+      "publishedAt": "2026-09-21T12:36:16.853459+00:00",
+      "availableAt": "2026-09-21T12:36:16.853459+00:00",
+      "ingestedAt": "2026-09-21T12:36:16.853459+00:00",
+      "lateIngest": false,
+      "sourceUrl": "潞安环能_月报_2026年8月.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:潞安环能_601699_2026年半年度报告.pdf",
+      "clusterId": "cluster:潞安环能_601699_2026年半年度报告.pdf",
+      "isNew": false,
+      "sourceType": "financial",
+      "sourceLabel": "财报",
+      "sourceName": "定期报告（本地归档）",
+      "title": "半年度报告披露",
+      "originalTitle": "潞安环能 2026年半年度报告",
+      "summary": "2026 H1 财报已披露：营业收入 150.096 亿元，上年同期 140.692 亿元 · 同比 +6.68%；归母净利润 17.7789 亿元，上年同期 13.484 亿元 · 同比 +31.85%。",
+      "summaryPeriod": "2026 H1",
+      "body": "",
+      "date": "09-21",
+      "publishedAt": "2026-09-21T12:36:16.850459+00:00",
+      "availableAt": "2026-09-21T12:36:16.850459+00:00",
+      "ingestedAt": "2026-09-21T12:36:16.850459+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225506133.PDF",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "financial_results"
+      ],
+      "topics": [
+        {
+          "id": "financial_results",
+          "name": "业绩披露"
+        }
+      ]
+    },
+    {
+      "eventId": "local:潞安环能_2025年报.pdf",
+      "clusterId": "cluster:潞安环能_2025年报.pdf",
+      "isNew": false,
+      "sourceType": "financial",
+      "sourceLabel": "财报",
+      "sourceName": "年度报告（本地归档）",
+      "title": "年度报告披露",
+      "originalTitle": "潞安环能 2025年报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "09-21",
+      "publishedAt": "2026-09-21T12:36:16.843459+00:00",
+      "availableAt": "2026-09-21T12:36:16.843459+00:00",
+      "ingestedAt": "2026-09-21T12:36:16.843459+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-04-27/1225197387.PDF",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "financial_results"
+      ],
+      "topics": [
+        {
+          "id": "financial_results",
+          "name": "业绩披露"
+        }
+      ]
+    }
+  ],
+  "newBoundaryIndex": null,
+  "importantUpdates": [
+    {
+      "eventId": "em:AN202611301832209405",
+      "title": "半年度业绩说明会活动记录",
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601699/AN202611301832209405.html",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "date": "11-30"
+    },
+    {
+      "eventId": "em:AN202611161831753471",
+      "title": "半年度业绩说明会活动记录",
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601699/AN202611161831753471.html",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "date": "11-17"
+    },
+    {
+      "eventId": "local:潞安环能_601699_2026年半年度报告.pdf",
+      "title": "半年度报告披露",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225506133.PDF",
+      "sourceLabel": "财报",
+      "sourceName": "定期报告（本地归档）",
+      "date": "09-21"
+    },
+    {
+      "eventId": "local:潞安环能_2025年报.pdf",
+      "title": "年度报告披露",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-04-27/1225197387.PDF",
+      "sourceLabel": "财报",
+      "sourceName": "年度报告（本地归档）",
+      "date": "09-21"
+    }
+  ],
+  "recentReports": [
+    {
+      "title": "Q3产量拖累，看好后市量增补涨空间",
+      "sourceName": "国盛证券",
+      "date": "11-03",
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202611031831346363.html"
+    },
+    {
+      "title": "业绩稳步增长，煤价回升吨煤毛利改善",
+      "sourceName": "山西证券",
+      "date": "11-02",
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202611021831319603.html"
+    },
+    {
+      "title": "公司信息更新报告：煤价上涨支撑盈利改善，资源投入持续推进",
+      "sourceName": "开源证券",
+      "date": "10-29",
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202610291831182178.html"
+    }
+  ],
+  "topicNames": {
+    "financial_results": "业绩披露",
+    "buyback_dividend": "回购与分红",
+    "governance": "公司治理",
+    "equity_incentive": "股权激励与员工持股",
+    "capital_operations": "融资与资本运作",
+    "operations": "经营进展",
+    "regulation_litigation": "监管与诉讼",
+    "management_communication": "管理层沟通"
+  },
+  "sourceNames": {
+    "filing": "公司公告",
+    "financial": "财报",
+    "call": "业绩会",
+    "echo": "ABC",
+    "report": "研报",
+    "news": "新闻",
+    "repost": "转载"
+  },
+  "filters": {
+    "topic": null,
+    "source": null
+  },
+  "icp": {
+    "title": "公司 ICP",
+    "subtitle": "信息与事实画像",
+    "subtitleEn": "Company Information & Context Profile",
+    "sections": [
+      {
+        "id": "icp-overview",
+        "no": 1,
+        "kind": "overview",
+        "title": "公司与披露概览",
+        "facts": [
+          {
+            "k": "证券",
+            "v": "601699.SH 潞安环能"
+          },
+          {
+            "k": "市场",
+            "v": "A股"
+          },
+          {
+            "k": "最新报告期",
+            "v": "2026 前三季度"
+          },
+          {
+            "k": "本窗口",
+            "v": "54 个独立事件 · 3 项数据更新"
+          },
+          {
+            "k": "最近更新",
+            "v": "2026-12-23 17:17"
+          },
+          {
+            "k": "三季报核验日期",
+            "v": "2026-10-28"
+          }
+        ],
+        "boundary": [
+          "本页仅按公司公告与定期报告披露的事实进行组织，不含评级、目标价、买卖建议、收益预测、护城河判断、资本配置判断或“1 美元测试”结论。",
+          "未披露的字段仅显示「公司未单独披露」，不做推断。"
+        ]
+      },
+      {
+        "id": "icp-quarterly-finance",
+        "kind": "static_finance_capital",
+        "title": "2026 三季报核验 · 财务数据",
+        "periods": [
+          "2026 前三季度"
+        ],
+        "rows": [],
+        "table": [
+          {
+            "key": "revenue",
+            "label": "营业收入",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 221.87262838130002,
+                "display": "221.87 亿元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225636383.PDF#page=1",
+                "source_label": "潞安环能2026年第三季度报告 · PDF 第 1 页",
+                "source_document_id": "1225636383",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "net_income_parent",
+            "label": "归母净利润",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 26.9880747866,
+                "display": "26.99 亿元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225636383.PDF#page=1",
+                "source_label": "潞安环能2026年第三季度报告 · PDF 第 1 页",
+                "source_document_id": "1225636383",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "ocf",
+            "label": "经营现金流净额",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 23.039636025500002,
+                "display": "23.04 亿元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225636383.PDF#page=1",
+                "source_label": "潞安环能2026年第三季度报告 · PDF 第 1 页",
+                "source_document_id": "1225636383",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "eps",
+            "label": "基本每股收益",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 0.9,
+                "display": "0.9000 元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225636383.PDF#page=1",
+                "source_label": "潞安环能2026年第三季度报告 · PDF 第 1 页",
+                "source_document_id": "1225636383",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "roe",
+            "label": "加权平均净资产收益率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 5.61,
+                "display": "5.61 %",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225636383.PDF#page=1",
+                "source_label": "潞安环能2026年第三季度报告 · PDF 第 1 页",
+                "source_document_id": "1225636383",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "gross_margin",
+            "label": "毛利率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 41.39025759057533,
+                "display": "41.39 %",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225636383.PDF#page=9",
+                "source_label": "潞安环能2026年第三季度报告 · PDF 第 9 页；计算：(营业收入−营业成本)÷营业收入×100%",
+                "source_document_id": "1225636383",
+                "verification_status": "verified_calculation",
+                "formula": "(营业收入−营业成本)÷营业收入×100%",
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "net_margin",
+            "label": "销售净利率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 12.12122575569879,
+                "display": "12.12 %",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225636383.PDF#page=9",
+                "source_label": "潞安环能2026年第三季度报告 · PDF 第 9 页；计算：合并净利润（含少数股东损益）÷营业收入×100%",
+                "source_document_id": "1225636383",
+                "verification_status": "verified_calculation",
+                "formula": "合并净利润（含少数股东损益）÷营业收入×100%",
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "debt_ratio",
+            "label": "资产负债率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 40.91696996132448,
+                "display": "40.92 %",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225636383.PDF#page=7",
+                "source_label": "潞安环能2026年第三季度报告 · PDF 第 7 页；计算：期末负债合计÷期末资产总计×100%",
+                "source_document_id": "1225636383",
+                "verification_status": "verified_calculation",
+                "formula": "期末负债合计÷期末资产总计×100%",
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "bps",
+            "label": "每股净资产",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": null,
+                "display": "待核验（本季报未单列或计算口径未确认）",
+                "is_missing": true,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225636383.PDF",
+                "source_label": "潞安环能2026年第三季度报告",
+                "source_document_id": "1225636383",
+                "verification_status": "not_verified",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          }
+        ],
+        "boundary": [
+          "人民币；中国企业会计准则合并报表；2026年1—9月累计；AKShare尚未同步，采用公告原文。",
+          "原文链接指向官方 PDF 对应页。缺失与待核验不等于零；历史表格保留原报告期。",
+          "毛利率按营业收入减营业成本计算；净利率为含少数股东损益的合并净利润/营业收入；资产负债率按期末合并报表计算。"
+        ],
+        "meta": {
+          "fetched_at": "2026-10-28",
+          "source": "潞安环能2026年第三季度报告",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225636383.PDF"
+        },
+        "no": 2
+      },
+      {
+        "id": "icp-business-objects",
+        "no": 3,
+        "kind": "business_objects",
+        "title": "关键业务对象",
+        "objects": [
+          {
+            "object_id": "MINE-LEVEL",
+            "label": "矿区分布（按煤种 × 客户分类）",
+            "source": "2025 年报 + 月度产销数据",
+            "fields": [
+              {
+                "field_id": "total_mines",
+                "label": "主要矿区数",
+                "value": 6,
+                "verification_status": "historical_not_recertified",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "mine_0_余吾煤业",
+                "label": "余吾煤业（喷吹煤 Q6700-7000）",
+                "value": "800 万吨/年",
+                "client": "河北 / 山东钢铁",
+                "cost": "380 元/吨",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "mine_1_常村矿",
+                "label": "常村矿（喷吹煤 Q6700）",
+                "value": "700 万吨/年",
+                "client": "首钢 + 鞍钢",
+                "cost": "390 元/吨",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "mine_2_王庄矿",
+                "label": "王庄矿（喷吹煤 Q6700）",
+                "value": "600 万吨/年",
+                "client": "太钢 + 河钢",
+                "cost": "385 元/吨",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "mine_3_漳村矿",
+                "label": "漳村矿（喷吹煤）",
+                "value": "500 万吨/年",
+                "client": "山东钢铁",
+                "cost": "390 元/吨",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "mine_4_高河矿",
+                "label": "高河矿（喷吹煤 + 动力煤）",
+                "value": "600 万吨/年",
+                "client": "山西 + 河南",
+                "cost": "400 元/吨",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "mine_5_古城矿",
+                "label": "古城矿（喷吹煤）",
+                "value": "400 万吨/年",
+                "client": "东北",
+                "cost": "400 元/吨",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "total_production_2025",
+                "label": "2025 总产量",
+                "value": "3,600 万吨/年",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "region",
+                "label": "地理位置",
+                "value": "山西省 长治市·襄垣县 · 沁水煤田",
+                "type": "geo",
+                "province": "山西省",
+                "lat": 36.2,
+                "lng": 113.1,
+                "mines_summary": "6 矿区集中长治·喷吹煤（Q6700-7000 60%）",
+                "local_industry": "潞安矿业集团核心产区·喷吹煤基地",
+                "advantage": "喷吹煤（钢铁高炉用）·产能 3600 万吨",
+                "mines_geo": [
+                  {
+                    "name": "余吾煤业",
+                    "lat": 36.55,
+                    "lng": 113,
+                    "capacity_yi_tons": 800,
+                    "coal_type": "喷吹煤",
+                    "client": "河北/山东钢铁",
+                    "anchor_city": "襄垣"
+                  },
+                  {
+                    "name": "常村矿",
+                    "lat": 36.5,
+                    "lng": 113.1,
+                    "capacity_yi_tons": 700,
+                    "coal_type": "喷吹煤",
+                    "client": "首钢+鞍钢",
+                    "anchor_city": "襄垣"
+                  },
+                  {
+                    "name": "王庄矿",
+                    "lat": 36.45,
+                    "lng": 113.05,
+                    "capacity_yi_tons": 600,
+                    "coal_type": "喷吹煤",
+                    "client": "太钢+河钢",
+                    "anchor_city": "长治"
+                  },
+                  {
+                    "name": "漳村矿",
+                    "lat": 36.48,
+                    "lng": 113.15,
+                    "capacity_yi_tons": 500,
+                    "coal_type": "喷吹煤",
+                    "client": "山东钢铁",
+                    "anchor_city": "襄垣"
+                  },
+                  {
+                    "name": "高河矿",
+                    "lat": 36.42,
+                    "lng": 113,
+                    "capacity_yi_tons": 600,
+                    "coal_type": "喷吹煤",
+                    "client": "山西+河南",
+                    "anchor_city": "长治"
+                  },
+                  {
+                    "name": "古城矿",
+                    "lat": 36.58,
+                    "lng": 113.2,
+                    "capacity_yi_tons": 400,
+                    "coal_type": "喷吹煤",
+                    "client": "东北",
+                    "anchor_city": "潞城"
+                  }
+                ],
+                "power_plants": [],
+                "source": "公开矿区地理信息·子洲方法",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "object_id": "COAL-SHARE",
+            "label": "煤种业务占比",
+            "source": "2025 年报 + 子洲方法",
+            "fields": [
+              {
+                "field_id": "share_0_喷吹煤_q6700_7000（主流_60%）",
+                "label": "喷吹煤 Q6700-7000（主流 60%）",
+                "value": 22.2,
+                "unit": "%",
+                "tracked": true,
+                "note": "★主要跟踪",
+                "verification_status": "historical_not_recertified",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "share_1_动力煤（30%）",
+                "label": "动力煤（30%）",
+                "value": 16.7,
+                "unit": "%",
+                "tracked": false,
+                "note": "占比<20%·不单独跟踪",
+                "verification_status": "historical_not_recertified",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "share_2_喷吹煤_q7000_7200（10%）",
+                "label": "喷吹煤 Q7000-7200（10%）",
+                "value": 0,
+                "unit": "%",
+                "tracked": false,
+                "note": "占比<20%·不单独跟踪",
+                "verification_status": "historical_not_recertified",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "tracking_mode",
+                "label": "跟踪模式",
+                "value": "混合型",
+                "tracked_count": 1,
+                "skipped_count": 2,
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "object_id": "COAL-TYPE-PRICE",
+            "label": "各煤种价格跟踪（子洲方法 · 月度）",
+            "source": "公司月度公告 + 巨潮资讯",
+            "fields": [
+              {
+                "field_id": "price_chart_note",
+                "label": "价格曲线",
+                "value": "暂无公开月度期货/指数数据",
+                "note": "主要跟踪：喷吹煤 Q6700-7000（主流 60%） · 无公开期货/指数可画·保留「见公司月度披露」价格字段",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "type_0_喷吹煤_q6700_7000（主流_60%）",
+                "label": "喷吹煤 Q6700-7000（主流 60%） 价格（最近）",
+                "value": "旧值与所附公告未建立对应；待核验。已披露公司售价见本期经营字段。",
+                "unit": "",
+                "frequency": "月度更新",
+                "source_title": "潞安环能：潞安环能关于控股股东非公开发行可交换公司债券到期兑付暨摘牌并拟解除股票质押的公告",
+                "source_time": 1797609600000,
+                "yoy_pct": null,
+                "pre_q3_review_value": "见公司月度披露",
+                "verification_status": "unverified_source_association",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "type_1_喷吹煤_q7000_7200（10%）",
+                "label": "喷吹煤 Q7000-7200（10%） 价格（最近）",
+                "value": "旧值与所附公告未建立对应；待核验。已披露公司售价见本期经营字段。",
+                "unit": "",
+                "frequency": "月度更新",
+                "source_title": "潞安环能：潞安环能关于控股股东非公开发行可交换公司债券到期兑付暨摘牌并拟解除股票质押的公告",
+                "source_time": 1797609600000,
+                "yoy_pct": null,
+                "pre_q3_review_value": "见公司月度披露",
+                "verification_status": "unverified_source_association",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "type_2_动力煤（30%）",
+                "label": "动力煤（30%） 价格（最近）",
+                "value": "旧值与所附公告未建立对应；待核验。已披露公司售价见本期经营字段。",
+                "unit": "",
+                "frequency": "月度更新",
+                "source_title": "潞安环能：潞安环能关于控股股东非公开发行可交换公司债券到期兑付暨摘牌并拟解除股票质押的公告",
+                "source_time": 1797609600000,
+                "yoy_pct": null,
+                "pre_q3_review_value": 675,
+                "verification_status": "unverified_source_association",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "update_frequency",
+                "label": "数据更新频率",
+                "value": "焦煤=大商所 JM 主连（日度·月度聚合）· 动力煤=CCTD BSPI（周度·月度聚合）",
+                "source": "源头数据定期拉取（akshare + CCTD）",
+                "note": "v1.5.24 重命名：不是跟踪子洲，而是拉源头价格数据定期更新",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "latest_disclosure",
+                "label": "最新公司公告",
+                "value": "潞安环能：潞安环能关于控股股东非公开发行可交换公司债券到期兑付暨摘牌并拟解除股票质押的公告",
+                "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=601699&announcementId=1225734352",
+                "time": 1797609600000,
+                "note": "v1.5.16 接入（巨潮资讯全文检索）",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "object_id": "LONG-TERM-CONTRACT",
+            "label": "长协 vs 现货（价格机制）",
+            "source": "2025 年报",
+            "fields": [
+              {
+                "field_id": "long_term_share",
+                "label": "长协合同占比",
+                "value": 80,
+                "unit": "%",
+                "note": "5500 大卡基准价 675 元/吨",
+                "verification_status": "historical_not_recertified",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "spot_share",
+                "label": "现货占比",
+                "value": 20,
+                "unit": "%",
+                "verification_status": "historical_not_recertified",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "long_term_price_2025",
+                "label": "2025 长协价（5500 大卡）",
+                "value": 675,
+                "unit": "元/吨",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "object_id": "DIVIDEND",
+            "label": "5 年分红率",
+            "source": "上市公司公告（akshare.stock_history_dividend_detail）",
+            "fields": [
+              {
+                "field_id": "payout_2021",
+                "label": "2021 派息率",
+                "value": 29.9,
+                "unit": "%",
+                "per_10_shares": "6.73 元",
+                "net_profit": "67.31 亿",
+                "source": "akshare.stock_history_dividend_detail + stock_financial_report_sina",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "payout_2022",
+                "label": "2022 派息率",
+                "value": 60.1,
+                "unit": "%",
+                "per_10_shares": "28.5 元",
+                "net_profit": "141.75 亿",
+                "source": "akshare.stock_history_dividend_detail + stock_financial_report_sina",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "payout_2023",
+                "label": "2023 派息率",
+                "value": 60,
+                "unit": "%",
+                "per_10_shares": "15.89 元",
+                "net_profit": "79.22 亿",
+                "source": "akshare.stock_history_dividend_detail + stock_financial_report_sina",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "payout_2024",
+                "label": "2024 派息率",
+                "value": 50,
+                "unit": "%",
+                "per_10_shares": "4.1 元",
+                "net_profit": "24.5 亿",
+                "source": "akshare.stock_history_dividend_detail + stock_financial_report_sina",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "payout_2025",
+                "label": "2025 派息率",
+                "value": 50.1,
+                "unit": "%",
+                "per_10_shares": "1.87 元",
+                "net_profit": "11.15 亿",
+                "source": "akshare.stock_history_dividend_detail + stock_financial_report_sina",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "avg_payout_5y",
+                "label": "5 年累计派息率",
+                "value": 52.7,
+                "unit": "%",
+                "total_dividend": "170.7 亿",
+                "total_net_profit": "323.93 亿",
+                "note": "累计现金分红 / 累计归母净利润",
+                "verification_status": "historical_not_recertified",
+                "q3_reviewed_at": "2026-10-28"
+              }
+            ]
+          }
+        ],
+        "factory_source": "v1.5.11 ICPUpdater",
+        "_updated": "2026-10-30",
+        "boundary": [
+          "本节原有年度/历史字段保留原期；三季报未覆盖的字段未重新认证。当前已核实数据见“三季报原文与经营字段”。"
+        ]
+      },
+      {
+        "id": "icp-quarterly-operations",
+        "kind": "business_objects",
+        "title": "三季报原文与经营字段",
+        "objects": [
+          {
+            "object_id": "VERIFIED-Q3",
+            "label": "2026 前三季度 · 已核实披露",
+            "fields": [
+              {
+                "field_id": "q3_report",
+                "label": "三季报 PDF",
+                "value": "潞安环能2026年第三季度报告",
+                "period_or_as_of": "2026-09-30",
+                "status": "disclosed",
+                "source": {
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225636383.PDF",
+                  "doc_name": "公司/交易所原始披露",
+                  "doc_id": "1225636383"
+                }
+              },
+              {
+                "field_id": "q3_basis",
+                "label": "口径与核验说明",
+                "value": "人民币；中国企业会计准则合并报表；2026年1—9月累计；AKShare尚未同步，采用公告原文。；原文链接指向官方 PDF 对应页。缺失与待核验不等于零；历史表格保留原报告期。；毛利率按营业收入减营业成本计算；净利率为含少数股东损益的合并净利润/营业收入；资产负债率按期末合并报表计算。",
+                "status": "disclosed"
+              }
+            ]
+          },
+          {
+            "object_id": "Q3-HISTORY-NOTE",
+            "label": "历史字段核验范围",
+            "fields": [
+              {
+                "field_id": "historical_review_scope",
+                "label": "核验状态",
+                "value": "本节旧字段保留原期；三季报未覆盖的历史值尚未重新认证，不代表本期最新值。已核实的本期数据及PDF见本页三季报区。",
+                "status": "disclosed"
+              }
+            ]
+          }
+        ],
+        "no": 4
+      },
+      {
+        "id": "icp-resource-reserves",
+        "kind": "business_objects",
+        "title": "资源储备与接续投入",
+        "objects": [
+          {
+            "name": "潞安环能",
+            "object_id": "RESOURCE-RESERVES",
+            "label": "资源储备与接续投入",
+            "source": "2025 年报基线；潞安补充 2026 年中报。不是全部公司截至今日的最新储量。",
+            "fields": [
+              {
+                "field_id": "reserve_basis",
+                "label": "储量基线与口径",
+                "value": "资源量 33.870085 亿吨；证实储量 8.211368 亿吨。该表未单列可采储量，不以证实储量替代。",
+                "status": "disclosed",
+                "period_or_as_of": "2025-12-31",
+                "source": {
+                  "doc_id": "潞安环能_2025年报",
+                  "doc_name": "潞安环能_2025年报 · PDF第19页",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-04-27/1225197387.PDF#page=19",
+                  "local_extract": "tmp\\a100\\潞安环能_2025年报.txt"
+                },
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "reserve_followup",
+                "label": "接续资源事实与待跟踪项",
+                "value": "上马、苏村、姚家山分别跟踪矿权取得、探转采、核准、开工和投产；新增矿权不能直接计入在产产能。",
+                "status": "tracking_scope",
+                "period_or_as_of": "跟踪要求更新于2026-10-28",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "reserve_luan_payment",
+                "label": "买矿现金支出",
+                "value": "2025年报现金流附注列示上期支付探矿权价款121.26亿元（对应2024年）；2026中报列示当期购买探矿权82.22亿元。跨期两笔合计203.48亿元，不是同一年资本开支，也不是完整建矿总投资。",
+                "status": "computed",
+                "period_or_as_of": "2024 与 2026H1",
+                "source": {
+                  "doc_id": "luan-2026-h1",
+                  "doc_name": "潞安环能2026半年报 · 第12、123页",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225506133.PDF#page=123"
+                },
+                "formula": "121.26 + 82.22 = 203.48 亿元；2024款项另见2025年报现金流附注。",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "reserve_luan_prior_source",
+                "label": "上马付款的历史来源",
+                "value": "2025年报现金流附注：上期（2024年）支付煤炭探矿权价款121.26亿元；2025年该行无付款。",
+                "status": "disclosed",
+                "period_or_as_of": "2024付款／2025年报列示",
+                "source": {
+                  "doc_id": "luan-2025-cash",
+                  "doc_name": "潞安环能2025年报 · 第156—157页",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-04-27/1225197387.PDF#page=156"
+                },
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "reserve_luan_stage",
+                "label": "矿权与投产阶段",
+                "value": "2026中报：上马完成探转采、姚家山300万吨/年项目获核准、竞得苏村探矿权。核准、采矿许可证和商业投产分别记录，不能从获证推定新增现金流。",
+                "status": "disclosed",
+                "period_or_as_of": "2026H1",
+                "source": {
+                  "doc_id": "luan-2026-h1-text",
+                  "doc_name": "潞安环能2026半年报 · 管理层讨论与分析",
+                  "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12537364&stockid=601699"
+                },
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "reserve_luan_cash",
+                "label": "同期现金流参照",
+                "value": "2026H1经营现金流净额4.1474亿元；购买探矿权82.22亿元。两者并列展示资金占用，不据此推定分红削减或将差额全部归为新增借款。",
+                "status": "disclosed",
+                "period_or_as_of": "2026H1",
+                "source": {
+                  "doc_id": "luan-2026-h1",
+                  "doc_name": "潞安环能2026半年报 · 第6、123页",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225506133.PDF#page=6"
+                },
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "reserve_life",
+                "label": "可用年限与消耗",
+                "value": "待补同范围年度开采量及逐矿服务年限。储采比仅用同口径可采储量÷年度开采量；不以资源量、贸易量或设计产能代替，不视作确定关矿日期。",
+                "status": "tracking_scope",
+                "period_or_as_of": "跟踪要求",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "reserve_full_cost",
+                "label": "补充资源的全成本",
+                "value": "逐项目记录矿权/股权对价、承担净债务、勘探、建设配套、资本化利息和复垦弃置；注明权益比例、已付款与未付承诺，排除重复计算。",
+                "status": "tracking_scope",
+                "period_or_as_of": "跟踪要求",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "reserve_cash",
+                "label": "资金占用与分红空间",
+                "value": "同时列经营现金流、维持性和接替性投入、扩张投入、购矿付款、债务融资及分红。矿权支出属于资源接续现金需求；利润与折旧不能代替实际现金流。",
+                "status": "tracking_scope",
+                "period_or_as_of": "跟踪要求",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "reserve_gaps",
+                "label": "待补证的项目数据",
+                "value": "各项目最新总预算、后续投入、投产及达产日期、归母权益可采储量和实际现金回报尚未逐项核验；暂不计算统一每吨购入成本或项目IRR。",
+                "status": "pending_verification",
+                "period_or_as_of": "核验状态 2026-10-28",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              }
+            ]
+          }
+        ],
+        "factory_source": "RESOURCE_RESERVES_20261028",
+        "no": 5,
+        "boundary": [
+          "本节原有年度/历史字段保留原期；三季报未覆盖的字段未重新认证。当前已核实数据见“三季报原文与经营字段”。"
+        ]
+      },
+      {
+        "id": "icp-stock-finance",
+        "kind": "static_finance_capital",
+        "title": "财务事实（6 期）",
+        "periods": [
+          "2025 年报",
+          "2024 年报",
+          "2023 年报",
+          "2022 年报",
+          "2021 年报",
+          "2020 年报"
+        ],
+        "rows": [],
+        "table": [
+          {
+            "label": "营业收入",
+            "key": "revenue",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 278.2002815561,
+                "display": "278.20 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 358.5027978663,
+                "display": "358.50 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 431.37029684410004,
+                "display": "431.37 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 542.9707412179,
+                "display": "542.97 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 453.22071977720003,
+                "display": "453.22 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 260.4768486767,
+                "display": "260.48 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "归母净利润",
+            "key": "net_income_parent",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 11.151546653499999,
+                "display": "11.15 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 24.4951831113,
+                "display": "24.50 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 79.2159846691,
+                "display": "79.22 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 141.7477489179,
+                "display": "141.75 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 67.3111354071,
+                "display": "67.31 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 19.4556107242,
+                "display": "19.46 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "经营现金流净额",
+            "key": "ocf",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 50.013547763000005,
+                "display": "50.01 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 49.6425606607,
+                "display": "49.64 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 88.52240335360001,
+                "display": "88.52 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 337.68674757810004,
+                "display": "337.69 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 80.4935112611,
+                "display": "80.49 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 22.3443548087,
+                "display": "22.34 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "基本每股收益",
+            "key": "eps",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 0.37,
+                "display": "0.37 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 0.82,
+                "display": "0.82 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 2.65,
+                "display": "2.65 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 4.74,
+                "display": "4.74 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 2.25,
+                "display": "2.25 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 0.65,
+                "display": "0.65 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "每股净资产",
+            "key": "bps",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 15.149207,
+                "display": "15.15 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 15.445446,
+                "display": "15.45 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 16.066159,
+                "display": "16.07 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 16.291781,
+                "display": "16.29 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 11.572327,
+                "display": "11.57 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 9.072036,
+                "display": "9.07 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "ROE（净资产收益率）",
+            "key": "roe",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 2.44,
+                "display": "2.44%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 5.2,
+                "display": "5.20%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 16.37,
+                "display": "16.37%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 33.99,
+                "display": "33.99%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 21.7,
+                "display": "21.70%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 7.61,
+                "display": "7.61%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "毛利率",
+            "key": "gross_margin",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 32.989122,
+                "display": "32.99%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 36.936206,
+                "display": "36.94%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 47.713321,
+                "display": "47.71%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 55.879754,
+                "display": "55.88%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 48.683124,
+                "display": "48.68%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 33.623921,
+                "display": "33.62%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "销售净利率",
+            "key": "net_margin",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 2.203936,
+                "display": "2.20%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 7.998208,
+                "display": "8.00%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 21.501616,
+                "display": "21.50%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 28.811865,
+                "display": "28.81%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 15.156337,
+                "display": "15.16%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 7.251886,
+                "display": "7.25%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "投入资本回报率",
+            "key": "roic",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 2.86505,
+                "display": "2.87%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 5.586869,
+                "display": "5.59%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 14.982975,
+                "display": "14.98%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 26.075401,
+                "display": "26.08%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 15.398609,
+                "display": "15.40%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 7.181523,
+                "display": "7.18%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "资产负债率",
+            "key": "debt_ratio",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 41.563246,
+                "display": "41.56%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 40.243032,
+                "display": "40.24%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 43.040779,
+                "display": "43.04%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 48.08346,
+                "display": "48.08%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 64.754008,
+                "display": "64.75%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 66.805235,
+                "display": "66.81%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "应收账款周转天数",
+            "key": "ar_days",
+            "unit": "天",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 38.167247,
+                "display": "38 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 33.674523,
+                "display": "34 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 28.467528,
+                "display": "28 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 23.269443,
+                "display": "23 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 30.583035,
+                "display": "31 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 62.89108,
+                "display": "63 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          }
+        ],
+        "boundary": [
+          "数据源：交易所披露的定期报告（akshare 结构化整理）；单位为人民币亿元/元与百分比。",
+          "未披露字段显示「公司未单独披露」，不推测、不插值。"
+        ],
+        "meta": {
+          "fetched_at": "2026-12-23",
+          "source": "akshare 财务摘要"
+        },
+        "no": 6
+      },
+      {
+        "id": "icp-stock-valuation",
+        "kind": "market_capital",
+        "title": "估值事实（当前 vs 近五年分位）",
+        "fields": [
+          {
+            "fieldId": "valuation:市盈率(TTM)",
+            "label": "PE（TTM）",
+            "value": "16.97倍（近5年分位 67.9%）｜区间 3.14~48.29",
+            "period": null,
+            "asOf": "2026-12-22",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 913 个交易日"
+          },
+          {
+            "fieldId": "valuation:市净率",
+            "label": "PB",
+            "value": "0.80倍（近5年分位 12.2%）｜区间 0.66~1.73",
+            "period": null,
+            "asOf": "2026-12-22",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 913 个交易日"
+          },
+          {
+            "fieldId": "valuation:总市值",
+            "label": "总市值",
+            "value": "383.80亿元（近5年分位 15.4%）｜区间 311.41~842.98",
+            "period": null,
+            "asOf": "2026-12-23",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 914 个交易日"
+          }
+        ],
+        "boundary": [
+          "分位 = 当前值在近五年日度样本中的百分位（数值越低，表示当前值相对自身历史处于更低的分位区间）。这是事实描述，不构成评级或买卖建议。"
+        ],
+        "meta": {
+          "fetched_at": "2026-12-23"
+        },
+        "no": 7
+      },
+      {
+        "id": "icp-period-facts",
+        "no": 8,
+        "kind": "period_facts",
+        "title": "本期事实更新",
+        "items": [
+          {
+            "text": "公司披露投资者活动 / 业绩说明会材料（2026-11-30）。",
+            "eventId": "emnews:202611303942833544",
+            "sourceUrl": "http://stock.eastmoney.com/a/202611303942833544.html"
+          },
+          {
+            "text": "公司披露董事会 / 股东大会相关治理文件。",
+            "eventId": "em:AN202612141832703528",
+            "sourceUrl": "https://data.eastmoney.com/notices/detail/601699/AN202612141832703528.html"
+          },
+          {
+            "text": "公司披露融资或资本运作相关材料。",
+            "eventId": "em:AN202612181832878748",
+            "sourceUrl": "https://data.eastmoney.com/notices/detail/601699/AN202612181832878748.html"
+          }
+        ]
+      },
+      {
+        "id": "icp-financials",
+        "no": 9,
+        "kind": "financials",
+        "title": "财务与经营数据",
+        "updates": [
+          {
+            "metricId": "revenue",
+            "metricName": "营业收入",
+            "periodLabel": "2026 H1",
+            "valueText": "150.096 亿元",
+            "comparisonText": "上年同期 140.692 亿元 · 同比 +6.68%",
+            "publishedAt": "2026-09-21T12:36:16.850459+00:00",
+            "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225506133.PDF",
+            "sourceDocumentId": "local:潞安环能_601699_2026年半年度报告.pdf"
+          },
+          {
+            "metricId": "net_income",
+            "metricName": "归母净利润",
+            "periodLabel": "2026 H1",
+            "valueText": "17.7789 亿元",
+            "comparisonText": "上年同期 13.484 亿元 · 同比 +31.85%",
+            "publishedAt": "2026-09-21T12:36:16.850459+00:00",
+            "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225506133.PDF",
+            "sourceDocumentId": "local:潞安环能_601699_2026年半年度报告.pdf"
+          },
+          {
+            "metricId": "eps",
+            "metricName": "基本每股收益",
+            "periodLabel": "2026 H1",
+            "valueText": "0.59 元",
+            "comparisonText": "上年同期 0.45 元 · 同比 +31.11%",
+            "publishedAt": "2026-09-21T12:36:16.850459+00:00",
+            "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225506133.PDF",
+            "sourceDocumentId": "local:潞安环能_601699_2026年半年度报告.pdf"
+          }
+        ],
+        "snapshot": [
+          {
+            "fieldId": "revenue",
+            "label": "营业收入",
+            "value": "150.096 亿元",
+            "period": "2026 H1",
+            "asOf": null,
+            "source": "公司定期报告",
+            "sourceKind": "company_disclosure",
+            "freshness": "fresh",
+            "basis": null
+          },
+          {
+            "fieldId": "net_income",
+            "label": "归母净利润",
+            "value": "17.7789 亿元",
+            "period": "2026 H1",
+            "asOf": null,
+            "source": "公司定期报告",
+            "sourceKind": "company_disclosure",
+            "freshness": "fresh",
+            "basis": null
+          }
+        ]
+      },
+      {
+        "id": "icp-market-capital",
+        "no": 10,
+        "kind": "market_capital",
+        "title": "市场与资本事实",
+        "fields": [
+          {
+            "fieldId": "buyback",
+            "label": "最近回购进展",
+            "value": "多家公司回购增持进行时 中际旭创首次回购超5000万元",
+            "period": null,
+            "asOf": "2026-12-01",
+            "source": "公司公告",
+            "sourceKind": "company_disclosure",
+            "freshness": "fresh",
+            "basis": null
+          }
+        ]
+      },
+      {
+        "id": "icp-topics",
+        "no": 11,
+        "kind": "topics",
+        "title": "近期主题",
+        "topics": [
+          {
+            "id": "governance",
+            "name": "公司治理",
+            "eventCount": 7,
+            "sourceCount": 2,
+            "rangeStart": "2026-11-15",
+            "rangeEnd": "2026-12-15",
+            "status": null,
+            "detail": "7 事件 · 2 来源 · 11-15 ~ 12-15"
+          },
+          {
+            "id": "financial_results",
+            "name": "业绩披露",
+            "eventCount": 5,
+            "sourceCount": 4,
+            "rangeStart": "2026-09-21",
+            "rangeEnd": "2026-11-30",
+            "status": null,
+            "detail": "5 事件 · 4 来源 · 09-21 ~ 11-30"
+          },
+          {
+            "id": "management_communication",
+            "name": "管理层沟通",
+            "eventCount": 4,
+            "sourceCount": 2,
+            "rangeStart": "2026-11-16",
+            "rangeEnd": "2026-11-30",
+            "status": null,
+            "detail": "4 事件 · 2 来源 · 11-16 ~ 11-30"
+          }
+        ]
+      },
+      {
+        "id": "icp-timeline",
+        "no": 12,
+        "kind": "timeline",
+        "title": "动态事实记录"
+      }
+    ],
+    "toc": [
+      {
+        "id": "icp-overview",
+        "no": 1,
+        "label": "公司与披露概览"
+      },
+      {
+        "id": "icp-quarterly-finance",
+        "no": 2,
+        "label": "2026 三季报核验 · 财务数据"
+      },
+      {
+        "id": "icp-business-objects",
+        "no": 3,
+        "label": "关键业务对象"
+      },
+      {
+        "id": "icp-quarterly-operations",
+        "no": 4,
+        "label": "三季报原文与经营字段"
+      },
+      {
+        "id": "icp-resource-reserves",
+        "no": 5,
+        "label": "资源储备与接续投入"
+      },
+      {
+        "id": "icp-stock-finance",
+        "no": 6,
+        "label": "财务事实（6 期）"
+      },
+      {
+        "id": "icp-stock-valuation",
+        "no": 7,
+        "label": "估值事实（当前 vs 近五年分位）"
+      },
+      {
+        "id": "icp-period-facts",
+        "no": 8,
+        "label": "本期事实更新"
+      },
+      {
+        "id": "icp-financials",
+        "no": 9,
+        "label": "财务与经营数据"
+      },
+      {
+        "id": "icp-market-capital",
+        "no": 10,
+        "label": "市场与资本事实"
+      },
+      {
+        "id": "icp-topics",
+        "no": 11,
+        "label": "近期主题"
+      },
+      {
+        "id": "icp-timeline",
+        "no": 12,
+        "label": "动态事实记录"
+      }
+    ]
+  },
+  "quarterlyReview": {
+    "as_of": "2026-10-28",
+    "report_end": "2026-09-30",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225636383.PDF",
+    "basis": "人民币；中国企业会计准则合并报表；2026年1—9月累计；AKShare尚未同步，采用公告原文。"
+  },
+  "businessObjects": [
+    {
+      "object_id": "MINE-LEVEL",
+      "label": "矿区分布（按煤种 × 客户分类）",
+      "source": "2025 年报 + 月度产销数据",
+      "fields": [
+        {
+          "field_id": "total_mines",
+          "label": "主要矿区数",
+          "value": 6
+        },
+        {
+          "field_id": "mine_0_余吾煤业",
+          "label": "余吾煤业（喷吹煤 Q6700-7000）",
+          "value": "800 万吨/年",
+          "client": "河北 / 山东钢铁",
+          "cost": "380 元/吨"
+        },
+        {
+          "field_id": "mine_1_常村矿",
+          "label": "常村矿（喷吹煤 Q6700）",
+          "value": "700 万吨/年",
+          "client": "首钢 + 鞍钢",
+          "cost": "390 元/吨"
+        },
+        {
+          "field_id": "mine_2_王庄矿",
+          "label": "王庄矿（喷吹煤 Q6700）",
+          "value": "600 万吨/年",
+          "client": "太钢 + 河钢",
+          "cost": "385 元/吨"
+        },
+        {
+          "field_id": "mine_3_漳村矿",
+          "label": "漳村矿（喷吹煤）",
+          "value": "500 万吨/年",
+          "client": "山东钢铁",
+          "cost": "390 元/吨"
+        },
+        {
+          "field_id": "mine_4_高河矿",
+          "label": "高河矿（喷吹煤 + 动力煤）",
+          "value": "600 万吨/年",
+          "client": "山西 + 河南",
+          "cost": "400 元/吨"
+        },
+        {
+          "field_id": "mine_5_古城矿",
+          "label": "古城矿（喷吹煤）",
+          "value": "400 万吨/年",
+          "client": "东北",
+          "cost": "400 元/吨"
+        },
+        {
+          "field_id": "total_production_2025",
+          "label": "2025 总产量",
+          "value": "3,600 万吨/年"
+        },
+        {
+          "field_id": "region",
+          "label": "地理位置",
+          "value": "山西省 长治市·襄垣县 · 沁水煤田",
+          "type": "geo",
+          "province": "山西省",
+          "lat": 36.2,
+          "lng": 113.1,
+          "mines_summary": "6 矿区集中长治·喷吹煤（Q6700-7000 60%）",
+          "local_industry": "潞安矿业集团核心产区·喷吹煤基地",
+          "advantage": "喷吹煤（钢铁高炉用）·产能 3600 万吨",
+          "mines_geo": [
+            {
+              "name": "余吾煤业",
+              "lat": 36.55,
+              "lng": 113,
+              "capacity_yi_tons": 800,
+              "coal_type": "喷吹煤",
+              "client": "河北/山东钢铁",
+              "anchor_city": "襄垣"
+            },
+            {
+              "name": "常村矿",
+              "lat": 36.5,
+              "lng": 113.1,
+              "capacity_yi_tons": 700,
+              "coal_type": "喷吹煤",
+              "client": "首钢+鞍钢",
+              "anchor_city": "襄垣"
+            },
+            {
+              "name": "王庄矿",
+              "lat": 36.45,
+              "lng": 113.05,
+              "capacity_yi_tons": 600,
+              "coal_type": "喷吹煤",
+              "client": "太钢+河钢",
+              "anchor_city": "长治"
+            },
+            {
+              "name": "漳村矿",
+              "lat": 36.48,
+              "lng": 113.15,
+              "capacity_yi_tons": 500,
+              "coal_type": "喷吹煤",
+              "client": "山东钢铁",
+              "anchor_city": "襄垣"
+            },
+            {
+              "name": "高河矿",
+              "lat": 36.42,
+              "lng": 113,
+              "capacity_yi_tons": 600,
+              "coal_type": "喷吹煤",
+              "client": "山西+河南",
+              "anchor_city": "长治"
+            },
+            {
+              "name": "古城矿",
+              "lat": 36.58,
+              "lng": 113.2,
+              "capacity_yi_tons": 400,
+              "coal_type": "喷吹煤",
+              "client": "东北",
+              "anchor_city": "潞城"
+            }
+          ],
+          "power_plants": [],
+          "source": "公开矿区地理信息·子洲方法"
+        }
+      ]
+    },
+    {
+      "object_id": "COAL-SHARE",
+      "label": "煤种业务占比",
+      "source": "2025 年报 + 子洲方法",
+      "fields": [
+        {
+          "field_id": "share_0_喷吹煤_q6700_7000（主流_60%）",
+          "label": "喷吹煤 Q6700-7000（主流 60%）",
+          "value": 22.2,
+          "unit": "%",
+          "tracked": true,
+          "note": "★主要跟踪"
+        },
+        {
+          "field_id": "share_1_动力煤（30%）",
+          "label": "动力煤（30%）",
+          "value": 16.7,
+          "unit": "%",
+          "tracked": false,
+          "note": "占比<20%·不单独跟踪"
+        },
+        {
+          "field_id": "share_2_喷吹煤_q7000_7200（10%）",
+          "label": "喷吹煤 Q7000-7200（10%）",
+          "value": 0,
+          "unit": "%",
+          "tracked": false,
+          "note": "占比<20%·不单独跟踪"
+        },
+        {
+          "field_id": "tracking_mode",
+          "label": "跟踪模式",
+          "value": "混合型",
+          "tracked_count": 1,
+          "skipped_count": 2
+        }
+      ]
+    },
+    {
+      "object_id": "COAL-TYPE-PRICE",
+      "label": "各煤种价格跟踪（子洲方法 · 月度）",
+      "source": "公司月度公告 + 巨潮资讯",
+      "fields": [
+        {
+          "field_id": "price_chart_note",
+          "label": "价格曲线",
+          "value": "暂无公开月度期货/指数数据",
+          "note": "主要跟踪：喷吹煤 Q6700-7000（主流 60%） · 无公开期货/指数可画·保留「见公司月度披露」价格字段"
+        },
+        {
+          "field_id": "type_0_喷吹煤_q6700_7000（主流_60%）",
+          "label": "喷吹煤 Q6700-7000（主流 60%） 价格（最近）",
+          "value": "见公司月度披露",
+          "unit": "元/吨",
+          "frequency": "月度更新",
+          "source_url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=601699&announcementId=1225734352",
+          "source_title": "潞安环能：潞安环能关于控股股东非公开发行可交换公司债券到期兑付暨摘牌并拟解除股票质押的公告",
+          "source_time": 1797609600000,
+          "yoy_pct": null
+        },
+        {
+          "field_id": "type_1_喷吹煤_q7000_7200（10%）",
+          "label": "喷吹煤 Q7000-7200（10%） 价格（最近）",
+          "value": "见公司月度披露",
+          "unit": "元/吨",
+          "frequency": "月度更新",
+          "source_url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=601699&announcementId=1225734352",
+          "source_title": "潞安环能：潞安环能关于控股股东非公开发行可交换公司债券到期兑付暨摘牌并拟解除股票质押的公告",
+          "source_time": 1797609600000,
+          "yoy_pct": null
+        },
+        {
+          "field_id": "type_2_动力煤（30%）",
+          "label": "动力煤（30%） 价格（最近）",
+          "value": 675,
+          "unit": "元/吨",
+          "frequency": "月度更新",
+          "source_url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=601699&announcementId=1225734352",
+          "source_title": "潞安环能：潞安环能关于控股股东非公开发行可交换公司债券到期兑付暨摘牌并拟解除股票质押的公告",
+          "source_time": 1797609600000,
+          "yoy_pct": null
+        },
+        {
+          "field_id": "update_frequency",
+          "label": "数据更新频率",
+          "value": "焦煤=大商所 JM 主连（日度·月度聚合）· 动力煤=CCTD BSPI（周度·月度聚合）",
+          "source": "源头数据定期拉取（akshare + CCTD）",
+          "note": "v1.5.24 重命名：不是跟踪子洲，而是拉源头价格数据定期更新"
+        },
+        {
+          "field_id": "latest_disclosure",
+          "label": "最新公司公告",
+          "value": "潞安环能：潞安环能关于控股股东非公开发行可交换公司债券到期兑付暨摘牌并拟解除股票质押的公告",
+          "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=601699&announcementId=1225734352",
+          "time": 1797609600000,
+          "note": "v1.5.16 接入（巨潮资讯全文检索）"
+        }
+      ]
+    },
+    {
+      "object_id": "LONG-TERM-CONTRACT",
+      "label": "长协 vs 现货（价格机制）",
+      "source": "2025 年报",
+      "fields": [
+        {
+          "field_id": "long_term_share",
+          "label": "长协合同占比",
+          "value": 80,
+          "unit": "%",
+          "note": "5500 大卡基准价 675 元/吨"
+        },
+        {
+          "field_id": "spot_share",
+          "label": "现货占比",
+          "value": 20,
+          "unit": "%"
+        },
+        {
+          "field_id": "long_term_price_2025",
+          "label": "2025 长协价（5500 大卡）",
+          "value": 675,
+          "unit": "元/吨"
+        }
+      ]
+    },
+    {
+      "object_id": "DIVIDEND",
+      "label": "5 年分红率",
+      "source": "上市公司公告（akshare.stock_history_dividend_detail）",
+      "fields": [
+        {
+          "field_id": "payout_2021",
+          "label": "2021 派息率",
+          "value": 29.9,
+          "unit": "%",
+          "per_10_shares": "6.73 元",
+          "net_profit": "67.31 亿",
+          "source": "akshare.stock_history_dividend_detail + stock_financial_report_sina"
+        },
+        {
+          "field_id": "payout_2022",
+          "label": "2022 派息率",
+          "value": 60.1,
+          "unit": "%",
+          "per_10_shares": "28.5 元",
+          "net_profit": "141.75 亿",
+          "source": "akshare.stock_history_dividend_detail + stock_financial_report_sina"
+        },
+        {
+          "field_id": "payout_2023",
+          "label": "2023 派息率",
+          "value": 60,
+          "unit": "%",
+          "per_10_shares": "15.89 元",
+          "net_profit": "79.22 亿",
+          "source": "akshare.stock_history_dividend_detail + stock_financial_report_sina"
+        },
+        {
+          "field_id": "payout_2024",
+          "label": "2024 派息率",
+          "value": 50,
+          "unit": "%",
+          "per_10_shares": "4.1 元",
+          "net_profit": "24.5 亿",
+          "source": "akshare.stock_history_dividend_detail + stock_financial_report_sina"
+        },
+        {
+          "field_id": "payout_2025",
+          "label": "2025 派息率",
+          "value": 50.1,
+          "unit": "%",
+          "per_10_shares": "1.87 元",
+          "net_profit": "11.15 亿",
+          "source": "akshare.stock_history_dividend_detail + stock_financial_report_sina"
+        },
+        {
+          "field_id": "avg_payout_5y",
+          "label": "5 年累计派息率",
+          "value": 52.7,
+          "unit": "%",
+          "total_dividend": "170.7 亿",
+          "total_net_profit": "323.93 亿",
+          "note": "累计现金分红 / 累计归母净利润"
+        }
+      ]
+    }
+  ]
+}

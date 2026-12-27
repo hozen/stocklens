@@ -1,0 +1,3745 @@
+{
+  "security": {
+    "id": "601318.SH",
+    "name": "中国平安",
+    "ticker": "601318.SH"
+  },
+  "demo": false,
+  "mode": "first_visit",
+  "window": {
+    "label": "近 30 天研究动态",
+    "currentStart": "2026-08-20T08:30:00+00:00",
+    "currentEnd": "2026-09-19T08:30:00+00:00",
+    "lastViewedAt": null
+  },
+  "summary": {
+    "primaryEventCount": 94,
+    "dataChangeCount": 1,
+    "latestUpdatedAt": "2026-12-23T09:17:36.856877+00:00"
+  },
+  "headerText": "近 30 天研究动态：94 个独立事件 · 1 项数据更新",
+  "latestUpdatedText": "2026-12-23 17:17",
+  "materialSummaries": [
+    {
+      "text": "公司披露投资者活动 / 业绩说明会材料（2026-12-09）。",
+      "eventId": "emnews:202612093951003558",
+      "sourceUrl": "https://bank.eastmoney.com/a/202612093951003558.html"
+    },
+    {
+      "text": "公司披露董事会 / 股东大会相关治理文件。",
+      "eventId": "em:AN202612161832791669",
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601318/AN202612161832791669.html"
+    },
+    {
+      "text": "公司披露融资或资本运作相关材料。",
+      "eventId": "emnews:202612183959134111",
+      "sourceUrl": "https://finance.eastmoney.com/a/202612183959134111.html"
+    }
+  ],
+  "snapshot": {
+    "available": true,
+    "maxFields": 8,
+    "financial": [],
+    "market": [],
+    "actions": [
+      {
+        "fieldId": "dividend",
+        "label": "最近现金分红",
+        "value": "“开门红”现变数：8家头部寿险拟下调银保分红险保证利率",
+        "period": null,
+        "asOf": "2026-12-21",
+        "source": "公司公告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      }
+    ],
+    "fields": [
+      {
+        "fieldId": "dividend",
+        "label": "最近现金分红",
+        "value": "“开门红”现变数：8家头部寿险拟下调银保分红险保证利率",
+        "period": null,
+        "asOf": "2026-12-21",
+        "source": "公司公告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      }
+    ]
+  },
+  "supportingMaterials": [
+    {
+      "id": "filing",
+      "label": "公司原始披露",
+      "count": 3,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "em:AN202612161832791669",
+          "date": "12-17",
+          "title": "中国平安关于职工董事任职资格获国家金融监督管理总局核准",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/601318/AN202612161832791669.html"
+        },
+        {
+          "eventId": "em:AN202612031832345173",
+          "date": "12-04",
+          "title": "中国平安H股",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/601318/AN202612031832345173.html"
+        },
+        {
+          "eventId": "ann:601318:2026-06-09:2025年度",
+          "date": "06-09",
+          "title": "2025年度 每股 1.75 元/股",
+          "sourceUrl": "dividends/index.html"
+        }
+      ]
+    },
+    {
+      "id": "financial",
+      "label": "定期报告",
+      "count": 1,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "local:中国平安_601318_2026年半年度报告.pdf",
+          "date": "09-21",
+          "title": "半年度报告披露",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-15/1225475808.PDF"
+        }
+      ]
+    },
+    {
+      "id": "report",
+      "label": "机构材料",
+      "count": 4,
+      "moreCount": 1,
+      "items": [
+        {
+          "eventId": "emreport:AP202611091831547378",
+          "date": "11-09",
+          "title": "中国平安2026年中报及三季报点评：营运利润稳健增长，代理人产能与产险承保利润提升",
+          "sourceUrl": "https://data.eastmoney.com/report/info/AP202611091831547378.html"
+        },
+        {
+          "eventId": "emreport:AP202610291831178915",
+          "date": "10-29",
+          "title": "三季报点评：营运利润稳增，持续增配红利",
+          "sourceUrl": "https://data.eastmoney.com/report/info/AP202610291831178915.html"
+        },
+        {
+          "eventId": "emreport:AP202610291831152249",
+          "date": "10-29",
+          "title": "2026年三季报点评：OPAT保持稳健增长，资管板块大幅扭亏为盈",
+          "sourceUrl": "https://data.eastmoney.com/report/info/AP202610291831152249.html"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "label": "相关报道",
+      "count": 78,
+      "moreCount": 75,
+      "items": [
+        {
+          "eventId": "emnews:202612233962308717",
+          "date": "12-24",
+          "title": "对话平安CTO王晓航，看懂保险公司为何亲自下场做“AI医生”",
+          "sourceUrl": "https://insurance.eastmoney.com/a/202612233962308717.html"
+        },
+        {
+          "eventId": "emnews:202612233962311268",
+          "date": "12-24",
+          "title": "002086，强势封板！逾12亿元资金流入",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612233962311268.html"
+        },
+        {
+          "eventId": "emnews:202612233962303483",
+          "date": "12-24",
+          "title": "“AI医生”的下一程",
+          "sourceUrl": "https://insurance.eastmoney.com/a/202612233962303483.html"
+        }
+      ]
+    },
+    {
+      "id": "echo",
+      "label": "ABC 材料",
+      "count": 3,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "local:中国平安_月报_2026年10月.pdf",
+          "date": "10-30",
+          "title": "中国平安 2026年10月跟踪月报",
+          "sourceUrl": "中国平安_月报_2026年10月.pdf"
+        },
+        {
+          "eventId": "local:中国平安_月报_2026年9月.pdf",
+          "date": "10-12",
+          "title": "中国平安 2026年9月跟踪月报",
+          "sourceUrl": "中国平安_月报_2026年9月.pdf"
+        },
+        {
+          "eventId": "local:中国平安_月报_2026年8月.pdf",
+          "date": "09-21",
+          "title": "中国平安 2026年8月跟踪月报",
+          "sourceUrl": "中国平安_月报_2026年8月.pdf"
+        }
+      ]
+    }
+  ],
+  "supportingTotal": 89,
+  "excludedMarketTrading": [
+    "emnews:202612233961723261",
+    "emnews:202612223960777320",
+    "emnews:202612213960512837",
+    "emnews:202612193959634858",
+    "emnews:202612183958504672",
+    "emnews:202612173957321572",
+    "emnews:202612163956342536",
+    "emnews:202612153955135566",
+    "emnews:202612123953994036",
+    "emnews:202612113952821618",
+    "emnews:202612103952104365",
+    "emnews:202612103951673360",
+    "emnews:202612093950529553"
+  ],
+  "dataUpdates": [
+    {
+      "metricId": "roe",
+      "metricName": "加权平均净资产收益率",
+      "periodLabel": "2026 H1",
+      "valueText": "10.56%",
+      "comparisonText": "上年同期 10.74% · 同比 +9.15%",
+      "publishedAt": "2026-09-21T12:36:15.890456+00:00",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-15/1225475808.PDF",
+      "sourceDocumentId": "local:中国平安_601318_2026年半年度报告.pdf"
+    }
+  ],
+  "dataUpdatesHidden": 0,
+  "hotTopics": [
+    {
+      "id": "governance",
+      "name": "公司治理",
+      "eventCount": 6,
+      "sourceCount": 2,
+      "rangeStart": "2026-12-08",
+      "rangeEnd": "2026-12-17",
+      "status": null,
+      "detail": "6 事件 · 2 来源 · 12-08 ~ 12-17"
+    },
+    {
+      "id": "buyback_dividend",
+      "name": "回购与分红",
+      "eventCount": 4,
+      "sourceCount": 1,
+      "rangeStart": "2026-12-10",
+      "rangeEnd": "2026-12-21",
+      "status": null,
+      "detail": "4 事件 · 1 来源 · 12-10 ~ 12-21"
+    },
+    {
+      "id": "capital_operations",
+      "name": "融资与资本运作",
+      "eventCount": 3,
+      "sourceCount": 1,
+      "rangeStart": "2026-12-09",
+      "rangeEnd": "2026-12-18",
+      "status": null,
+      "detail": "3 事件 · 1 来源 · 12-09 ~ 12-18"
+    }
+  ],
+  "sourceFilters": [
+    {
+      "id": "all",
+      "name": "全部",
+      "count": 94
+    },
+    {
+      "id": "filing",
+      "name": "公司公告",
+      "count": 2
+    },
+    {
+      "id": "financial",
+      "name": "财报",
+      "count": 1
+    },
+    {
+      "id": "report",
+      "name": "研报",
+      "count": 6
+    },
+    {
+      "id": "news",
+      "name": "新闻",
+      "count": 82
+    },
+    {
+      "id": "echo",
+      "name": "ABC",
+      "count": 3
+    }
+  ],
+  "timeline": [
+    {
+      "eventId": "emnews:202612233962308717",
+      "clusterId": "emnews:202612233962308717",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "对话平安CTO王晓航，看懂保险公司为何亲自下场做“AI医生”",
+      "originalTitle": "对话平安CTO王晓航，看懂保险公司为何亲自下场做“AI医生”",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-24",
+      "publishedAt": "2026-12-23T16:11:17+00:00",
+      "availableAt": "2026-12-23T16:11:17+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.855340+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612233962308717.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612233962311268",
+      "clusterId": "emnews:202612233962311268",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "002086，强势封板！逾12亿元资金流入",
+      "originalTitle": "002086，强势封板！逾12亿元资金流入",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-24",
+      "publishedAt": "2026-12-23T16:09:00+00:00",
+      "availableAt": "2026-12-23T16:09:00+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.855357+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612233962311268.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612233962303483",
+      "clusterId": "emnews:202612233962303483",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "“AI医生”的下一程",
+      "originalTitle": "从“会答题”到“能交付”：“AI医生”的下一程",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-24",
+      "publishedAt": "2026-12-23T16:00:00+00:00",
+      "availableAt": "2026-12-23T16:00:00+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.855369+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612233962303483.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612233962284872",
+      "clusterId": "emnews:202612233962284872",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "年终报道｜规模站上41万亿元 保险资金从“拥有长钱”迈向“善做长投”",
+      "originalTitle": "年终报道｜规模站上41万亿元 保险资金从“拥有长钱”迈向“善做长投”",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T15:43:18+00:00",
+      "availableAt": "2026-12-23T15:43:18+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.855381+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612233962284872.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612233962187863",
+      "clusterId": "emnews:202612233962187863",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "A股走低！大金融板块，拉升",
+      "originalTitle": "A股走低！大金融板块，拉升",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T12:19:00+00:00",
+      "availableAt": "2026-12-23T12:19:00+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.855393+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612233962187863.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961574865",
+      "clusterId": "emnews:202612223961574865",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中国平安推出“北大国际医生”，AI 一站式医疗服务再升级",
+      "originalTitle": "中国平安推出“北大国际医生”，AI 一站式医疗服务再升级",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T21:55:03+00:00",
+      "availableAt": "2026-12-23T09:17:36.855423+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.855423+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961574865.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961549251",
+      "clusterId": "emnews:202612223961549251",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中国平安推出“北大国际医生”AI医疗服务品牌",
+      "originalTitle": "中国平安推出“北大国际医生”AI医疗服务品牌",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T21:51:20+00:00",
+      "availableAt": "2026-12-23T09:17:36.855434+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.855434+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961549251.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961436751",
+      "clusterId": "emnews:202612223961436751",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "平安集团“高管下乡”活动走进十八洞村，推动定点帮扶工作提质增效",
+      "originalTitle": "平安集团“高管下乡”活动走进十八洞村，推动定点帮扶工作提质增效",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T19:58:25+00:00",
+      "availableAt": "2026-12-23T09:17:36.855448+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.855448+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612223961436751.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961292691",
+      "clusterId": "emnews:202612223961292691",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "AI医生普及前夜的突围之路",
+      "originalTitle": "对话平安集团CTO王晓航：AI医生普及前夜的突围之路",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T16:40:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.855464+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.855464+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961292691.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961547617",
+      "clusterId": "emnews:202612223961547617",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "平安健康险、金融壹账通、AXA安盛达成战略合作",
+      "originalTitle": "跨境医疗迎新进展：平安健康险、金融壹账通、AXA安盛达成战略合作",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T16:27:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.855475+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.855475+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612223961547617.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961199072",
+      "clusterId": "emnews:202612223961199072",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "通用大模型加速迭代，AI医疗的竞争壁垒何在？",
+      "originalTitle": "对话平安CTO王晓航：通用大模型加速迭代，AI医疗的竞争壁垒何在？",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-22T14:27:54+00:00",
+      "availableAt": "2026-12-23T09:17:36.855492+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.855492+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961199072.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213960523961",
+      "clusterId": "emnews:202612213960523961",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "12月21日晚间新闻精选",
+      "originalTitle": "12月21日晚间新闻精选",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T21:59:58+00:00",
+      "availableAt": "2026-12-23T09:17:36.855539+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.855539+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213960523961.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213960423787",
+      "clusterId": "emnews:202612213960423787",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "监管明确普惠金融新导向 上市险企数字化求解“普惠可持续”",
+      "originalTitle": "监管明确普惠金融新导向 上市险企数字化求解“普惠可持续”",
+      "summary": "公司披露监管或诉讼相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T20:30:25+00:00",
+      "availableAt": "2026-12-23T09:17:36.855560+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.855560+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612213960423787.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "regulation_litigation"
+      ],
+      "topics": [
+        {
+          "id": "regulation_litigation",
+          "name": "监管与诉讼"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612213960416712",
+      "clusterId": "emnews:202612213960416712",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "现金分红（分派）实施公告",
+      "originalTitle": "“开门红”现变数：8家头部寿险拟下调银保分红险保证利率",
+      "summary": "公司披露现金分红相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T20:15:37+00:00",
+      "availableAt": "2026-12-23T09:17:36.855578+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.855578+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612213960416712.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612213960122384",
+      "clusterId": "emnews:202612213960122384",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "加仓！1600亿龙头，A股第一",
+      "originalTitle": "加仓！1600亿龙头，A股第一",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-21",
+      "publishedAt": "2026-12-21T13:09:26+00:00",
+      "availableAt": "2026-12-23T09:17:36.855613+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.855613+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213960122384.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213959960359",
+      "clusterId": "emnews:202612213959960359",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "深度｜超41万亿险资配置新方向：长钱入市不改，继续增配这类资产",
+      "originalTitle": "深度｜超41万亿险资配置新方向：长钱入市不改，继续增配这类资产",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-21",
+      "publishedAt": "2026-12-21T07:23:09+00:00",
+      "availableAt": "2026-12-23T09:17:36.855626+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.855626+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612213959960359.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213959933492",
+      "clusterId": "emnews:202612213959933492",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "厄尔尼诺扰动气候风险 保险业前置风控对冲赔付压力",
+      "originalTitle": "厄尔尼诺扰动气候风险 保险业前置风控对冲赔付压力",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-21",
+      "publishedAt": "2026-12-21T02:11:19+00:00",
+      "availableAt": "2026-12-23T09:17:36.855638+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.855638+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612213959933492.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612203959898246",
+      "clusterId": "emnews:202612203959898246",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "医保个账1.5万亿注入商保：可买哪些产品、有无支付上限",
+      "originalTitle": "医保个账1.5万亿注入商保：可买哪些产品、有无支付上限",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-21",
+      "publishedAt": "2026-12-20T21:01:21+00:00",
+      "availableAt": "2026-12-23T09:17:36.855653+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.855653+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612203959898246.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612193959765184",
+      "clusterId": "emnews:202612193959765184",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "现金分红（分派）实施公告",
+      "originalTitle": "2027年保险“开门红”之变：分红险主导，确定性“退场”",
+      "summary": "公司披露现金分红相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-20",
+      "publishedAt": "2026-12-19T18:08:57+00:00",
+      "availableAt": "2026-12-23T09:17:36.855684+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.855684+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612193959765184.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612183959245653",
+      "clusterId": "emnews:202612183959245653",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "港股18日涨0.61% 收报22006.64点",
+      "originalTitle": "港股18日涨0.61% 收报22006.64点",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-19",
+      "publishedAt": "2026-12-18T19:51:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.855737+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.855737+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612183959245653.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612183959416528",
+      "clusterId": "emnews:202612183959416528",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中保协发布人身保险销售人员销售能力资质分级自律规范部署相关工作",
+      "originalTitle": "中保协发布人身保险销售人员销售能力资质分级自律规范部署相关工作",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-19",
+      "publishedAt": "2026-12-18T19:39:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.855751+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.855751+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612183959416528.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612183959134111",
+      "clusterId": "emnews:202612183959134111",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "18个月新低！A股单周日均成交跌破1.4万亿 融资客动向如何？",
+      "originalTitle": "18个月新低！A股单周日均成交跌破1.4万亿 融资客动向如何？",
+      "summary": "公司披露融资或资本运作相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-19",
+      "publishedAt": "2026-12-18T17:45:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.855764+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.855764+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612183959134111.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "capital_operations"
+      ],
+      "topics": [
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612183959110426",
+      "clusterId": "emnews:202612183959110426",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "摩根大通在中国平安的H股好仓比例上升0.18%至6.28%",
+      "originalTitle": "摩根大通在中国平安的H股好仓比例上升0.18%至6.28%",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-19",
+      "publishedAt": "2026-12-18T17:18:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.855777+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.855777+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612183959110426.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612183959324080",
+      "clusterId": "emnews:202612183959324080",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "金融消费投诉新规公布！银行保险机构不得简单考核投诉数量",
+      "originalTitle": "金融消费投诉新规公布！银行保险机构不得简单考核投诉数量",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-19",
+      "publishedAt": "2026-12-18T17:08:07+00:00",
+      "availableAt": "2026-12-23T09:17:36.855788+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.855788+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612183959324080.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612183958329722",
+      "clusterId": "emnews:202612183958329722",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "万亿险资入市步伐不停 资负联动应对市场波动",
+      "originalTitle": "万亿险资入市步伐不停 资负联动应对市场波动",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-18T07:38:18+00:00",
+      "availableAt": "2026-12-23T09:17:36.855817+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.855817+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612183958329722.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612183958316589",
+      "clusterId": "emnews:202612183958316589",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "谁在为保险股“投票”？",
+      "originalTitle": "谁在为保险股“投票”？",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-18T07:25:04+00:00",
+      "availableAt": "2026-12-23T09:17:36.855828+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.855828+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612183958316589.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612173958079628",
+      "clusterId": "emnews:202612173958079628",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "筑底迎新机 守正致长远",
+      "originalTitle": "浙商证券：筑底迎新机 守正致长远",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-17T19:37:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.855843+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.855843+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612173958079628.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612173958074664",
+      "clusterId": "emnews:202612173958074664",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "负债端扩内需、投资端强科技 头部险企落实中央经济工作会议精神",
+      "originalTitle": "负债端扩内需、投资端强科技 头部险企落实中央经济工作会议精神",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-17T19:31:19+00:00",
+      "availableAt": "2026-12-23T09:17:36.855855+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.855855+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612173958074664.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612173957999282",
+      "clusterId": "emnews:202612173957999282",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "非银金融行业今日净流出资金9.18亿元，22股净流出资金超千万元",
+      "originalTitle": "非银金融行业今日净流出资金9.18亿元，22股净流出资金超千万元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-17T17:40:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.855867+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.855867+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612173957999282.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612173957867183",
+      "clusterId": "emnews:202612173957867183",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "捐赠近700万元、赔付超1800万元 金融力量驰援会宁震区",
+      "originalTitle": "捐赠近700万元、赔付超1800万元 金融力量驰援会宁震区",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-17T14:31:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.855879+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.855879+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612173957867183.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612173957254284",
+      "clusterId": "emnews:202612173957254284",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "头部险企透露2027年布局主线：向“新”发力 向“安”聚焦 向“老”深耕",
+      "originalTitle": "头部险企透露2027年布局主线：向“新”发力 向“安”聚焦 向“老”深耕",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-17T07:00:28+00:00",
+      "availableAt": "2026-12-23T09:17:36.855905+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.855905+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612173957254284.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612173957249075",
+      "clusterId": "emnews:202612173957249075",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "保险业宜多维发力助内需潜力变势能",
+      "originalTitle": "保险业宜多维发力助内需潜力变势能",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-17T01:15:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.855917+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.855917+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612173957249075.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612161832791669",
+      "clusterId": "em:AN202612161832791669",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "中国平安关于职工董事任职资格获国家金融监督管理总局核准",
+      "originalTitle": "[高管人员任职变动] 中国平安:中国平安关于职工董事任职资格获国家金融监督管理总局核准的公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-17T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.856861+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.856861+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601318/AN202612161832791669.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612163956968866",
+      "clusterId": "emnews:202612163956968866",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "庄严职工董事任职资格获核准",
+      "originalTitle": "中国平安：庄严职工董事任职资格获核准",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-16T17:56:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.855929+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.855929+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612163956968866.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612163956747924",
+      "clusterId": "emnews:202612163956747924",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "41万亿元险资穿越利差损周期：守住底线、分散风险、完善退出",
+      "originalTitle": "41万亿元险资穿越利差损周期：守住底线、分散风险、完善退出",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-16",
+      "publishedAt": "2026-12-16T09:43:33+00:00",
+      "availableAt": "2026-12-23T09:17:36.855961+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.855961+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612163956747924.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612163956582252",
+      "clusterId": "emnews:202612163956582252",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "报行合一深化后 银保开门红如何冲刺？业内：对银保渠道影响较大 告别“小帐”内卷",
+      "originalTitle": "报行合一深化后 银保开门红如何冲刺？业内：对银保渠道影响较大 告别“小帐”内卷",
+      "summary": "公司披露经营进展相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-16",
+      "publishedAt": "2026-12-16T09:13:19+00:00",
+      "availableAt": "2026-12-23T09:17:36.855977+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.855977+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612163956582252.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "operations"
+      ],
+      "topics": [
+        {
+          "id": "operations",
+          "name": "经营进展"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612153956143396",
+      "clusterId": "emnews:202612153956143396",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "应对甘肃会宁5.8级地震 金融监管总局启动保险业二级救灾应急响应",
+      "originalTitle": "应对甘肃会宁5.8级地震 金融监管总局启动保险业二级救灾应急响应",
+      "summary": "公司披露监管或诉讼相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-16",
+      "publishedAt": "2026-12-15T23:27:32+00:00",
+      "availableAt": "2026-12-23T09:17:36.856006+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.856006+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612153956143396.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "regulation_litigation"
+      ],
+      "topics": [
+        {
+          "id": "regulation_litigation",
+          "name": "监管与诉讼"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612153956033480",
+      "clusterId": "emnews:202612153956033480",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中国平安大宗交易成交472.35万元",
+      "originalTitle": "中国平安大宗交易成交472.35万元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-16",
+      "publishedAt": "2026-12-15T21:22:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.856017+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.856017+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612153956033480.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612153955970060",
+      "clusterId": "emnews:202612153955970060",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "GPT-6.3再抬AI能力预期 保险业智能化进阶到了哪一步？",
+      "originalTitle": "GPT-6.3再抬AI能力预期 保险业智能化进阶到了哪一步？",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-16",
+      "publishedAt": "2026-12-15T20:14:16+00:00",
+      "availableAt": "2026-12-23T09:17:36.856032+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.856032+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612153955970060.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612153955932166",
+      "clusterId": "emnews:202612153955932166",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "人保财险、中国平安、中国人寿、中国太保、新华保险，快速响应",
+      "originalTitle": "人保财险、中国平安、中国人寿、中国太保、新华保险，快速响应",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-16",
+      "publishedAt": "2026-12-15T19:33:47+00:00",
+      "availableAt": "2026-12-23T09:17:36.856048+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.856048+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612153955932166.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612153955843056",
+      "clusterId": "emnews:202612153955843056",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "非银金融行业12月15日资金流向日报",
+      "originalTitle": "非银金融行业12月15日资金流向日报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-16",
+      "publishedAt": "2026-12-15T17:38:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.856066+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.856066+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612153955843056.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612153956131072",
+      "clusterId": "emnews:202612153956131072",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "人保财险、中国平安、中国人寿、中国太保、新华保险，集体出手",
+      "originalTitle": "人保财险、中国平安、中国人寿、中国太保、新华保险，集体出手",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-15T12:50:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.856080+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.856080+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612153956131072.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612153955613554",
+      "clusterId": "emnews:202612153955613554",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "稳市政策再度加码 关注板块估值修复机会",
+      "originalTitle": "广发证券：稳市政策再度加码 关注板块估值修复机会",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-15T11:35:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.856092+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.856092+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612153955613554.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612153955550934",
+      "clusterId": "emnews:202612153955550934",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中国平安应对甘肃白银市会宁县地震，已完成首笔保险赔付",
+      "originalTitle": "中国平安应对甘肃白银市会宁县地震，已完成首笔保险赔付",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-15T09:43:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.856104+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.856104+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612153955550934.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612153955098448",
+      "clusterId": "emnews:202612153955098448",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "AI给建议 人来拍板 能少犯多少错？",
+      "originalTitle": "AI给建议 人来拍板 能少犯多少错？",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-15T07:16:19+00:00",
+      "availableAt": "2026-12-23T09:17:36.856143+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.856143+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612153955098448.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612143955038663",
+      "clusterId": "emnews:202612143955038663",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "政策持续推动中长期资金入市 金融机构合力共建“长钱长投”生态",
+      "originalTitle": "政策持续推动中长期资金入市 金融机构合力共建“长钱长投”生态",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-14T23:57:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.856154+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.856154+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612143955038663.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612143954982338",
+      "clusterId": "emnews:202612143954982338",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "现金分红（分派）实施公告",
+      "originalTitle": "分红险占比超九成 价值率持续探底 银保开门红的“单一打法”还能走多远？",
+      "summary": "公司披露现金分红相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-14T22:12:14+00:00",
+      "availableAt": "2026-12-23T09:17:36.856167+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.856167+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612143954982338.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612143954880965",
+      "clusterId": "emnews:202612143954880965",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "交1万元“对赌”200万元业绩：险企开门红谁在“被自愿”？",
+      "originalTitle": "交1万元“对赌”200万元业绩：险企开门红谁在“被自愿”？",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-14T19:54:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.856180+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.856180+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612143954880965.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612143954725425",
+      "clusterId": "emnews:202612143954725425",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中国平安应对甘肃白银市会宁县5.8级地震，已完成首笔保险赔付",
+      "originalTitle": "中国平安应对甘肃白银市会宁县5.8级地震，已完成首笔保险赔付",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-14T16:36:05+00:00",
+      "availableAt": "2026-12-23T09:17:36.856192+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.856192+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612143954725425.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612143954462831",
+      "clusterId": "emnews:202612143954462831",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中国平安重回前十 紫金矿业退出",
+      "originalTitle": "主动ETF十大重仓股：中国平安重回前十 紫金矿业退出",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-14",
+      "publishedAt": "2026-12-14T09:00:39+00:00",
+      "availableAt": "2026-12-23T09:17:36.856205+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.856205+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612143954462831.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612143954401410",
+      "clusterId": "emnews:202612143954401410",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "促消费稳投资 金融业协同发力激发内需潜力",
+      "originalTitle": "促消费稳投资 金融业协同发力激发内需潜力",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-14",
+      "publishedAt": "2026-12-14T01:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.856219+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.856219+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612143954401410.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612123953937589",
+      "clusterId": "emnews:202612123953937589",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "北京试点智能网联新能源汽车商业保险 首批共15家险企及8家车企参与",
+      "originalTitle": "北京试点智能网联新能源汽车商业保险 首批共15家险企及8家车企参与",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-12",
+      "publishedAt": "2026-12-12T01:27:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.856245+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.856245+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612123953937589.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612113953906018",
+      "clusterId": "emnews:202612113953906018",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "科技保险为创新撑起“防护伞”",
+      "originalTitle": "湖北：科技保险为创新撑起“防护伞”",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-12",
+      "publishedAt": "2026-12-11T23:10:08+00:00",
+      "availableAt": "2026-12-23T09:17:36.856256+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.856256+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612113953906018.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612113953695777",
+      "clusterId": "emnews:202612113953695777",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "平安产险北分落地北京生物医药保险共保体疫苗领域首单研发费用损失保险",
+      "originalTitle": "平安产险北分落地北京生物医药保险共保体疫苗领域首单研发费用损失保险",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-12",
+      "publishedAt": "2026-12-11T19:56:43+00:00",
+      "availableAt": "2026-12-23T09:17:36.856268+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.856268+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612113953695777.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612113953703745",
+      "clusterId": "emnews:202612113953703745",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "首个智驾险落地北京，事故谁来定责、保费如何确定？",
+      "originalTitle": "首个智驾险落地北京，事故谁来定责、保费如何确定？",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-12",
+      "publishedAt": "2026-12-11T19:53:32+00:00",
+      "availableAt": "2026-12-23T09:17:36.856280+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.856280+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612113953703745.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612113953472852",
+      "clusterId": "emnews:202612113953472852",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "12月11日31只股盘后交易额超千万元",
+      "originalTitle": "12月11日31只股盘后交易额超千万元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-12",
+      "publishedAt": "2026-12-11T16:06:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.856294+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.856294+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612113953472852.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612113952757252",
+      "clusterId": "emnews:202612113952757252",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "发行扩容 市场更活 离岸人民币债券生态加快完善",
+      "originalTitle": "发行扩容 市场更活 离岸人民币债券生态加快完善",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-11",
+      "publishedAt": "2026-12-11T02:13:02+00:00",
+      "availableAt": "2026-12-23T09:17:36.856324+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.856324+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://bond.eastmoney.com/a/202612113952757252.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612113952742742",
+      "clusterId": "emnews:202612113952742742",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "A股五大险企年中派现超390亿元",
+      "originalTitle": "A股五大险企年中派现超390亿元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-11",
+      "publishedAt": "2026-12-11T00:19:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.856345+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.856345+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612113952742742.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612103952691287",
+      "clusterId": "emnews:202612103952691287",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "纯干货！聚焦资产证券化，监管、交易所、市场机构齐聚郑州，都聊了啥？",
+      "originalTitle": "纯干货！聚焦资产证券化，监管、交易所、市场机构齐聚郑州，都聊了啥？",
+      "summary": "公司披露监管或诉讼相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-11",
+      "publishedAt": "2026-12-10T21:27:09+00:00",
+      "availableAt": "2026-12-23T09:17:36.856358+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.856358+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://bond.eastmoney.com/a/202612103952691287.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "regulation_litigation"
+      ],
+      "topics": [
+        {
+          "id": "regulation_litigation",
+          "name": "监管与诉讼"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612103952436335",
+      "clusterId": "emnews:202612103952436335",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "CCRC 天花板显现，保险机构向外突围居家、终末养老",
+      "originalTitle": "险企养老 “出园记”：CCRC 天花板显现，保险机构向外突围居家、终末养老",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-11",
+      "publishedAt": "2026-12-10T18:30:01+00:00",
+      "availableAt": "2026-12-23T09:17:36.856370+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.856370+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612103952436335.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612103952687784",
+      "clusterId": "emnews:202612103952687784",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "五家中资险企上榜“全球财险50强”",
+      "originalTitle": "五家中资险企上榜“全球财险50强”",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-11",
+      "publishedAt": "2026-12-10T16:25:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.856382+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.856382+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612103952687784.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612103952185997",
+      "clusterId": "emnews:202612103952185997",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "寻亲100天 203万赔付背后｜一位独居老人的最后守护",
+      "originalTitle": "寻亲100天 203万赔付背后｜一位独居老人的最后守护",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-10",
+      "publishedAt": "2026-12-10T13:06:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.856394+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.856394+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612103952185997.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612103952169748",
+      "clusterId": "emnews:202612103952169748",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "CeCe看产业丨数读2026中国企业500强：产业向新提质增效 区域集聚各展所长",
+      "originalTitle": "CeCe看产业丨数读2026中国企业500强：产业向新提质增效 区域集聚各展所长",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-10",
+      "publishedAt": "2026-12-10T12:03:02+00:00",
+      "availableAt": "2026-12-23T09:17:36.856409+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.856409+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612103952169748.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612103952150473",
+      "clusterId": "emnews:202612103952150473",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "AI大时代下，企业如何做到“向上向善”",
+      "originalTitle": "穿越周期的底气：AI大时代下，企业如何做到“向上向善”",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-10",
+      "publishedAt": "2026-12-10T11:07:13+00:00",
+      "availableAt": "2026-12-23T09:17:36.856421+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.856421+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612103952150473.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612103952125858",
+      "clusterId": "emnews:202612103952125858",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "平安人寿最近有什么新服务？三项创新让保险从赔付走向陪伴",
+      "originalTitle": "平安人寿最近有什么新服务？三项创新让保险从赔付走向陪伴",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-10",
+      "publishedAt": "2026-12-10T10:24:08+00:00",
+      "availableAt": "2026-12-23T09:17:36.856432+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.856432+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612103952125858.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612103952096519",
+      "clusterId": "emnews:202612103952096519",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "15股获融资客逆市净买入超亿元",
+      "originalTitle": "15股获融资客逆市净买入超亿元",
+      "summary": "公司披露融资或资本运作相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-10",
+      "publishedAt": "2026-12-10T09:35:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.856459+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.856459+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612103952096519.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "capital_operations"
+      ],
+      "topics": [
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612103952084445",
+      "clusterId": "emnews:202612103952084445",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "美的集团获大幅增持，沪电股份居加仓首位",
+      "originalTitle": "主动ETF最新持仓：美的集团获大幅增持，沪电股份居加仓首位",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-10",
+      "publishedAt": "2026-12-10T09:28:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.856472+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.856472+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612103952084445.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612103951626552",
+      "clusterId": "emnews:202612103951626552",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "现金分红（分派）实施公告",
+      "originalTitle": "上市险企类红利属性还在吗？分红参考标准或切换为营业利润",
+      "summary": "公司披露现金分红相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-10",
+      "publishedAt": "2026-12-10T06:18:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.856501+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.856501+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612103951626552.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612093951487661",
+      "clusterId": "emnews:202612093951487661",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "健康险发展底层逻辑在于平衡医疗风险、成本与服务",
+      "originalTitle": "平安健康险董事长朱友刚：健康险发展底层逻辑在于平衡医疗风险、成本与服务",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-10",
+      "publishedAt": "2026-12-09T21:00:43+00:00",
+      "availableAt": "2026-12-23T09:17:36.856525+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.856525+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612093951487661.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612093951255863",
+      "clusterId": "emnews:202612093951255863",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "从“以人为本”出发打造全周期保障体系 守护生命尊严",
+      "originalTitle": "平安人寿总经理史伟玉：从“以人为本”出发打造全周期保障体系 守护生命尊严",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-10",
+      "publishedAt": "2026-12-09T18:46:44+00:00",
+      "availableAt": "2026-12-23T09:17:36.856545+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.856545+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612093951255863.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612093951003558",
+      "clusterId": "emnews:202612093951003558",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "一线调研｜金融业用AI智能体跑通了，缺“底座”的中小企业还在等工具",
+      "originalTitle": "一线调研｜金融业用AI智能体跑通了，缺“底座”的中小企业还在等工具",
+      "summary": "公司披露业绩说明会活动记录。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-09",
+      "publishedAt": "2026-12-09T11:13:38+00:00",
+      "availableAt": "2026-12-23T09:17:36.856558+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.856558+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612093951003558.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "management_communication"
+      ],
+      "topics": [
+        {
+          "id": "management_communication",
+          "name": "管理层沟通"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612093950965432",
+      "clusterId": "emnews:202612093950965432",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "从8年核电陪伴看险资探路“耐心资本”",
+      "originalTitle": "从8年核电陪伴看险资探路“耐心资本”",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-09",
+      "publishedAt": "2026-12-09T09:58:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.856571+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.856571+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612093950965432.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612093950953380",
+      "clusterId": "emnews:202612093950953380",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "29股受融资客青睐，净买入超亿元",
+      "originalTitle": "29股受融资客青睐，净买入超亿元",
+      "summary": "公司披露融资或资本运作相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-09",
+      "publishedAt": "2026-12-09T09:37:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.856585+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.856585+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612093950953380.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "capital_operations"
+      ],
+      "topics": [
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612093950936866",
+      "clusterId": "emnews:202612093950936866",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "国内首个智驾险落地 首批覆盖八家车企372款产品丨盘前线索",
+      "originalTitle": "国内首个智驾险落地 首批覆盖八家车企372款产品丨盘前线索",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-09",
+      "publishedAt": "2026-12-09T09:17:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.856608+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.856608+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612093950936866.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612083950410147",
+      "clusterId": "emnews:202612083950410147",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "健康险不止于保单与赔付 更要平衡医疗风险、成本与服务",
+      "originalTitle": "平安健康险董事长朱友刚：健康险不止于保单与赔付 更要平衡医疗风险、成本与服务",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-09",
+      "publishedAt": "2026-12-08T22:32:57+00:00",
+      "availableAt": "2026-12-23T09:17:36.856631+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.856631+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612083950410147.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612083950384029",
+      "clusterId": "emnews:202612083950384029",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "医疗健康服务是未来发展的新引擎",
+      "originalTitle": "平安健康险董事长朱友刚：医疗健康服务是未来发展的新引擎",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-09",
+      "publishedAt": "2026-12-08T22:15:19+00:00",
+      "availableAt": "2026-12-23T09:17:36.856645+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.856645+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612083950384029.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612083950405677",
+      "clusterId": "emnews:202612083950405677",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "平安健康险发布“阿乐”系列AI应用",
+      "originalTitle": "平安健康险发布“阿乐”系列AI应用",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-09",
+      "publishedAt": "2026-12-08T20:58:29+00:00",
+      "availableAt": "2026-12-23T09:17:36.856659+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.856659+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612083950405677.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612083950234090",
+      "clusterId": "emnews:202612083950234090",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "将自身发展融入“健康中国”建设大局",
+      "originalTitle": "平安健康险董事长朱友刚：将自身发展融入“健康中国”建设大局",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-09",
+      "publishedAt": "2026-12-08T19:38:52+00:00",
+      "availableAt": "2026-12-23T09:17:36.856673+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.856673+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612083950234090.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612083950208254",
+      "clusterId": "emnews:202612083950208254",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "丁珂珂任平安产险临时负责人 直面行业考验",
+      "originalTitle": "史良洵到龄退休：丁珂珂任平安产险临时负责人 直面行业考验",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-09",
+      "publishedAt": "2026-12-08T19:30:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.856685+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.856685+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612083950208254.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612031832345173",
+      "clusterId": "em:AN202612031832345173",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "中国平安H股",
+      "originalTitle": "[其他] 中国平安:中国平安H股公告",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-04",
+      "publishedAt": "2026-12-04T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.856877+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.856877+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601318/AN202612031832345173.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    }
+  ],
+  "newBoundaryIndex": null,
+  "importantUpdates": [],
+  "recentReports": [
+    {
+      "title": "中国平安2026年中报及三季报点评：营运利润稳健增长，代理人产能与产险承保利润提升",
+      "sourceName": "太平洋",
+      "date": "11-09",
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202611091831547378.html"
+    },
+    {
+      "title": "中国平安2026年3季报点评：股市下跌拖累短期业绩，资管分部改善明显",
+      "sourceName": "开源证券",
+      "date": "10-31",
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202610311831278241.html"
+    },
+    {
+      "title": "三季报点评：营运利润稳增，持续增配红利",
+      "sourceName": "国信证券",
+      "date": "10-29",
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202610291831178915.html"
+    }
+  ],
+  "topicNames": {
+    "financial_results": "业绩披露",
+    "buyback_dividend": "回购与分红",
+    "governance": "公司治理",
+    "equity_incentive": "股权激励与员工持股",
+    "capital_operations": "融资与资本运作",
+    "operations": "经营进展",
+    "regulation_litigation": "监管与诉讼",
+    "management_communication": "管理层沟通"
+  },
+  "sourceNames": {
+    "filing": "公司公告",
+    "financial": "财报",
+    "call": "业绩会",
+    "echo": "ABC",
+    "report": "研报",
+    "news": "新闻",
+    "repost": "转载"
+  },
+  "filters": {
+    "topic": null,
+    "source": null
+  },
+  "icp": {
+    "title": "公司 ICP",
+    "subtitle": "信息与事实画像",
+    "subtitleEn": "Company Information & Context Profile",
+    "sections": [
+      {
+        "id": "icp-business-objects",
+        "no": 1,
+        "kind": "business_objects",
+        "title": "关键业务对象",
+        "objects": [
+          {
+            "object_id": "PINGAN-CORE",
+            "label": "中国平安 · 核心业务追踪",
+            "source": "2025 年报 + 2026 H1 业绩说明会",
+            "fields": [
+              {
+                "field_id": "life_premium_2025",
+                "label": "2025 寿险新业务价值",
+                "value": 390,
+                "unit": "亿元",
+                "yoy_pct": 15,
+                "note": "",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "investment_yield_2025",
+                "label": "2025 投资收益率",
+                "value": 4.5,
+                "unit": "%",
+                "yoy_pct": null,
+                "note": "5 年新高",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "payout_2025",
+                "label": "2025 分红率",
+                "value": 50,
+                "unit": "%",
+                "yoy_pct": null,
+                "note": "",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "embedded_value",
+                "label": "内含价值",
+                "value": 1.4,
+                "unit": "万亿元",
+                "yoy_pct": null,
+                "note": "",
+                "verification_status": "historical_not_recertified",
+                "q3_reviewed_at": "2026-10-28"
+              }
+            ]
+          }
+        ],
+        "factory_source": "v1.5.11 ICPUpdater",
+        "boundary": [
+          "本节原有年度/历史字段保留原期；三季报未覆盖的字段未重新认证。当前已核实数据见“三季报原文与经营字段”。"
+        ]
+      },
+      {
+        "id": "icp-quarterly-operations",
+        "kind": "business_objects",
+        "title": "三季报原文与经营字段",
+        "objects": [
+          {
+            "object_id": "VERIFIED-Q3",
+            "label": "2026 前三季度 · 已核实披露",
+            "fields": [
+              {
+                "field_id": "q3_report",
+                "label": "三季报 PDF",
+                "value": "中国平安2026年第三季度报告",
+                "period_or_as_of": "2026-09-30",
+                "status": "disclosed",
+                "source": {
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225637017.PDF",
+                  "doc_name": "公司/交易所原始披露",
+                  "doc_id": "1225637017"
+                }
+              },
+              {
+                "field_id": "q3_basis",
+                "label": "口径与核验说明",
+                "value": "人民币；中国企业会计准则；合并报表；收入、利润、现金流为1—9月累计，资产负债指标为9月末；未年化。；原文链接指向官方 PDF 对应页。缺失与待核验不等于零；历史表格保留原报告期。；毛利率按营业收入减营业成本计算；净利率为含少数股东损益的合并净利润/营业收入；资产负债率按期末合并报表计算。",
+                "status": "disclosed"
+              }
+            ]
+          },
+          {
+            "object_id": "Q3-HISTORY-NOTE",
+            "label": "历史字段核验范围",
+            "fields": [
+              {
+                "field_id": "historical_review_scope",
+                "label": "核验状态",
+                "value": "本节旧字段保留原期；三季报未覆盖的历史值尚未重新认证，不代表本期最新值。已核实的本期数据及PDF见本页三季报区。",
+                "status": "disclosed"
+              }
+            ]
+          }
+        ],
+        "no": 2
+      },
+      {
+        "id": "icp-overview",
+        "no": 3,
+        "kind": "overview",
+        "title": "公司与披露概览",
+        "facts": [
+          {
+            "k": "证券",
+            "v": "601318.SH 中国平安"
+          },
+          {
+            "k": "市场",
+            "v": "A股"
+          },
+          {
+            "k": "最新报告期",
+            "v": "2026 前三季度"
+          },
+          {
+            "k": "本窗口",
+            "v": "94 个独立事件 · 1 项数据更新"
+          },
+          {
+            "k": "最近更新",
+            "v": "2026-12-23 17:17"
+          },
+          {
+            "k": "三季报核验日期",
+            "v": "2026-10-28"
+          }
+        ],
+        "boundary": [
+          "本页仅按公司公告与定期报告披露的事实进行组织，不含评级、目标价、买卖建议、收益预测、护城河判断、资本配置判断或“1 美元测试”结论。",
+          "未披露的字段仅显示「公司未单独披露」，不做推断。"
+        ]
+      },
+      {
+        "id": "icp-quarterly-finance",
+        "kind": "static_finance_capital",
+        "title": "2026 三季报核验 · 财务数据",
+        "periods": [
+          "2026 前三季度"
+        ],
+        "rows": [],
+        "table": [
+          {
+            "key": "revenue",
+            "label": "营业收入",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 7281.34,
+                "display": "7,281.34 亿元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225637017.PDF#page=4",
+                "source_label": "中国平安2026年第三季度报告 · PDF 第 4 页",
+                "source_document_id": "1225637017",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "net_income_parent",
+            "label": "归母净利润",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 966.45,
+                "display": "966.45 亿元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225637017.PDF#page=4",
+                "source_label": "中国平安2026年第三季度报告 · PDF 第 4 页",
+                "source_document_id": "1225637017",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "ocf",
+            "label": "经营现金流净额",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 5668.72,
+                "display": "5,668.72 亿元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225637017.PDF#page=4",
+                "source_label": "中国平安2026年第三季度报告 · PDF 第 4 页",
+                "source_document_id": "1225637017",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "eps",
+            "label": "基本每股收益",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 5.55,
+                "display": "5.5500 元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225637017.PDF#page=4",
+                "source_label": "中国平安2026年第三季度报告 · PDF 第 4 页",
+                "source_document_id": "1225637017",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "bps",
+            "label": "每股净资产",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": null,
+                "display": "待核验（本季报未单列或计算口径未确认）",
+                "is_missing": true,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225637017.PDF",
+                "source_label": "中国平安2026年第三季度报告",
+                "source_document_id": "1225637017",
+                "verification_status": "not_verified",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "roe",
+            "label": "加权平均净资产收益率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 9.4,
+                "display": "9.40 %",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225637017.PDF#page=4",
+                "source_label": "中国平安2026年第三季度报告 · PDF 第 4 页",
+                "source_document_id": "1225637017",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "gross_margin",
+            "label": "毛利率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": null,
+                "display": "不适用",
+                "is_missing": true,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225637017.PDF",
+                "source_label": "中国平安2026年第三季度报告",
+                "source_document_id": "1225637017",
+                "verification_status": "not_applicable",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "net_margin",
+            "label": "销售净利率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 16.28367855367281,
+                "display": "16.28 %",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225637017.PDF#page=10",
+                "source_label": "中国平安2026年第三季度报告 · PDF 第 10 页；计算：合并净利润（含少数股东损益）÷营业收入×100%",
+                "source_document_id": "1225637017",
+                "verification_status": "verified_calculation",
+                "formula": "合并净利润（含少数股东损益）÷营业收入×100%",
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "debt_ratio",
+            "label": "资产负债率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 89.79565506468106,
+                "display": "89.80 %",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225637017.PDF#page=21",
+                "source_label": "中国平安2026年第三季度报告 · PDF 第 21 页；计算：期末合并负债合计÷期末合并资产总计×100%",
+                "source_document_id": "1225637017",
+                "verification_status": "verified_calculation",
+                "formula": "期末合并负债合计÷期末合并资产总计×100%",
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "roic",
+            "label": "投入资本回报率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": null,
+                "display": "待核验（本季报未单列或计算口径未确认）",
+                "is_missing": true,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225637017.PDF",
+                "source_label": "中国平安2026年第三季度报告",
+                "source_document_id": "1225637017",
+                "verification_status": "not_verified",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "ar_days",
+            "label": "应收账款周转天数",
+            "unit": "天",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": null,
+                "display": "待核验（本季报未单列或计算口径未确认）",
+                "is_missing": true,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225637017.PDF",
+                "source_label": "中国平安2026年第三季度报告",
+                "source_document_id": "1225637017",
+                "verification_status": "not_verified",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          }
+        ],
+        "boundary": [
+          "人民币；中国企业会计准则；合并报表；收入、利润、现金流为1—9月累计，资产负债指标为9月末；未年化。",
+          "原文链接指向官方 PDF 对应页。缺失与待核验不等于零；历史表格保留原报告期。",
+          "毛利率按营业收入减营业成本计算；净利率为含少数股东损益的合并净利润/营业收入；资产负债率按期末合并报表计算。"
+        ],
+        "meta": {
+          "fetched_at": "2026-10-28",
+          "source": "中国平安2026年第三季度报告",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225637017.PDF"
+        },
+        "no": 4
+      },
+      {
+        "id": "icp-stock-finance",
+        "kind": "static_finance_capital",
+        "title": "财务事实（6 期）",
+        "periods": [
+          "2025 年报",
+          "2024 年报",
+          "2023 年报",
+          "2022 年报",
+          "2021 年报",
+          "2020 年报"
+        ],
+        "rows": [],
+        "table": [
+          {
+            "label": "营业收入",
+            "key": "revenue",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 10505.06,
+                "display": "10,505.06 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 10289.25,
+                "display": "10,289.25 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 9137.89,
+                "display": "9,137.89 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 8803.55,
+                "display": "8,803.55 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 11804.44,
+                "display": "11,804.44 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 12183.15,
+                "display": "12,183.15 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "归母净利润",
+            "key": "net_income_parent",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 1347.78,
+                "display": "1,347.78 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 1266.07,
+                "display": "1,266.07 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 856.65,
+                "display": "856.65 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 1110.08,
+                "display": "1,110.08 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 1016.18,
+                "display": "1,016.18 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 1430.99,
+                "display": "1,430.99 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "经营现金流净额",
+            "key": "ocf",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 6586.32,
+                "display": "6,586.32 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 3824.74,
+                "display": "3,824.74 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 3604.03,
+                "display": "3,604.03 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 4767.76,
+                "display": "4,767.76 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 901.16,
+                "display": "901.16 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 3120.75,
+                "display": "3,120.75 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "基本每股收益",
+            "key": "eps",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 7.68,
+                "display": "7.68 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 7.16,
+                "display": "7.16 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 4.84,
+                "display": "4.84 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 6.36,
+                "display": "6.36 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 5.77,
+                "display": "5.77 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 8.1,
+                "display": "8.10 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "每股净资产",
+            "key": "bps",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 55.247349,
+                "display": "55.25 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 50.993959,
+                "display": "50.99 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 49.369082,
+                "display": "49.37 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 46.973468,
+                "display": "46.97 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 44.442286,
+                "display": "44.44 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 41.715536,
+                "display": "41.72 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "ROE（净资产收益率）",
+            "key": "roe",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 14,
+                "display": "14.00%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 13.8,
+                "display": "13.80%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 9.7,
+                "display": "9.70%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 13.2,
+                "display": "13.20%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 13,
+                "display": "13.00%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 20,
+                "display": "20.00%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "毛利率",
+            "key": "gross_margin",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 17.867199,
+                "display": "17.87%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 16.682362,
+                "display": "16.68%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 13.225482,
+                "display": "13.23%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 9.573389,
+                "display": "9.57%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 11.833259,
+                "display": "11.83%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 15.456101,
+                "display": "15.46%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "销售净利率",
+            "key": "net_margin",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 15.069023,
+                "display": "15.07%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 14.260806,
+                "display": "14.26%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 11.95834,
+                "display": "11.96%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 9.673608,
+                "display": "9.67%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 10.31832,
+                "display": "10.32%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 13.080278,
+                "display": "13.08%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "投入资本回报率",
+            "key": "roic",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": null,
+                "display": "公司未单独披露",
+                "is_missing": true,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": null,
+                "display": "公司未单独披露",
+                "is_missing": true,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": null,
+                "display": "公司未单独披露",
+                "is_missing": true,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": null,
+                "display": "公司未单独披露",
+                "is_missing": true,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": null,
+                "display": "公司未单独披露",
+                "is_missing": true,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": null,
+                "display": "公司未单独披露",
+                "is_missing": true,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "资产负债率",
+            "key": "debt_ratio",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 89.811915,
+                "display": "89.81%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 89.931089,
+                "display": "89.93%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 89.390315,
+                "display": "89.39%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 89.447065,
+                "display": "89.45%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 89.373691,
+                "display": "89.37%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 89.631418,
+                "display": "89.63%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "应收账款周转天数",
+            "key": "ar_days",
+            "unit": "天",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": null,
+                "display": "公司未单独披露",
+                "is_missing": true,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": null,
+                "display": "公司未单独披露",
+                "is_missing": true,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": null,
+                "display": "公司未单独披露",
+                "is_missing": true,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": null,
+                "display": "公司未单独披露",
+                "is_missing": true,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": null,
+                "display": "公司未单独披露",
+                "is_missing": true,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": null,
+                "display": "公司未单独披露",
+                "is_missing": true,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          }
+        ],
+        "boundary": [
+          "数据源：交易所披露的定期报告（akshare 结构化整理）；单位为人民币亿元/元与百分比。",
+          "未披露字段显示「公司未单独披露」，不推测、不插值。"
+        ],
+        "meta": {
+          "fetched_at": "2026-12-23",
+          "source": "akshare 财务摘要"
+        },
+        "no": 5
+      },
+      {
+        "id": "icp-stock-valuation",
+        "kind": "market_capital",
+        "title": "估值事实（当前 vs 近五年分位）",
+        "fields": [
+          {
+            "fieldId": "valuation:市盈率(TTM)",
+            "label": "PE（TTM）",
+            "value": "10.09倍（近5年分位 96.9%）｜区间 5.79~12.43",
+            "period": null,
+            "asOf": "2026-12-23",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 914 个交易日"
+          },
+          {
+            "fieldId": "valuation:市净率",
+            "label": "PB",
+            "value": "0.94倍（近5年分位 33.4%）｜区间 0.77~1.36",
+            "period": null,
+            "asOf": "2026-12-22",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 913 个交易日"
+          },
+          {
+            "fieldId": "valuation:总市值",
+            "label": "总市值",
+            "value": "9,825.21亿元（近5年分位 73.4%）｜区间 6714.33~13457.6",
+            "period": null,
+            "asOf": "2026-12-22",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 913 个交易日"
+          }
+        ],
+        "boundary": [
+          "分位 = 当前值在近五年日度样本中的百分位（数值越低，表示当前值相对自身历史处于更低的分位区间）。这是事实描述，不构成评级或买卖建议。"
+        ],
+        "meta": {
+          "fetched_at": "2026-12-23"
+        },
+        "no": 6
+      },
+      {
+        "id": "icp-period-facts",
+        "no": 7,
+        "kind": "period_facts",
+        "title": "本期事实更新",
+        "items": [
+          {
+            "text": "公司披露投资者活动 / 业绩说明会材料（2026-12-09）。",
+            "eventId": "emnews:202612093951003558",
+            "sourceUrl": "https://bank.eastmoney.com/a/202612093951003558.html"
+          },
+          {
+            "text": "公司披露董事会 / 股东大会相关治理文件。",
+            "eventId": "em:AN202612161832791669",
+            "sourceUrl": "https://data.eastmoney.com/notices/detail/601318/AN202612161832791669.html"
+          },
+          {
+            "text": "公司披露融资或资本运作相关材料。",
+            "eventId": "emnews:202612183959134111",
+            "sourceUrl": "https://finance.eastmoney.com/a/202612183959134111.html"
+          }
+        ]
+      },
+      {
+        "id": "icp-financials",
+        "no": 8,
+        "kind": "financials",
+        "title": "财务与经营数据",
+        "updates": [
+          {
+            "metricId": "roe",
+            "metricName": "加权平均净资产收益率",
+            "periodLabel": "2026 H1",
+            "valueText": "10.56%",
+            "comparisonText": "上年同期 10.74% · 同比 +9.15%",
+            "publishedAt": "2026-09-21T12:36:15.890456+00:00",
+            "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-15/1225475808.PDF",
+            "sourceDocumentId": "local:中国平安_601318_2026年半年度报告.pdf"
+          }
+        ],
+        "snapshot": []
+      },
+      {
+        "id": "icp-market-capital",
+        "no": 9,
+        "kind": "market_capital",
+        "title": "市场与资本事实",
+        "fields": [
+          {
+            "fieldId": "dividend",
+            "label": "最近现金分红",
+            "value": "“开门红”现变数：8家头部寿险拟下调银保分红险保证利率",
+            "period": null,
+            "asOf": "2026-12-21",
+            "source": "公司公告",
+            "sourceKind": "company_disclosure",
+            "freshness": "fresh",
+            "basis": null
+          }
+        ]
+      },
+      {
+        "id": "icp-topics",
+        "no": 10,
+        "kind": "topics",
+        "title": "近期主题",
+        "topics": [
+          {
+            "id": "governance",
+            "name": "公司治理",
+            "eventCount": 6,
+            "sourceCount": 2,
+            "rangeStart": "2026-12-08",
+            "rangeEnd": "2026-12-17",
+            "status": null,
+            "detail": "6 事件 · 2 来源 · 12-08 ~ 12-17"
+          },
+          {
+            "id": "buyback_dividend",
+            "name": "回购与分红",
+            "eventCount": 4,
+            "sourceCount": 1,
+            "rangeStart": "2026-12-10",
+            "rangeEnd": "2026-12-21",
+            "status": null,
+            "detail": "4 事件 · 1 来源 · 12-10 ~ 12-21"
+          },
+          {
+            "id": "capital_operations",
+            "name": "融资与资本运作",
+            "eventCount": 3,
+            "sourceCount": 1,
+            "rangeStart": "2026-12-09",
+            "rangeEnd": "2026-12-18",
+            "status": null,
+            "detail": "3 事件 · 1 来源 · 12-09 ~ 12-18"
+          }
+        ]
+      },
+      {
+        "id": "icp-timeline",
+        "no": 11,
+        "kind": "timeline",
+        "title": "动态事实记录"
+      }
+    ],
+    "toc": [
+      {
+        "id": "icp-business-objects",
+        "no": 1,
+        "label": "关键业务对象"
+      },
+      {
+        "id": "icp-quarterly-operations",
+        "no": 2,
+        "label": "三季报原文与经营字段"
+      },
+      {
+        "id": "icp-overview",
+        "no": 3,
+        "label": "公司与披露概览"
+      },
+      {
+        "id": "icp-quarterly-finance",
+        "no": 4,
+        "label": "2026 三季报核验 · 财务数据"
+      },
+      {
+        "id": "icp-stock-finance",
+        "no": 5,
+        "label": "财务事实（6 期）"
+      },
+      {
+        "id": "icp-stock-valuation",
+        "no": 6,
+        "label": "估值事实（当前 vs 近五年分位）"
+      },
+      {
+        "id": "icp-period-facts",
+        "no": 7,
+        "label": "本期事实更新"
+      },
+      {
+        "id": "icp-financials",
+        "no": 8,
+        "label": "财务与经营数据"
+      },
+      {
+        "id": "icp-market-capital",
+        "no": 9,
+        "label": "市场与资本事实"
+      },
+      {
+        "id": "icp-topics",
+        "no": 10,
+        "label": "近期主题"
+      },
+      {
+        "id": "icp-timeline",
+        "no": 11,
+        "label": "动态事实记录"
+      }
+    ]
+  },
+  "quarterlyReview": {
+    "as_of": "2026-10-28",
+    "report_end": "2026-09-30",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225637017.PDF",
+    "basis": "人民币；中国企业会计准则；合并报表；收入、利润、现金流为1—9月累计，资产负债指标为9月末；未年化。"
+  }
+}

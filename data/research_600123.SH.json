@@ -1,0 +1,3296 @@
+{
+  "security": {
+    "id": "600123.SH",
+    "name": "兰花科创",
+    "ticker": "600123.SH"
+  },
+  "demo": false,
+  "mode": "first_visit",
+  "window": {
+    "label": "近 30 天研究动态",
+    "currentStart": "2026-08-20T08:30:00+00:00",
+    "currentEnd": "2026-09-19T08:30:00+00:00",
+    "lastViewedAt": null
+  },
+  "summary": {
+    "primaryEventCount": 33,
+    "dataChangeCount": 3,
+    "latestUpdatedAt": "2026-12-23T09:17:36.840266+00:00"
+  },
+  "headerText": "近 30 天研究动态：33 个独立事件 · 3 项数据更新",
+  "latestUpdatedText": "2026-12-23 17:17",
+  "materialSummaries": [
+    {
+      "text": "2026 H1 财报已披露：营业收入 47.9218 亿元，上年同期 40.5012 亿元 · 同比 +18.32%；归母净利润 0.8311 亿元，上年同期 0.5748 亿元 · 同比 +44.6%；基本每股收益 0.06 元，上年同期 0.039 元 · 同比 +44.62%。",
+      "eventId": "local:兰花科创_600123_2026年半年度报告.pdf",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225494991.PDF"
+    },
+    {
+      "text": "公司披露董事会 / 股东大会相关治理文件。",
+      "eventId": "em:AN202611301832217280",
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600123/AN202611301832217280.html"
+    },
+    {
+      "text": "公司披露融资或资本运作相关材料。",
+      "eventId": "emnews:202612233962183213",
+      "sourceUrl": "https://finance.eastmoney.com/a/202612233962183213.html"
+    }
+  ],
+  "snapshot": {
+    "available": true,
+    "maxFields": 8,
+    "financial": [
+      {
+        "fieldId": "revenue",
+        "label": "营业收入",
+        "value": "47.9218 亿元",
+        "period": "2026 H1",
+        "asOf": null,
+        "source": "公司定期报告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      },
+      {
+        "fieldId": "net_income",
+        "label": "归母净利润",
+        "value": "0.8311 亿元",
+        "period": "2026 H1",
+        "asOf": null,
+        "source": "公司定期报告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      }
+    ],
+    "market": [],
+    "actions": [],
+    "fields": [
+      {
+        "fieldId": "revenue",
+        "label": "营业收入",
+        "value": "47.9218 亿元",
+        "period": "2026 H1",
+        "asOf": null,
+        "source": "公司定期报告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      },
+      {
+        "fieldId": "net_income",
+        "label": "归母净利润",
+        "value": "0.8311 亿元",
+        "period": "2026 H1",
+        "asOf": null,
+        "source": "公司定期报告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      }
+    ]
+  },
+  "supportingMaterials": [
+    {
+      "id": "filing",
+      "label": "公司原始披露",
+      "count": 4,
+      "moreCount": 1,
+      "items": [
+        {
+          "eventId": "em:AN202611301832217280",
+          "date": "12-01",
+          "title": "董事会会议决议公告",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/600123/AN202611301832217280.html"
+        },
+        {
+          "eventId": "em:AN202611131831699562",
+          "date": "11-14",
+          "title": "董事会会议决议公告",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/600123/AN202611131831699562.html"
+        },
+        {
+          "eventId": "em:AN202611131831699564",
+          "date": "11-14",
+          "title": "《北京市中伦(上海)律师事务所关于中证中小投资者服务中心有限责任公司公开征集山西兰花科技创业股份有限公司投票权的法律意见书》",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/600123/AN202611131831699564.html"
+        }
+      ]
+    },
+    {
+      "id": "financial",
+      "label": "定期报告",
+      "count": 3,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "local:兰花科创_600123_2026年半年度报告.pdf",
+          "date": "11-02",
+          "title": "半年度报告披露",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225494991.PDF"
+        },
+        {
+          "eventId": "local:兰花科创_600123_2026年半年度报告_业绩预告.pdf",
+          "date": "09-21",
+          "title": "半年度报告披露",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-07-15/1225424520.PDF"
+        },
+        {
+          "eventId": "local:兰花科创_2025年报.pdf",
+          "date": "09-21",
+          "title": "年度报告披露",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-04-24/1225170219.PDF"
+        }
+      ]
+    },
+    {
+      "id": "report",
+      "label": "机构材料",
+      "count": 3,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "emreport:AP202610291831145144",
+          "date": "10-29",
+          "title": "公司信息更新报告：煤价上行推动业务利润修复，化工技改持续推进",
+          "sourceUrl": "https://data.eastmoney.com/report/info/AP202610291831145144.html"
+        },
+        {
+          "eventId": "emreport:AP202610281831126576",
+          "date": "10-28",
+          "title": "公司2026年三季报点评：煤价上行驱动业绩修复，前三季度扣非归母净利润转正",
+          "sourceUrl": "https://data.eastmoney.com/report/info/AP202610281831126576.html"
+        },
+        {
+          "eventId": "emreport:AP202610271831037142",
+          "date": "10-27",
+          "title": "煤炭量价齐升，尿素毛利同比增长",
+          "sourceUrl": "https://data.eastmoney.com/report/info/AP202610271831037142.html"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "label": "相关报道",
+      "count": 17,
+      "moreCount": 14,
+      "items": [
+        {
+          "eventId": "emnews:202612233962183213",
+          "date": "12-23",
+          "title": "红利走强+寒潮推动！煤炭股相对强势 融资客最新抢筹17股（名单）",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612233962183213.html"
+        },
+        {
+          "eventId": "emnews:202612213960270238",
+          "date": "12-22",
+          "title": "煤炭行业今日净流出资金8241.90万元，陕西煤业等6股净流出资金超千万元",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612213960270238.html"
+        },
+        {
+          "eventId": "emnews:202612163956940519",
+          "date": "12-17",
+          "title": "煤炭行业今日净流入资金9674.86万元，中国神华等5股净流入资金超千万元",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612163956940519.html"
+        }
+      ]
+    },
+    {
+      "id": "echo",
+      "label": "ABC 材料",
+      "count": 4,
+      "moreCount": 1,
+      "items": [
+        {
+          "eventId": "local:兰花科创_月报_2026年10月.pdf",
+          "date": "10-30",
+          "title": "兰花科创 2026年10月跟踪月报",
+          "sourceUrl": "兰花科创_月报_2026年10月.pdf"
+        },
+        {
+          "eventId": "local:兰花科创_月报_特刊_20261015.pdf",
+          "date": "10-15",
+          "title": "兰花科创 20261015 ICP深度版特刊",
+          "sourceUrl": "兰花科创_月报_特刊_20261015.pdf"
+        },
+        {
+          "eventId": "local:兰花科创_月报_2026年9月.pdf",
+          "date": "10-12",
+          "title": "兰花科创 2026年9月跟踪月报",
+          "sourceUrl": "兰花科创_月报_2026年9月.pdf"
+        }
+      ]
+    }
+  ],
+  "supportingTotal": 31,
+  "excludedMarketTrading": [
+    "emnews:202612233961776972",
+    "emnews:202612223960785938",
+    "emnews:202612193959559515",
+    "emnews:202612183958416919",
+    "emnews:202612173957470473",
+    "emnews:202612163956232970",
+    "emnews:202612153955173956",
+    "emnews:202612123954065568",
+    "emnews:202612113952885035",
+    "emnews:202612103951752349",
+    "emnews:202612093950629013",
+    "emnews:202612083949443782",
+    "emnews:202612053948196572",
+    "emnews:202612043947090392",
+    "emnews:202612033945933448",
+    "emnews:202612023944737334",
+    "emnews:202612013943549779",
+    "emnews:202611283942161822",
+    "emnews:202611273941122911",
+    "emnews:202611263940486680",
+    "emnews:202611263940051527",
+    "emnews:202611253938977715",
+    "emnews:202611243937921486",
+    "emnews:202611213936667991",
+    "emnews:202611203935571381",
+    "emnews:202611193934495736",
+    "emnews:202611183933416672",
+    "emnews:202611173932271714",
+    "emnews:202611143931261211",
+    "emnews:202611133930118976",
+    "emnews:202611123928883793",
+    "emnews:202611113927851530",
+    "emnews:202611103926739354"
+  ],
+  "dataUpdates": [
+    {
+      "metricId": "revenue",
+      "metricName": "营业收入",
+      "periodLabel": "2026 H1",
+      "valueText": "47.9218 亿元",
+      "comparisonText": "上年同期 40.5012 亿元 · 同比 +18.32%",
+      "publishedAt": "2026-11-02T10:33:47.875339+00:00",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225494991.PDF",
+      "sourceDocumentId": "local:兰花科创_600123_2026年半年度报告.pdf"
+    },
+    {
+      "metricId": "net_income",
+      "metricName": "归母净利润",
+      "periodLabel": "2026 H1",
+      "valueText": "0.8311 亿元",
+      "comparisonText": "上年同期 0.5748 亿元 · 同比 +44.6%",
+      "publishedAt": "2026-11-02T10:33:47.875339+00:00",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225494991.PDF",
+      "sourceDocumentId": "local:兰花科创_600123_2026年半年度报告.pdf"
+    },
+    {
+      "metricId": "eps",
+      "metricName": "基本每股收益",
+      "periodLabel": "2026 H1",
+      "valueText": "0.06 元",
+      "comparisonText": "上年同期 0.039 元 · 同比 +44.62%",
+      "publishedAt": "2026-11-02T10:33:47.875339+00:00",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225494991.PDF",
+      "sourceDocumentId": "local:兰花科创_600123_2026年半年度报告.pdf"
+    }
+  ],
+  "dataUpdatesHidden": 0,
+  "hotTopics": [
+    {
+      "id": "governance",
+      "name": "公司治理",
+      "eventCount": 5,
+      "sourceCount": 2,
+      "rangeStart": "2026-11-12",
+      "rangeEnd": "2026-12-01",
+      "status": null,
+      "detail": "5 事件 · 2 来源 · 11-12 ~ 12-01"
+    },
+    {
+      "id": "financial_results",
+      "name": "业绩披露",
+      "eventCount": 3,
+      "sourceCount": 2,
+      "rangeStart": "2026-09-21",
+      "rangeEnd": "2026-11-02",
+      "status": null,
+      "detail": "3 事件 · 2 来源 · 09-21 ~ 11-02"
+    }
+  ],
+  "sourceFilters": [
+    {
+      "id": "all",
+      "name": "全部",
+      "count": 33
+    },
+    {
+      "id": "filing",
+      "name": "公司公告",
+      "count": 4
+    },
+    {
+      "id": "financial",
+      "name": "财报",
+      "count": 3
+    },
+    {
+      "id": "report",
+      "name": "研报",
+      "count": 3
+    },
+    {
+      "id": "news",
+      "name": "新闻",
+      "count": 19
+    },
+    {
+      "id": "echo",
+      "name": "ABC",
+      "count": 4
+    }
+  ],
+  "timeline": [
+    {
+      "eventId": "emnews:202612233962183213",
+      "clusterId": "emnews:202612233962183213",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "红利走强+寒潮推动！煤炭股相对强势 融资客最新抢筹17股（名单）",
+      "originalTitle": "红利走强+寒潮推动！煤炭股相对强势 融资客最新抢筹17股（名单）",
+      "summary": "公司披露融资或资本运作相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T11:54:45+00:00",
+      "availableAt": "2026-12-23T11:54:45+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.839372+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612233962183213.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "capital_operations"
+      ],
+      "topics": [
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612213960270238",
+      "clusterId": "emnews:202612213960270238",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "煤炭行业今日净流出资金8241.90万元，陕西煤业等6股净流出资金超千万元",
+      "originalTitle": "煤炭行业今日净流出资金8241.90万元，陕西煤业等6股净流出资金超千万元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T16:53:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.839430+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.839430+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213960270238.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612163956940519",
+      "clusterId": "emnews:202612163956940519",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "煤炭行业今日净流入资金9674.86万元，中国神华等5股净流入资金超千万元",
+      "originalTitle": "煤炭行业今日净流入资金9674.86万元，中国神华等5股净流入资金超千万元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-16T17:31:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.839504+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.839504+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612163956940519.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612163956839050",
+      "clusterId": "emnews:202612163956839050",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "A股午后回落，三大股指涨跌互现：通信股领涨，两市成交1.4万亿元",
+      "originalTitle": "A股午后回落，三大股指涨跌互现：通信股领涨，两市成交1.4万亿元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-16",
+      "publishedAt": "2026-12-16T15:27:15+00:00",
+      "availableAt": "2026-12-23T09:17:36.839526+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.839526+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612163956839050.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612163956751988",
+      "clusterId": "emnews:202612163956751988",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中际旭创、新易盛，A股第一、第二",
+      "originalTitle": "中际旭创、新易盛，A股第一、第二",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-16",
+      "publishedAt": "2026-12-16T12:55:38+00:00",
+      "availableAt": "2026-12-23T09:17:36.839543+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.839543+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612163956751988.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612163956738011",
+      "clusterId": "emnews:202612163956738011",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "四大利好共振！煤炭强势“8连涨” 年内18%领跑行业板块",
+      "originalTitle": "四大利好共振！煤炭强势“8连涨” 年内18%领跑行业板块",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-16",
+      "publishedAt": "2026-12-16T11:44:56+00:00",
+      "availableAt": "2026-12-23T09:17:36.839555+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.839555+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612163956738011.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612163956208684",
+      "clusterId": "emnews:202612163956208684",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "煤炭板块“七连涨” 机构看好红利资产配置价值",
+      "originalTitle": "煤炭板块“七连涨” 机构看好红利资产配置价值",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-16",
+      "publishedAt": "2026-12-16T07:53:03+00:00",
+      "availableAt": "2026-12-23T09:17:36.839571+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.839571+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612163956208684.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612153955872366",
+      "clusterId": "emnews:202612153955872366",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "寒潮催化！煤炭板块逆势走强 今年涨幅遥遥领先",
+      "originalTitle": "寒潮催化！煤炭板块逆势走强 今年涨幅遥遥领先",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-16",
+      "publishedAt": "2026-12-15T18:25:16+00:00",
+      "availableAt": "2026-12-23T09:17:36.839594+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.839594+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612153955872366.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612153955610618",
+      "clusterId": "emnews:202612153955610618",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "焦炭开启首轮提涨！煤炭板块催化不断 多股获杠杆资金加仓(名单)",
+      "originalTitle": "焦炭开启首轮提涨！煤炭板块催化不断 多股获杠杆资金加仓(名单)",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-15T11:38:01+00:00",
+      "availableAt": "2026-12-23T09:17:36.839606+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.839606+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612153955610618.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612093951208386",
+      "clusterId": "emnews:202612093951208386",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中国神华等7股净流出资金超千万元",
+      "originalTitle": "煤炭行业资金流出榜：中国神华等7股净流出资金超千万元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-10",
+      "publishedAt": "2026-12-09T17:40:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.839667+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.839667+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612093951208386.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202611301832217280",
+      "clusterId": "em:AN202611301832217280",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "董事会会议决议公告",
+      "originalTitle": "[高管人员任职变动] 兰花科创:兰花科创第八届董事会第十二次临时会议决议公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-01",
+      "publishedAt": "2026-12-01T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.840226+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.840226+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600123/AN202611301832217280.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202611303943080217",
+      "clusterId": "emnews:202611303943080217",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "董事会会议决议公告",
+      "originalTitle": "兰花科创：第八届董事会第十二次临时会议决议公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-01",
+      "publishedAt": "2026-11-30T19:57:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.839785+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.839785+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611303943080217.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202611263940498046",
+      "clusterId": "emnews:202611263940498046",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "三大指数维持震荡 沪指半日微跌0.03%",
+      "originalTitle": "三大指数维持震荡 沪指半日微跌0.03%",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-26",
+      "publishedAt": "2026-11-26T13:16:48+00:00",
+      "availableAt": "2026-12-23T09:17:36.839844+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.839844+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611263940498046.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611263940479224",
+      "clusterId": "emnews:202611263940479224",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "煤炭板块早盘表现活跃 中国神华股价盘中创历史新高",
+      "originalTitle": "煤炭板块早盘表现活跃 中国神华股价盘中创历史新高",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-26",
+      "publishedAt": "2026-11-26T11:53:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.839892+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.839892+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611263940479224.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611263940473091",
+      "clusterId": "emnews:202611263940473091",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "创业板，直线拉升！",
+      "originalTitle": "创业板，直线拉升！",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-26",
+      "publishedAt": "2026-11-26T11:36:49+00:00",
+      "availableAt": "2026-12-23T09:17:36.839906+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.839906+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611263940473091.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611263940466326",
+      "clusterId": "emnews:202611263940466326",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "“双焦”期价大涨！煤炭股集体反攻 这些超跌股明年业绩可期(名单)",
+      "originalTitle": "“双焦”期价大涨！煤炭股集体反攻 这些超跌股明年业绩可期(名单)",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-26",
+      "publishedAt": "2026-11-26T11:23:01+00:00",
+      "availableAt": "2026-12-23T09:17:36.839920+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.839920+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611263940466326.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611143931337692",
+      "clusterId": "emnews:202611143931337692",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "山西首单落地 兰花科创股东会高票通过投服中心提名独董",
+      "originalTitle": "山西首单落地 兰花科创股东会高票通过投服中心提名独董",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-14",
+      "publishedAt": "2026-11-14T15:16:47+00:00",
+      "availableAt": "2026-12-23T09:17:36.840058+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.840058+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611143931337692.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202611131831699562",
+      "clusterId": "em:AN202611131831699562",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "董事会会议决议公告",
+      "originalTitle": "[股东大会决议公告] 兰花科创:兰花科创2026年第二次临时股东会决议公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-14",
+      "publishedAt": "2026-11-14T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.840239+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.840239+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600123/AN202611131831699562.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202611131831699564",
+      "clusterId": "em:AN202611131831699564",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "《北京市中伦(上海)律师事务所关于中证中小投资者服务中心有限责任公司公开征集山西兰花科技创业股份有限公司投票权的法律意见书》",
+      "originalTitle": "[法律意见书] 兰花科创:《北京市中伦(上海)律师事务所关于中证中小投资者服务中心有限责任公司公开征集山西兰花科技创业股份有限公司投票权的法律意见书》",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-14",
+      "publishedAt": "2026-11-14T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.840252+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.840252+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600123/AN202611131831699564.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202611131831699563",
+      "clusterId": "em:AN202611131831699563",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "兰花科创2026年第二次临时股东会律师见证法律意见书",
+      "originalTitle": "[法律意见书] 兰花科创:兰花科创2026年第二次临时股东会律师见证法律意见书",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-14",
+      "publishedAt": "2026-11-14T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.840266+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.840266+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600123/AN202611131831699563.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611133930940179",
+      "clusterId": "emnews:202611133930940179",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "董事会会议决议公告",
+      "originalTitle": "兰花科创：2026年第二次临时股东会决议公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-14",
+      "publishedAt": "2026-11-13T21:05:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.840090+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.840090+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611133930940179.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202611123929627096",
+      "clusterId": "emnews:202611123929627096",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "临时股东大会通知",
+      "originalTitle": "兰花科创：将于2026年11月13日召开2026年第二次临时股东大会",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-13",
+      "publishedAt": "2026-11-12T16:11:58+00:00",
+      "availableAt": "2026-12-23T09:17:36.840114+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.840114+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://stock.eastmoney.com/a/202611123929627096.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202611093926109116",
+      "clusterId": "emnews:202611093926109116",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "极端气候+供给结构性收缩！煤炭股走强 11股2026年利润预测翻倍",
+      "originalTitle": "极端气候+供给结构性收缩！煤炭股走强 11股2026年利润预测翻倍",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-09",
+      "publishedAt": "2026-11-09T12:16:20+00:00",
+      "availableAt": "2026-12-23T09:17:36.840174+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.840174+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611093926109116.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:兰花科创_600123_2026年半年度报告.pdf",
+      "clusterId": "cluster:兰花科创_600123_2026年半年度报告.pdf",
+      "isNew": false,
+      "sourceType": "financial",
+      "sourceLabel": "财报",
+      "sourceName": "定期报告（本地归档）",
+      "title": "半年度报告披露",
+      "originalTitle": "兰花科创 2026年半年度报告",
+      "summary": "2026 H1 财报已披露：营业收入 47.9218 亿元，上年同期 40.5012 亿元 · 同比 +18.32%；归母净利润 0.8311 亿元，上年同期 0.5748 亿元 · 同比 +44.6%。",
+      "summaryPeriod": "2026 H1",
+      "body": "",
+      "date": "11-02",
+      "publishedAt": "2026-11-02T10:33:47.875339+00:00",
+      "availableAt": "2026-11-02T10:33:47.875339+00:00",
+      "ingestedAt": "2026-11-02T10:33:47.875339+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225494991.PDF",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "financial_results"
+      ],
+      "topics": [
+        {
+          "id": "financial_results",
+          "name": "业绩披露"
+        }
+      ]
+    },
+    {
+      "eventId": "local:兰花科创_月报_2026年10月.pdf",
+      "clusterId": "cluster:兰花科创_月报_2026年10月.pdf",
+      "isNew": false,
+      "sourceType": "echo",
+      "sourceLabel": "ABC",
+      "sourceName": "ABC 月报",
+      "title": "兰花科创 2026年10月跟踪月报",
+      "originalTitle": "兰花科创 2026年10月跟踪月报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "10-30",
+      "publishedAt": "2026-10-30T10:47:28.056283+00:00",
+      "availableAt": "2026-10-30T10:47:28.056283+00:00",
+      "ingestedAt": "2026-10-30T10:47:28.056283+00:00",
+      "lateIngest": false,
+      "sourceUrl": "兰花科创_月报_2026年10月.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emreport:AP202610291831145144",
+      "clusterId": "emreport:AP202610291831145144",
+      "isNew": false,
+      "sourceType": "report",
+      "sourceLabel": "研报",
+      "sourceName": "开源证券",
+      "title": "公司信息更新报告：煤价上行推动业务利润修复，化工技改持续推进",
+      "originalTitle": "公司信息更新报告：煤价上行推动业务利润修复，化工技改持续推进",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "10-29",
+      "publishedAt": "2026-10-29T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.840187+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.840187+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202610291831145144.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emreport:AP202610281831126576",
+      "clusterId": "emreport:AP202610281831126576",
+      "isNew": false,
+      "sourceType": "report",
+      "sourceLabel": "研报",
+      "sourceName": "大同证券",
+      "title": "公司2026年三季报点评：煤价上行驱动业绩修复，前三季度扣非归母净利润转正",
+      "originalTitle": "公司2026年三季报点评：煤价上行驱动业绩修复，前三季度扣非归母净利润转正",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "10-28",
+      "publishedAt": "2026-10-28T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.840200+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.840200+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202610281831126576.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emreport:AP202610271831037142",
+      "clusterId": "emreport:AP202610271831037142",
+      "isNew": false,
+      "sourceType": "report",
+      "sourceLabel": "研报",
+      "sourceName": "山西证券",
+      "title": "煤炭量价齐升，尿素毛利同比增长",
+      "originalTitle": "煤炭量价齐升，尿素毛利同比增长",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "10-27",
+      "publishedAt": "2026-10-27T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.840213+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.840213+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202610271831037142.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:兰花科创_月报_特刊_20261015.pdf",
+      "clusterId": "cluster:兰花科创_月报_特刊_20261015.pdf",
+      "isNew": false,
+      "sourceType": "echo",
+      "sourceLabel": "ABC",
+      "sourceName": "ABC 月报",
+      "title": "兰花科创 20261015 ICP深度版特刊",
+      "originalTitle": "兰花科创 20261015 ICP深度版特刊",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "10-15",
+      "publishedAt": "2026-10-15T10:29:18.563143+00:00",
+      "availableAt": "2026-10-15T10:29:18.563143+00:00",
+      "ingestedAt": "2026-10-15T10:29:18.563143+00:00",
+      "lateIngest": false,
+      "sourceUrl": "兰花科创_月报_特刊_20261015.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:兰花科创_月报_2026年9月.pdf",
+      "clusterId": "cluster:兰花科创_月报_2026年9月.pdf",
+      "isNew": false,
+      "sourceType": "echo",
+      "sourceLabel": "ABC",
+      "sourceName": "ABC 月报",
+      "title": "兰花科创 2026年9月跟踪月报",
+      "originalTitle": "兰花科创 2026年9月跟踪月报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "10-12",
+      "publishedAt": "2026-10-11T22:53:09.367737+00:00",
+      "availableAt": "2026-10-11T22:53:09.367737+00:00",
+      "ingestedAt": "2026-10-11T22:53:09.367737+00:00",
+      "lateIngest": false,
+      "sourceUrl": "兰花科创_月报_2026年9月.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:兰花科创_月报_2026年8月.pdf",
+      "clusterId": "cluster:兰花科创_月报_2026年8月.pdf",
+      "isNew": false,
+      "sourceType": "echo",
+      "sourceLabel": "ABC",
+      "sourceName": "ABC 月报",
+      "title": "兰花科创 2026年8月跟踪月报",
+      "originalTitle": "兰花科创 2026年8月跟踪月报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "09-21",
+      "publishedAt": "2026-09-21T12:36:16.396457+00:00",
+      "availableAt": "2026-09-21T12:36:16.396457+00:00",
+      "ingestedAt": "2026-09-21T12:36:16.396457+00:00",
+      "lateIngest": false,
+      "sourceUrl": "兰花科创_月报_2026年8月.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:兰花科创_600123_2026年半年度报告_业绩预告.pdf",
+      "clusterId": "cluster:兰花科创_600123_2026年半年度报告_业绩预告.pdf",
+      "isNew": false,
+      "sourceType": "financial",
+      "sourceLabel": "财报",
+      "sourceName": "定期报告（本地归档）",
+      "title": "半年度报告披露",
+      "originalTitle": "兰花科创 2026年半年度报告",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "09-21",
+      "publishedAt": "2026-09-21T12:36:16.394457+00:00",
+      "availableAt": "2026-09-21T12:36:16.394457+00:00",
+      "ingestedAt": "2026-09-21T12:36:16.394457+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-07-15/1225424520.PDF",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "financial_results"
+      ],
+      "topics": [
+        {
+          "id": "financial_results",
+          "name": "业绩披露"
+        }
+      ]
+    },
+    {
+      "eventId": "local:兰花科创_2025年报.pdf",
+      "clusterId": "cluster:兰花科创_2025年报.pdf",
+      "isNew": false,
+      "sourceType": "financial",
+      "sourceLabel": "财报",
+      "sourceName": "年度报告（本地归档）",
+      "title": "年度报告披露",
+      "originalTitle": "兰花科创 2025年报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "09-21",
+      "publishedAt": "2026-09-21T12:36:16.391457+00:00",
+      "availableAt": "2026-09-21T12:36:16.391457+00:00",
+      "ingestedAt": "2026-09-21T12:36:16.391457+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-04-24/1225170219.PDF",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "financial_results"
+      ],
+      "topics": [
+        {
+          "id": "financial_results",
+          "name": "业绩披露"
+        }
+      ]
+    }
+  ],
+  "newBoundaryIndex": null,
+  "importantUpdates": [
+    {
+      "eventId": "local:兰花科创_600123_2026年半年度报告.pdf",
+      "title": "半年度报告披露",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225494991.PDF",
+      "sourceLabel": "财报",
+      "sourceName": "定期报告（本地归档）",
+      "date": "11-02"
+    },
+    {
+      "eventId": "local:兰花科创_600123_2026年半年度报告_业绩预告.pdf",
+      "title": "半年度报告披露",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-07-15/1225424520.PDF",
+      "sourceLabel": "财报",
+      "sourceName": "定期报告（本地归档）",
+      "date": "09-21"
+    },
+    {
+      "eventId": "local:兰花科创_2025年报.pdf",
+      "title": "年度报告披露",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-04-24/1225170219.PDF",
+      "sourceLabel": "财报",
+      "sourceName": "年度报告（本地归档）",
+      "date": "09-21"
+    }
+  ],
+  "recentReports": [
+    {
+      "title": "公司信息更新报告：煤价上行推动业务利润修复，化工技改持续推进",
+      "sourceName": "开源证券",
+      "date": "10-29",
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202610291831145144.html"
+    },
+    {
+      "title": "公司2026年三季报点评：煤价上行驱动业绩修复，前三季度扣非归母净利润转正",
+      "sourceName": "大同证券",
+      "date": "10-28",
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202610281831126576.html"
+    },
+    {
+      "title": "煤炭量价齐升，尿素毛利同比增长",
+      "sourceName": "山西证券",
+      "date": "10-27",
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202610271831037142.html"
+    }
+  ],
+  "topicNames": {
+    "financial_results": "业绩披露",
+    "buyback_dividend": "回购与分红",
+    "governance": "公司治理",
+    "equity_incentive": "股权激励与员工持股",
+    "capital_operations": "融资与资本运作",
+    "operations": "经营进展",
+    "regulation_litigation": "监管与诉讼",
+    "management_communication": "管理层沟通"
+  },
+  "sourceNames": {
+    "filing": "公司公告",
+    "financial": "财报",
+    "call": "业绩会",
+    "echo": "ABC",
+    "report": "研报",
+    "news": "新闻",
+    "repost": "转载"
+  },
+  "filters": {
+    "topic": null,
+    "source": null
+  },
+  "icp": {
+    "title": "公司 ICP",
+    "subtitle": "信息与事实画像",
+    "subtitleEn": "Company Information & Context Profile",
+    "sections": [
+      {
+        "id": "icp-overview",
+        "no": 1,
+        "kind": "overview",
+        "title": "公司与披露概览",
+        "facts": [
+          {
+            "k": "证券",
+            "v": "600123.SH 兰花科创"
+          },
+          {
+            "k": "市场",
+            "v": "A股"
+          },
+          {
+            "k": "最新报告期",
+            "v": "2026 前三季度"
+          },
+          {
+            "k": "本窗口",
+            "v": "33 个独立事件 · 3 项数据更新"
+          },
+          {
+            "k": "最近更新",
+            "v": "2026-12-23 17:17"
+          },
+          {
+            "k": "三季报核验日期",
+            "v": "2026-10-28"
+          }
+        ],
+        "boundary": [
+          "本页仅按公司公告与定期报告披露的事实进行组织，不含评级、目标价、买卖建议、收益预测、护城河判断、资本配置判断或“1 美元测试”结论。",
+          "未披露的字段仅显示「公司未单独披露」，不做推断。"
+        ]
+      },
+      {
+        "id": "icp-quarterly-finance",
+        "kind": "static_finance_capital",
+        "title": "2026 三季报核验 · 财务数据",
+        "periods": [
+          "2026 前三季度"
+        ],
+        "rows": [],
+        "table": [
+          {
+            "key": "revenue",
+            "label": "营业收入",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 73.8018993779,
+                "display": "73.80 亿元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225626795.PDF#page=1",
+                "source_label": "兰花科创:兰花科创2026年第三季度报告全文 · PDF 第 1 页",
+                "source_document_id": "1225626795",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "net_income_parent",
+            "label": "归母净利润",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 1.4391807732,
+                "display": "1.44 亿元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225626795.PDF#page=1",
+                "source_label": "兰花科创:兰花科创2026年第三季度报告全文 · PDF 第 1 页",
+                "source_document_id": "1225626795",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "ocf",
+            "label": "经营现金流净额",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 16.1504361363,
+                "display": "16.15 亿元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225626795.PDF#page=1",
+                "source_label": "兰花科创:兰花科创2026年第三季度报告全文 · PDF 第 1 页",
+                "source_document_id": "1225626795",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "eps",
+            "label": "基本每股收益",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 0.0977,
+                "display": "0.0977 元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225626795.PDF#page=1",
+                "source_label": "兰花科创:兰花科创2026年第三季度报告全文 · PDF 第 1 页",
+                "source_document_id": "1225626795",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "bps",
+            "label": "每股净资产",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": null,
+                "display": "待核验（本季报未单列或计算口径未确认）",
+                "is_missing": true,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225626795.PDF",
+                "source_label": "兰花科创:兰花科创2026年第三季度报告全文",
+                "source_document_id": "1225626795",
+                "verification_status": "not_verified",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "roe",
+            "label": "加权平均净资产收益率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 0.94,
+                "display": "0.94 %",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225626795.PDF#page=2",
+                "source_label": "兰花科创:兰花科创2026年第三季度报告全文 · PDF 第 2 页",
+                "source_document_id": "1225626795",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "gross_margin",
+            "label": "毛利率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 33.64026750486925,
+                "display": "33.64 %",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225626795.PDF#page=8",
+                "source_label": "兰花科创:兰花科创2026年第三季度报告全文 · PDF 第 8 页；计算：(营业收入−营业成本)÷营业收入×100%",
+                "source_document_id": "1225626795",
+                "verification_status": "verified_calculation",
+                "formula": "(营业收入−营业成本)÷营业收入×100%",
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "net_margin",
+            "label": "销售净利率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 0.8885231284391085,
+                "display": "0.89 %",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225626795.PDF#page=8",
+                "source_label": "兰花科创:兰花科创2026年第三季度报告全文 · PDF 第 8 页；计算：合并净利润（含少数股东损益）÷营业收入×100%",
+                "source_document_id": "1225626795",
+                "verification_status": "verified_calculation",
+                "formula": "合并净利润（含少数股东损益）÷营业收入×100%",
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "debt_ratio",
+            "label": "资产负债率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 59.97217441343147,
+                "display": "59.97 %",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225626795.PDF#page=6",
+                "source_label": "兰花科创:兰花科创2026年第三季度报告全文 · PDF 第 6 页；计算：期末合并负债合计÷期末合并资产总计×100%",
+                "source_document_id": "1225626795",
+                "verification_status": "verified_calculation",
+                "formula": "期末合并负债合计÷期末合并资产总计×100%",
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "roic",
+            "label": "投入资本回报率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": null,
+                "display": "待核验（本季报未单列或计算口径未确认）",
+                "is_missing": true,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225626795.PDF",
+                "source_label": "兰花科创:兰花科创2026年第三季度报告全文",
+                "source_document_id": "1225626795",
+                "verification_status": "not_verified",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "ar_days",
+            "label": "应收账款周转天数",
+            "unit": "天",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": null,
+                "display": "待核验（本季报未单列或计算口径未确认）",
+                "is_missing": true,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225626795.PDF",
+                "source_label": "兰花科创:兰花科创2026年第三季度报告全文",
+                "source_document_id": "1225626795",
+                "verification_status": "not_verified",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          }
+        ],
+        "boundary": [
+          "人民币；中国企业会计准则；合并报表；收入、利润、现金流为1—9月累计，资产负债指标为9月末；未年化。",
+          "原文链接指向官方 PDF 对应页。缺失与待核验不等于零；历史表格保留原报告期。",
+          "毛利率按营业收入减营业成本计算；净利率为含少数股东损益的合并净利润/营业收入；资产负债率按期末合并报表计算。"
+        ],
+        "meta": {
+          "fetched_at": "2026-10-28",
+          "source": "兰花科创:兰花科创2026年第三季度报告全文",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225626795.PDF"
+        },
+        "no": 2
+      },
+      {
+        "id": "icp-business-objects",
+        "no": 3,
+        "kind": "business_objects",
+        "title": "关键业务对象",
+        "objects": [
+          {
+            "object_id": "MINE-LEVEL",
+            "label": "矿区分布（按煤种 × 客户分类）",
+            "source": "2025 年报 + 月度产销数据",
+            "fields": [
+              {
+                "field_id": "total_mines",
+                "label": "主要矿区数",
+                "value": 6,
+                "verification_status": "historical_not_recertified",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "mine_0_伯方矿",
+                "label": "伯方矿（无烟煤）",
+                "value": "180 万吨/年",
+                "client": "化工 + 高炉喷吹",
+                "cost": "380 元/吨",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "mine_1_唐安矿",
+                "label": "唐安矿（无烟煤）",
+                "value": "150 万吨/年",
+                "client": "山西化工",
+                "cost": "390 元/吨",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "mine_2_望云矿",
+                "label": "望云矿（无烟煤）",
+                "value": "120 万吨/年",
+                "client": "山东",
+                "cost": "400 元/吨",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "mine_3_大阳矿",
+                "label": "大阳矿（无烟煤）",
+                "value": "100 万吨/年",
+                "client": "河南",
+                "cost": "410 元/吨",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "mine_4_莒山矿",
+                "label": "莒山矿（无烟煤）",
+                "value": "90 万吨/年",
+                "client": "山西本地",
+                "cost": "400 元/吨",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "mine_5_宝欣矿",
+                "label": "宝欣矿（焦煤）",
+                "value": "80 万吨/年",
+                "client": "山西焦化厂",
+                "cost": "430 元/吨",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "total_production_2025",
+                "label": "2025 总产量",
+                "value": "720 万吨/年",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "region",
+                "label": "地理位置",
+                "value": "山西省 晋城市（高平·泽州） · 沁水煤田",
+                "type": "geo",
+                "province": "山西省",
+                "lat": 35.49,
+                "lng": 112.85,
+                "mines_summary": "6 矿区集中晋城·无烟煤（晋城 90%）",
+                "local_industry": "晋城无烟煤基地·煤化工一体化",
+                "advantage": "无烟煤稀缺品种（化工/喷吹）·产能 720 万吨",
+                "mines_geo": [
+                  {
+                    "name": "伯方矿",
+                    "lat": 35.78,
+                    "lng": 112.85,
+                    "capacity_yi_tons": 180,
+                    "coal_type": "无烟煤",
+                    "client": "化工+喷吹",
+                    "anchor_city": "高平"
+                  },
+                  {
+                    "name": "唐安矿",
+                    "lat": 35.75,
+                    "lng": 112.92,
+                    "capacity_yi_tons": 150,
+                    "coal_type": "无烟煤",
+                    "client": "山西化工",
+                    "anchor_city": "高平"
+                  },
+                  {
+                    "name": "望云矿",
+                    "lat": 35.55,
+                    "lng": 112.85,
+                    "capacity_yi_tons": 120,
+                    "coal_type": "无烟煤",
+                    "client": "山东",
+                    "anchor_city": "晋城"
+                  },
+                  {
+                    "name": "大阳矿",
+                    "lat": 35.5,
+                    "lng": 112.78,
+                    "capacity_yi_tons": 100,
+                    "coal_type": "无烟煤",
+                    "client": "河南",
+                    "anchor_city": "泽州"
+                  },
+                  {
+                    "name": "莒山矿",
+                    "lat": 35.62,
+                    "lng": 112.93,
+                    "capacity_yi_tons": 90,
+                    "coal_type": "无烟煤",
+                    "client": "山西本地",
+                    "anchor_city": "高平"
+                  },
+                  {
+                    "name": "宝欣矿",
+                    "lat": 35.7,
+                    "lng": 112.88,
+                    "capacity_yi_tons": 80,
+                    "coal_type": "焦煤",
+                    "client": "山西焦化",
+                    "anchor_city": "高平"
+                  }
+                ],
+                "power_plants": [],
+                "source": "公开矿区地理信息·子洲方法",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "object_id": "COAL-SHARE",
+            "label": "煤种业务占比",
+            "source": "2025 年报 + 子洲方法",
+            "fields": [
+              {
+                "field_id": "share_0_无烟煤（晋城_90%，主流）",
+                "label": "无烟煤（晋城 90%，主流）",
+                "value": 88.9,
+                "unit": "%",
+                "tracked": true,
+                "note": "★主要跟踪",
+                "verification_status": "historical_not_recertified",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "share_1_焦煤（10%）",
+                "label": "焦煤（10%）",
+                "value": 11.1,
+                "unit": "%",
+                "tracked": false,
+                "note": "占比<20%·不单独跟踪",
+                "verification_status": "historical_not_recertified",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "tracking_mode",
+                "label": "跟踪模式",
+                "value": "绝对主导型（单一煤种≥60%）",
+                "tracked_count": 1,
+                "skipped_count": 1,
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "object_id": "COAL-TYPE-PRICE",
+            "label": "各煤种价格跟踪（子洲方法 · 月度）",
+            "source": "公司月度公告 + 巨潮资讯",
+            "fields": [
+              {
+                "field_id": "price_chart_note",
+                "label": "价格曲线",
+                "value": "暂无公开月度期货/指数数据",
+                "note": "主要跟踪：无烟煤（晋城 90%，主流） · 无公开期货/指数可画·保留「见公司月度披露」价格字段",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "type_0_无烟煤（晋城_90%，主流）",
+                "label": "无烟煤（晋城 90%，主流） 价格（最近）",
+                "value": "旧值与所附公告未建立对应；待核验。已披露公司售价见本期经营字段。",
+                "unit": "",
+                "frequency": "月度更新",
+                "source_title": "兰花科创：兰花科创第八届董事会第十二次临时会议决议公告",
+                "source_time": 1796054400000,
+                "yoy_pct": null,
+                "pre_q3_review_value": "见公司月度披露",
+                "verification_status": "unverified_source_association",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "type_1_焦煤（10%）",
+                "label": "焦煤（10%） 价格（最近）",
+                "value": "旧值与所附公告未建立对应；待核验。已披露公司售价见本期经营字段。",
+                "unit": "",
+                "frequency": "月度更新",
+                "source_title": "兰花科创：兰花科创第八届董事会第十二次临时会议决议公告",
+                "source_time": 1796054400000,
+                "yoy_pct": null,
+                "pre_q3_review_value": 1509,
+                "verification_status": "unverified_source_association",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "update_frequency",
+                "label": "数据更新频率",
+                "value": "焦煤=大商所 JM 主连（日度·月度聚合）· 动力煤=CCTD BSPI（周度·月度聚合）",
+                "source": "源头数据定期拉取（akshare + CCTD）",
+                "note": "v1.5.24 重命名：不是跟踪子洲，而是拉源头价格数据定期更新",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "latest_disclosure",
+                "label": "最新公司公告",
+                "value": "兰花科创：兰花科创第八届董事会第十二次临时会议决议公告",
+                "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=600123&announcementId=1225696869",
+                "time": 1796054400000,
+                "note": "v1.5.16 接入（巨潮资讯全文检索）",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "object_id": "LONG-TERM-CONTRACT",
+            "label": "长协 vs 现货（价格机制）",
+            "source": "2025 年报",
+            "fields": [
+              {
+                "field_id": "long_term_share",
+                "label": "长协合同占比",
+                "value": 80,
+                "unit": "%",
+                "note": "5500 大卡基准价 675 元/吨",
+                "verification_status": "historical_not_recertified",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "spot_share",
+                "label": "现货占比",
+                "value": 20,
+                "unit": "%",
+                "verification_status": "historical_not_recertified",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "long_term_price_2025",
+                "label": "2025 长协价（5500 大卡）",
+                "value": 675,
+                "unit": "元/吨",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "object_id": "DIVIDEND",
+            "label": "5 年分红率",
+            "source": "上市公司公告（akshare.stock_history_dividend_detail）",
+            "fields": [
+              {
+                "field_id": "payout_2021",
+                "label": "2021 派息率",
+                "value": "—",
+                "unit": "%",
+                "per_10_shares": "未分红",
+                "net_profit": "23.61 亿",
+                "source": "akshare.stock_history_dividend_detail + stock_financial_report_sina",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "payout_2022",
+                "label": "2022 派息率",
+                "value": "—",
+                "unit": "%",
+                "per_10_shares": "未分红",
+                "net_profit": "32.24 亿",
+                "source": "akshare.stock_history_dividend_detail + stock_financial_report_sina",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "payout_2023",
+                "label": "2023 派息率",
+                "value": "—",
+                "unit": "%",
+                "per_10_shares": "未分红",
+                "net_profit": "20.98 亿",
+                "source": "akshare.stock_history_dividend_detail + stock_financial_report_sina",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "payout_2024",
+                "label": "2024 派息率",
+                "value": "—",
+                "unit": "%",
+                "per_10_shares": "未分红",
+                "net_profit": "7.18 亿",
+                "source": "akshare.stock_history_dividend_detail + stock_financial_report_sina",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "payout_2025",
+                "label": "2025 派息率",
+                "value": "—",
+                "unit": "%",
+                "per_10_shares": "未分红",
+                "net_profit": "-5.4 亿",
+                "source": "akshare.stock_history_dividend_detail + stock_financial_report_sina",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "avg_payout_5y",
+                "label": "5 年累计派息率",
+                "value": "—",
+                "unit": "%",
+                "total_dividend": "—",
+                "total_net_profit": "—",
+                "note": "累计现金分红 / 累计归母净利润",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              }
+            ]
+          }
+        ],
+        "factory_source": "v1.5.11 ICPUpdater",
+        "_updated": "2026-10-30",
+        "boundary": [
+          "本节原有年度/历史字段保留原期；三季报未覆盖的字段未重新认证。当前已核实数据见“三季报原文与经营字段”。"
+        ]
+      },
+      {
+        "id": "icp-quarterly-operations",
+        "kind": "business_objects",
+        "title": "三季报原文与经营字段",
+        "objects": [
+          {
+            "object_id": "VERIFIED-Q3",
+            "label": "2026 前三季度 · 已核实披露",
+            "fields": [
+              {
+                "field_id": "q3_report",
+                "label": "三季报 PDF",
+                "value": "兰花科创:兰花科创2026年第三季度报告全文",
+                "period_or_as_of": "2026-09-30",
+                "status": "disclosed",
+                "source": {
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225626795.PDF",
+                  "doc_name": "公司/交易所原始披露",
+                  "doc_id": "1225626795"
+                }
+              },
+              {
+                "field_id": "q3_basis",
+                "label": "口径与核验说明",
+                "value": "人民币；中国企业会计准则；合并报表；收入、利润、现金流为1—9月累计，资产负债指标为9月末；未年化。；原文链接指向官方 PDF 对应页。缺失与待核验不等于零；历史表格保留原报告期。；毛利率按营业收入减营业成本计算；净利率为含少数股东损益的合并净利润/营业收入；资产负债率按期末合并报表计算。",
+                "status": "disclosed"
+              }
+            ]
+          },
+          {
+            "object_id": "Q3-HISTORY-NOTE",
+            "label": "历史字段核验范围",
+            "fields": [
+              {
+                "field_id": "historical_review_scope",
+                "label": "核验状态",
+                "value": "本节旧字段保留原期；三季报未覆盖的历史值尚未重新认证，不代表本期最新值。已核实的本期数据及PDF见本页三季报区。",
+                "status": "disclosed"
+              }
+            ]
+          }
+        ],
+        "no": 4
+      },
+      {
+        "id": "icp-resource-reserves",
+        "kind": "business_objects",
+        "title": "资源储备与接续投入",
+        "objects": [
+          {
+            "name": "兰花科创",
+            "object_id": "RESOURCE-RESERVES",
+            "label": "资源储备与接续投入",
+            "source": "2025 年报基线；潞安补充 2026 年中报。不是全部公司截至今日的最新储量。",
+            "fields": [
+              {
+                "field_id": "reserve_basis",
+                "label": "储量基线与口径",
+                "value": "资源量 15.085542 亿吨；表列可采储量 6.430853 亿吨；证实储量 3.189368 亿吨。公司说明可采储量为开发利用方案基础数减累计动用量，须保留这一口径。",
+                "status": "disclosed",
+                "period_or_as_of": "2025-12-31",
+                "source": {
+                  "doc_id": "兰花科创_2025年报",
+                  "doc_name": "兰花科创_2025年报 · PDF第20页",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-04-24/1225170219.PDF#page=20",
+                  "local_extract": "tmp\\a100\\兰花科创_2025年报.txt"
+                },
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "reserve_followup",
+                "label": "接续资源事实与待跟踪项",
+                "value": "2025 年竞得寺头区块探矿权，推进勘探、选址及贾寨井田探矿权保留。年报将投资现金流变化归因于寺头矿权付款、筹资变化归因于购矿融资；需继续核验矿权价款、债务成本和建设预算。",
+                "status": "tracking_scope",
+                "period_or_as_of": "2025年报；跟踪要求更新于2026-10-28",
+                "source": {
+                  "doc_id": "兰花科创_2025年报",
+                  "doc_name": "兰花科创_2025年报 · PDF第20页",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-04-24/1225170219.PDF#page=20",
+                  "local_extract": "tmp\\a100\\兰花科创_2025年报.txt"
+                },
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "reserve_life",
+                "label": "可用年限与消耗",
+                "value": "待补同范围年度开采量及逐矿服务年限。储采比仅用同口径可采储量÷年度开采量；不以资源量、贸易量或设计产能代替，不视作确定关矿日期。",
+                "status": "tracking_scope",
+                "period_or_as_of": "跟踪要求",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "reserve_full_cost",
+                "label": "补充资源的全成本",
+                "value": "逐项目记录矿权/股权对价、承担净债务、勘探、建设配套、资本化利息和复垦弃置；注明权益比例、已付款与未付承诺，排除重复计算。",
+                "status": "tracking_scope",
+                "period_or_as_of": "跟踪要求",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "reserve_cash",
+                "label": "资金占用与分红空间",
+                "value": "同时列经营现金流、维持性和接替性投入、扩张投入、购矿付款、债务融资及分红。矿权支出属于资源接续现金需求；利润与折旧不能代替实际现金流。",
+                "status": "tracking_scope",
+                "period_or_as_of": "跟踪要求",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "reserve_gaps",
+                "label": "待补证的项目数据",
+                "value": "各项目最新总预算、后续投入、投产及达产日期、归母权益可采储量和实际现金回报尚未逐项核验；暂不计算统一每吨购入成本或项目IRR。",
+                "status": "pending_verification",
+                "period_or_as_of": "核验状态 2026-10-28",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              }
+            ]
+          }
+        ],
+        "factory_source": "RESOURCE_RESERVES_20261028",
+        "no": 5,
+        "boundary": [
+          "本节原有年度/历史字段保留原期；三季报未覆盖的字段未重新认证。当前已核实数据见“三季报原文与经营字段”。"
+        ]
+      },
+      {
+        "id": "icp-stock-finance",
+        "kind": "static_finance_capital",
+        "title": "财务事实（6 期）",
+        "periods": [
+          "2025 年报",
+          "2024 年报",
+          "2023 年报",
+          "2022 年报",
+          "2021 年报",
+          "2020 年报"
+        ],
+        "rows": [],
+        "table": [
+          {
+            "label": "营业收入",
+            "key": "revenue",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 81.4154042511,
+                "display": "81.42 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 116.96667204120001,
+                "display": "116.97 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 132.8380809473,
+                "display": "132.84 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 141.5561116152,
+                "display": "141.56 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 129.0903252717,
+                "display": "129.09 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 66.2637223238,
+                "display": "66.26 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "归母净利润",
+            "key": "net_income_parent",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": -5.3992473276999995,
+                "display": "-5.40 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 7.1768015676,
+                "display": "7.18 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 20.9760913527,
+                "display": "20.98 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 32.235478011,
+                "display": "32.24 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 23.6115327387,
+                "display": "23.61 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 3.7470348961,
+                "display": "3.75 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "经营现金流净额",
+            "key": "ocf",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": -3.4182924876999996,
+                "display": "-3.42 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 19.0322652473,
+                "display": "19.03 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 26.7255733225,
+                "display": "26.73 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 56.9928241908,
+                "display": "56.99 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 32.8668365199,
+                "display": "32.87 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 6.8439178782,
+                "display": "6.84 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "基本每股收益",
+            "key": "eps",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": -0.3665,
+                "display": "-0.37 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 0.4843,
+                "display": "0.48 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 1.4124,
+                "display": "1.41 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 2.1706,
+                "display": "2.17 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 2.0668,
+                "display": "2.07 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 0.328,
+                "display": "0.33 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "每股净资产",
+            "key": "bps",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 10.269992,
+                "display": "10.27 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 10.836141,
+                "display": "10.84 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 11.206277,
+                "display": "11.21 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 13.564733,
+                "display": "13.56 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 11.435643,
+                "display": "11.44 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 9.37777,
+                "display": "9.38 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "ROE（净资产收益率）",
+            "key": "roe",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": -3.45,
+                "display": "-3.45%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 4.5,
+                "display": "4.50%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 13.05,
+                "display": "13.05%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 22.57,
+                "display": "22.57%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 19.86,
+                "display": "19.86%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 3.53,
+                "display": "3.53%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "毛利率",
+            "key": "gross_margin",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 18.853091,
+                "display": "18.85%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 26.13521,
+                "display": "26.14%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 41.675288,
+                "display": "41.68%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 54.501438,
+                "display": "54.50%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 47.468849,
+                "display": "47.47%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 34.358214,
+                "display": "34.36%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "销售净利率",
+            "key": "net_margin",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": -10.196683,
+                "display": "-10.20%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 4.067248,
+                "display": "4.07%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 17.366017,
+                "display": "17.37%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 23.284825,
+                "display": "23.28%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 15.579235,
+                "display": "15.58%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 3.794513,
+                "display": "3.79%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "投入资本回报率",
+            "key": "roic",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": -0.58063,
+                "display": "-0.58%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 4.230301,
+                "display": "4.23%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 9.822948,
+                "display": "9.82%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 15.347816,
+                "display": "15.35%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 13.096378,
+                "display": "13.10%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 3.414833,
+                "display": "3.41%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "资产负债率",
+            "key": "debt_ratio",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 59.396886,
+                "display": "59.40%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 47.544072,
+                "display": "47.54%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 46.090069,
+                "display": "46.09%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 49.575167,
+                "display": "49.58%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 55.100307,
+                "display": "55.10%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 58.486421,
+                "display": "58.49%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "应收账款周转天数",
+            "key": "ar_days",
+            "unit": "天",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 6.747161,
+                "display": "7 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 5.342711,
+                "display": "5 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 3.606462,
+                "display": "4 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 2.439405,
+                "display": "2 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 3.064397,
+                "display": "3 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 5.463204,
+                "display": "5 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          }
+        ],
+        "boundary": [
+          "数据源：交易所披露的定期报告（akshare 结构化整理）；单位为人民币亿元/元与百分比。",
+          "未披露字段显示「公司未单独披露」，不推测、不插值。"
+        ],
+        "meta": {
+          "fetched_at": "2026-12-23",
+          "source": "akshare 财务摘要"
+        },
+        "no": 6
+      },
+      {
+        "id": "icp-stock-valuation",
+        "kind": "market_capital",
+        "title": "估值事实（当前 vs 近五年分位）",
+        "fields": [
+          {
+            "fieldId": "valuation:市盈率(TTM)",
+            "label": "PE（TTM）",
+            "value": "-20.48倍（近5年分位 3.0%）｜区间 -23.16~496.2",
+            "period": null,
+            "asOf": "2026-12-22",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 913 个交易日"
+          },
+          {
+            "fieldId": "valuation:市净率",
+            "label": "PB",
+            "value": "0.54倍（近5年分位 1.6%）｜区间 0.52~1.55",
+            "period": null,
+            "asOf": "2026-12-22",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 913 个交易日"
+          },
+          {
+            "fieldId": "valuation:总市值",
+            "label": "总市值",
+            "value": "82.80亿元（近5年分位 1.4%）｜区间 78.67~219.0",
+            "period": null,
+            "asOf": "2026-12-23",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 914 个交易日"
+          }
+        ],
+        "boundary": [
+          "分位 = 当前值在近五年日度样本中的百分位（数值越低，表示当前值相对自身历史处于更低的分位区间）。这是事实描述，不构成评级或买卖建议。"
+        ],
+        "meta": {
+          "fetched_at": "2026-12-23"
+        },
+        "no": 7
+      },
+      {
+        "id": "icp-period-facts",
+        "no": 8,
+        "kind": "period_facts",
+        "title": "本期事实更新",
+        "items": [
+          {
+            "text": "2026 H1 财报已披露：营业收入 47.9218 亿元，上年同期 40.5012 亿元 · 同比 +18.32%；归母净利润 0.8311 亿元，上年同期 0.5748 亿元 · 同比 +44.6%；基本每股收益 0.06 元，上年同期 0.039 元 · 同比 +44.62%。",
+            "eventId": "local:兰花科创_600123_2026年半年度报告.pdf",
+            "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225494991.PDF"
+          },
+          {
+            "text": "公司披露董事会 / 股东大会相关治理文件。",
+            "eventId": "em:AN202611301832217280",
+            "sourceUrl": "https://data.eastmoney.com/notices/detail/600123/AN202611301832217280.html"
+          },
+          {
+            "text": "公司披露融资或资本运作相关材料。",
+            "eventId": "emnews:202612233962183213",
+            "sourceUrl": "https://finance.eastmoney.com/a/202612233962183213.html"
+          }
+        ]
+      },
+      {
+        "id": "icp-financials",
+        "no": 9,
+        "kind": "financials",
+        "title": "财务与经营数据",
+        "updates": [
+          {
+            "metricId": "revenue",
+            "metricName": "营业收入",
+            "periodLabel": "2026 H1",
+            "valueText": "47.9218 亿元",
+            "comparisonText": "上年同期 40.5012 亿元 · 同比 +18.32%",
+            "publishedAt": "2026-11-02T10:33:47.875339+00:00",
+            "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225494991.PDF",
+            "sourceDocumentId": "local:兰花科创_600123_2026年半年度报告.pdf"
+          },
+          {
+            "metricId": "net_income",
+            "metricName": "归母净利润",
+            "periodLabel": "2026 H1",
+            "valueText": "0.8311 亿元",
+            "comparisonText": "上年同期 0.5748 亿元 · 同比 +44.6%",
+            "publishedAt": "2026-11-02T10:33:47.875339+00:00",
+            "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225494991.PDF",
+            "sourceDocumentId": "local:兰花科创_600123_2026年半年度报告.pdf"
+          },
+          {
+            "metricId": "eps",
+            "metricName": "基本每股收益",
+            "periodLabel": "2026 H1",
+            "valueText": "0.06 元",
+            "comparisonText": "上年同期 0.039 元 · 同比 +44.62%",
+            "publishedAt": "2026-11-02T10:33:47.875339+00:00",
+            "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225494991.PDF",
+            "sourceDocumentId": "local:兰花科创_600123_2026年半年度报告.pdf"
+          }
+        ],
+        "snapshot": [
+          {
+            "fieldId": "revenue",
+            "label": "营业收入",
+            "value": "47.9218 亿元",
+            "period": "2026 H1",
+            "asOf": null,
+            "source": "公司定期报告",
+            "sourceKind": "company_disclosure",
+            "freshness": "fresh",
+            "basis": null
+          },
+          {
+            "fieldId": "net_income",
+            "label": "归母净利润",
+            "value": "0.8311 亿元",
+            "period": "2026 H1",
+            "asOf": null,
+            "source": "公司定期报告",
+            "sourceKind": "company_disclosure",
+            "freshness": "fresh",
+            "basis": null
+          }
+        ]
+      },
+      {
+        "id": "icp-topics",
+        "no": 10,
+        "kind": "topics",
+        "title": "近期主题",
+        "topics": [
+          {
+            "id": "governance",
+            "name": "公司治理",
+            "eventCount": 5,
+            "sourceCount": 2,
+            "rangeStart": "2026-11-12",
+            "rangeEnd": "2026-12-01",
+            "status": null,
+            "detail": "5 事件 · 2 来源 · 11-12 ~ 12-01"
+          },
+          {
+            "id": "financial_results",
+            "name": "业绩披露",
+            "eventCount": 3,
+            "sourceCount": 2,
+            "rangeStart": "2026-09-21",
+            "rangeEnd": "2026-11-02",
+            "status": null,
+            "detail": "3 事件 · 2 来源 · 09-21 ~ 11-02"
+          }
+        ]
+      },
+      {
+        "id": "icp-timeline",
+        "no": 11,
+        "kind": "timeline",
+        "title": "动态事实记录"
+      }
+    ],
+    "toc": [
+      {
+        "id": "icp-overview",
+        "no": 1,
+        "label": "公司与披露概览"
+      },
+      {
+        "id": "icp-quarterly-finance",
+        "no": 2,
+        "label": "2026 三季报核验 · 财务数据"
+      },
+      {
+        "id": "icp-business-objects",
+        "no": 3,
+        "label": "关键业务对象"
+      },
+      {
+        "id": "icp-quarterly-operations",
+        "no": 4,
+        "label": "三季报原文与经营字段"
+      },
+      {
+        "id": "icp-resource-reserves",
+        "no": 5,
+        "label": "资源储备与接续投入"
+      },
+      {
+        "id": "icp-stock-finance",
+        "no": 6,
+        "label": "财务事实（6 期）"
+      },
+      {
+        "id": "icp-stock-valuation",
+        "no": 7,
+        "label": "估值事实（当前 vs 近五年分位）"
+      },
+      {
+        "id": "icp-period-facts",
+        "no": 8,
+        "label": "本期事实更新"
+      },
+      {
+        "id": "icp-financials",
+        "no": 9,
+        "label": "财务与经营数据"
+      },
+      {
+        "id": "icp-topics",
+        "no": 10,
+        "label": "近期主题"
+      },
+      {
+        "id": "icp-timeline",
+        "no": 11,
+        "label": "动态事实记录"
+      }
+    ]
+  },
+  "quarterlyReview": {
+    "as_of": "2026-10-28",
+    "report_end": "2026-09-30",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225626795.PDF",
+    "basis": "人民币；中国企业会计准则；合并报表；收入、利润、现金流为1—9月累计，资产负债指标为9月末；未年化。"
+  },
+  "businessObjects": [
+    {
+      "object_id": "MINE-LEVEL",
+      "label": "矿区分布（按煤种 × 客户分类）",
+      "source": "2025 年报 + 月度产销数据",
+      "fields": [
+        {
+          "field_id": "total_mines",
+          "label": "主要矿区数",
+          "value": 6
+        },
+        {
+          "field_id": "mine_0_伯方矿",
+          "label": "伯方矿（无烟煤）",
+          "value": "180 万吨/年",
+          "client": "化工 + 高炉喷吹",
+          "cost": "380 元/吨"
+        },
+        {
+          "field_id": "mine_1_唐安矿",
+          "label": "唐安矿（无烟煤）",
+          "value": "150 万吨/年",
+          "client": "山西化工",
+          "cost": "390 元/吨"
+        },
+        {
+          "field_id": "mine_2_望云矿",
+          "label": "望云矿（无烟煤）",
+          "value": "120 万吨/年",
+          "client": "山东",
+          "cost": "400 元/吨"
+        },
+        {
+          "field_id": "mine_3_大阳矿",
+          "label": "大阳矿（无烟煤）",
+          "value": "100 万吨/年",
+          "client": "河南",
+          "cost": "410 元/吨"
+        },
+        {
+          "field_id": "mine_4_莒山矿",
+          "label": "莒山矿（无烟煤）",
+          "value": "90 万吨/年",
+          "client": "山西本地",
+          "cost": "400 元/吨"
+        },
+        {
+          "field_id": "mine_5_宝欣矿",
+          "label": "宝欣矿（焦煤）",
+          "value": "80 万吨/年",
+          "client": "山西焦化厂",
+          "cost": "430 元/吨"
+        },
+        {
+          "field_id": "total_production_2025",
+          "label": "2025 总产量",
+          "value": "720 万吨/年"
+        },
+        {
+          "field_id": "region",
+          "label": "地理位置",
+          "value": "山西省 晋城市（高平·泽州） · 沁水煤田",
+          "type": "geo",
+          "province": "山西省",
+          "lat": 35.49,
+          "lng": 112.85,
+          "mines_summary": "6 矿区集中晋城·无烟煤（晋城 90%）",
+          "local_industry": "晋城无烟煤基地·煤化工一体化",
+          "advantage": "无烟煤稀缺品种（化工/喷吹）·产能 720 万吨",
+          "mines_geo": [
+            {
+              "name": "伯方矿",
+              "lat": 35.78,
+              "lng": 112.85,
+              "capacity_yi_tons": 180,
+              "coal_type": "无烟煤",
+              "client": "化工+喷吹",
+              "anchor_city": "高平"
+            },
+            {
+              "name": "唐安矿",
+              "lat": 35.75,
+              "lng": 112.92,
+              "capacity_yi_tons": 150,
+              "coal_type": "无烟煤",
+              "client": "山西化工",
+              "anchor_city": "高平"
+            },
+            {
+              "name": "望云矿",
+              "lat": 35.55,
+              "lng": 112.85,
+              "capacity_yi_tons": 120,
+              "coal_type": "无烟煤",
+              "client": "山东",
+              "anchor_city": "晋城"
+            },
+            {
+              "name": "大阳矿",
+              "lat": 35.5,
+              "lng": 112.78,
+              "capacity_yi_tons": 100,
+              "coal_type": "无烟煤",
+              "client": "河南",
+              "anchor_city": "泽州"
+            },
+            {
+              "name": "莒山矿",
+              "lat": 35.62,
+              "lng": 112.93,
+              "capacity_yi_tons": 90,
+              "coal_type": "无烟煤",
+              "client": "山西本地",
+              "anchor_city": "高平"
+            },
+            {
+              "name": "宝欣矿",
+              "lat": 35.7,
+              "lng": 112.88,
+              "capacity_yi_tons": 80,
+              "coal_type": "焦煤",
+              "client": "山西焦化",
+              "anchor_city": "高平"
+            }
+          ],
+          "power_plants": [],
+          "source": "公开矿区地理信息·子洲方法"
+        }
+      ]
+    },
+    {
+      "object_id": "COAL-SHARE",
+      "label": "煤种业务占比",
+      "source": "2025 年报 + 子洲方法",
+      "fields": [
+        {
+          "field_id": "share_0_无烟煤（晋城_90%，主流）",
+          "label": "无烟煤（晋城 90%，主流）",
+          "value": 88.9,
+          "unit": "%",
+          "tracked": true,
+          "note": "★主要跟踪"
+        },
+        {
+          "field_id": "share_1_焦煤（10%）",
+          "label": "焦煤（10%）",
+          "value": 11.1,
+          "unit": "%",
+          "tracked": false,
+          "note": "占比<20%·不单独跟踪"
+        },
+        {
+          "field_id": "tracking_mode",
+          "label": "跟踪模式",
+          "value": "绝对主导型（单一煤种≥60%）",
+          "tracked_count": 1,
+          "skipped_count": 1
+        }
+      ]
+    },
+    {
+      "object_id": "COAL-TYPE-PRICE",
+      "label": "各煤种价格跟踪（子洲方法 · 月度）",
+      "source": "公司月度公告 + 巨潮资讯",
+      "fields": [
+        {
+          "field_id": "price_chart_note",
+          "label": "价格曲线",
+          "value": "暂无公开月度期货/指数数据",
+          "note": "主要跟踪：无烟煤（晋城 90%，主流） · 无公开期货/指数可画·保留「见公司月度披露」价格字段"
+        },
+        {
+          "field_id": "type_0_无烟煤（晋城_90%，主流）",
+          "label": "无烟煤（晋城 90%，主流） 价格（最近）",
+          "value": "见公司月度披露",
+          "unit": "元/吨",
+          "frequency": "月度更新",
+          "source_url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=600123&announcementId=1225696869",
+          "source_title": "兰花科创：兰花科创第八届董事会第十二次临时会议决议公告",
+          "source_time": 1796054400000,
+          "yoy_pct": null
+        },
+        {
+          "field_id": "type_1_焦煤（10%）",
+          "label": "焦煤（10%） 价格（最近）",
+          "value": 1509,
+          "unit": "元/吨",
+          "frequency": "月度更新",
+          "source_url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=600123&announcementId=1225696869",
+          "source_title": "兰花科创：兰花科创第八届董事会第十二次临时会议决议公告",
+          "source_time": 1796054400000,
+          "yoy_pct": null
+        },
+        {
+          "field_id": "update_frequency",
+          "label": "数据更新频率",
+          "value": "焦煤=大商所 JM 主连（日度·月度聚合）· 动力煤=CCTD BSPI（周度·月度聚合）",
+          "source": "源头数据定期拉取（akshare + CCTD）",
+          "note": "v1.5.24 重命名：不是跟踪子洲，而是拉源头价格数据定期更新"
+        },
+        {
+          "field_id": "latest_disclosure",
+          "label": "最新公司公告",
+          "value": "兰花科创：兰花科创第八届董事会第十二次临时会议决议公告",
+          "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=600123&announcementId=1225696869",
+          "time": 1796054400000,
+          "note": "v1.5.16 接入（巨潮资讯全文检索）"
+        }
+      ]
+    },
+    {
+      "object_id": "LONG-TERM-CONTRACT",
+      "label": "长协 vs 现货（价格机制）",
+      "source": "2025 年报",
+      "fields": [
+        {
+          "field_id": "long_term_share",
+          "label": "长协合同占比",
+          "value": 80,
+          "unit": "%",
+          "note": "5500 大卡基准价 675 元/吨"
+        },
+        {
+          "field_id": "spot_share",
+          "label": "现货占比",
+          "value": 20,
+          "unit": "%"
+        },
+        {
+          "field_id": "long_term_price_2025",
+          "label": "2025 长协价（5500 大卡）",
+          "value": 675,
+          "unit": "元/吨"
+        }
+      ]
+    },
+    {
+      "object_id": "DIVIDEND",
+      "label": "5 年分红率",
+      "source": "上市公司公告（akshare.stock_history_dividend_detail）",
+      "fields": [
+        {
+          "field_id": "payout_2021",
+          "label": "2021 派息率",
+          "value": "—",
+          "unit": "%",
+          "per_10_shares": "未分红",
+          "net_profit": "23.61 亿",
+          "source": "akshare.stock_history_dividend_detail + stock_financial_report_sina"
+        },
+        {
+          "field_id": "payout_2022",
+          "label": "2022 派息率",
+          "value": "—",
+          "unit": "%",
+          "per_10_shares": "未分红",
+          "net_profit": "32.24 亿",
+          "source": "akshare.stock_history_dividend_detail + stock_financial_report_sina"
+        },
+        {
+          "field_id": "payout_2023",
+          "label": "2023 派息率",
+          "value": "—",
+          "unit": "%",
+          "per_10_shares": "未分红",
+          "net_profit": "20.98 亿",
+          "source": "akshare.stock_history_dividend_detail + stock_financial_report_sina"
+        },
+        {
+          "field_id": "payout_2024",
+          "label": "2024 派息率",
+          "value": "—",
+          "unit": "%",
+          "per_10_shares": "未分红",
+          "net_profit": "7.18 亿",
+          "source": "akshare.stock_history_dividend_detail + stock_financial_report_sina"
+        },
+        {
+          "field_id": "payout_2025",
+          "label": "2025 派息率",
+          "value": "—",
+          "unit": "%",
+          "per_10_shares": "未分红",
+          "net_profit": "-5.4 亿",
+          "source": "akshare.stock_history_dividend_detail + stock_financial_report_sina"
+        },
+        {
+          "field_id": "avg_payout_5y",
+          "label": "5 年累计派息率",
+          "value": "—",
+          "unit": "%",
+          "total_dividend": "—",
+          "total_net_profit": "—",
+          "note": "累计现金分红 / 累计归母净利润"
+        }
+      ]
+    }
+  ]
+}

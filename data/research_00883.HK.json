@@ -1,0 +1,4208 @@
+{
+  "security": {
+    "id": "00883.HK",
+    "name": "中海油",
+    "ticker": "00883.HK"
+  },
+  "demo": false,
+  "mode": "first_visit",
+  "window": {
+    "label": "近 30 天研究动态",
+    "currentStart": "2026-08-20T08:30:00+00:00",
+    "currentEnd": "2026-09-19T08:30:00+00:00",
+    "lastViewedAt": null
+  },
+  "summary": {
+    "primaryEventCount": 110,
+    "dataChangeCount": 2,
+    "latestUpdatedAt": "2026-12-23T09:17:36.872588+00:00"
+  },
+  "headerText": "近 30 天研究动态：110 个独立事件 · 2 项数据更新",
+  "latestUpdatedText": "2026-12-23 17:17",
+  "materialSummaries": [
+    {
+      "text": "公司披露董事会 / 股东大会相关治理文件。",
+      "eventId": "em:AN202612231833044831",
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/00883/AN202612231833044831.html"
+    },
+    {
+      "text": "公司披露股份回购相关材料。",
+      "eventId": "emnews:202611303942549061",
+      "sourceUrl": "http://finance.eastmoney.com/a/202611303942549061.html"
+    }
+  ],
+  "snapshot": {
+    "available": true,
+    "maxFields": 8,
+    "financial": [
+      {
+        "fieldId": "revenue",
+        "label": "营业收入",
+        "value": "2426.6 亿元",
+        "period": "2026 H1",
+        "asOf": null,
+        "source": "公司定期报告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      }
+    ],
+    "market": [],
+    "actions": [
+      {
+        "fieldId": "dividend",
+        "label": "最近现金分红",
+        "value": "分红回购掀热潮  A股市场正从“重融资”转向“重回报”",
+        "period": null,
+        "asOf": "2026-11-30",
+        "source": "公司公告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      }
+    ],
+    "fields": [
+      {
+        "fieldId": "revenue",
+        "label": "营业收入",
+        "value": "2426.6 亿元",
+        "period": "2026 H1",
+        "asOf": null,
+        "source": "公司定期报告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      },
+      {
+        "fieldId": "dividend",
+        "label": "最近现金分红",
+        "value": "分红回购掀热潮  A股市场正从“重融资”转向“重回报”",
+        "period": null,
+        "asOf": "2026-11-30",
+        "source": "公司公告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      }
+    ]
+  },
+  "supportingMaterials": [
+    {
+      "id": "filing",
+      "label": "公司原始披露",
+      "count": 4,
+      "moreCount": 1,
+      "items": [
+        {
+          "eventId": "em:AN202612231833044831",
+          "date": "12-23",
+          "title": "董事会会议决议公告",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/00883/AN202612231833044831.html"
+        },
+        {
+          "eventId": "em:AN202612031832333431",
+          "date": "12-03",
+          "title": "股份发行人证券变动的月报表2026年11月",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/00883/AN202612031832333431.html"
+        },
+        {
+          "eventId": "em:AN202612021832303751",
+          "date": "12-02",
+          "title": "董事会会议决议公告",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/00883/AN202612021832303751.html"
+        }
+      ]
+    },
+    {
+      "id": "financial",
+      "label": "定期报告",
+      "count": 5,
+      "moreCount": 2,
+      "items": [
+        {
+          "eventId": "local:中海油_00883_2024年报.pdf",
+          "date": "10-20",
+          "title": "年度报告披露",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2025-03-28/1222929636.PDF"
+        },
+        {
+          "eventId": "local:中海油HK_00883_2024年报.pdf",
+          "date": "09-30",
+          "title": "年度报告披露",
+          "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0408/2025040800594_c.pdf"
+        },
+        {
+          "eventId": "local:中海油HK_2025年报.pdf",
+          "date": "09-21",
+          "title": "年度报告披露",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-03-27/1225036017.PDF"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "label": "相关报道",
+      "count": 63,
+      "moreCount": 60,
+      "items": [
+        {
+          "eventId": "emnews:202612233962173865",
+          "date": "12-23",
+          "title": "港股大模型双雄重挫，智谱跌超10%，油气股逆势大涨，山东墨龙涨近6%，中国海洋石油、中国石油股份涨超4%",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612233962173865.html"
+        },
+        {
+          "eventId": "emnews:202612223961236882",
+          "date": "12-22",
+          "title": "食品饮料板块走强，银行股逆势上涨",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612223961236882.html"
+        },
+        {
+          "eventId": "emnews:202612223961176286",
+          "date": "12-22",
+          "title": "11月比亚迪获3家券商强推，老凤祥、赛力斯评级被下调丨券商评级观察",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612223961176286.html"
+        }
+      ]
+    },
+    {
+      "id": "echo",
+      "label": "ABC 材料",
+      "count": 3,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "local:中海油HK_月报_2026年10月.pdf",
+          "date": "11-02",
+          "title": "中海油 2026年10月跟踪月报",
+          "sourceUrl": "中海油HK_月报_2026年10月.pdf"
+        },
+        {
+          "eventId": "local:中海油HK_月报_2026年9月.pdf",
+          "date": "10-12",
+          "title": "中海油 2026年9月跟踪月报",
+          "sourceUrl": "中海油HK_月报_2026年9月.pdf"
+        },
+        {
+          "eventId": "local:中海油HK_月报_2026年8月.pdf",
+          "date": "09-21",
+          "title": "中海油 2026年8月跟踪月报",
+          "sourceUrl": "中海油HK_月报_2026年8月.pdf"
+        }
+      ]
+    }
+  ],
+  "supportingTotal": 75,
+  "excludedMarketTrading": [
+    "emnews:202611183933884843",
+    "emnews:202611103927207224"
+  ],
+  "dataUpdates": [
+    {
+      "metricId": "revenue",
+      "metricName": "营业收入",
+      "periodLabel": "2026 H1",
+      "valueText": "2426.6 亿元",
+      "comparisonText": "上年同期 2076.08 亿元 · 同比 +16.9%",
+      "publishedAt": "2026-09-21T12:36:16.295457+00:00",
+      "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0826/2026082601039_c.pdf",
+      "sourceDocumentId": "local:中海油HK_00883_2026年中期报告.pdf"
+    },
+    {
+      "metricId": "eps",
+      "metricName": "基本每股收益",
+      "periodLabel": "2026 H1",
+      "valueText": "1.81 元",
+      "comparisonText": "上年同期 1.46 元 · 同比 +23.4%",
+      "publishedAt": "2026-09-21T12:36:16.295457+00:00",
+      "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0826/2026082601039_c.pdf",
+      "sourceDocumentId": "local:中海油HK_00883_2026年中期报告.pdf"
+    }
+  ],
+  "dataUpdatesHidden": 0,
+  "hotTopics": [
+    {
+      "id": "regulation_litigation",
+      "name": "监管与诉讼",
+      "eventCount": 5,
+      "sourceCount": 2,
+      "rangeStart": "2026-11-24",
+      "rangeEnd": "2026-12-23",
+      "status": null,
+      "detail": "5 事件 · 2 来源 · 11-24 ~ 12-23"
+    },
+    {
+      "id": "governance",
+      "name": "公司治理",
+      "eventCount": 4,
+      "sourceCount": 2,
+      "rangeStart": "2026-12-02",
+      "rangeEnd": "2026-12-23",
+      "status": null,
+      "detail": "4 事件 · 2 来源 · 12-02 ~ 12-23"
+    },
+    {
+      "id": "operations",
+      "name": "经营进展",
+      "eventCount": 2,
+      "sourceCount": 1,
+      "rangeStart": "2026-12-03",
+      "rangeEnd": "2026-12-03",
+      "status": null,
+      "detail": "2 事件 · 1 来源 · 12-03 ~ 12-03"
+    }
+  ],
+  "sourceFilters": [
+    {
+      "id": "all",
+      "name": "全部",
+      "count": 110
+    },
+    {
+      "id": "filing",
+      "name": "公司公告",
+      "count": 5
+    },
+    {
+      "id": "financial",
+      "name": "财报",
+      "count": 5
+    },
+    {
+      "id": "news",
+      "name": "新闻",
+      "count": 97
+    },
+    {
+      "id": "echo",
+      "name": "ABC",
+      "count": 3
+    }
+  ],
+  "timeline": [
+    {
+      "eventId": "emnews:202612233962173865",
+      "clusterId": "emnews:202612233962173865",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "港股大模型双雄重挫，智谱跌超10%，油气股逆势大涨，山东墨龙涨近6%，中国海洋石油、中国石油股份涨超4%",
+      "originalTitle": "港股大模型双雄重挫，智谱跌超10%，油气股逆势大涨，山东墨龙涨近6%，中国海洋石油、中国石油股份涨超4%",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T11:12:12+00:00",
+      "availableAt": "2026-12-23T11:12:12+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871065+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612233962173865.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612231833044831",
+      "clusterId": "em:AN202612231833044831",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "董事会会议决议公告",
+      "originalTitle": "[海外監管公告-董事會/監事會決議] 海外监管公告 2026年第九次董事会决议公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.872536+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.872536+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/00883/AN202612231833044831.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance",
+        "regulation_litigation"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        },
+        {
+          "id": "regulation_litigation",
+          "name": "监管与诉讼"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612223961236882",
+      "clusterId": "emnews:202612223961236882",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "食品饮料板块走强，银行股逆势上涨",
+      "originalTitle": "A股震荡走低：食品饮料板块走强，银行股逆势上涨",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-22T15:41:48+00:00",
+      "availableAt": "2026-12-23T09:17:36.871078+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871078+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961236882.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961176286",
+      "clusterId": "emnews:202612223961176286",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "11月比亚迪获3家券商强推，老凤祥、赛力斯评级被下调丨券商评级观察",
+      "originalTitle": "11月比亚迪获3家券商强推，老凤祥、赛力斯评级被下调丨券商评级观察",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-22T13:08:47+00:00",
+      "availableAt": "2026-12-23T09:17:36.871091+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871091+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961176286.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961128161",
+      "clusterId": "emnews:202612223961128161",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中国海油与上海石油天然气交易中心携手推进油气市场化改革 持续夯实资源保供能力",
+      "originalTitle": "中国海油与上海石油天然气交易中心携手推进油气市场化改革 持续夯实资源保供能力",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-22T10:51:13+00:00",
+      "availableAt": "2026-12-23T09:17:36.871107+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871107+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961128161.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213960553724",
+      "clusterId": "emnews:202612213960553724",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "“深水油气水下生产系统研发及工业化应用”获海南省科技进步特等奖",
+      "originalTitle": "“深水油气水下生产系统研发及工业化应用”获海南省科技进步特等奖",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T22:46:32+00:00",
+      "availableAt": "2026-12-23T09:17:36.871120+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871120+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213960553724.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612193959467054",
+      "clusterId": "emnews:202612193959467054",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "积厚成势 去伪存真 价值重估 ESG披露丰富上市公司定价因子",
+      "originalTitle": "积厚成势 去伪存真 价值重估 ESG披露丰富上市公司定价因子",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-19",
+      "publishedAt": "2026-12-19T01:10:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.871145+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871145+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612193959467054.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612183959177654",
+      "clusterId": "emnews:202612183959177654",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "江苏盐城“绿能港”前11月LNG接卸总量创新高",
+      "originalTitle": "江苏盐城“绿能港”前11月LNG接卸总量创新高",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-19",
+      "publishedAt": "2026-12-18T18:59:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.871164+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871164+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612183959177654.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612173958240850",
+      "clusterId": "emnews:202612173958240850",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "港股通（深）净卖出10.09亿港元",
+      "originalTitle": "港股通（深）净卖出10.09亿港元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-17T22:18:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.871180+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871180+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612173958240850.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612173957737961",
+      "clusterId": "emnews:202612173957737961",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "两年增长1.1万亿元，这85家央企控股上市公司市值管理做对了什么？",
+      "originalTitle": "两年增长1.1万亿元，这85家央企控股上市公司市值管理做对了什么？",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-17T09:55:50+00:00",
+      "availableAt": "2026-12-23T09:17:36.871199+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871199+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612173957737961.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612173957249979",
+      "clusterId": "emnews:202612173957249979",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "质效升级 数据破局 内外贯通 A股ESG从“披露合规”走向“精益治理”",
+      "originalTitle": "质效升级 数据破局 内外贯通 A股ESG从“披露合规”走向“精益治理”",
+      "summary": "公司披露监管或诉讼相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-17T01:14:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.871214+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871214+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612173957249979.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "regulation_litigation"
+      ],
+      "topics": [
+        {
+          "id": "regulation_litigation",
+          "name": "监管与诉讼"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612173957241528",
+      "clusterId": "emnews:202612173957241528",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "价值创造筑基 多元工具为桥 央企控股上市公司推动市值与内在价值双升",
+      "originalTitle": "价值创造筑基 多元工具为桥 央企控股上市公司推动市值与内在价值双升",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-17T00:18:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.871226+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871226+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612173957241528.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612163956407212",
+      "clusterId": "emnews:202612163956407212",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "LNG长协“谈判桌”继续加人",
+      "originalTitle": "LNG长协“谈判桌”继续加人",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-16",
+      "publishedAt": "2026-12-16T08:07:01+00:00",
+      "availableAt": "2026-12-23T09:17:36.871239+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871239+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612163956407212.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612153956032872",
+      "clusterId": "emnews:202612153956032872",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "南向资金今日成交活跃股名单（12月15日）",
+      "originalTitle": "南向资金今日成交活跃股名单（12月15日）",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-16",
+      "publishedAt": "2026-12-15T21:20:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.871252+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871252+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612153956032872.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612153956027365",
+      "clusterId": "emnews:202612153956027365",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "港股通（沪）净买入73.13亿港元",
+      "originalTitle": "港股通（沪）净买入73.13亿港元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-16",
+      "publishedAt": "2026-12-15T21:20:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.871264+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871264+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612153956027365.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612153956030291",
+      "clusterId": "emnews:202612153956030291",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "港股通连续净买入股名单",
+      "originalTitle": "港股通连续净买入股名单",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-16",
+      "publishedAt": "2026-12-15T21:19:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.871278+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871278+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612153956030291.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612153956030048",
+      "clusterId": "emnews:202612153956030048",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "2只股近一个月首次上榜港股通成交活跃榜",
+      "originalTitle": "2只股近一个月首次上榜港股通成交活跃榜",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-16",
+      "publishedAt": "2026-12-15T21:19:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.871292+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871292+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612153956030048.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612143954931014",
+      "clusterId": "emnews:202612143954931014",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "南向资金今日净买入50.69亿港元，MINIMAX-W净买入6.64亿港元",
+      "originalTitle": "南向资金今日净买入50.69亿港元，MINIMAX-W净买入6.64亿港元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-14T20:51:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.871317+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871317+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612143954931014.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612143954928873",
+      "clusterId": "emnews:202612143954928873",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "12月14日港股通净买入50.69亿港元",
+      "originalTitle": "12月14日港股通净买入50.69亿港元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-14T20:50:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.871351+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871351+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612143954928873.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612143954822618",
+      "clusterId": "emnews:202612143954822618",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "晚报丨特朗普称可能对伊朗转入攻势，美伊冲突再临升级风险；中国将调整部分消费税征收环节、税目、税率；英伟达下财年营收预计减少约246亿美元；Anthropic约3.03亿股明日解禁",
+      "originalTitle": "晚报丨特朗普称可能对伊朗转入攻势，美伊冲突再临升级风险；中国将调整部分消费税征收环节、税目、税率；英伟达下财年营收预计减少约246亿美元；Anthropic约3.03亿股明日解禁",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-14T18:39:10+00:00",
+      "availableAt": "2026-12-23T09:17:36.871365+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871365+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://hk.eastmoney.com/a/202612143954822618.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612143954771071",
+      "clusterId": "emnews:202612143954771071",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "南向资金净买近51亿港元 净买入MINIMAX-W近7亿港元",
+      "originalTitle": "南向资金净买近51亿港元 净买入MINIMAX-W近7亿港元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-14T17:38:38+00:00",
+      "availableAt": "2026-12-23T09:17:36.871380+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871380+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://stock.eastmoney.com/a/202612143954771071.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612143954660964",
+      "clusterId": "emnews:202612143954660964",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中海油等3户中央企业外部董事职务变动",
+      "originalTitle": "中海油等3户中央企业外部董事职务变动",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-14",
+      "publishedAt": "2026-12-14T15:20:12+00:00",
+      "availableAt": "2026-12-23T09:17:36.871393+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871393+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612143954660964.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612123954141310",
+      "clusterId": "emnews:202612123954141310",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "能源早报｜ST国晟三家光伏子公司仍未恢复生产；天齐锂业子公司拟6000万元认购天奇金泰阁新增注册资本",
+      "originalTitle": "能源早报｜ST国晟三家光伏子公司仍未恢复生产；天齐锂业子公司拟6000万元认购天奇金泰阁新增注册资本",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-12",
+      "publishedAt": "2026-12-12T08:24:52+00:00",
+      "availableAt": "2026-12-23T09:17:36.871405+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871405+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612123954141310.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612113953885153",
+      "clusterId": "emnews:202612113953885153",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "实控人增持计划实施完毕 累计耗资约20.1亿元",
+      "originalTitle": "中国海油：实控人增持计划实施完毕 累计耗资约20.1亿元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-12",
+      "publishedAt": "2026-12-11T22:31:06+00:00",
+      "availableAt": "2026-12-23T09:17:36.871418+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871418+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612113953885153.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612113953812812",
+      "clusterId": "emnews:202612113953812812",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中国海油现2笔大宗交易 合计成交34.83万股",
+      "originalTitle": "中国海油现2笔大宗交易 合计成交34.83万股",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-12",
+      "publishedAt": "2026-12-11T21:12:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.871437+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871437+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612113953812812.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612113953794974",
+      "clusterId": "emnews:202612113953794974",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "实际控制人增持公司股份计划实施完毕暨增持结果",
+      "originalTitle": "中国海油：关于实际控制人增持公司股份计划实施完毕暨增持结果的公告",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-12",
+      "publishedAt": "2026-12-11T20:29:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.871451+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871451+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612113953794974.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612113953629219",
+      "clusterId": "emnews:202612113953629219",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "实控人完成增持1.1亿股，金额20.1亿元",
+      "originalTitle": "中国海油：实控人完成增持1.1亿股，金额20.1亿元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-12",
+      "publishedAt": "2026-12-11T18:56:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.871464+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871464+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612113953629219.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612113953612564",
+      "clusterId": "emnews:202612113953612564",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "实际控制人完成增持公司股份 合计增持约20.1亿元",
+      "originalTitle": "中国海洋石油：实际控制人完成增持公司股份 合计增持约20.1亿元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-12",
+      "publishedAt": "2026-12-11T18:31:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.871484+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871484+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612113953612564.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612113953610986",
+      "clusterId": "emnews:202612113953610986",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中国海油集团累计增持0.23%公司股份",
+      "originalTitle": "中国海油：中国海油集团累计增持0.23%公司股份",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-12",
+      "publishedAt": "2026-12-11T18:20:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.871497+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871497+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612113953610986.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612111832632531",
+      "clusterId": "em:AN202612111832632531",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "海外监管公告 北京市金杜律师事务所关于中国海洋石油有限公司实际控制人增持公司股份之法律意见书",
+      "originalTitle": "[海外監管公告-其他] 海外监管公告 北京市金杜律师事务所关于中国海洋石油有限公司实际控制人增持公司股份之法律意见书",
+      "summary": "公司披露监管或诉讼相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-11",
+      "publishedAt": "2026-12-11T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.872550+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.872550+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/00883/AN202612111832632531.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "regulation_litigation"
+      ],
+      "topics": [
+        {
+          "id": "regulation_litigation",
+          "name": "监管与诉讼"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202612111832632359",
+      "clusterId": "em:AN202612111832632359",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "自愿公告 实际控制人完成增持本公司股份",
+      "originalTitle": "[其他-雜項] 自愿公告 实际控制人完成增持本公司股份",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-11",
+      "publishedAt": "2026-12-11T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.872563+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.872563+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/00883/AN202612111832632359.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612103952182571",
+      "clusterId": "emnews:202612103952182571",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "共享基经 | 红利低波指数调出多只银行股，什么原因？",
+      "originalTitle": "共享基经 | 红利低波指数调出多只银行股，什么原因？",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-10",
+      "publishedAt": "2026-12-10T12:47:56+00:00",
+      "availableAt": "2026-12-23T09:17:36.871536+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871536+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612103952182571.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612093951405476",
+      "clusterId": "emnews:202612093951405476",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "部分主动ETF重仓股调整",
+      "originalTitle": "部分主动ETF重仓股调整",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-10",
+      "publishedAt": "2026-12-10T00:47:56+00:00",
+      "availableAt": "2026-12-23T09:17:36.871549+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871549+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612093951405476.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612093951162552",
+      "clusterId": "emnews:202612093951162552",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "港股收盘 | 三大指数全线收跌 折价供股拖累内房股重挫",
+      "originalTitle": "港股收盘 | 三大指数全线收跌 折价供股拖累内房股重挫",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-10",
+      "publishedAt": "2026-12-09T16:42:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.871566+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871566+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612093951162552.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612093950722896",
+      "clusterId": "emnews:202612093950722896",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "能源早报｜国家电网纪委回应“招聘笔试被指涉嫌泄题”；电投绿能拟投资约35亿元建设80万千瓦洮南风电项目",
+      "originalTitle": "能源早报｜国家电网纪委回应“招聘笔试被指涉嫌泄题”；电投绿能拟投资约35亿元建设80万千瓦洮南风电项目",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-09",
+      "publishedAt": "2026-12-09T08:09:28+00:00",
+      "availableAt": "2026-12-23T09:17:36.871578+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871578+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612093950722896.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612083950277860",
+      "clusterId": "emnews:202612083950277860",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "天津市与中国海油签署合作备忘录",
+      "originalTitle": "天津市与中国海油签署合作备忘录",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-09",
+      "publishedAt": "2026-12-08T20:30:05+00:00",
+      "availableAt": "2026-12-23T09:17:36.871592+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871592+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612083950277860.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612053948411842",
+      "clusterId": "emnews:202612053948411842",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中海万泰突破极限",
+      "originalTitle": "中海万泰突破极限",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-05",
+      "publishedAt": "2026-12-05T14:01:01+00:00",
+      "availableAt": "2026-12-23T09:17:36.871605+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871605+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612053948411842.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612033946811694",
+      "clusterId": "emnews:202612033946811694",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "子公司签订天然气长期购销合同",
+      "originalTitle": "广州发展：子公司签订天然气长期购销合同",
+      "summary": "公司披露经营进展相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-04",
+      "publishedAt": "2026-12-03T21:29:33+00:00",
+      "availableAt": "2026-12-23T09:17:36.871620+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871620+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202612033946811694.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "operations"
+      ],
+      "topics": [
+        {
+          "id": "operations",
+          "name": "经营进展"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612033946619636",
+      "clusterId": "emnews:202612033946619636",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "全资子公司签订天然气长期购销合同",
+      "originalTitle": "广州发展：全资子公司签订天然气长期购销合同",
+      "summary": "公司披露经营进展相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-04",
+      "publishedAt": "2026-12-03T17:49:04+00:00",
+      "availableAt": "2026-12-23T09:17:36.871641+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871641+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202612033946619636.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "operations"
+      ],
+      "topics": [
+        {
+          "id": "operations",
+          "name": "经营进展"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612033946468795",
+      "clusterId": "emnews:202612033946468795",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "2026年已有5个油气田新发现",
+      "originalTitle": "从数据看我国海洋能源发展：2026年已有5个油气田新发现",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-03",
+      "publishedAt": "2026-12-03T14:03:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.871653+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871653+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202612033946468795.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612031832333431",
+      "clusterId": "em:AN202612031832333431",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "股份发行人证券变动的月报表2026年11月",
+      "originalTitle": "[月報表] 股份发行人证券变动的月报表2026年11月",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-03",
+      "publishedAt": "2026-12-03T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.872576+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.872576+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/00883/AN202612031832333431.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612023945570882",
+      "clusterId": "emnews:202612023945570882",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "董事会会议决议公告",
+      "originalTitle": "中国海油：2026年第八次董事会决议公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-03",
+      "publishedAt": "2026-12-02T19:44:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.871665+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871665+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202612023945570882.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612023945319320",
+      "clusterId": "emnews:202612023945319320",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "前8月央企利润总额1.8万亿元！经营含金量持续提升",
+      "originalTitle": "前8月央企利润总额1.8万亿元！经营含金量持续提升",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-02",
+      "publishedAt": "2026-12-02T14:54:03+00:00",
+      "availableAt": "2026-12-23T09:17:36.871677+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871677+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202612023945319320.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612021832303751",
+      "clusterId": "em:AN202612021832303751",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "董事会会议决议公告",
+      "originalTitle": "[海外監管公告-董事會/監事會決議] 海外监管公告 2026年第八次董事会决议公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-02",
+      "publishedAt": "2026-12-02T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.872588+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.872588+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/00883/AN202612021832303751.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance",
+        "regulation_litigation"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        },
+        {
+          "id": "regulation_litigation",
+          "name": "监管与诉讼"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612013944406166",
+      "clusterId": "emnews:202612013944406166",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "全球海洋油气回调蓄势 中国增储上产创新高",
+      "originalTitle": "报告：全球海洋油气回调蓄势 中国增储上产创新高",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-02",
+      "publishedAt": "2026-12-01T22:02:53+00:00",
+      "availableAt": "2026-12-23T09:17:36.871692+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871692+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202612013944406166.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612013944401914",
+      "clusterId": "emnews:202612013944401914",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "报告预计2027年中国海洋石油产量将突破7000万吨",
+      "originalTitle": "报告预计2027年中国海洋石油产量将突破7000万吨",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-02",
+      "publishedAt": "2026-12-01T21:40:03+00:00",
+      "availableAt": "2026-12-23T09:17:36.871704+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871704+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202612013944401914.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612013944608621",
+      "clusterId": "emnews:202612013944608621",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "超68亿港元抢筹中芯国际  逾55亿港元卖出小米集团",
+      "originalTitle": "南向资金11月主要动向：超68亿港元抢筹中芯国际  逾55亿港元卖出小米集团",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-02",
+      "publishedAt": "2026-12-01T17:49:57+00:00",
+      "availableAt": "2026-12-23T09:17:36.871715+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871715+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://insurance.eastmoney.com/a/202612013944608621.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612013943398855",
+      "clusterId": "emnews:202612013943398855",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "意向成交超1750亿元！“中国科技第一展”高交会引力不减",
+      "originalTitle": "意向成交超1750亿元！“中国科技第一展”高交会引力不减",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-01",
+      "publishedAt": "2026-12-01T07:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.871728+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871728+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202612013943398855.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612013944176522",
+      "clusterId": "emnews:202612013944176522",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "深水超深水领域成为全球油气储产量增长的核心阵地",
+      "originalTitle": "报告显示：深水超深水领域成为全球油气储产量增长的核心阵地",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-01",
+      "publishedAt": "2026-12-01T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.871748+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871748+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202612013944176522.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612013943363527",
+      "clusterId": "emnews:202612013943363527",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "共赴智能经济之约——2026企业家博鳌论坛前瞻",
+      "originalTitle": "共赴智能经济之约——2026企业家博鳌论坛前瞻",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-01",
+      "publishedAt": "2026-12-01T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.871761+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871761+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202612013943363527.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612013943403465",
+      "clusterId": "emnews:202612013943403465",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "党建领航聚合力 央企改革锻造产业链新优势",
+      "originalTitle": "党建领航聚合力 央企改革锻造产业链新优势",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-01",
+      "publishedAt": "2026-12-01T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.871773+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871773+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202612013943403465.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611303942549061",
+      "clusterId": "emnews:202611303942549061",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "股份回购公告",
+      "originalTitle": "分红回购掀热潮  A股市场正从“重融资”转向“重回报”",
+      "summary": "公司披露股份回购相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-30",
+      "publishedAt": "2026-11-30T07:29:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.871787+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871787+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611303942549061.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend",
+        "capital_operations"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        },
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202611303942560871",
+      "clusterId": "emnews:202611303942560871",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "“上海价格”持续入市 多方构建能源产业新生态",
+      "originalTitle": "“上海价格”持续入市 多方构建能源产业新生态",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-30",
+      "publishedAt": "2026-11-30T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.871799+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871799+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611303942560871.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611293942483498",
+      "clusterId": "emnews:202611293942483498",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "意向成交超1750亿元！“中国科技第一展”高交会闭幕",
+      "originalTitle": "意向成交超1750亿元！“中国科技第一展”高交会闭幕",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-29",
+      "publishedAt": "2026-11-29T15:52:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.871810+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871810+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611293942483498.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611283942381775",
+      "clusterId": "emnews:202611283942381775",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "意向成交金额突破1750亿元，第二十八届高交会闭幕",
+      "originalTitle": "意向成交金额突破1750亿元，第二十八届高交会闭幕",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-29",
+      "publishedAt": "2026-11-28T18:10:35+00:00",
+      "availableAt": "2026-12-23T09:17:36.871825+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871825+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611283942381775.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611283942125946",
+      "clusterId": "emnews:202611283942125946",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "ESG表现最终会传递到资本市场",
+      "originalTitle": "王伟：ESG表现最终会传递到资本市场",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-28",
+      "publishedAt": "2026-11-28T03:22:43+00:00",
+      "availableAt": "2026-12-23T09:17:36.871837+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871837+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611283942125946.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611273941897737",
+      "clusterId": "emnews:202611273941897737",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "海油气电与下游客户通过上海交易中心达成500亿方中长期天然气购销合作",
+      "originalTitle": "海油气电与下游客户通过上海交易中心达成500亿方中长期天然气购销合作",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-28",
+      "publishedAt": "2026-11-27T20:22:30+00:00",
+      "availableAt": "2026-12-23T09:17:36.871850+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871850+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611273941897737.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611263940666834",
+      "clusterId": "emnews:202611263940666834",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "石油石化行业今日净流入资金2.16亿元，中国海油等5股净流入资金超千万元",
+      "originalTitle": "石油石化行业今日净流入资金2.16亿元，中国海油等5股净流入资金超千万元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-27",
+      "publishedAt": "2026-11-26T17:07:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.871862+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871862+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611263940666834.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611253938860833",
+      "clusterId": "emnews:202611253938860833",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "央企打造新兴支柱产业跑出加速度",
+      "originalTitle": "央企打造新兴支柱产业跑出加速度",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-25",
+      "publishedAt": "2026-11-25T02:13:27+00:00",
+      "availableAt": "2026-12-23T09:17:36.871877+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871877+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611253938860833.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611243938769735",
+      "clusterId": "emnews:202611243938769735",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "恒逸石化、荣盛石化等净流出资金居前",
+      "originalTitle": "石油石化行业资金流出榜：恒逸石化、荣盛石化等净流出资金居前",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-25",
+      "publishedAt": "2026-11-24T22:05:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.871889+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871889+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611243938769735.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611243938617628",
+      "clusterId": "emnews:202611243938617628",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "南向资金追踪｜净买入约62亿港元 加仓小米和华虹宏力抛售中海油",
+      "originalTitle": "南向资金追踪｜净买入约62亿港元 加仓小米和华虹宏力抛售中海油",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-25",
+      "publishedAt": "2026-11-24T19:42:54+00:00",
+      "availableAt": "2026-12-23T09:17:36.871907+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871907+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611243938617628.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611243938568236",
+      "clusterId": "emnews:202611243938568236",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "华为、荣耀等将亮相今年高交会",
+      "originalTitle": "华为、荣耀等将亮相今年高交会",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-25",
+      "publishedAt": "2026-11-24T18:52:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.871919+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871919+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611243938568236.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611243938552476",
+      "clusterId": "emnews:202611243938552476",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "晚报丨12月加息概率重回100%；黄仁勋复职后，民主党誓言彻查，英伟达监管压力持续升级；小摩和汇丰首次在伦敦交易数字黄金；小米、哔哩哔哩财报出炉；据悉SpaceX、特斯拉谈合并",
+      "originalTitle": "晚报丨12月加息概率重回100%；黄仁勋复职后，民主党誓言彻查，英伟达监管压力持续升级；小摩和汇丰首次在伦敦交易数字黄金；小米、哔哩哔哩财报出炉；据悉SpaceX、特斯拉谈合并",
+      "summary": "公司披露监管或诉讼相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-25",
+      "publishedAt": "2026-11-24T18:33:59+00:00",
+      "availableAt": "2026-12-23T09:17:36.871931+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871931+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://hk.eastmoney.com/a/202611243938552476.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "regulation_litigation"
+      ],
+      "topics": [
+        {
+          "id": "regulation_litigation",
+          "name": "监管与诉讼"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202611243938516337",
+      "clusterId": "emnews:202611243938516337",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "南向资金净买逾62亿港元 净买入小米集团-W近11亿港元",
+      "originalTitle": "南向资金净买逾62亿港元 净买入小米集团-W近11亿港元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-25",
+      "publishedAt": "2026-11-24T17:36:09+00:00",
+      "availableAt": "2026-12-23T09:17:36.871944+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871944+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://stock.eastmoney.com/a/202611243938516337.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611233937620611",
+      "clusterId": "emnews:202611233937620611",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "港股通11月23日成交活跃股名单",
+      "originalTitle": "港股通11月23日成交活跃股名单",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-24",
+      "publishedAt": "2026-11-23T22:16:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.871967+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871967+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611233937620611.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611233937500863",
+      "clusterId": "emnews:202611233937500863",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "南向资金追踪｜净卖出超96亿港元 抛售三大ETF加仓阿里及美团",
+      "originalTitle": "南向资金追踪｜净卖出超96亿港元 抛售三大ETF加仓阿里及美团",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-24",
+      "publishedAt": "2026-11-23T20:07:18+00:00",
+      "availableAt": "2026-12-23T09:17:36.871981+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.871981+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611233937500863.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611233937228549",
+      "clusterId": "emnews:202611233937228549",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "质量主动ETF华夏今日上市，持仓股中国海油渤海超深层勘探重大突破",
+      "originalTitle": "质量主动ETF华夏今日上市，持仓股中国海油渤海超深层勘探重大突破",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-23",
+      "publishedAt": "2026-11-23T14:53:24+00:00",
+      "availableAt": "2026-12-23T09:17:36.872002+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.872002+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611233937228549.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611203936471852",
+      "clusterId": "emnews:202611203936471852",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "美股纳指低开1.2%；水贝金价一度跌破800元/克；前十月证券交易印花税同比增超五成丨每经晚参",
+      "originalTitle": "美股纳指低开1.2%；水贝金价一度跌破800元/克；前十月证券交易印花税同比增超五成丨每经晚参",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-21",
+      "publishedAt": "2026-11-20T22:39:08+00:00",
+      "availableAt": "2026-12-23T09:17:36.872014+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.872014+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611203936471852.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611203936472337",
+      "clusterId": "emnews:202611203936472337",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "11月20日南向资金净买入118.12亿港元",
+      "originalTitle": "11月20日南向资金净买入118.12亿港元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-21",
+      "publishedAt": "2026-11-20T22:36:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.872027+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.872027+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611203936472337.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611203936465979",
+      "clusterId": "emnews:202611203936465979",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "港股通成交活跃股追踪 快手-W近一个月首次上榜",
+      "originalTitle": "港股通成交活跃股追踪 快手-W近一个月首次上榜",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-21",
+      "publishedAt": "2026-11-20T22:34:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.872038+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.872038+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611203936465979.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611203936298481",
+      "clusterId": "emnews:202611203936298481",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "南向资金追踪｜本周净买入约165亿港元 大举扫货腾讯流出阿里巴巴",
+      "originalTitle": "南向资金追踪｜本周净买入约165亿港元 大举扫货腾讯流出阿里巴巴",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-21",
+      "publishedAt": "2026-11-20T20:16:28+00:00",
+      "availableAt": "2026-12-23T09:17:36.872051+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.872051+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611203936298481.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611203936224626",
+      "clusterId": "emnews:202611203936224626",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "晚报丨全球市场遭遇“黑色星期五”，Anthropic盘前跌超6%；得州候任州长称不讨厌数据中心；黄仁勋或将创办新半导体公司；黄金跌幅收窄，德银称黄金需要一个打破紧缩叙事的催化剂",
+      "originalTitle": "晚报丨全球市场遭遇“黑色星期五”，Anthropic盘前跌超6%；得州候任州长称不讨厌数据中心；黄仁勋或将创办新半导体公司；黄金跌幅收窄，德银称黄金需要一个打破紧缩叙事的催化剂",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-21",
+      "publishedAt": "2026-11-20T18:42:36+00:00",
+      "availableAt": "2026-12-23T09:17:36.872063+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.872063+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://hk.eastmoney.com/a/202611203936224626.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611203936201620",
+      "clusterId": "emnews:202611203936201620",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "南向资金今日净买入约118亿港元 盈富基金获买入居前",
+      "originalTitle": "南向资金今日净买入约118亿港元 盈富基金获买入居前",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-21",
+      "publishedAt": "2026-11-20T17:40:50+00:00",
+      "availableAt": "2026-12-23T09:17:36.872075+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.872075+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611203936201620.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611203936179928",
+      "clusterId": "emnews:202611203936179928",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "南向资金净买逾118亿港元 净买入盈富基金近61亿港元",
+      "originalTitle": "南向资金净买逾118亿港元 净买入盈富基金近61亿港元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-21",
+      "publishedAt": "2026-11-20T17:35:43+00:00",
+      "availableAt": "2026-12-23T09:17:36.872086+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.872086+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://stock.eastmoney.com/a/202611203936179928.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611203936070663",
+      "clusterId": "emnews:202611203936070663",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "我国首个海上注碳增气技术示范应用工程陆地建设全面完工",
+      "originalTitle": "我国首个海上注碳增气技术示范应用工程陆地建设全面完工",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-20",
+      "publishedAt": "2026-11-20T15:11:24+00:00",
+      "availableAt": "2026-12-23T09:17:36.872098+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.872098+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611203936070663.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611193935328683",
+      "clusterId": "emnews:202611193935328683",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "港股通（深）净买入19.86亿港元",
+      "originalTitle": "港股通（深）净买入19.86亿港元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-20",
+      "publishedAt": "2026-11-19T21:43:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.872110+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.872110+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611193935328683.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611183934353634",
+      "clusterId": "emnews:202611183934353634",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "11月18日港股通净买入27.51亿港元",
+      "originalTitle": "11月18日港股通净买入27.51亿港元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-19",
+      "publishedAt": "2026-11-18T23:53:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.872121+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.872121+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611183934353634.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611183934102167",
+      "clusterId": "emnews:202611183934102167",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "晚报丨现货黄金失守3800美元；民主党筹备数据中心电力改革方案；小摩称英伟达业绩利好不足以缓解市场担忧；新云企业或面临危机；腾讯Q3营收同比增8%，资本开支大超预期",
+      "originalTitle": "晚报丨现货黄金失守3800美元；民主党筹备数据中心电力改革方案；小摩称英伟达业绩利好不足以缓解市场担忧；新云企业或面临危机；腾讯Q3营收同比增8%，资本开支大超预期",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-19",
+      "publishedAt": "2026-11-18T18:39:30+00:00",
+      "availableAt": "2026-12-23T09:17:36.872139+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.872139+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://hk.eastmoney.com/a/202611183934102167.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611183934054058",
+      "clusterId": "emnews:202611183934054058",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "南向资金净买近28亿港元 净买入腾讯控股近9亿港元",
+      "originalTitle": "南向资金净买近28亿港元 净买入腾讯控股近9亿港元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-19",
+      "publishedAt": "2026-11-18T17:36:01+00:00",
+      "availableAt": "2026-12-23T09:17:36.872152+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.872152+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://stock.eastmoney.com/a/202611183934054058.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611173933257864",
+      "clusterId": "emnews:202611173933257864",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "南向资金今日成交活跃股名单（11月17日）",
+      "originalTitle": "南向资金今日成交活跃股名单（11月17日）",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-18",
+      "publishedAt": "2026-11-17T23:04:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.872175+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.872175+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611173933257864.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    }
+  ],
+  "newBoundaryIndex": null,
+  "importantUpdates": [],
+  "recentReports": [],
+  "topicNames": {
+    "financial_results": "业绩披露",
+    "buyback_dividend": "回购与分红",
+    "governance": "公司治理",
+    "equity_incentive": "股权激励与员工持股",
+    "capital_operations": "融资与资本运作",
+    "operations": "经营进展",
+    "regulation_litigation": "监管与诉讼",
+    "management_communication": "管理层沟通"
+  },
+  "sourceNames": {
+    "filing": "公司公告",
+    "financial": "财报",
+    "call": "业绩会",
+    "echo": "ABC",
+    "report": "研报",
+    "news": "新闻",
+    "repost": "转载"
+  },
+  "filters": {
+    "topic": null,
+    "source": null
+  },
+  "icp": {
+    "title": "公司 ICP",
+    "subtitle": "信息与事实画像",
+    "subtitleEn": "Company Information & Context Profile",
+    "sections": [
+      {
+        "id": "icp-overview",
+        "no": 1,
+        "kind": "overview",
+        "title": "公司与披露概览",
+        "facts": [
+          {
+            "k": "证券",
+            "v": "00883.HK 中海油"
+          },
+          {
+            "k": "市场",
+            "v": "港股"
+          },
+          {
+            "k": "最新报告期",
+            "v": "2026 H1"
+          },
+          {
+            "k": "本窗口",
+            "v": "110 个独立事件 · 2 项数据更新"
+          },
+          {
+            "k": "最近更新",
+            "v": "2026-12-23 17:17"
+          }
+        ],
+        "boundary": [
+          "本页仅按公司公告与定期报告披露的事实进行组织，不含评级、目标价、买卖建议、收益预测、护城河判断、资本配置判断或“1 美元测试”结论。",
+          "未披露的字段仅显示「公司未单独披露」，不做推断。"
+        ]
+      },
+      {
+        "id": "icp-business-objects",
+        "no": 2,
+        "kind": "business_objects",
+        "title": "关键业务对象",
+        "objects": [
+          {
+            "object_id": "CNOOC-PRODUCTION",
+            "label": "产量增长（5 年连续增长）",
+            "source": "2025 年报 + 2026 H1 业绩说明会",
+            "fields": [
+              {
+                "field_id": "production_2020",
+                "label": "2020 净产量",
+                "value": 528,
+                "unit": "百万桶油当量"
+              },
+              {
+                "field_id": "production_2025",
+                "label": "2025 净产量",
+                "value": 670,
+                "unit": "百万桶油当量",
+                "yoy_pct": 7,
+                "note": "超额完成 650-660 目标"
+              },
+              {
+                "field_id": "production_2026h1",
+                "label": "2026 H1 净产量",
+                "value": 340,
+                "unit": "百万桶油当量",
+                "yoy_pct": 6,
+                "source": "2026 H1 业绩说明会"
+              },
+              {
+                "field_id": "production_target_2026",
+                "label": "2026 全年目标",
+                "value": 700,
+                "unit": "百万桶油当量",
+                "note": "管理层上调"
+              }
+            ]
+          },
+          {
+            "object_id": "CNOOC-COST",
+            "label": "桶油成本（行业领先 ~28 美元）",
+            "source": "2026 H1 业绩说明会",
+            "fields": [
+              {
+                "field_id": "cost_2025",
+                "label": "2025 桶油主要成本",
+                "value": 28,
+                "unit": "美元/桶",
+                "note": "远低于全球同业 35-40 美元"
+              },
+              {
+                "field_id": "cost_2026h1",
+                "label": "2026 H1 桶油主要成本",
+                "value": 28,
+                "unit": "美元/桶",
+                "yoy_pct": 0,
+                "source": "2026 H1 业绩说明会"
+              },
+              {
+                "field_id": "cost_structure",
+                "label": "成本结构",
+                "value": "作业费 35% / 折旧折耗 30% / 销售管理 10% / 税金 15% / 其他 10%"
+              },
+              {
+                "field_id": "breakeven_oil_price",
+                "label": "盈亏平衡油价",
+                "value": "约 40 美元/桶",
+                "note": "油价 60+ 就有健康利润"
+              }
+            ]
+          },
+          {
+            "object_id": "CNOOC-CAPEX",
+            "label": "资本支出 + 深海项目",
+            "source": "2025 年报 + 2026 H1 业绩说明会",
+            "fields": [
+              {
+                "field_id": "capex_2025",
+                "label": "2025 资本支出",
+                "value": 1140,
+                "unit": "亿元",
+                "yoy_pct": 5
+              },
+              {
+                "field_id": "capex_2026",
+                "label": "2026 资本支出预算",
+                "value": 1200,
+                "unit": "亿元",
+                "yoy_pct": 5,
+                "source": "2026 H1 业绩说明会"
+              },
+              {
+                "field_id": "deep_water_project_1",
+                "label": "流花 4-1 油田",
+                "value": "2027 投产",
+                "unit": "深海",
+                "note": "南海最大深海油田"
+              },
+              {
+                "field_id": "deep_water_project_2",
+                "label": "渤海垦利 6-1 油田",
+                "value": "2027 投产",
+                "unit": "浅水",
+                "note": "渤海湾主力油田"
+              },
+              {
+                "field_id": "deep_water_share",
+                "label": "深海项目占总产量占比（2027 预计）",
+                "value": 35,
+                "unit": "%"
+              }
+            ]
+          },
+          {
+            "object_id": "CNOOC-RESERVE",
+            "label": "储量（5 年替代率持续 >100%）",
+            "source": "2025 年报",
+            "fields": [
+              {
+                "field_id": "reserve_replacement_2021",
+                "label": "2021 储量替代率",
+                "value": 162,
+                "unit": "%"
+              },
+              {
+                "field_id": "reserve_replacement_2022",
+                "label": "2022 储量替代率",
+                "value": 133,
+                "unit": "%"
+              },
+              {
+                "field_id": "reserve_replacement_2023",
+                "label": "2023 储量替代率",
+                "value": 145,
+                "unit": "%"
+              },
+              {
+                "field_id": "reserve_replacement_2024",
+                "label": "2024 储量替代率",
+                "value": 138,
+                "unit": "%"
+              },
+              {
+                "field_id": "reserve_replacement_2025",
+                "label": "2025 储量替代率",
+                "value": 152,
+                "unit": "%"
+              },
+              {
+                "field_id": "reserve_life",
+                "label": "储量替代寿命",
+                "value": 10.5,
+                "unit": "年"
+              }
+            ]
+          },
+          {
+            "object_id": "CNOOC-DIVIDEND",
+            "label": "派息率 + A/H 溢价",
+            "source": "2025 年报",
+            "fields": [
+              {
+                "field_id": "payout_2025",
+                "label": "2025 派息率",
+                "value": 50,
+                "unit": "%",
+                "source": "2025 年报",
+                "note": "管理层承诺 50%+ ，2026 可能上调"
+              },
+              {
+                "field_id": "absolute_dividend_2025",
+                "label": "2025 现金派息",
+                "value": 700,
+                "unit": "亿港元",
+                "note": "对应 A 股股息率 6%+"
+              },
+              {
+                "field_id": "ah_premium",
+                "label": "A/H 溢价（中海油 A vs HK）",
+                "value": 25,
+                "unit": "%",
+                "note": "中海油 A（600938）较 H 股贵 ~25%"
+              }
+            ]
+          },
+          {
+            "object_id": "OILFIELD-LOCATION",
+            "label": "油田地理分布（10 个主力油田）",
+            "source": "中海油 2025 年报 + 2026 H1 业绩说明会 + fixtures/data_oil/regions.json",
+            "fields": [
+              {
+                "field_id": "total_oilfields",
+                "label": "主力油田数",
+                "value": 10
+              },
+              {
+                "field_id": "main_areas",
+                "label": "核心产区",
+                "value": "渤海湾 · 南海西部 · 南海东部 · 东海 · 海外（巴西/圭亚那）"
+              },
+              {
+                "field_id": "of_0_渤中26_6油田",
+                "label": "渤中 26-6 油田（渤海中部）",
+                "value": "高峰 22,300 桶/日",
+                "status": "在产",
+                "year": "2025-02",
+                "operator": "中海油 100%",
+                "note": "全球最大变质岩潜山油田"
+              },
+              {
+                "field_id": "of_1_渤中19_6气田",
+                "label": "渤中 19-6 气田（渤海中部）",
+                "value": "渤海首个千亿方大气田",
+                "status": "天然气",
+                "year": "2024-2025",
+                "operator": "中海油 100%",
+                "note": "“五星连珠”集群"
+              },
+              {
+                "field_id": "of_2_垦利6_1油田亿吨级",
+                "label": "垦利 6-1 油田（亿吨级）（莱州湾北部）",
+                "value": "探明超 1 亿吨",
+                "status": "在产",
+                "year": "2020-2022",
+                "operator": "中海油 100%",
+                "note": "渤海 40 年首个亿吨级"
+              },
+              {
+                "field_id": "of_3_垦利10_2油田群",
+                "label": "垦利 10-2 油田群（渤海中部）",
+                "value": "亿吨级油田群",
+                "status": "在产",
+                "year": "2025",
+                "operator": "中海油 100%",
+                "note": "已贡献产量"
+              },
+              {
+                "field_id": "of_4_流花4_1油田南海深水",
+                "label": "流花 4-1 油田（南海深水）（南海珠江口）",
+                "value": "南海最大深海油田",
+                "status": "在建",
+                "year": "2027",
+                "operator": "中海油 100%",
+                "note": "规划 2027 投产"
+              },
+              {
+                "field_id": "of_5_流花16_2油田",
+                "label": "流花 16-2 油田（南海珠江口）",
+                "value": "首个自营整装深水油田",
+                "status": "在产",
+                "year": "2020-2025",
+                "operator": "中海油 100%",
+                "note": "南海深水旗舰"
+              },
+              {
+                "field_id": "on_stream_2025",
+                "label": "2025 在产 / 天然气 田",
+                "value": "9 个 · 占主力 90%"
+              },
+              {
+                "field_id": "region",
+                "label": "油田地理位置",
+                "value": "中国海域 + 全球 渤海 + 南海 + 海外 · 渤海湾 / 珠江口 / 桑托斯 / 圭亚那",
+                "type": "oil_geo",
+                "province": "中国海域 + 全球",
+                "lat": 38.5,
+                "lng": 119.5,
+                "mines_summary": "公司以中国海域的渤海 / 南海西部 / 南海东部和东海为核心区域；海外资产遍及亚洲 / 非洲 / 北美洲 / 南美洲 / 大洋洲 / 欧洲。中国海域占净证实储量 64.5%、净产量 69.1%（2025 年报）。",
+                "local_industry": "海上油气勘探开发（深海·浅水·天然气）",
+                "advantage": "深水油气开发技术领先，桶油主要成本 27.9 美元（2025）行业最优；2025 年 16 个新项目顺利投产（含渤中 26-6、垦利 10-2、巴西 Buzios7、圭亚那 Yellowtail）。",
+                "mines_geo": [
+                  {
+                    "name": "渤中 26-6 油田（变质岩潜山）",
+                    "status_zh": "在产",
+                    "area": "渤海中部",
+                    "anchor_city": "天津市滨海新区",
+                    "capacity_disp": "高峰 22,300 桶/日（2025）",
+                    "capacity_yi_tons": 200,
+                    "operator": "中海油 100%",
+                    "year": "2025-02",
+                    "client": "中海油 100% · 2025-02",
+                    "lat": 38.55,
+                    "lng": 119.45,
+                    "note": "全球最大变质岩潜山油田，CCUS 示范"
+                  },
+                  {
+                    "name": "渤中 19-6 气田（千亿方大气田）",
+                    "status_zh": "天然气",
+                    "area": "渤海中部",
+                    "anchor_city": "天津市滨海新区",
+                    "capacity_disp": "渤海首个千亿方大气田",
+                    "capacity_yi_tons": 1000,
+                    "operator": "中海油 100%",
+                    "year": "2024-2025",
+                    "client": "中海油 100% · 已投产",
+                    "lat": 38.62,
+                    "lng": 119.32,
+                    "note": "深水气田，\"五星连珠\"集群"
+                  },
+                  {
+                    "name": "垦利 6-1 油田（亿吨级）",
+                    "status_zh": "在产",
+                    "area": "莱州湾北部",
+                    "anchor_city": "山东莱州",
+                    "capacity_disp": "探明超 1 亿吨油当量",
+                    "capacity_yi_tons": 10000,
+                    "operator": "中海油 100%",
+                    "year": "2020-2022",
+                    "client": "中海油 100% · 在产",
+                    "lat": 37.65,
+                    "lng": 119.5,
+                    "note": "渤海 40 年首个亿吨级油田"
+                  },
+                  {
+                    "name": "垦利 10-2 油田群",
+                    "status_zh": "在产",
+                    "area": "渤海中部",
+                    "anchor_city": "山东莱州湾",
+                    "capacity_disp": "亿吨级油田群（2025 投产）",
+                    "capacity_yi_tons": 10000,
+                    "operator": "中海油 100%",
+                    "year": "2025",
+                    "client": "中海油 100% · 2025-06 投产",
+                    "lat": 37.85,
+                    "lng": 119.62,
+                    "note": "深水油田群，已贡献产量"
+                  },
+                  {
+                    "name": "流花 4-1 油田（南海深水）",
+                    "status_zh": "在建",
+                    "area": "南海珠江口盆地",
+                    "anchor_city": "深圳",
+                    "capacity_disp": "南海最大深海油田（计划 2027 投产）",
+                    "capacity_yi_tons": 5000,
+                    "operator": "中海油 100%",
+                    "year": "2027",
+                    "client": "中海油 100% · 规划 2027",
+                    "lat": 20.5,
+                    "lng": 115.5,
+                    "note": "南海珠江口深水"
+                  },
+                  {
+                    "name": "流花 16-2 油田（首个自营深水）",
+                    "status_zh": "在产",
+                    "area": "南海珠江口盆地",
+                    "anchor_city": "深圳",
+                    "capacity_disp": "首个自营整装深水油田",
+                    "capacity_yi_tons": 2000,
+                    "operator": "中海油 100%",
+                    "year": "2020-2025",
+                    "client": "中海油 100% · 在产",
+                    "lat": 20.3,
+                    "lng": 115.7,
+                    "note": "南海深水旗舰项目"
+                  },
+                  {
+                    "name": "深海一号（南海天然气）",
+                    "status_zh": "天然气",
+                    "area": "南海北部",
+                    "anchor_city": "三亚",
+                    "capacity_disp": "深海一号 + 二期（天然气）",
+                    "capacity_yi_tons": 800,
+                    "operator": "中海油 100%",
+                    "year": "2021-2025",
+                    "client": "中海油 100% · 在产",
+                    "lat": 19.8,
+                    "lng": 112,
+                    "note": "南海西部大气区"
+                  },
+                  {
+                    "name": "东海气田群",
+                    "status_zh": "天然气",
+                    "area": "东海盆地",
+                    "anchor_city": "上海",
+                    "capacity_disp": "东海天然气供应基地",
+                    "capacity_yi_tons": 300,
+                    "operator": "中海油 100%",
+                    "year": "1990s-",
+                    "client": "中海油 100% · 在产",
+                    "lat": 28.5,
+                    "lng": 124,
+                    "note": "东海天然气主力"
+                  },
+                  {
+                    "name": "巴西 Buzios 油田",
+                    "status_zh": "在产",
+                    "area": "南大西洋（巴西海域）",
+                    "anchor_city": "里约热内卢",
+                    "capacity_disp": "2025 投产 Buzios7（占股 10%）",
+                    "capacity_yi_tons": 1500,
+                    "operator": "巴西国家石油 + 中海油 10%",
+                    "year": "2025",
+                    "client": "中海油 10% · 2025 投产",
+                    "lat": -22.5,
+                    "lng": -39.8,
+                    "note": "南美巨型深水油田"
+                  },
+                  {
+                    "name": "圭亚那 Yellowtail",
+                    "status_zh": "在产",
+                    "area": "大西洋（圭亚那海域）",
+                    "anchor_city": "乔治敦",
+                    "capacity_disp": "2025 已投产（Stabroek 区块）",
+                    "capacity_yi_tons": 1200,
+                    "operator": "埃克森美孚 + 中海油",
+                    "year": "2025",
+                    "client": "中海油参股 · 2025 投产",
+                    "lat": 7.5,
+                    "lng": -56.5,
+                    "note": "Stabroek 区块"
+                  }
+                ],
+                "source": "中海油 2025 年报 + 2026 H1 业绩说明会 + 公司新闻稿（v1525 油田地理分布）"
+              }
+            ]
+          }
+        ],
+        "factory_source": "v1.5.11 ICPUpdater",
+        "_updated": "2026-10-30"
+      },
+      {
+        "id": "icp-resource-reserves",
+        "kind": "business_objects",
+        "title": "资源储备与接续投入",
+        "objects": [
+          {
+            "name": "中国海油",
+            "object_id": "RESOURCE-RESERVES",
+            "label": "资源储备与接续投入",
+            "source": "2025 年报基线；潞安补充 2026 年中报。不是全部公司截至今日的最新储量。",
+            "fields": [
+              {
+                "field_id": "reserve_basis",
+                "label": "储量基线与口径",
+                "value": "净证实储量 77.7 亿桶油当量，全年净产量 777.3 百万桶油当量；报告口径含权益法核算的储量与产量。",
+                "status": "disclosed",
+                "period_or_as_of": "2025-12-31",
+                "source": {
+                  "doc_id": "中国海洋石油_600938_2025年度报告",
+                  "doc_name": "中国海洋石油_600938_2025年度报告 · PDF第7页",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-03-27/1225036017.PDF#page=7",
+                  "local_extract": "tmp\\a100\\中国海洋石油_600938_2025年度报告.txt"
+                }
+              },
+              {
+                "field_id": "reserve_followup",
+                "label": "接续资源事实与待跟踪项",
+                "value": "分别追踪勘探发现、开发转化、收购处置及价格和技术修订。净证实储量、已开发储量及地质储量分开；勘探开发成本与收购成本分开，弃置支出纳入全周期资金需求。",
+                "status": "tracking_scope",
+                "period_or_as_of": "2025年报；跟踪要求更新于2026-10-28",
+                "source": {
+                  "doc_id": "中国海洋石油_600938_2025年度报告",
+                  "doc_name": "中国海洋石油_600938_2025年度报告 · PDF第7页",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-03-27/1225036017.PDF#page=7",
+                  "local_extract": "tmp\\a100\\中国海洋石油_600938_2025年度报告.txt"
+                }
+              },
+              {
+                "field_id": "reserve_life",
+                "label": "静态储采比（计算）",
+                "value": "约10.0年；按年末净证实储量和全年净产量计算，受未来发现、修订和产量变化影响，不代表固定停产时间。",
+                "status": "computed",
+                "period_or_as_of": "2025-12-31",
+                "source": {
+                  "doc_id": "中国海洋石油_600938_2025年度报告",
+                  "doc_name": "中国海洋石油_600938_2025年度报告 · PDF第7页",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-03-27/1225036017.PDF#page=7",
+                  "local_extract": "tmp\\a100\\中国海洋石油_600938_2025年度报告.txt"
+                },
+                "formula": "7,770 百万桶油当量 ÷ 777.3 百万桶油当量/年 ≈ 10.0 年（储量为年报四舍五入值）"
+              },
+              {
+                "field_id": "reserve_full_cost",
+                "label": "补充资源的全成本",
+                "value": "逐项目记录矿权/股权对价、承担净债务、勘探、建设配套、资本化利息和复垦弃置；注明权益比例、已付款与未付承诺，排除重复计算。",
+                "status": "tracking_scope",
+                "period_or_as_of": "跟踪要求"
+              },
+              {
+                "field_id": "reserve_cash",
+                "label": "资金占用与分红空间",
+                "value": "同时列经营现金流、维持性和接替性投入、扩张投入、购矿付款、债务融资及分红。矿权支出属于资源接续现金需求；利润与折旧不能代替实际现金流。",
+                "status": "tracking_scope",
+                "period_or_as_of": "跟踪要求"
+              },
+              {
+                "field_id": "reserve_gaps",
+                "label": "待补证的项目数据",
+                "value": "各项目最新总预算、后续投入、投产及达产日期、归母权益可采储量和实际现金回报尚未逐项核验；暂不计算统一每吨购入成本或项目IRR。",
+                "status": "pending_verification",
+                "period_or_as_of": "核验状态 2026-10-28"
+              }
+            ]
+          }
+        ],
+        "factory_source": "RESOURCE_RESERVES_20261028",
+        "no": 3
+      },
+      {
+        "id": "icp-stock-finance",
+        "kind": "static_finance_capital",
+        "title": "财务事实（6 期）",
+        "periods": [
+          "2025 年报",
+          "2024 年报",
+          "2023 年报",
+          "2022 年报",
+          "2021 年报",
+          "2020 年报"
+        ],
+        "rows": [],
+        "table": [
+          {
+            "label": "营业收入",
+            "key": "revenue",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 3982.2,
+                "display": "3,982.20 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 4205.06,
+                "display": "4,205.06 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 4166.09,
+                "display": "4,166.09 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 4222.3,
+                "display": "4,222.30 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 2461.11,
+                "display": "2,461.11 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 1553.72,
+                "display": "1,553.72 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "归母净利润",
+            "key": "net_income_parent",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 1220.82,
+                "display": "1,220.82 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 1379.36,
+                "display": "1,379.36 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 1238.43,
+                "display": "1,238.43 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 1417,
+                "display": "1,417.00 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 703.2,
+                "display": "703.20 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 249.56,
+                "display": "249.56 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "基本每股收益",
+            "key": "eps",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 2.57,
+                "display": "2.57 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 2.9,
+                "display": "2.90 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 2.6,
+                "display": "2.60 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 3.03,
+                "display": "3.03 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 1.57,
+                "display": "1.57 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 0.56,
+                "display": "0.56 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "每股净资产",
+            "key": "bps",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 16.889349404172,
+                "display": "16.89 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 15.727934435864,
+                "display": "15.73 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 14.024545452419,
+                "display": "14.02 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 12.564329437412,
+                "display": "12.56 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 10.118082591914,
+                "display": "10.12 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 9.124940456412,
+                "display": "9.12 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "ROE（净资产收益率）",
+            "key": "roe",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 15.749488162921,
+                "display": "15.75%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 19.508193707244,
+                "display": "19.51%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 19.599008678808,
+                "display": "19.60%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 26.287132661902,
+                "display": "26.29%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 15.376877829044,
+                "display": "15.38%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 5.659630681657,
+                "display": "5.66%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "毛利率",
+            "key": "gross_margin",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 77.922002912963,
+                "display": "77.92%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 79.01052541462,
+                "display": "79.01%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 73.895907193556,
+                "display": "73.90%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 86.409539824266,
+                "display": "86.41%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 74.944232480466,
+                "display": "74.94%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 92.488350539351,
+                "display": "92.49%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "销售净利率",
+            "key": "net_margin",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 30.6734970619,
+                "display": "30.67%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 32.8133248991,
+                "display": "32.81%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 29.785722344,
+                "display": "29.79%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 33.5544608389,
+                "display": "33.55%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 28.5671912267,
+                "display": "28.57%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 16.0620961306,
+                "display": "16.06%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "投入资本回报率",
+            "key": "roic",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 13.704552075154,
+                "display": "13.70%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 15.728675333235,
+                "display": "15.73%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 14.919144747978,
+                "display": "14.92%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 18.74068421352,
+                "display": "18.74%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 10.333601029246,
+                "display": "10.33%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 3.66358871974,
+                "display": "3.66%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "资产负债率",
+            "key": "debt_ratio",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 26.7054386701,
+                "display": "26.71%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 29.0495616223,
+                "display": "29.05%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 33.5841956726,
+                "display": "33.58%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 35.590631529,
+                "display": "35.59%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 38.7242568675,
+                "display": "38.72%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 39.8384804686,
+                "display": "39.84%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "每股经营现金流",
+            "key": "ocf_per_share",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 4.398110717094,
+                "display": "4.40 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 4.647406140438,
+                "display": "4.65 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 4.409444377392,
+                "display": "4.41 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 4.321799146756,
+                "display": "4.32 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 3.312461969905,
+                "display": "3.31 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 1.844181223439,
+                "display": "1.84 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          }
+        ],
+        "boundary": [
+          "数据源：交易所披露的定期报告（akshare 结构化整理）；单位为人民币亿元/元与百分比。",
+          "未披露字段显示「公司未单独披露」，不推测、不插值。"
+        ],
+        "meta": {
+          "fetched_at": "2026-12-23",
+          "source": "akshare 财务摘要"
+        },
+        "no": 4
+      },
+      {
+        "id": "icp-stock-valuation",
+        "kind": "market_capital",
+        "title": "估值事实（当前 vs 近五年分位）",
+        "fields": [
+          {
+            "fieldId": "valuation:市净率",
+            "label": "PB",
+            "value": "1.04倍（近5年分位 53.8%）｜区间 0.65~1.68",
+            "period": null,
+            "asOf": "2026-12-22",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 913 个交易日"
+          },
+          {
+            "fieldId": "valuation:总市值",
+            "label": "总市值",
+            "value": "10,266.47亿元（近5年分位 80.7%）｜区间 3585.19~14496.64",
+            "period": null,
+            "asOf": "2026-12-22",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 913 个交易日"
+          },
+          {
+            "fieldId": "valuation:市盈率(TTM)",
+            "label": "PE（TTM）",
+            "value": "6.33倍（近5年分位 62.0%）｜区间 3.3~10.74",
+            "period": null,
+            "asOf": "2026-12-22",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 913 个交易日"
+          }
+        ],
+        "boundary": [
+          "分位 = 当前值在近五年日度样本中的百分位（数值越低，表示当前值相对自身历史处于更低的分位区间）。这是事实描述，不构成评级或买卖建议。"
+        ],
+        "meta": {
+          "fetched_at": "2026-12-23"
+        },
+        "no": 5
+      },
+      {
+        "id": "icp-period-facts",
+        "no": 6,
+        "kind": "period_facts",
+        "title": "本期事实更新",
+        "items": [
+          {
+            "text": "公司披露董事会 / 股东大会相关治理文件。",
+            "eventId": "em:AN202612231833044831",
+            "sourceUrl": "https://data.eastmoney.com/notices/detail/00883/AN202612231833044831.html"
+          },
+          {
+            "text": "公司披露股份回购相关材料。",
+            "eventId": "emnews:202611303942549061",
+            "sourceUrl": "http://finance.eastmoney.com/a/202611303942549061.html"
+          }
+        ]
+      },
+      {
+        "id": "icp-financials",
+        "no": 7,
+        "kind": "financials",
+        "title": "财务与经营数据",
+        "updates": [
+          {
+            "metricId": "revenue",
+            "metricName": "营业收入",
+            "periodLabel": "2026 H1",
+            "valueText": "2426.6 亿元",
+            "comparisonText": "上年同期 2076.08 亿元 · 同比 +16.9%",
+            "publishedAt": "2026-09-21T12:36:16.295457+00:00",
+            "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0826/2026082601039_c.pdf",
+            "sourceDocumentId": "local:中海油HK_00883_2026年中期报告.pdf"
+          },
+          {
+            "metricId": "eps",
+            "metricName": "基本每股收益",
+            "periodLabel": "2026 H1",
+            "valueText": "1.81 元",
+            "comparisonText": "上年同期 1.46 元 · 同比 +23.4%",
+            "publishedAt": "2026-09-21T12:36:16.295457+00:00",
+            "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0826/2026082601039_c.pdf",
+            "sourceDocumentId": "local:中海油HK_00883_2026年中期报告.pdf"
+          }
+        ],
+        "snapshot": [
+          {
+            "fieldId": "revenue",
+            "label": "营业收入",
+            "value": "2426.6 亿元",
+            "period": "2026 H1",
+            "asOf": null,
+            "source": "公司定期报告",
+            "sourceKind": "company_disclosure",
+            "freshness": "fresh",
+            "basis": null
+          }
+        ]
+      },
+      {
+        "id": "icp-market-capital",
+        "no": 8,
+        "kind": "market_capital",
+        "title": "市场与资本事实",
+        "fields": [
+          {
+            "fieldId": "dividend",
+            "label": "最近现金分红",
+            "value": "分红回购掀热潮  A股市场正从“重融资”转向“重回报”",
+            "period": null,
+            "asOf": "2026-11-30",
+            "source": "公司公告",
+            "sourceKind": "company_disclosure",
+            "freshness": "fresh",
+            "basis": null
+          }
+        ]
+      },
+      {
+        "id": "icp-topics",
+        "no": 9,
+        "kind": "topics",
+        "title": "近期主题",
+        "topics": [
+          {
+            "id": "regulation_litigation",
+            "name": "监管与诉讼",
+            "eventCount": 5,
+            "sourceCount": 2,
+            "rangeStart": "2026-11-24",
+            "rangeEnd": "2026-12-23",
+            "status": null,
+            "detail": "5 事件 · 2 来源 · 11-24 ~ 12-23"
+          },
+          {
+            "id": "governance",
+            "name": "公司治理",
+            "eventCount": 4,
+            "sourceCount": 2,
+            "rangeStart": "2026-12-02",
+            "rangeEnd": "2026-12-23",
+            "status": null,
+            "detail": "4 事件 · 2 来源 · 12-02 ~ 12-23"
+          },
+          {
+            "id": "operations",
+            "name": "经营进展",
+            "eventCount": 2,
+            "sourceCount": 1,
+            "rangeStart": "2026-12-03",
+            "rangeEnd": "2026-12-03",
+            "status": null,
+            "detail": "2 事件 · 1 来源 · 12-03 ~ 12-03"
+          }
+        ]
+      },
+      {
+        "id": "icp-timeline",
+        "no": 10,
+        "kind": "timeline",
+        "title": "动态事实记录"
+      }
+    ],
+    "toc": [
+      {
+        "id": "icp-overview",
+        "no": 1,
+        "label": "公司与披露概览"
+      },
+      {
+        "id": "icp-business-objects",
+        "no": 2,
+        "label": "关键业务对象"
+      },
+      {
+        "id": "icp-resource-reserves",
+        "no": 3,
+        "label": "资源储备与接续投入"
+      },
+      {
+        "id": "icp-stock-finance",
+        "no": 4,
+        "label": "财务事实（6 期）"
+      },
+      {
+        "id": "icp-stock-valuation",
+        "no": 5,
+        "label": "估值事实（当前 vs 近五年分位）"
+      },
+      {
+        "id": "icp-period-facts",
+        "no": 6,
+        "label": "本期事实更新"
+      },
+      {
+        "id": "icp-financials",
+        "no": 7,
+        "label": "财务与经营数据"
+      },
+      {
+        "id": "icp-market-capital",
+        "no": 8,
+        "label": "市场与资本事实"
+      },
+      {
+        "id": "icp-topics",
+        "no": 9,
+        "label": "近期主题"
+      },
+      {
+        "id": "icp-timeline",
+        "no": 10,
+        "label": "动态事实记录"
+      }
+    ]
+  },
+  "businessObjects": [
+    {
+      "object_id": "CNOOC-PRODUCTION",
+      "label": "产量增长（5 年连续增长）",
+      "source": "2025 年报 + 2026 H1 业绩说明会",
+      "fields": [
+        {
+          "field_id": "production_2020",
+          "label": "2020 净产量",
+          "value": 528,
+          "unit": "百万桶油当量"
+        },
+        {
+          "field_id": "production_2025",
+          "label": "2025 净产量",
+          "value": 670,
+          "unit": "百万桶油当量",
+          "yoy_pct": 7,
+          "note": "超额完成 650-660 目标"
+        },
+        {
+          "field_id": "production_2026h1",
+          "label": "2026 H1 净产量",
+          "value": 340,
+          "unit": "百万桶油当量",
+          "yoy_pct": 6,
+          "source": "2026 H1 业绩说明会"
+        },
+        {
+          "field_id": "production_target_2026",
+          "label": "2026 全年目标",
+          "value": 700,
+          "unit": "百万桶油当量",
+          "note": "管理层上调"
+        }
+      ]
+    },
+    {
+      "object_id": "CNOOC-COST",
+      "label": "桶油成本（行业领先 ~28 美元）",
+      "source": "2026 H1 业绩说明会",
+      "fields": [
+        {
+          "field_id": "cost_2025",
+          "label": "2025 桶油主要成本",
+          "value": 28,
+          "unit": "美元/桶",
+          "note": "远低于全球同业 35-40 美元"
+        },
+        {
+          "field_id": "cost_2026h1",
+          "label": "2026 H1 桶油主要成本",
+          "value": 28,
+          "unit": "美元/桶",
+          "yoy_pct": 0,
+          "source": "2026 H1 业绩说明会"
+        },
+        {
+          "field_id": "cost_structure",
+          "label": "成本结构",
+          "value": "作业费 35% / 折旧折耗 30% / 销售管理 10% / 税金 15% / 其他 10%"
+        },
+        {
+          "field_id": "breakeven_oil_price",
+          "label": "盈亏平衡油价",
+          "value": "约 40 美元/桶",
+          "note": "油价 60+ 就有健康利润"
+        }
+      ]
+    },
+    {
+      "object_id": "CNOOC-CAPEX",
+      "label": "资本支出 + 深海项目",
+      "source": "2025 年报 + 2026 H1 业绩说明会",
+      "fields": [
+        {
+          "field_id": "capex_2025",
+          "label": "2025 资本支出",
+          "value": 1140,
+          "unit": "亿元",
+          "yoy_pct": 5
+        },
+        {
+          "field_id": "capex_2026",
+          "label": "2026 资本支出预算",
+          "value": 1200,
+          "unit": "亿元",
+          "yoy_pct": 5,
+          "source": "2026 H1 业绩说明会"
+        },
+        {
+          "field_id": "deep_water_project_1",
+          "label": "流花 4-1 油田",
+          "value": "2027 投产",
+          "unit": "深海",
+          "note": "南海最大深海油田"
+        },
+        {
+          "field_id": "deep_water_project_2",
+          "label": "渤海垦利 6-1 油田",
+          "value": "2027 投产",
+          "unit": "浅水",
+          "note": "渤海湾主力油田"
+        },
+        {
+          "field_id": "deep_water_share",
+          "label": "深海项目占总产量占比（2027 预计）",
+          "value": 35,
+          "unit": "%"
+        }
+      ]
+    },
+    {
+      "object_id": "CNOOC-RESERVE",
+      "label": "储量（5 年替代率持续 >100%）",
+      "source": "2025 年报",
+      "fields": [
+        {
+          "field_id": "reserve_replacement_2021",
+          "label": "2021 储量替代率",
+          "value": 162,
+          "unit": "%"
+        },
+        {
+          "field_id": "reserve_replacement_2022",
+          "label": "2022 储量替代率",
+          "value": 133,
+          "unit": "%"
+        },
+        {
+          "field_id": "reserve_replacement_2023",
+          "label": "2023 储量替代率",
+          "value": 145,
+          "unit": "%"
+        },
+        {
+          "field_id": "reserve_replacement_2024",
+          "label": "2024 储量替代率",
+          "value": 138,
+          "unit": "%"
+        },
+        {
+          "field_id": "reserve_replacement_2025",
+          "label": "2025 储量替代率",
+          "value": 152,
+          "unit": "%"
+        },
+        {
+          "field_id": "reserve_life",
+          "label": "储量替代寿命",
+          "value": 10.5,
+          "unit": "年"
+        }
+      ]
+    },
+    {
+      "object_id": "CNOOC-DIVIDEND",
+      "label": "派息率 + A/H 溢价",
+      "source": "2025 年报",
+      "fields": [
+        {
+          "field_id": "payout_2025",
+          "label": "2025 派息率",
+          "value": 50,
+          "unit": "%",
+          "source": "2025 年报",
+          "note": "管理层承诺 50%+ ，2026 可能上调"
+        },
+        {
+          "field_id": "absolute_dividend_2025",
+          "label": "2025 现金派息",
+          "value": 700,
+          "unit": "亿港元",
+          "note": "对应 A 股股息率 6%+"
+        },
+        {
+          "field_id": "ah_premium",
+          "label": "A/H 溢价（中海油 A vs HK）",
+          "value": 25,
+          "unit": "%",
+          "note": "中海油 A（600938）较 H 股贵 ~25%"
+        }
+      ]
+    },
+    {
+      "object_id": "OILFIELD-LOCATION",
+      "label": "油田地理分布（10 个主力油田）",
+      "source": "中海油 2025 年报 + 2026 H1 业绩说明会 + fixtures/data_oil/regions.json",
+      "fields": [
+        {
+          "field_id": "total_oilfields",
+          "label": "主力油田数",
+          "value": 10
+        },
+        {
+          "field_id": "main_areas",
+          "label": "核心产区",
+          "value": "渤海湾 · 南海西部 · 南海东部 · 东海 · 海外（巴西/圭亚那）"
+        },
+        {
+          "field_id": "of_0_渤中26_6油田",
+          "label": "渤中 26-6 油田（渤海中部）",
+          "value": "高峰 22,300 桶/日",
+          "status": "在产",
+          "year": "2025-02",
+          "operator": "中海油 100%",
+          "note": "全球最大变质岩潜山油田"
+        },
+        {
+          "field_id": "of_1_渤中19_6气田",
+          "label": "渤中 19-6 气田（渤海中部）",
+          "value": "渤海首个千亿方大气田",
+          "status": "天然气",
+          "year": "2024-2025",
+          "operator": "中海油 100%",
+          "note": "“五星连珠”集群"
+        },
+        {
+          "field_id": "of_2_垦利6_1油田亿吨级",
+          "label": "垦利 6-1 油田（亿吨级）（莱州湾北部）",
+          "value": "探明超 1 亿吨",
+          "status": "在产",
+          "year": "2020-2022",
+          "operator": "中海油 100%",
+          "note": "渤海 40 年首个亿吨级"
+        },
+        {
+          "field_id": "of_3_垦利10_2油田群",
+          "label": "垦利 10-2 油田群（渤海中部）",
+          "value": "亿吨级油田群",
+          "status": "在产",
+          "year": "2025",
+          "operator": "中海油 100%",
+          "note": "已贡献产量"
+        },
+        {
+          "field_id": "of_4_流花4_1油田南海深水",
+          "label": "流花 4-1 油田（南海深水）（南海珠江口）",
+          "value": "南海最大深海油田",
+          "status": "在建",
+          "year": "2027",
+          "operator": "中海油 100%",
+          "note": "规划 2027 投产"
+        },
+        {
+          "field_id": "of_5_流花16_2油田",
+          "label": "流花 16-2 油田（南海珠江口）",
+          "value": "首个自营整装深水油田",
+          "status": "在产",
+          "year": "2020-2025",
+          "operator": "中海油 100%",
+          "note": "南海深水旗舰"
+        },
+        {
+          "field_id": "on_stream_2025",
+          "label": "2025 在产 / 天然气 田",
+          "value": "9 个 · 占主力 90%"
+        },
+        {
+          "field_id": "region",
+          "label": "油田地理位置",
+          "value": "中国海域 + 全球 渤海 + 南海 + 海外 · 渤海湾 / 珠江口 / 桑托斯 / 圭亚那",
+          "type": "oil_geo",
+          "province": "中国海域 + 全球",
+          "lat": 38.5,
+          "lng": 119.5,
+          "mines_summary": "公司以中国海域的渤海 / 南海西部 / 南海东部和东海为核心区域；海外资产遍及亚洲 / 非洲 / 北美洲 / 南美洲 / 大洋洲 / 欧洲。中国海域占净证实储量 64.5%、净产量 69.1%（2025 年报）。",
+          "local_industry": "海上油气勘探开发（深海·浅水·天然气）",
+          "advantage": "深水油气开发技术领先，桶油主要成本 27.9 美元（2025）行业最优；2025 年 16 个新项目顺利投产（含渤中 26-6、垦利 10-2、巴西 Buzios7、圭亚那 Yellowtail）。",
+          "mines_geo": [
+            {
+              "name": "渤中 26-6 油田（变质岩潜山）",
+              "status_zh": "在产",
+              "area": "渤海中部",
+              "anchor_city": "天津市滨海新区",
+              "capacity_disp": "高峰 22,300 桶/日（2025）",
+              "capacity_yi_tons": 200,
+              "operator": "中海油 100%",
+              "year": "2025-02",
+              "client": "中海油 100% · 2025-02",
+              "lat": 38.55,
+              "lng": 119.45,
+              "note": "全球最大变质岩潜山油田，CCUS 示范"
+            },
+            {
+              "name": "渤中 19-6 气田（千亿方大气田）",
+              "status_zh": "天然气",
+              "area": "渤海中部",
+              "anchor_city": "天津市滨海新区",
+              "capacity_disp": "渤海首个千亿方大气田",
+              "capacity_yi_tons": 1000,
+              "operator": "中海油 100%",
+              "year": "2024-2025",
+              "client": "中海油 100% · 已投产",
+              "lat": 38.62,
+              "lng": 119.32,
+              "note": "深水气田，\"五星连珠\"集群"
+            },
+            {
+              "name": "垦利 6-1 油田（亿吨级）",
+              "status_zh": "在产",
+              "area": "莱州湾北部",
+              "anchor_city": "山东莱州",
+              "capacity_disp": "探明超 1 亿吨油当量",
+              "capacity_yi_tons": 10000,
+              "operator": "中海油 100%",
+              "year": "2020-2022",
+              "client": "中海油 100% · 在产",
+              "lat": 37.65,
+              "lng": 119.5,
+              "note": "渤海 40 年首个亿吨级油田"
+            },
+            {
+              "name": "垦利 10-2 油田群",
+              "status_zh": "在产",
+              "area": "渤海中部",
+              "anchor_city": "山东莱州湾",
+              "capacity_disp": "亿吨级油田群（2025 投产）",
+              "capacity_yi_tons": 10000,
+              "operator": "中海油 100%",
+              "year": "2025",
+              "client": "中海油 100% · 2025-06 投产",
+              "lat": 37.85,
+              "lng": 119.62,
+              "note": "深水油田群，已贡献产量"
+            },
+            {
+              "name": "流花 4-1 油田（南海深水）",
+              "status_zh": "在建",
+              "area": "南海珠江口盆地",
+              "anchor_city": "深圳",
+              "capacity_disp": "南海最大深海油田（计划 2027 投产）",
+              "capacity_yi_tons": 5000,
+              "operator": "中海油 100%",
+              "year": "2027",
+              "client": "中海油 100% · 规划 2027",
+              "lat": 20.5,
+              "lng": 115.5,
+              "note": "南海珠江口深水"
+            },
+            {
+              "name": "流花 16-2 油田（首个自营深水）",
+              "status_zh": "在产",
+              "area": "南海珠江口盆地",
+              "anchor_city": "深圳",
+              "capacity_disp": "首个自营整装深水油田",
+              "capacity_yi_tons": 2000,
+              "operator": "中海油 100%",
+              "year": "2020-2025",
+              "client": "中海油 100% · 在产",
+              "lat": 20.3,
+              "lng": 115.7,
+              "note": "南海深水旗舰项目"
+            },
+            {
+              "name": "深海一号（南海天然气）",
+              "status_zh": "天然气",
+              "area": "南海北部",
+              "anchor_city": "三亚",
+              "capacity_disp": "深海一号 + 二期（天然气）",
+              "capacity_yi_tons": 800,
+              "operator": "中海油 100%",
+              "year": "2021-2025",
+              "client": "中海油 100% · 在产",
+              "lat": 19.8,
+              "lng": 112,
+              "note": "南海西部大气区"
+            },
+            {
+              "name": "东海气田群",
+              "status_zh": "天然气",
+              "area": "东海盆地",
+              "anchor_city": "上海",
+              "capacity_disp": "东海天然气供应基地",
+              "capacity_yi_tons": 300,
+              "operator": "中海油 100%",
+              "year": "1990s-",
+              "client": "中海油 100% · 在产",
+              "lat": 28.5,
+              "lng": 124,
+              "note": "东海天然气主力"
+            },
+            {
+              "name": "巴西 Buzios 油田",
+              "status_zh": "在产",
+              "area": "南大西洋（巴西海域）",
+              "anchor_city": "里约热内卢",
+              "capacity_disp": "2025 投产 Buzios7（占股 10%）",
+              "capacity_yi_tons": 1500,
+              "operator": "巴西国家石油 + 中海油 10%",
+              "year": "2025",
+              "client": "中海油 10% · 2025 投产",
+              "lat": -22.5,
+              "lng": -39.8,
+              "note": "南美巨型深水油田"
+            },
+            {
+              "name": "圭亚那 Yellowtail",
+              "status_zh": "在产",
+              "area": "大西洋（圭亚那海域）",
+              "anchor_city": "乔治敦",
+              "capacity_disp": "2025 已投产（Stabroek 区块）",
+              "capacity_yi_tons": 1200,
+              "operator": "埃克森美孚 + 中海油",
+              "year": "2025",
+              "client": "中海油参股 · 2025 投产",
+              "lat": 7.5,
+              "lng": -56.5,
+              "note": "Stabroek 区块"
+            }
+          ],
+          "source": "中海油 2025 年报 + 2026 H1 业绩说明会 + 公司新闻稿（v1525 油田地理分布）"
+        }
+      ]
+    }
+  ]
+}

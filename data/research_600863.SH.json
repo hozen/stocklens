@@ -1,0 +1,2895 @@
+{
+  "security": {
+    "id": "600863.SH",
+    "name": "内蒙华电",
+    "ticker": "600863.SH"
+  },
+  "demo": false,
+  "mode": "first_visit",
+  "window": {
+    "label": "近 30 天研究动态",
+    "currentStart": "2026-08-20T08:30:00+00:00",
+    "currentEnd": "2026-09-19T08:30:00+00:00",
+    "lastViewedAt": null
+  },
+  "summary": {
+    "primaryEventCount": 26,
+    "dataChangeCount": 3,
+    "latestUpdatedAt": "2026-12-23T09:17:36.850521+00:00"
+  },
+  "headerText": "近 30 天研究动态：26 个独立事件 · 3 项数据更新",
+  "latestUpdatedText": "2026-12-23 17:17",
+  "materialSummaries": [
+    {
+      "text": "公司披露投资者活动 / 业绩说明会材料（2026-11-12）。",
+      "eventId": "em:AN202611111831629078",
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600863/AN202611111831629078.html"
+    },
+    {
+      "text": "公司披露董事会 / 股东大会相关治理文件。",
+      "eventId": "emnews:202612173958250044",
+      "sourceUrl": "https://finance.eastmoney.com/a/202612173958250044.html"
+    },
+    {
+      "text": "公司披露融资或资本运作相关材料。",
+      "eventId": "emnews:202612233962238398",
+      "sourceUrl": "https://finance.eastmoney.com/a/202612233962238398.html"
+    }
+  ],
+  "snapshot": {
+    "available": true,
+    "maxFields": 8,
+    "financial": [
+      {
+        "fieldId": "revenue",
+        "label": "营业收入",
+        "value": "90.3048 亿元",
+        "period": "2026 H1",
+        "asOf": null,
+        "source": "公司定期报告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      }
+    ],
+    "market": [],
+    "actions": [
+      {
+        "fieldId": "dividend",
+        "label": "最近现金分红",
+        "value": "内蒙华电 分红公告：2025年度 每股 0.22 元/股",
+        "period": null,
+        "asOf": "2026-05-21",
+        "source": "公司公告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      }
+    ],
+    "fields": [
+      {
+        "fieldId": "revenue",
+        "label": "营业收入",
+        "value": "90.3048 亿元",
+        "period": "2026 H1",
+        "asOf": null,
+        "source": "公司定期报告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      },
+      {
+        "fieldId": "dividend",
+        "label": "最近现金分红",
+        "value": "内蒙华电 分红公告：2025年度 每股 0.22 元/股",
+        "period": null,
+        "asOf": "2026-05-21",
+        "source": "公司公告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      }
+    ]
+  },
+  "supportingMaterials": [
+    {
+      "id": "filing",
+      "label": "公司原始披露",
+      "count": 5,
+      "moreCount": 2,
+      "items": [
+        {
+          "eventId": "em:AN202612151832741624",
+          "date": "12-16",
+          "title": "股份回购公告",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/600863/AN202612151832741624.html"
+        },
+        {
+          "eventId": "em:AN202611131831699105",
+          "date": "11-14",
+          "title": "内蒙古蒙电华能热电股份有限公司关于百瑞信托有限责任公司2026年度第一期华能蒙电定向资产支持票据信托(类REITs)成立",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/600863/AN202611131831699105.html"
+        },
+        {
+          "eventId": "em:AN202611131831690376",
+          "date": "11-14",
+          "title": "内蒙古蒙电华能热电股份有限公司关于变更签字注册会计师",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/600863/AN202611131831690376.html"
+        }
+      ]
+    },
+    {
+      "id": "financial",
+      "label": "定期报告",
+      "count": 1,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "local:内蒙华电_600863_2026年半年度报告.pdf",
+          "date": "09-21",
+          "title": "半年度报告披露",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225517123.PDF"
+        }
+      ]
+    },
+    {
+      "id": "report",
+      "label": "机构材料",
+      "count": 1,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "emreport:AP202610291831145262",
+          "date": "10-29",
+          "title": "盈利阶段性承压，股息成长共振向上",
+          "sourceUrl": "https://data.eastmoney.com/report/info/AP202610291831145262.html"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "label": "相关报道",
+      "count": 17,
+      "moreCount": 14,
+      "items": [
+        {
+          "eventId": "emnews:202612233962238398",
+          "date": "12-23",
+          "title": "并购重组经典回眸丨央国企专业化整合的可复制路径",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612233962238398.html"
+        },
+        {
+          "eventId": "emnews:202612233962117087",
+          "date": "12-23",
+          "title": "今年以来定增累计募资5551.88亿元",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612233962117087.html"
+        },
+        {
+          "eventId": "emnews:202612213960093528",
+          "date": "12-21",
+          "title": "8家公司募资超百亿元",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612213960093528.html"
+        }
+      ]
+    },
+    {
+      "id": "echo",
+      "label": "ABC 材料",
+      "count": 3,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "local:内蒙华电_月报_2026年10月.pdf",
+          "date": "10-30",
+          "title": "内蒙华电 2026年10月跟踪月报",
+          "sourceUrl": "内蒙华电_月报_2026年10月.pdf"
+        },
+        {
+          "eventId": "local:内蒙华电_月报_2026年9月.pdf",
+          "date": "10-12",
+          "title": "内蒙华电 2026年9月跟踪月报",
+          "sourceUrl": "内蒙华电_月报_2026年9月.pdf"
+        },
+        {
+          "eventId": "local:内蒙华电_月报_2026年8月.pdf",
+          "date": "09-21",
+          "title": "内蒙华电 2026年8月跟踪月报",
+          "sourceUrl": "内蒙华电_月报_2026年8月.pdf"
+        }
+      ]
+    }
+  ],
+  "supportingTotal": 27,
+  "excludedMarketTrading": [
+    "emnews:202612233961797026",
+    "emnews:202612223960808139",
+    "emnews:202612193959534559",
+    "emnews:202612183958445142",
+    "emnews:202612173957355194",
+    "emnews:202612163956320039",
+    "emnews:202612153955146128",
+    "emnews:202612143954889855",
+    "emnews:202612123954113436",
+    "emnews:202612113952856460",
+    "emnews:202612103951685616",
+    "emnews:202612093950621577",
+    "emnews:202612083949437382",
+    "emnews:202612053948299398",
+    "emnews:202612043947041588",
+    "emnews:202612033945934141",
+    "emnews:202612023944721086",
+    "emnews:202612013943472982",
+    "emnews:202611283942209575",
+    "emnews:202611273941190972",
+    "emnews:202611263940133475",
+    "emnews:202611253939024077",
+    "emnews:202611243937816788",
+    "emnews:202611233937577395",
+    "emnews:202611213936662364",
+    "emnews:202611203935537453",
+    "emnews:202611193934903845",
+    "emnews:202611193934887091",
+    "emnews:202611193934871566",
+    "emnews:202611193934874226",
+    "emnews:202611193934868425",
+    "emnews:202611193934869610",
+    "emnews:202611193934869710",
+    "emnews:202611193934506377",
+    "emnews:202611183933383976",
+    "emnews:202611173932344010",
+    "emnews:202611143931126571",
+    "emnews:202611133930584693",
+    "emnews:202611133930584593",
+    "emnews:202611133930208495",
+    "emnews:202611123928929814",
+    "emnews:202611113927857172",
+    "emnews:202611103926833186"
+  ],
+  "dataUpdates": [
+    {
+      "metricId": "revenue",
+      "metricName": "营业收入",
+      "periodLabel": "2026 H1",
+      "valueText": "90.3048 亿元",
+      "comparisonText": "上年同期 106.296 亿元 · 同比 +9%",
+      "publishedAt": "2026-09-21T12:36:16.430457+00:00",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225517123.PDF",
+      "sourceDocumentId": "local:内蒙华电_600863_2026年半年度报告.pdf"
+    },
+    {
+      "metricId": "eps",
+      "metricName": "基本每股收益",
+      "periodLabel": "2026 H1",
+      "valueText": "0.19 元",
+      "comparisonText": "上年同期 0.26 元 · 同比 +0.23%",
+      "publishedAt": "2026-09-21T12:36:16.430457+00:00",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225517123.PDF",
+      "sourceDocumentId": "local:内蒙华电_600863_2026年半年度报告.pdf"
+    },
+    {
+      "metricId": "roe",
+      "metricName": "加权平均净资产收益率",
+      "periodLabel": "2026 H1",
+      "valueText": "7.49%",
+      "comparisonText": "上年同期 9.3% · 同比 +8.91%",
+      "publishedAt": "2026-09-21T12:36:16.430457+00:00",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225517123.PDF",
+      "sourceDocumentId": "local:内蒙华电_600863_2026年半年度报告.pdf"
+    }
+  ],
+  "dataUpdatesHidden": 0,
+  "hotTopics": [
+    {
+      "id": "capital_operations",
+      "name": "融资与资本运作",
+      "eventCount": 9,
+      "sourceCount": 1,
+      "rangeStart": "2026-12-08",
+      "rangeEnd": "2026-12-23",
+      "status": null,
+      "detail": "9 事件 · 1 来源 · 12-08 ~ 12-23"
+    },
+    {
+      "id": "financial_results",
+      "name": "业绩披露",
+      "eventCount": 3,
+      "sourceCount": 3,
+      "rangeStart": "2026-09-21",
+      "rangeEnd": "2026-11-12",
+      "status": null,
+      "detail": "3 事件 · 3 来源 · 09-21 ~ 11-12"
+    },
+    {
+      "id": "management_communication",
+      "name": "管理层沟通",
+      "eventCount": 2,
+      "sourceCount": 2,
+      "rangeStart": "2026-11-11",
+      "rangeEnd": "2026-11-12",
+      "status": null,
+      "detail": "2 事件 · 2 来源 · 11-11 ~ 11-12"
+    }
+  ],
+  "sourceFilters": [
+    {
+      "id": "all",
+      "name": "全部",
+      "count": 26
+    },
+    {
+      "id": "filing",
+      "name": "公司公告",
+      "count": 4
+    },
+    {
+      "id": "financial",
+      "name": "财报",
+      "count": 1
+    },
+    {
+      "id": "report",
+      "name": "研报",
+      "count": 1
+    },
+    {
+      "id": "news",
+      "name": "新闻",
+      "count": 17
+    },
+    {
+      "id": "echo",
+      "name": "ABC",
+      "count": 3
+    }
+  ],
+  "timeline": [
+    {
+      "eventId": "emnews:202612233962238398",
+      "clusterId": "emnews:202612233962238398",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "并购重组经典回眸丨央国企专业化整合的可复制路径",
+      "originalTitle": "并购重组经典回眸丨央国企专业化整合的可复制路径",
+      "summary": "公司披露融资或资本运作相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T14:11:40+00:00",
+      "availableAt": "2026-12-23T14:11:40+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.849298+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612233962238398.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "capital_operations"
+      ],
+      "topics": [
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612233962117087",
+      "clusterId": "emnews:202612233962117087",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "今年以来定增累计募资5551.88亿元",
+      "originalTitle": "今年以来定增累计募资5551.88亿元",
+      "summary": "公司披露融资或资本运作相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T09:33:00+00:00",
+      "availableAt": "2026-12-23T09:33:00+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.849319+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612233962117087.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "capital_operations"
+      ],
+      "topics": [
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612213960093528",
+      "clusterId": "emnews:202612213960093528",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "8家公司募资超百亿元",
+      "originalTitle": "年内定增募资排行榜：8家公司募资超百亿元",
+      "summary": "公司披露融资或资本运作相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-21",
+      "publishedAt": "2026-12-21T11:25:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.849388+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.849388+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213960093528.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "capital_operations"
+      ],
+      "topics": [
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612183959087712",
+      "clusterId": "emnews:202612183959087712",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "公用事业行业今日净流入资金14.20亿元，华电辽能等7股净流入资金超5000万元",
+      "originalTitle": "公用事业行业今日净流入资金14.20亿元，华电辽能等7股净流入资金超5000万元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-19",
+      "publishedAt": "2026-12-18T17:11:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.849427+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.849427+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612183959087712.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612183958820697",
+      "clusterId": "emnews:202612183958820697",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "年内207家公司实施定增，合计募资5504.57亿元",
+      "originalTitle": "年内207家公司实施定增，合计募资5504.57亿元",
+      "summary": "公司披露融资或资本运作相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-18T09:28:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.849445+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.849445+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612183958820697.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "capital_operations"
+      ],
+      "topics": [
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612173958250044",
+      "clusterId": "emnews:202612173958250044",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "信长星、刘小涛会见中国华能集团董事长白勇、总经理钟国东",
+      "originalTitle": "信长星、刘小涛会见中国华能集团董事长白勇、总经理钟国东",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-17T22:28:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.849482+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.849482+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612173958250044.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612173957729488",
+      "clusterId": "emnews:202612173957729488",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "今年以来206家公司完成定增，募资总额5503.10亿元",
+      "originalTitle": "今年以来206家公司完成定增，募资总额5503.10亿元",
+      "summary": "公司披露融资或资本运作相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-17T09:45:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.849499+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.849499+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612173957729488.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "capital_operations"
+      ],
+      "topics": [
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612163956723766",
+      "clusterId": "emnews:202612163956723766",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "8家公司募资超百亿元",
+      "originalTitle": "年内定增募资排行榜：8家公司募资超百亿元",
+      "summary": "公司披露融资或资本运作相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-16",
+      "publishedAt": "2026-12-16T11:03:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.849543+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.849543+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612163956723766.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "capital_operations"
+      ],
+      "topics": [
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202612151832741624",
+      "clusterId": "em:AN202612151832741624",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "股份回购公告",
+      "originalTitle": "[股本变动] 华能蒙电:内蒙古蒙电华能热电股份有限公司关于回购并注销业绩补偿股份实施结果暨股份变动的公告",
+      "summary": "公司披露股份回购相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-16",
+      "publishedAt": "2026-12-16T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.850467+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.850467+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600863/AN202612151832741624.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612153956131739",
+      "clusterId": "emnews:202612153956131739",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "股份回购公告",
+      "originalTitle": "华能蒙电：已回购1375.84万股业绩补偿股份，12月16日将注销",
+      "summary": "公司披露股份回购相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-16",
+      "publishedAt": "2026-12-15T22:59:06+00:00",
+      "availableAt": "2026-12-23T09:17:36.849581+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.849581+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612153956131739.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612153955541153",
+      "clusterId": "emnews:202612153955541153",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "8家公司募资超百亿元",
+      "originalTitle": "年内定增募资排行榜：8家公司募资超百亿元",
+      "summary": "公司披露融资或资本运作相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-15T09:30:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.849605+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.849605+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612153955541153.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "capital_operations"
+      ],
+      "topics": [
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612113953803372",
+      "clusterId": "emnews:202612113953803372",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "华能蒙电大宗交易成交157.52万股 成交额834.86万元",
+      "originalTitle": "华能蒙电大宗交易成交157.52万股 成交额834.86万元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-12",
+      "publishedAt": "2026-12-11T21:08:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.849694+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.849694+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612113953803372.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612113953580730",
+      "clusterId": "emnews:202612113953580730",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "14.76亿元资金今日流入公用事业股",
+      "originalTitle": "14.76亿元资金今日流入公用事业股",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-12",
+      "publishedAt": "2026-12-11T17:42:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.849714+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.849714+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612113953580730.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612113953325456",
+      "clusterId": "emnews:202612113953325456",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "产业催化+防御凸显！电力股逆势走强 融资客最新抢筹12股",
+      "originalTitle": "产业催化+防御凸显！电力股逆势走强 融资客最新抢筹12股",
+      "summary": "公司披露融资或资本运作相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-11",
+      "publishedAt": "2026-12-11T11:46:37+00:00",
+      "availableAt": "2026-12-23T09:17:36.849734+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.849734+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612113953325456.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "capital_operations"
+      ],
+      "topics": [
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612083949860076",
+      "clusterId": "emnews:202612083949860076",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "8家公司募资超百亿元",
+      "originalTitle": "年内定增募资排行榜：8家公司募资超百亿元",
+      "summary": "公司披露融资或资本运作相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-08",
+      "publishedAt": "2026-12-08T10:25:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.849815+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.849815+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612083949860076.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "capital_operations"
+      ],
+      "topics": [
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202611131831699105",
+      "clusterId": "em:AN202611131831699105",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "内蒙古蒙电华能热电股份有限公司关于百瑞信托有限责任公司2026年度第一期华能蒙电定向资产支持票据信托(类REITs)成立",
+      "originalTitle": "[其他] 华能蒙电:内蒙古蒙电华能热电股份有限公司关于百瑞信托有限责任公司2026年度第一期华能蒙电定向资产支持票据信托(类REITs)成立的公告",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-14",
+      "publishedAt": "2026-11-14T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.850482+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.850482+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600863/AN202611131831699105.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202611131831690376",
+      "clusterId": "em:AN202611131831690376",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "内蒙古蒙电华能热电股份有限公司关于变更签字注册会计师",
+      "originalTitle": "[公司关联方基本资料变更] 华能蒙电:内蒙古蒙电华能热电股份有限公司关于变更签字注册会计师的公告",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-14",
+      "publishedAt": "2026-11-14T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.850497+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.850497+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600863/AN202611131831690376.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611133930838642",
+      "clusterId": "emnews:202611133930838642",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "变更签字注册会计师",
+      "originalTitle": "华能蒙电：关于变更签字注册会计师的公告",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-14",
+      "publishedAt": "2026-11-13T19:03:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.850316+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.850316+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611133930838642.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202611111831629078",
+      "clusterId": "em:AN202611111831629078",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "半年度业绩说明会活动记录",
+      "originalTitle": "[其他] 华能蒙电:内蒙古蒙电华能热电股份有限公司关于召开2026年第三季度业绩说明会的公告",
+      "summary": "公司披露业绩说明会活动记录。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-12",
+      "publishedAt": "2026-11-12T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.850521+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.850521+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600863/AN202611111831629078.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "financial_results",
+        "management_communication"
+      ],
+      "topics": [
+        {
+          "id": "financial_results",
+          "name": "业绩披露"
+        },
+        {
+          "id": "management_communication",
+          "name": "管理层沟通"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202611113928590912",
+      "clusterId": "emnews:202611113928590912",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "半年度业绩说明会活动记录",
+      "originalTitle": "华能蒙电：关于召开2026年第三季度业绩说明会的公告",
+      "summary": "公司披露业绩说明会活动记录。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-12",
+      "publishedAt": "2026-11-11T19:41:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.850395+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.850395+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611113928590912.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "financial_results",
+        "management_communication"
+      ],
+      "topics": [
+        {
+          "id": "financial_results",
+          "name": "业绩披露"
+        },
+        {
+          "id": "management_communication",
+          "name": "管理层沟通"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202611093925891853",
+      "clusterId": "emnews:202611093925891853",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "华能蒙电11月9日快速反弹",
+      "originalTitle": "华能蒙电11月9日快速反弹",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-09",
+      "publishedAt": "2026-11-09T09:47:22+00:00",
+      "availableAt": "2026-12-23T09:17:36.850435+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.850435+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://stock.eastmoney.com/a/202611093925891853.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:内蒙华电_月报_2026年10月.pdf",
+      "clusterId": "cluster:内蒙华电_月报_2026年10月.pdf",
+      "isNew": false,
+      "sourceType": "echo",
+      "sourceLabel": "ABC",
+      "sourceName": "ABC 月报",
+      "title": "内蒙华电 2026年10月跟踪月报",
+      "originalTitle": "内蒙华电 2026年10月跟踪月报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "10-30",
+      "publishedAt": "2026-10-30T10:47:30.265290+00:00",
+      "availableAt": "2026-10-30T10:47:30.265290+00:00",
+      "ingestedAt": "2026-10-30T10:47:30.265290+00:00",
+      "lateIngest": false,
+      "sourceUrl": "内蒙华电_月报_2026年10月.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emreport:AP202610291831145262",
+      "clusterId": "emreport:AP202610291831145262",
+      "isNew": false,
+      "sourceType": "report",
+      "sourceLabel": "研报",
+      "sourceName": "国金证券",
+      "title": "盈利阶段性承压，股息成长共振向上",
+      "originalTitle": "盈利阶段性承压，股息成长共振向上",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "10-29",
+      "publishedAt": "2026-10-29T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.850452+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.850452+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202610291831145262.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:内蒙华电_月报_2026年9月.pdf",
+      "clusterId": "cluster:内蒙华电_月报_2026年9月.pdf",
+      "isNew": false,
+      "sourceType": "echo",
+      "sourceLabel": "ABC",
+      "sourceName": "ABC 月报",
+      "title": "内蒙华电 2026年9月跟踪月报",
+      "originalTitle": "内蒙华电 2026年9月跟踪月报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "10-12",
+      "publishedAt": "2026-10-11T22:53:11.572741+00:00",
+      "availableAt": "2026-10-11T22:53:11.572741+00:00",
+      "ingestedAt": "2026-10-11T22:53:11.572741+00:00",
+      "lateIngest": false,
+      "sourceUrl": "内蒙华电_月报_2026年9月.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:内蒙华电_月报_2026年8月.pdf",
+      "clusterId": "cluster:内蒙华电_月报_2026年8月.pdf",
+      "isNew": false,
+      "sourceType": "echo",
+      "sourceLabel": "ABC",
+      "sourceName": "ABC 月报",
+      "title": "内蒙华电 2026年8月跟踪月报",
+      "originalTitle": "内蒙华电 2026年8月跟踪月报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "09-21",
+      "publishedAt": "2026-09-21T12:36:16.434457+00:00",
+      "availableAt": "2026-09-21T12:36:16.434457+00:00",
+      "ingestedAt": "2026-09-21T12:36:16.434457+00:00",
+      "lateIngest": false,
+      "sourceUrl": "内蒙华电_月报_2026年8月.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:内蒙华电_600863_2026年半年度报告.pdf",
+      "clusterId": "cluster:内蒙华电_600863_2026年半年度报告.pdf",
+      "isNew": false,
+      "sourceType": "financial",
+      "sourceLabel": "财报",
+      "sourceName": "定期报告（本地归档）",
+      "title": "半年度报告披露",
+      "originalTitle": "内蒙华电 2026年半年度报告",
+      "summary": "2026 H1 财报已披露：营业收入 90.3048 亿元，上年同期 106.296 亿元 · 同比 +9%；基本每股收益 0.19 元，上年同期 0.26 元 · 同比 +0.23%。",
+      "summaryPeriod": "2026 H1",
+      "body": "",
+      "date": "09-21",
+      "publishedAt": "2026-09-21T12:36:16.430457+00:00",
+      "availableAt": "2026-09-21T12:36:16.430457+00:00",
+      "ingestedAt": "2026-09-21T12:36:16.430457+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225517123.PDF",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "financial_results"
+      ],
+      "topics": [
+        {
+          "id": "financial_results",
+          "name": "业绩披露"
+        }
+      ]
+    }
+  ],
+  "newBoundaryIndex": null,
+  "importantUpdates": [
+    {
+      "eventId": "em:AN202612151832741624",
+      "title": "股份回购公告",
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600863/AN202612151832741624.html",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "date": "12-16"
+    },
+    {
+      "eventId": "em:AN202611111831629078",
+      "title": "半年度业绩说明会活动记录",
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600863/AN202611111831629078.html",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "date": "11-12"
+    },
+    {
+      "eventId": "local:内蒙华电_600863_2026年半年度报告.pdf",
+      "title": "半年度报告披露",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225517123.PDF",
+      "sourceLabel": "财报",
+      "sourceName": "定期报告（本地归档）",
+      "date": "09-21"
+    }
+  ],
+  "recentReports": [
+    {
+      "title": "盈利阶段性承压，股息成长共振向上",
+      "sourceName": "国金证券",
+      "date": "10-29",
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202610291831145262.html"
+    }
+  ],
+  "topicNames": {
+    "financial_results": "业绩披露",
+    "buyback_dividend": "回购与分红",
+    "governance": "公司治理",
+    "equity_incentive": "股权激励与员工持股",
+    "capital_operations": "融资与资本运作",
+    "operations": "经营进展",
+    "regulation_litigation": "监管与诉讼",
+    "management_communication": "管理层沟通"
+  },
+  "sourceNames": {
+    "filing": "公司公告",
+    "financial": "财报",
+    "call": "业绩会",
+    "echo": "ABC",
+    "report": "研报",
+    "news": "新闻",
+    "repost": "转载"
+  },
+  "filters": {
+    "topic": null,
+    "source": null
+  },
+  "icp": {
+    "title": "公司 ICP",
+    "subtitle": "信息与事实画像",
+    "subtitleEn": "Company Information & Context Profile",
+    "sections": [
+      {
+        "id": "icp-overview",
+        "no": 1,
+        "kind": "overview",
+        "title": "公司与披露概览",
+        "facts": [
+          {
+            "k": "证券",
+            "v": "600863.SH 内蒙华电"
+          },
+          {
+            "k": "市场",
+            "v": "A股"
+          },
+          {
+            "k": "最新报告期",
+            "v": "2026 前三季度"
+          },
+          {
+            "k": "本窗口",
+            "v": "26 个独立事件 · 3 项数据更新"
+          },
+          {
+            "k": "最近更新",
+            "v": "2026-12-23 17:17"
+          },
+          {
+            "k": "三季报核验日期",
+            "v": "2026-10-28"
+          }
+        ],
+        "boundary": [
+          "本页仅按公司公告与定期报告披露的事实进行组织，不含评级、目标价、买卖建议、收益预测、护城河判断、资本配置判断或“1 美元测试”结论。",
+          "未披露的字段仅显示「公司未单独披露」，不做推断。"
+        ]
+      },
+      {
+        "id": "icp-quarterly-finance",
+        "kind": "static_finance_capital",
+        "title": "2026 三季报核验 · 财务数据",
+        "periods": [
+          "2026 前三季度"
+        ],
+        "rows": [],
+        "table": [
+          {
+            "key": "revenue",
+            "label": "营业收入",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 141.9598105229,
+                "display": "141.96 亿元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225629198.PDF#page=10",
+                "source_label": "华能蒙电:内蒙古蒙电华能热电股份有限公司2026年第三季度报告 · PDF 第 10 页",
+                "source_document_id": "1225629198",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "net_income_parent",
+            "label": "归母净利润",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 19.9501411886,
+                "display": "19.95 亿元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225629198.PDF#page=11",
+                "source_label": "华能蒙电:内蒙古蒙电华能热电股份有限公司2026年第三季度报告 · PDF 第 11 页",
+                "source_document_id": "1225629198",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "ocf",
+            "label": "经营现金流净额",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 44.69416112890001,
+                "display": "44.69 亿元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225629198.PDF#page=2",
+                "source_label": "华能蒙电:内蒙古蒙电华能热电股份有限公司2026年第三季度报告 · PDF 第 2 页",
+                "source_document_id": "1225629198",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "eps",
+            "label": "基本每股收益",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 0.26,
+                "display": "0.2600 元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225629198.PDF#page=2",
+                "source_label": "华能蒙电:内蒙古蒙电华能热电股份有限公司2026年第三季度报告 · PDF 第 2 页",
+                "source_document_id": "1225629198",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "bps",
+            "label": "每股净资产",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": null,
+                "display": "待核验（本季报未单列或计算口径未确认）",
+                "is_missing": true,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225629198.PDF",
+                "source_label": "华能蒙电:内蒙古蒙电华能热电股份有限公司2026年第三季度报告",
+                "source_document_id": "1225629198",
+                "verification_status": "not_verified",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "roe",
+            "label": "加权平均净资产收益率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 9.98,
+                "display": "9.98 %",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225629198.PDF#page=2",
+                "source_label": "华能蒙电:内蒙古蒙电华能热电股份有限公司2026年第三季度报告 · PDF 第 2 页",
+                "source_document_id": "1225629198",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "gross_margin",
+            "label": "毛利率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 21.063304598435284,
+                "display": "21.06 %",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225629198.PDF#page=10",
+                "source_label": "华能蒙电:内蒙古蒙电华能热电股份有限公司2026年第三季度报告 · PDF 第 10 页；计算：(营业收入−营业成本)÷营业收入×100%",
+                "source_document_id": "1225629198",
+                "verification_status": "verified_calculation",
+                "formula": "(营业收入−营业成本)÷营业收入×100%",
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "net_margin",
+            "label": "销售净利率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 15.581186188559974,
+                "display": "15.58 %",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225629198.PDF#page=11",
+                "source_label": "华能蒙电:内蒙古蒙电华能热电股份有限公司2026年第三季度报告 · PDF 第 11 页；计算：合并净利润（含少数股东损益）÷营业收入×100%",
+                "source_document_id": "1225629198",
+                "verification_status": "verified_calculation",
+                "formula": "合并净利润（含少数股东损益）÷营业收入×100%",
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "debt_ratio",
+            "label": "资产负债率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 43.39944068227573,
+                "display": "43.40 %",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225629198.PDF#page=8",
+                "source_label": "华能蒙电:内蒙古蒙电华能热电股份有限公司2026年第三季度报告 · PDF 第 8 页；计算：期末合并负债合计÷期末合并资产总计×100%",
+                "source_document_id": "1225629198",
+                "verification_status": "verified_calculation",
+                "formula": "期末合并负债合计÷期末合并资产总计×100%",
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "roic",
+            "label": "投入资本回报率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": null,
+                "display": "待核验（本季报未单列或计算口径未确认）",
+                "is_missing": true,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225629198.PDF",
+                "source_label": "华能蒙电:内蒙古蒙电华能热电股份有限公司2026年第三季度报告",
+                "source_document_id": "1225629198",
+                "verification_status": "not_verified",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "ar_days",
+            "label": "应收账款周转天数",
+            "unit": "天",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": null,
+                "display": "待核验（本季报未单列或计算口径未确认）",
+                "is_missing": true,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225629198.PDF",
+                "source_label": "华能蒙电:内蒙古蒙电华能热电股份有限公司2026年第三季度报告",
+                "source_document_id": "1225629198",
+                "verification_status": "not_verified",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          }
+        ],
+        "boundary": [
+          "人民币；中国企业会计准则；合并报表；收入、利润、现金流为1—9月累计，资产负债指标为9月末；未年化。",
+          "原文链接指向官方 PDF 对应页。缺失与待核验不等于零；历史表格保留原报告期。",
+          "毛利率按营业收入减营业成本计算；净利率为含少数股东损益的合并净利润/营业收入；资产负债率按期末合并报表计算。"
+        ],
+        "meta": {
+          "fetched_at": "2026-10-28",
+          "source": "华能蒙电:内蒙古蒙电华能热电股份有限公司2026年第三季度报告",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225629198.PDF"
+        },
+        "no": 2
+      },
+      {
+        "id": "icp-business-objects",
+        "no": 3,
+        "kind": "business_objects",
+        "title": "关键业务对象",
+        "objects": [
+          {
+            "object_id": "HUANENGMENGDIAN-CORE",
+            "label": "华能蒙电 · 核心业务追踪",
+            "source": "2025 年报 + 2026 H1 业绩说明会",
+            "fields": [
+              {
+                "field_id": "thermal_capacity",
+                "label": "火电装机",
+                "value": 1200,
+                "unit": "万千瓦",
+                "yoy_pct": null,
+                "note": "",
+                "verification_status": "historical_not_recertified",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "coal_cost",
+                "label": "煤耗成本",
+                "value": 290,
+                "unit": "元/吨",
+                "yoy_pct": null,
+                "note": "坑口电站优势",
+                "verification_status": "historical_not_recertified",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "payout_2025",
+                "label": "2025 派息率",
+                "value": 35,
+                "unit": "%",
+                "yoy_pct": null,
+                "note": "",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "region",
+                "label": "矿区+电厂 地理位置",
+                "value": "内蒙古自治区 呼和浩特市（注册地）· 鄂尔多斯·锡林郭勒·乌兰察布·乌海 · 蒙东褐煤 + 锡盟灰岩 + 京津唐电网外送",
+                "type": "geo",
+                "province": "内蒙古自治区",
+                "lat": 40.84,
+                "lng": 111.75,
+                "mines_summary": "1 煤矿（魏家峁）+ 6 风电 + 6 火电，跨 5 市",
+                "local_industry": "华北电网 + 蒙西-天津南特高压外送 + 京津唐电网电源",
+                "advantage": "坑口电站+煤电一体化（魏家峁模式），点对网输电成本极低；近年收购正蓝旗/北方多伦风电建成北方最大风电基地",
+                "mines_geo": [
+                  {
+                    "name": "魏家峁煤矿",
+                    "coal_type": "动力煤",
+                    "lat": 39.65,
+                    "lng": 110.95,
+                    "capacity_yi_tons": 600,
+                    "client": "魏家峁电厂自用 + 蒙西外送",
+                    "anchor_city": "鄂尔多斯准格尔旗",
+                    "note": "坑口电站配煤矿·二采区在建"
+                  }
+                ],
+                "power_plants": [
+                  {
+                    "name": "上都发电厂",
+                    "lat": 42.3,
+                    "lng": 115.97,
+                    "capacity_mw": 2400,
+                    "type": "coal",
+                    "anchor_city": "锡林郭勒盟正蓝旗",
+                    "note": "点对网华北·点对网输电标杆"
+                  },
+                  {
+                    "name": "上都第二发电",
+                    "lat": 42.3,
+                    "lng": 115.97,
+                    "capacity_mw": 1320,
+                    "type": "coal",
+                    "anchor_city": "锡林郭勒盟正蓝旗",
+                    "note": "与上都发电同城"
+                  },
+                  {
+                    "name": "魏家峁电厂",
+                    "lat": 39.65,
+                    "lng": 110.95,
+                    "capacity_mw": 1320,
+                    "type": "coal",
+                    "anchor_city": "鄂尔多斯准格尔旗",
+                    "note": "坑口电站·煤电一体化"
+                  },
+                  {
+                    "name": "京达发电",
+                    "lat": 39.85,
+                    "lng": 109.78,
+                    "capacity_mw": 1200,
+                    "type": "coal",
+                    "anchor_city": "鄂尔多斯",
+                    "note": "蒙西外送"
+                  },
+                  {
+                    "name": "海勃湾电力",
+                    "lat": 39.66,
+                    "lng": 106.78,
+                    "capacity_mw": 1200,
+                    "type": "coal",
+                    "anchor_city": "乌海",
+                    "note": "蒙西电网"
+                  },
+                  {
+                    "name": "和林发电",
+                    "lat": 40.45,
+                    "lng": 111.65,
+                    "capacity_mw": 1320,
+                    "type": "coal",
+                    "anchor_city": "呼和浩特和林格尔",
+                    "note": "灵活性改造中"
+                  },
+                  {
+                    "name": "正蓝旗风电基地",
+                    "lat": 42.5,
+                    "lng": 115.85,
+                    "capacity_mw": 1100,
+                    "type": "wind",
+                    "anchor_city": "锡林郭勒盟正蓝旗",
+                    "note": "2025 收购·全国首个 220kV 自建线路 + 4.5MW+ 风机"
+                  },
+                  {
+                    "name": "北方多伦风电",
+                    "lat": 42.18,
+                    "lng": 116.47,
+                    "capacity_mw": 500,
+                    "type": "wind",
+                    "anchor_city": "锡林郭勒盟多伦县",
+                    "note": "2025 收购"
+                  },
+                  {
+                    "name": "乌达莱风电",
+                    "lat": 43.95,
+                    "lng": 116.1,
+                    "capacity_mw": 480,
+                    "type": "wind",
+                    "anchor_city": "锡林郭勒盟",
+                    "note": "2020 投产·锡泰特高压外送"
+                  },
+                  {
+                    "name": "暖水风电（在建）",
+                    "lat": 39.85,
+                    "lng": 109.5,
+                    "capacity_mw": 600,
+                    "type": "wind",
+                    "anchor_city": "鄂尔多斯",
+                    "note": "2026 在建·60 万千瓦"
+                  },
+                  {
+                    "name": "察尔湖光伏",
+                    "lat": 40.88,
+                    "lng": 113.97,
+                    "capacity_mw": 120,
+                    "type": "solar",
+                    "anchor_city": "乌兰察布兴和县",
+                    "note": "2019 整合"
+                  },
+                  {
+                    "name": "察右中旗光伏",
+                    "lat": 41.27,
+                    "lng": 112.64,
+                    "capacity_mw": 150,
+                    "type": "solar",
+                    "anchor_city": "乌兰察布察右中旗",
+                    "note": "2025 火电灵改配置"
+                  },
+                  {
+                    "name": "聚达新能源",
+                    "lat": 39.85,
+                    "lng": 109.78,
+                    "capacity_mw": 380,
+                    "type": "wind",
+                    "anchor_city": "鄂尔多斯",
+                    "note": "2023 火电灵改配套"
+                  }
+                ],
+                "source": "公司年报 + 公开矿区/电厂地理信息",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              }
+            ]
+          }
+        ],
+        "factory_source": "v1.5.11 ICPUpdater",
+        "_updated": "2026-10-30",
+        "boundary": [
+          "本节原有年度/历史字段保留原期；三季报未覆盖的字段未重新认证。当前已核实数据见“三季报原文与经营字段”。"
+        ]
+      },
+      {
+        "id": "icp-quarterly-operations",
+        "kind": "business_objects",
+        "title": "三季报原文与经营字段",
+        "objects": [
+          {
+            "object_id": "VERIFIED-Q3",
+            "label": "2026 前三季度 · 已核实披露",
+            "fields": [
+              {
+                "field_id": "q3_report",
+                "label": "三季报 PDF",
+                "value": "华能蒙电:内蒙古蒙电华能热电股份有限公司2026年第三季度报告",
+                "period_or_as_of": "2026-09-30",
+                "status": "disclosed",
+                "source": {
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225629198.PDF",
+                  "doc_name": "公司/交易所原始披露",
+                  "doc_id": "1225629198"
+                }
+              },
+              {
+                "field_id": "q3_basis",
+                "label": "口径与核验说明",
+                "value": "人民币；中国企业会计准则；合并报表；收入、利润、现金流为1—9月累计，资产负债指标为9月末；未年化。；原文链接指向官方 PDF 对应页。缺失与待核验不等于零；历史表格保留原报告期。；毛利率按营业收入减营业成本计算；净利率为含少数股东损益的合并净利润/营业收入；资产负债率按期末合并报表计算。",
+                "status": "disclosed"
+              }
+            ]
+          },
+          {
+            "object_id": "Q3-HISTORY-NOTE",
+            "label": "历史字段核验范围",
+            "fields": [
+              {
+                "field_id": "historical_review_scope",
+                "label": "核验状态",
+                "value": "本节旧字段保留原期；三季报未覆盖的历史值尚未重新认证，不代表本期最新值。已核实的本期数据及PDF见本页三季报区。",
+                "status": "disclosed"
+              }
+            ]
+          }
+        ],
+        "no": 4
+      },
+      {
+        "id": "icp-resource-reserves",
+        "kind": "business_objects",
+        "title": "资源储备与接续投入",
+        "objects": [
+          {
+            "name": "内蒙华电",
+            "object_id": "RESOURCE-RESERVES",
+            "label": "资源储备与接续投入",
+            "source": "2025 年报基线；潞安补充 2026 年中报。不是全部公司截至今日的最新储量。",
+            "fields": [
+              {
+                "field_id": "reserve_basis",
+                "label": "储量基线与口径",
+                "value": "魏家峁露天煤矿资源量 8.71 亿吨、可采储量 5.74 亿吨。",
+                "status": "disclosed",
+                "period_or_as_of": "2025-12-31",
+                "source": {
+                  "doc_id": "内蒙华电_600863_2025年度报告",
+                  "doc_name": "内蒙华电_600863_2025年度报告 · PDF第37页",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-04-23/1225151146.PDF#page=37",
+                  "local_extract": "tmp\\a100\\内蒙华电_600863_2025年度报告.txt"
+                },
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "reserve_followup",
+                "label": "接续资源事实与待跟踪项",
+                "value": "自有煤矿耗竭与剥离、征地、矿权接续投入单列；煤矿资金需求与电厂及新能源建设分开，不把全部电力资本开支计入资源补充成本。",
+                "status": "tracking_scope",
+                "period_or_as_of": "2025年报；跟踪要求更新于2026-10-28",
+                "source": {
+                  "doc_id": "内蒙华电_600863_2025年度报告",
+                  "doc_name": "内蒙华电_600863_2025年度报告 · PDF第37页",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-04-23/1225151146.PDF#page=37",
+                  "local_extract": "tmp\\a100\\内蒙华电_600863_2025年度报告.txt"
+                },
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "reserve_life",
+                "label": "可用年限与消耗",
+                "value": "待补同范围年度开采量及逐矿服务年限。储采比仅用同口径可采储量÷年度开采量；不以资源量、贸易量或设计产能代替，不视作确定关矿日期。",
+                "status": "tracking_scope",
+                "period_or_as_of": "跟踪要求",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "reserve_full_cost",
+                "label": "补充资源的全成本",
+                "value": "逐项目记录矿权/股权对价、承担净债务、勘探、建设配套、资本化利息和复垦弃置；注明权益比例、已付款与未付承诺，排除重复计算。",
+                "status": "tracking_scope",
+                "period_or_as_of": "跟踪要求",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "reserve_cash",
+                "label": "资金占用与分红空间",
+                "value": "同时列经营现金流、维持性和接替性投入、扩张投入、购矿付款、债务融资及分红。矿权支出属于资源接续现金需求；利润与折旧不能代替实际现金流。",
+                "status": "tracking_scope",
+                "period_or_as_of": "跟踪要求",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "reserve_gaps",
+                "label": "待补证的项目数据",
+                "value": "各项目最新总预算、后续投入、投产及达产日期、归母权益可采储量和实际现金回报尚未逐项核验；暂不计算统一每吨购入成本或项目IRR。",
+                "status": "pending_verification",
+                "period_or_as_of": "核验状态 2026-10-28",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              }
+            ]
+          }
+        ],
+        "factory_source": "RESOURCE_RESERVES_20261028",
+        "no": 5,
+        "boundary": [
+          "本节原有年度/历史字段保留原期；三季报未覆盖的字段未重新认证。当前已核实数据见“三季报原文与经营字段”。"
+        ]
+      },
+      {
+        "id": "icp-stock-finance",
+        "kind": "static_finance_capital",
+        "title": "财务事实（6 期）",
+        "periods": [
+          "2025 年报",
+          "2024 年报",
+          "2023 年报",
+          "2022 年报",
+          "2021 年报",
+          "2020 年报"
+        ],
+        "rows": [],
+        "table": [
+          {
+            "label": "营业收入",
+            "key": "revenue",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 210.50468832200002,
+                "display": "210.50 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 238.5507844519,
+                "display": "238.55 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 225.2531194398,
+                "display": "225.25 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 230.6558379067,
+                "display": "230.66 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 190.01287411439998,
+                "display": "190.01 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 153.60550807479999,
+                "display": "153.61 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "归母净利润",
+            "key": "net_income_parent",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 24.9343906589,
+                "display": "24.93 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 30.3956221198,
+                "display": "30.40 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 20.0486831405,
+                "display": "20.05 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 17.6738963245,
+                "display": "17.67 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 4.969771666600001,
+                "display": "4.97 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 7.5906363728,
+                "display": "7.59 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "经营现金流净额",
+            "key": "ocf",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 67.31988052199999,
+                "display": "67.32 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 66.6813928565,
+                "display": "66.68 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 53.3227036784,
+                "display": "53.32 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 51.5426854873,
+                "display": "51.54 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 31.4081071102,
+                "display": "31.41 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 39.1285851565,
+                "display": "39.13 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "基本每股收益",
+            "key": "eps",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 0.34,
+                "display": "0.34 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 0.4,
+                "display": "0.40 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 0.29,
+                "display": "0.29 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 0.25,
+                "display": "0.25 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 0.06,
+                "display": "0.06 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 0.11,
+                "display": "0.11 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "每股净资产",
+            "key": "bps",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 2.265534,
+                "display": "2.27 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 2.511832,
+                "display": "2.51 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 2.347028,
+                "display": "2.35 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 2.208289,
+                "display": "2.21 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 2.025641,
+                "display": "2.03 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 1.983128,
+                "display": "1.98 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "ROE（净资产收益率）",
+            "key": "roe",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 12.25,
+                "display": "12.25%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 16,
+                "display": "16.00%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 12.56,
+                "display": "12.56%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 11.84,
+                "display": "11.84%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 3.01,
+                "display": "3.01%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 5.63,
+                "display": "5.63%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "毛利率",
+            "key": "gross_margin",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 23.156761,
+                "display": "23.16%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 19.262458,
+                "display": "19.26%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 20.991109,
+                "display": "20.99%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 17.592031,
+                "display": "17.59%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 10.30234,
+                "display": "10.30%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 14.562039,
+                "display": "14.56%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "销售净利率",
+            "key": "net_margin",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 15.394654,
+                "display": "15.39%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 10.581367,
+                "display": "10.58%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 8.927225,
+                "display": "8.93%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 8.758592,
+                "display": "8.76%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 0.974986,
+                "display": "0.97%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 4.568863,
+                "display": "4.57%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "投入资本回报率",
+            "key": "roic",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 9.016387,
+                "display": "9.02%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 9.265737,
+                "display": "9.27%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 8.475354,
+                "display": "8.48%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 7.895357,
+                "display": "7.90%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 4.067907,
+                "display": "4.07%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 5.095089,
+                "display": "5.10%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "资产负债率",
+            "key": "debt_ratio",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 52.729909,
+                "display": "52.73%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 40.877097,
+                "display": "40.88%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 40.969427,
+                "display": "40.97%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 48.674941,
+                "display": "48.67%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 53.698748,
+                "display": "53.70%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 57.60304,
+                "display": "57.60%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "应收账款周转天数",
+            "key": "ar_days",
+            "unit": "天",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 79.773542,
+                "display": "80 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 72.941236,
+                "display": "73 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 67.851169,
+                "display": "68 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 61.946151,
+                "display": "62 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 60.98799,
+                "display": "61 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 57.342675,
+                "display": "57 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          }
+        ],
+        "boundary": [
+          "数据源：交易所披露的定期报告（akshare 结构化整理）；单位为人民币亿元/元与百分比。",
+          "未披露字段显示「公司未单独披露」，不推测、不插值。"
+        ],
+        "meta": {
+          "fetched_at": "2026-12-23",
+          "source": "akshare 财务摘要"
+        },
+        "no": 6
+      },
+      {
+        "id": "icp-stock-valuation",
+        "kind": "market_capital",
+        "title": "估值事实（当前 vs 近五年分位）",
+        "fields": [
+          {
+            "fieldId": "valuation:市盈率(TTM)",
+            "label": "PE（TTM）",
+            "value": "18.45倍（近5年分位 85.4%）｜区间 -1000.15~34.45",
+            "period": null,
+            "asOf": "2026-12-22",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 913 个交易日"
+          },
+          {
+            "fieldId": "valuation:市净率",
+            "label": "PB",
+            "value": "2.04倍（近5年分位 89.5%）｜区间 1.45~2.77",
+            "period": null,
+            "asOf": "2026-12-23",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 914 个交易日"
+          },
+          {
+            "fieldId": "valuation:总市值",
+            "label": "总市值",
+            "value": "418.45亿元（近5年分位 95.8%）｜区间 193.2~578.24",
+            "period": null,
+            "asOf": "2026-12-23",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 914 个交易日"
+          }
+        ],
+        "boundary": [
+          "分位 = 当前值在近五年日度样本中的百分位（数值越低，表示当前值相对自身历史处于更低的分位区间）。这是事实描述，不构成评级或买卖建议。"
+        ],
+        "meta": {
+          "fetched_at": "2026-12-23"
+        },
+        "no": 7
+      },
+      {
+        "id": "icp-period-facts",
+        "no": 8,
+        "kind": "period_facts",
+        "title": "本期事实更新",
+        "items": [
+          {
+            "text": "公司披露投资者活动 / 业绩说明会材料（2026-11-12）。",
+            "eventId": "em:AN202611111831629078",
+            "sourceUrl": "https://data.eastmoney.com/notices/detail/600863/AN202611111831629078.html"
+          },
+          {
+            "text": "公司披露董事会 / 股东大会相关治理文件。",
+            "eventId": "emnews:202612173958250044",
+            "sourceUrl": "https://finance.eastmoney.com/a/202612173958250044.html"
+          },
+          {
+            "text": "公司披露融资或资本运作相关材料。",
+            "eventId": "emnews:202612233962238398",
+            "sourceUrl": "https://finance.eastmoney.com/a/202612233962238398.html"
+          }
+        ]
+      },
+      {
+        "id": "icp-financials",
+        "no": 9,
+        "kind": "financials",
+        "title": "财务与经营数据",
+        "updates": [
+          {
+            "metricId": "revenue",
+            "metricName": "营业收入",
+            "periodLabel": "2026 H1",
+            "valueText": "90.3048 亿元",
+            "comparisonText": "上年同期 106.296 亿元 · 同比 +9%",
+            "publishedAt": "2026-09-21T12:36:16.430457+00:00",
+            "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225517123.PDF",
+            "sourceDocumentId": "local:内蒙华电_600863_2026年半年度报告.pdf"
+          },
+          {
+            "metricId": "eps",
+            "metricName": "基本每股收益",
+            "periodLabel": "2026 H1",
+            "valueText": "0.19 元",
+            "comparisonText": "上年同期 0.26 元 · 同比 +0.23%",
+            "publishedAt": "2026-09-21T12:36:16.430457+00:00",
+            "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225517123.PDF",
+            "sourceDocumentId": "local:内蒙华电_600863_2026年半年度报告.pdf"
+          },
+          {
+            "metricId": "roe",
+            "metricName": "加权平均净资产收益率",
+            "periodLabel": "2026 H1",
+            "valueText": "7.49%",
+            "comparisonText": "上年同期 9.3% · 同比 +8.91%",
+            "publishedAt": "2026-09-21T12:36:16.430457+00:00",
+            "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225517123.PDF",
+            "sourceDocumentId": "local:内蒙华电_600863_2026年半年度报告.pdf"
+          }
+        ],
+        "snapshot": [
+          {
+            "fieldId": "revenue",
+            "label": "营业收入",
+            "value": "90.3048 亿元",
+            "period": "2026 H1",
+            "asOf": null,
+            "source": "公司定期报告",
+            "sourceKind": "company_disclosure",
+            "freshness": "fresh",
+            "basis": null
+          }
+        ]
+      },
+      {
+        "id": "icp-market-capital",
+        "no": 10,
+        "kind": "market_capital",
+        "title": "市场与资本事实",
+        "fields": [
+          {
+            "fieldId": "dividend",
+            "label": "最近现金分红",
+            "value": "内蒙华电 分红公告：2025年度 每股 0.22 元/股",
+            "period": null,
+            "asOf": "2026-05-21",
+            "source": "公司公告",
+            "sourceKind": "company_disclosure",
+            "freshness": "fresh",
+            "basis": null
+          }
+        ]
+      },
+      {
+        "id": "icp-topics",
+        "no": 11,
+        "kind": "topics",
+        "title": "近期主题",
+        "topics": [
+          {
+            "id": "capital_operations",
+            "name": "融资与资本运作",
+            "eventCount": 9,
+            "sourceCount": 1,
+            "rangeStart": "2026-12-08",
+            "rangeEnd": "2026-12-23",
+            "status": null,
+            "detail": "9 事件 · 1 来源 · 12-08 ~ 12-23"
+          },
+          {
+            "id": "financial_results",
+            "name": "业绩披露",
+            "eventCount": 3,
+            "sourceCount": 3,
+            "rangeStart": "2026-09-21",
+            "rangeEnd": "2026-11-12",
+            "status": null,
+            "detail": "3 事件 · 3 来源 · 09-21 ~ 11-12"
+          },
+          {
+            "id": "management_communication",
+            "name": "管理层沟通",
+            "eventCount": 2,
+            "sourceCount": 2,
+            "rangeStart": "2026-11-11",
+            "rangeEnd": "2026-11-12",
+            "status": null,
+            "detail": "2 事件 · 2 来源 · 11-11 ~ 11-12"
+          }
+        ]
+      },
+      {
+        "id": "icp-timeline",
+        "no": 12,
+        "kind": "timeline",
+        "title": "动态事实记录"
+      }
+    ],
+    "toc": [
+      {
+        "id": "icp-overview",
+        "no": 1,
+        "label": "公司与披露概览"
+      },
+      {
+        "id": "icp-quarterly-finance",
+        "no": 2,
+        "label": "2026 三季报核验 · 财务数据"
+      },
+      {
+        "id": "icp-business-objects",
+        "no": 3,
+        "label": "关键业务对象"
+      },
+      {
+        "id": "icp-quarterly-operations",
+        "no": 4,
+        "label": "三季报原文与经营字段"
+      },
+      {
+        "id": "icp-resource-reserves",
+        "no": 5,
+        "label": "资源储备与接续投入"
+      },
+      {
+        "id": "icp-stock-finance",
+        "no": 6,
+        "label": "财务事实（6 期）"
+      },
+      {
+        "id": "icp-stock-valuation",
+        "no": 7,
+        "label": "估值事实（当前 vs 近五年分位）"
+      },
+      {
+        "id": "icp-period-facts",
+        "no": 8,
+        "label": "本期事实更新"
+      },
+      {
+        "id": "icp-financials",
+        "no": 9,
+        "label": "财务与经营数据"
+      },
+      {
+        "id": "icp-market-capital",
+        "no": 10,
+        "label": "市场与资本事实"
+      },
+      {
+        "id": "icp-topics",
+        "no": 11,
+        "label": "近期主题"
+      },
+      {
+        "id": "icp-timeline",
+        "no": 12,
+        "label": "动态事实记录"
+      }
+    ]
+  },
+  "quarterlyReview": {
+    "as_of": "2026-10-28",
+    "report_end": "2026-09-30",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225629198.PDF",
+    "basis": "人民币；中国企业会计准则；合并报表；收入、利润、现金流为1—9月累计，资产负债指标为9月末；未年化。"
+  },
+  "businessObjects": [
+    {
+      "object_id": "HUANENGMENGDIAN-CORE",
+      "label": "华能蒙电 · 核心业务追踪",
+      "source": "2025 年报 + 2026 H1 业绩说明会",
+      "fields": [
+        {
+          "field_id": "thermal_capacity",
+          "label": "火电装机",
+          "value": 1200,
+          "unit": "万千瓦",
+          "yoy_pct": null,
+          "note": ""
+        },
+        {
+          "field_id": "coal_cost",
+          "label": "煤耗成本",
+          "value": 290,
+          "unit": "元/吨",
+          "yoy_pct": null,
+          "note": "坑口电站优势"
+        },
+        {
+          "field_id": "payout_2025",
+          "label": "2025 派息率",
+          "value": 35,
+          "unit": "%",
+          "yoy_pct": null,
+          "note": ""
+        },
+        {
+          "field_id": "region",
+          "label": "矿区+电厂 地理位置",
+          "value": "内蒙古自治区 呼和浩特市（注册地）· 鄂尔多斯·锡林郭勒·乌兰察布·乌海 · 蒙东褐煤 + 锡盟灰岩 + 京津唐电网外送",
+          "type": "geo",
+          "province": "内蒙古自治区",
+          "lat": 40.84,
+          "lng": 111.75,
+          "mines_summary": "1 煤矿（魏家峁）+ 6 风电 + 6 火电，跨 5 市",
+          "local_industry": "华北电网 + 蒙西-天津南特高压外送 + 京津唐电网电源",
+          "advantage": "坑口电站+煤电一体化（魏家峁模式），点对网输电成本极低；近年收购正蓝旗/北方多伦风电建成北方最大风电基地",
+          "mines_geo": [
+            {
+              "name": "魏家峁煤矿",
+              "coal_type": "动力煤",
+              "lat": 39.65,
+              "lng": 110.95,
+              "capacity_yi_tons": 600,
+              "client": "魏家峁电厂自用 + 蒙西外送",
+              "anchor_city": "鄂尔多斯准格尔旗",
+              "note": "坑口电站配煤矿·二采区在建"
+            }
+          ],
+          "power_plants": [
+            {
+              "name": "上都发电厂",
+              "lat": 42.3,
+              "lng": 115.97,
+              "capacity_mw": 2400,
+              "type": "coal",
+              "anchor_city": "锡林郭勒盟正蓝旗",
+              "note": "点对网华北·点对网输电标杆"
+            },
+            {
+              "name": "上都第二发电",
+              "lat": 42.3,
+              "lng": 115.97,
+              "capacity_mw": 1320,
+              "type": "coal",
+              "anchor_city": "锡林郭勒盟正蓝旗",
+              "note": "与上都发电同城"
+            },
+            {
+              "name": "魏家峁电厂",
+              "lat": 39.65,
+              "lng": 110.95,
+              "capacity_mw": 1320,
+              "type": "coal",
+              "anchor_city": "鄂尔多斯准格尔旗",
+              "note": "坑口电站·煤电一体化"
+            },
+            {
+              "name": "京达发电",
+              "lat": 39.85,
+              "lng": 109.78,
+              "capacity_mw": 1200,
+              "type": "coal",
+              "anchor_city": "鄂尔多斯",
+              "note": "蒙西外送"
+            },
+            {
+              "name": "海勃湾电力",
+              "lat": 39.66,
+              "lng": 106.78,
+              "capacity_mw": 1200,
+              "type": "coal",
+              "anchor_city": "乌海",
+              "note": "蒙西电网"
+            },
+            {
+              "name": "和林发电",
+              "lat": 40.45,
+              "lng": 111.65,
+              "capacity_mw": 1320,
+              "type": "coal",
+              "anchor_city": "呼和浩特和林格尔",
+              "note": "灵活性改造中"
+            },
+            {
+              "name": "正蓝旗风电基地",
+              "lat": 42.5,
+              "lng": 115.85,
+              "capacity_mw": 1100,
+              "type": "wind",
+              "anchor_city": "锡林郭勒盟正蓝旗",
+              "note": "2025 收购·全国首个 220kV 自建线路 + 4.5MW+ 风机"
+            },
+            {
+              "name": "北方多伦风电",
+              "lat": 42.18,
+              "lng": 116.47,
+              "capacity_mw": 500,
+              "type": "wind",
+              "anchor_city": "锡林郭勒盟多伦县",
+              "note": "2025 收购"
+            },
+            {
+              "name": "乌达莱风电",
+              "lat": 43.95,
+              "lng": 116.1,
+              "capacity_mw": 480,
+              "type": "wind",
+              "anchor_city": "锡林郭勒盟",
+              "note": "2020 投产·锡泰特高压外送"
+            },
+            {
+              "name": "暖水风电（在建）",
+              "lat": 39.85,
+              "lng": 109.5,
+              "capacity_mw": 600,
+              "type": "wind",
+              "anchor_city": "鄂尔多斯",
+              "note": "2026 在建·60 万千瓦"
+            },
+            {
+              "name": "察尔湖光伏",
+              "lat": 40.88,
+              "lng": 113.97,
+              "capacity_mw": 120,
+              "type": "solar",
+              "anchor_city": "乌兰察布兴和县",
+              "note": "2019 整合"
+            },
+            {
+              "name": "察右中旗光伏",
+              "lat": 41.27,
+              "lng": 112.64,
+              "capacity_mw": 150,
+              "type": "solar",
+              "anchor_city": "乌兰察布察右中旗",
+              "note": "2025 火电灵改配置"
+            },
+            {
+              "name": "聚达新能源",
+              "lat": 39.85,
+              "lng": 109.78,
+              "capacity_mw": 380,
+              "type": "wind",
+              "anchor_city": "鄂尔多斯",
+              "note": "2023 火电灵改配套"
+            }
+          ],
+          "source": "公司年报 + 公开矿区/电厂地理信息"
+        }
+      ]
+    }
+  ]
+}

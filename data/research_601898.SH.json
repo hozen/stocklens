@@ -1,0 +1,759 @@
+{
+  "security": {
+    "id": "601898.SH",
+    "name": "中煤能源",
+    "ticker": "601898.SH"
+  },
+  "demo": false,
+  "mode": "first_visit",
+  "window": {
+    "label": "近 30 天研究动态",
+    "currentStart": "2026-08-20T08:30:00+00:00",
+    "currentEnd": "2026-09-19T08:30:00+00:00",
+    "lastViewedAt": null
+  },
+  "summary": {
+    "primaryEventCount": 15,
+    "dataChangeCount": 0,
+    "latestUpdatedAt": "2026-12-23T09:17:36.921895+00:00"
+  },
+  "headerText": "近 30 天研究动态：15 个独立事件 · 0 项数据更新",
+  "latestUpdatedText": "2026-12-23 17:17",
+  "materialSummaries": [
+    {
+      "text": "公司披露投资者活动 / 业绩说明会材料（2026-12-18）。",
+      "eventId": "emnews:202612183959013848",
+      "sourceUrl": "https://stock.eastmoney.com/a/202612183959013848.html"
+    }
+  ],
+  "snapshot": {
+    "available": false,
+    "maxFields": 8,
+    "financial": [],
+    "market": [],
+    "actions": [],
+    "fields": []
+  },
+  "supportingMaterials": [
+    {
+      "id": "filing",
+      "label": "公司原始披露",
+      "count": 4,
+      "moreCount": 1,
+      "items": [
+        {
+          "eventId": "em:AN202612181832868658",
+          "date": "12-18",
+          "title": "中国中煤能源股份有限公司投资者关系活动记录单(2026年12月15日)",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/601898/AN202612181832868658.html"
+        },
+        {
+          "eventId": "em:AN202612141832694549",
+          "date": "12-15",
+          "title": "中国中煤能源股份有限公司2026年11月份主要生产经营数据",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/601898/AN202612141832694549.html"
+        },
+        {
+          "eventId": "em:AN202611191831864669",
+          "date": "11-19",
+          "title": "中国中煤能源股份有限公司投资者关系活动记录单(2026年11月17日)",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/601898/AN202611191831864669.html"
+        }
+      ]
+    },
+    {
+      "id": "report",
+      "label": "机构材料",
+      "count": 3,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "emreport:AP202610281831057598",
+          "date": "10-28",
+          "title": "公司信息更新报告：筑牢安全生产底线，煤化双驱业绩稳健",
+          "sourceUrl": "https://data.eastmoney.com/report/info/AP202610281831057598.html"
+        },
+        {
+          "eventId": "emreport:AP202610271831013108",
+          "date": "10-27",
+          "title": "业绩稳健，煤化工盈利增强",
+          "sourceUrl": "https://data.eastmoney.com/report/info/AP202610271831013108.html"
+        },
+        {
+          "eventId": "emreport:AP202610261830949367",
+          "date": "10-26",
+          "title": "煤价上行驱动业绩增长，关注煤、煤化工业务成长",
+          "sourceUrl": "https://data.eastmoney.com/report/info/AP202610261830949367.html"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "label": "相关报道",
+      "count": 6,
+      "moreCount": 3,
+      "items": [
+        {
+          "eventId": "emnews:202612183959013848",
+          "date": "12-18",
+          "title": "中煤能源接待面向广大机构调研",
+          "sourceUrl": "https://stock.eastmoney.com/a/202612183959013848.html"
+        },
+        {
+          "eventId": "emnews:202612173957759072",
+          "date": "12-17",
+          "title": "A股ESG从“披露合规”走向“精益治理”",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612173957759072.html"
+        },
+        {
+          "eventId": "emnews:202612173957703884",
+          "date": "12-17",
+          "title": "盘前题材挖掘",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612173957703884.html"
+        }
+      ]
+    },
+    {
+      "id": "echo",
+      "label": "ABC 材料",
+      "count": 1,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "local:中煤能源SH_月报_特刊_20261015.pdf",
+          "date": "10-15",
+          "title": "中煤能源 20261015 ICP深度版特刊",
+          "sourceUrl": "中煤能源SH_月报_特刊_20261015.pdf"
+        }
+      ]
+    }
+  ],
+  "supportingTotal": 14,
+  "excludedMarketTrading": [
+    "emnews:202612233961829039",
+    "emnews:202612223960779296",
+    "emnews:202612193959576952",
+    "emnews:202612183958474838",
+    "emnews:202612173957368550",
+    "emnews:202612163956276958",
+    "emnews:202612153955273390",
+    "emnews:202612123954097620",
+    "emnews:202612113952947946",
+    "emnews:202612103951749760",
+    "emnews:202612093950635966",
+    "emnews:202612083949423965",
+    "emnews:202612053948347624",
+    "emnews:202612043947042593",
+    "emnews:202612033945892125",
+    "emnews:202612023944795496",
+    "emnews:202612013943432828",
+    "emnews:202611283942293143",
+    "emnews:202611273941075271",
+    "emnews:202611263940057112",
+    "emnews:202611253939032156",
+    "emnews:202611243937861855",
+    "emnews:202611233937320156",
+    "emnews:202611213936622598",
+    "emnews:202611203935607262",
+    "emnews:202611193934469147",
+    "emnews:202611183933444178",
+    "emnews:202611173932316269",
+    "emnews:202611143931239369",
+    "emnews:202611133930198375",
+    "emnews:202611123928903313",
+    "emnews:202611113927793569",
+    "emnews:202611103926832452"
+  ],
+  "dataUpdates": [],
+  "dataUpdatesHidden": 0,
+  "hotTopics": [
+    {
+      "id": "management_communication",
+      "name": "管理层沟通",
+      "eventCount": 4,
+      "sourceCount": 2,
+      "rangeStart": "2026-11-19",
+      "rangeEnd": "2026-12-18",
+      "status": null,
+      "detail": "4 事件 · 2 来源 · 11-19 ~ 12-18"
+    }
+  ],
+  "sourceFilters": [
+    {
+      "id": "all",
+      "name": "全部",
+      "count": 15
+    },
+    {
+      "id": "filing",
+      "name": "公司公告",
+      "count": 4
+    },
+    {
+      "id": "report",
+      "name": "研报",
+      "count": 4
+    },
+    {
+      "id": "news",
+      "name": "新闻",
+      "count": 6
+    },
+    {
+      "id": "echo",
+      "name": "ABC",
+      "count": 1
+    }
+  ],
+  "timeline": [
+    {
+      "eventId": "emnews:202612183959013848",
+      "clusterId": "emnews:202612183959013848",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中煤能源接待面向广大机构调研",
+      "originalTitle": "【调研快报】中煤能源接待面向广大机构调研",
+      "summary": "公司披露业绩说明会活动记录。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-18T15:57:38+00:00",
+      "availableAt": "2026-12-23T09:17:36.921139+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.921139+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://stock.eastmoney.com/a/202612183959013848.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "management_communication"
+      ],
+      "topics": [
+        {
+          "id": "management_communication",
+          "name": "管理层沟通"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202612181832868658",
+      "clusterId": "em:AN202612181832868658",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "中国中煤能源股份有限公司投资者关系活动记录单(2026年12月15日)",
+      "originalTitle": "[调研活动] 中煤能源:中国中煤能源股份有限公司投资者关系活动记录单(2026年12月15日)",
+      "summary": "公司披露业绩说明会活动记录。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-18T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.921844+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.921844+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601898/AN202612181832868658.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "management_communication"
+      ],
+      "topics": [
+        {
+          "id": "management_communication",
+          "name": "管理层沟通"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612173957759072",
+      "clusterId": "emnews:202612173957759072",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "A股ESG从“披露合规”走向“精益治理”",
+      "originalTitle": "A股ESG从“披露合规”走向“精益治理”",
+      "summary": "公司披露监管或诉讼相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-17T09:15:05+00:00",
+      "availableAt": "2026-12-23T09:17:36.921168+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.921168+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612173957759072.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "regulation_litigation"
+      ],
+      "topics": [
+        {
+          "id": "regulation_litigation",
+          "name": "监管与诉讼"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612173957703884",
+      "clusterId": "emnews:202612173957703884",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "盘前题材挖掘",
+      "originalTitle": "盘前题材挖掘",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-17T08:43:45+00:00",
+      "availableAt": "2026-12-23T09:17:36.921181+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.921181+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612173957703884.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612141832694549",
+      "clusterId": "em:AN202612141832694549",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "中国中煤能源股份有限公司2026年11月份主要生产经营数据",
+      "originalTitle": "[月度经营情况] 中煤能源:中国中煤能源股份有限公司2026年11月份主要生产经营数据公告",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-15T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.921858+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.921858+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601898/AN202612141832694549.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611203936440545",
+      "clusterId": "emnews:202611203936440545",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "煤炭由燃料变原料 新能源装机瞄准1800万千瓦",
+      "originalTitle": "能源大市山西朔州：煤炭由燃料变原料 新能源装机瞄准1800万千瓦",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-21",
+      "publishedAt": "2026-11-20T22:04:07+00:00",
+      "availableAt": "2026-12-23T09:17:36.921592+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.921592+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611203936440545.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611203935926456",
+      "clusterId": "emnews:202611203935926456",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "煤炭板块震荡拉升",
+      "originalTitle": "煤炭板块震荡拉升",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-20",
+      "publishedAt": "2026-11-20T09:46:58+00:00",
+      "availableAt": "2026-12-23T09:17:36.921608+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.921608+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611203935926456.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611193935126654",
+      "clusterId": "emnews:202611193935126654",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中煤能源接待面向广大机构调研",
+      "originalTitle": "【调研快报】中煤能源接待面向广大机构调研",
+      "summary": "公司披露业绩说明会活动记录。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-20",
+      "publishedAt": "2026-11-19T18:10:49+00:00",
+      "availableAt": "2026-12-23T09:17:36.921632+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.921632+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://stock.eastmoney.com/a/202611193935126654.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "management_communication"
+      ],
+      "topics": [
+        {
+          "id": "management_communication",
+          "name": "管理层沟通"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202611191831864669",
+      "clusterId": "em:AN202611191831864669",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "中国中煤能源股份有限公司投资者关系活动记录单(2026年11月17日)",
+      "originalTitle": "[调研活动] 中煤能源:中国中煤能源股份有限公司投资者关系活动记录单(2026年11月17日)",
+      "summary": "公司披露业绩说明会活动记录。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-19",
+      "publishedAt": "2026-11-19T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.921881+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.921881+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601898/AN202611191831864669.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "management_communication"
+      ],
+      "topics": [
+        {
+          "id": "management_communication",
+          "name": "管理层沟通"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202611161831754762",
+      "clusterId": "em:AN202611161831754762",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "中国中煤能源股份有限公司2026年10月份主要生产经营数据",
+      "originalTitle": "[月度经营情况] 中煤能源:中国中煤能源股份有限公司2026年10月份主要生产经营数据公告",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-17",
+      "publishedAt": "2026-11-17T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.921895+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.921895+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601898/AN202611161831754762.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emreport:AP202610281831111183",
+      "clusterId": "emreport:AP202610281831111183",
+      "isNew": false,
+      "sourceType": "report",
+      "sourceLabel": "研报",
+      "sourceName": "国盛证券",
+      "title": "Q3价格修复显著，业绩稳健释放，关注Q4量增业绩改善贡献",
+      "originalTitle": "Q3价格修复显著，业绩稳健释放，关注Q4量增业绩改善贡献",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "10-28",
+      "publishedAt": "2026-10-28T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.921789+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.921789+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202610281831111183.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emreport:AP202610281831057598",
+      "clusterId": "emreport:AP202610281831057598",
+      "isNew": false,
+      "sourceType": "report",
+      "sourceLabel": "研报",
+      "sourceName": "开源证券",
+      "title": "公司信息更新报告：筑牢安全生产底线，煤化双驱业绩稳健",
+      "originalTitle": "公司信息更新报告：筑牢安全生产底线，煤化双驱业绩稳健",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "10-28",
+      "publishedAt": "2026-10-28T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.921804+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.921804+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202610281831057598.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emreport:AP202610271831013108",
+      "clusterId": "emreport:AP202610271831013108",
+      "isNew": false,
+      "sourceType": "report",
+      "sourceLabel": "研报",
+      "sourceName": "山西证券",
+      "title": "业绩稳健，煤化工盈利增强",
+      "originalTitle": "业绩稳健，煤化工盈利增强",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "10-27",
+      "publishedAt": "2026-10-27T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.921817+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.921817+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202610271831013108.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emreport:AP202610261830949367",
+      "clusterId": "emreport:AP202610261830949367",
+      "isNew": false,
+      "sourceType": "report",
+      "sourceLabel": "研报",
+      "sourceName": "国信证券",
+      "title": "煤价上行驱动业绩增长，关注煤、煤化工业务成长",
+      "originalTitle": "煤价上行驱动业绩增长，关注煤、煤化工业务成长",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "10-26",
+      "publishedAt": "2026-10-26T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.921830+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.921830+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202610261830949367.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:中煤能源SH_月报_特刊_20261015.pdf",
+      "clusterId": "cluster:中煤能源SH_月报_特刊_20261015.pdf",
+      "isNew": false,
+      "sourceType": "echo",
+      "sourceLabel": "ABC",
+      "sourceName": "ABC 月报",
+      "title": "中煤能源 20261015 ICP深度版特刊",
+      "originalTitle": "中煤能源 20261015 ICP深度版特刊",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "10-15",
+      "publishedAt": "2026-10-15T10:29:18.581143+00:00",
+      "availableAt": "2026-10-15T10:29:18.581143+00:00",
+      "ingestedAt": "2026-10-15T10:29:18.581143+00:00",
+      "lateIngest": false,
+      "sourceUrl": "中煤能源SH_月报_特刊_20261015.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    }
+  ],
+  "newBoundaryIndex": null,
+  "importantUpdates": [],
+  "recentReports": [
+    {
+      "title": "Q3价格修复显著，业绩稳健释放，关注Q4量增业绩改善贡献",
+      "sourceName": "国盛证券",
+      "date": "10-28",
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202610281831111183.html"
+    },
+    {
+      "title": "公司信息更新报告：筑牢安全生产底线，煤化双驱业绩稳健",
+      "sourceName": "开源证券",
+      "date": "10-28",
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202610281831057598.html"
+    },
+    {
+      "title": "业绩稳健，煤化工盈利增强",
+      "sourceName": "山西证券",
+      "date": "10-27",
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202610271831013108.html"
+    }
+  ],
+  "topicNames": {
+    "financial_results": "业绩披露",
+    "buyback_dividend": "回购与分红",
+    "governance": "公司治理",
+    "equity_incentive": "股权激励与员工持股",
+    "capital_operations": "融资与资本运作",
+    "operations": "经营进展",
+    "regulation_litigation": "监管与诉讼",
+    "management_communication": "管理层沟通"
+  },
+  "sourceNames": {
+    "filing": "公司公告",
+    "financial": "财报",
+    "call": "业绩会",
+    "echo": "ABC",
+    "report": "研报",
+    "news": "新闻",
+    "repost": "转载"
+  },
+  "filters": {
+    "topic": null,
+    "source": null
+  },
+  "icp": {
+    "title": "公司 ICP",
+    "subtitle": "信息与事实画像",
+    "subtitleEn": "Company Information & Context Profile",
+    "sections": [
+      {
+        "id": "icp-overview",
+        "no": 1,
+        "kind": "overview",
+        "title": "公司与披露概览",
+        "facts": [
+          {
+            "k": "证券",
+            "v": "601898.SH 中煤能源"
+          },
+          {
+            "k": "市场",
+            "v": "A股"
+          },
+          {
+            "k": "本窗口",
+            "v": "15 个独立事件 · 0 项数据更新"
+          },
+          {
+            "k": "最近更新",
+            "v": "2026-12-23 17:17"
+          }
+        ],
+        "boundary": [
+          "本页仅按公司公告与定期报告披露的事实进行组织，不含评级、目标价、买卖建议、收益预测、护城河判断、资本配置判断或“1 美元测试”结论。",
+          "未披露的字段仅显示「公司未单独披露」，不做推断。"
+        ]
+      },
+      {
+        "id": "icp-period-facts",
+        "no": 2,
+        "kind": "period_facts",
+        "title": "本期事实更新",
+        "items": [
+          {
+            "text": "公司披露投资者活动 / 业绩说明会材料（2026-12-18）。",
+            "eventId": "emnews:202612183959013848",
+            "sourceUrl": "https://stock.eastmoney.com/a/202612183959013848.html"
+          }
+        ]
+      },
+      {
+        "id": "icp-topics",
+        "no": 3,
+        "kind": "topics",
+        "title": "近期主题",
+        "topics": [
+          {
+            "id": "management_communication",
+            "name": "管理层沟通",
+            "eventCount": 4,
+            "sourceCount": 2,
+            "rangeStart": "2026-11-19",
+            "rangeEnd": "2026-12-18",
+            "status": null,
+            "detail": "4 事件 · 2 来源 · 11-19 ~ 12-18"
+          }
+        ]
+      },
+      {
+        "id": "icp-timeline",
+        "no": 4,
+        "kind": "timeline",
+        "title": "动态事实记录"
+      }
+    ],
+    "toc": [
+      {
+        "id": "icp-overview",
+        "no": 1,
+        "label": "公司与披露概览"
+      },
+      {
+        "id": "icp-period-facts",
+        "no": 2,
+        "label": "本期事实更新"
+      },
+      {
+        "id": "icp-topics",
+        "no": 3,
+        "label": "近期主题"
+      },
+      {
+        "id": "icp-timeline",
+        "no": 4,
+        "label": "动态事实记录"
+      }
+    ]
+  }
+}

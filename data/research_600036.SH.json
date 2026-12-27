@@ -1,0 +1,3622 @@
+{
+  "security": {
+    "id": "600036.SH",
+    "name": "招商银行",
+    "ticker": "600036.SH"
+  },
+  "demo": false,
+  "mode": "first_visit",
+  "window": {
+    "label": "近 30 天研究动态",
+    "currentStart": "2026-08-20T08:30:00+00:00",
+    "currentEnd": "2026-09-19T08:30:00+00:00",
+    "lastViewedAt": null
+  },
+  "summary": {
+    "primaryEventCount": 112,
+    "dataChangeCount": 1,
+    "latestUpdatedAt": "2026-12-23T09:17:36.855316+00:00"
+  },
+  "headerText": "近 30 天研究动态：112 个独立事件 · 1 项数据更新",
+  "latestUpdatedText": "2026-12-23 17:17",
+  "materialSummaries": [
+    {
+      "text": "公司披露投资者活动 / 业绩说明会材料（2026-11-11）。",
+      "eventId": "em:AN202611111831628879",
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600036/AN202611111831628879.html"
+    },
+    {
+      "text": "公司披露董事会 / 股东大会相关治理文件。",
+      "eventId": "emnews:202612193959753185",
+      "sourceUrl": "https://bank.eastmoney.com/a/202612193959753185.html"
+    },
+    {
+      "text": "公司披露融资或资本运作相关材料。",
+      "eventId": "emnews:202612223961157195",
+      "sourceUrl": "https://bank.eastmoney.com/a/202612223961157195.html"
+    }
+  ],
+  "snapshot": {
+    "available": true,
+    "maxFields": 8,
+    "financial": [],
+    "market": [],
+    "actions": [
+      {
+        "fieldId": "dividend",
+        "label": "最近现金分红",
+        "value": "财富管理与高分红共振 东北证券首予招商银行“买入”评级",
+        "period": null,
+        "asOf": "2026-12-23",
+        "source": "公司公告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      }
+    ],
+    "fields": [
+      {
+        "fieldId": "dividend",
+        "label": "最近现金分红",
+        "value": "财富管理与高分红共振 东北证券首予招商银行“买入”评级",
+        "period": null,
+        "asOf": "2026-12-23",
+        "source": "公司公告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      }
+    ]
+  },
+  "supportingMaterials": [
+    {
+      "id": "filing",
+      "label": "公司原始披露",
+      "count": 11,
+      "moreCount": 8,
+      "items": [
+        {
+          "eventId": "em:AN202612171832830649",
+          "date": "12-18",
+          "title": "董事会会议决议公告",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/600036/AN202612171832830649.html"
+        },
+        {
+          "eventId": "em:AN202612171832830651",
+          "date": "12-18",
+          "title": "董事会会议决议公告",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/600036/AN202612171832830651.html"
+        },
+        {
+          "eventId": "em:AN202612081832487816",
+          "date": "12-09",
+          "title": "招商银行股份有限公司关于对2021年无固定期限资本债券行使赎回选择权",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/600036/AN202612081832487816.html"
+        }
+      ]
+    },
+    {
+      "id": "financial",
+      "label": "定期报告",
+      "count": 1,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "local:招商银行_600036_2026年半年度报告.pdf",
+          "date": "09-21",
+          "title": "半年度报告披露",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225530237.PDF"
+        }
+      ]
+    },
+    {
+      "id": "report",
+      "label": "机构材料",
+      "count": 3,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "emreport:AP202611031831378259",
+          "date": "11-03",
+          "title": "公司简评报告：息差企稳延续，资产质量稳健",
+          "sourceUrl": "https://data.eastmoney.com/report/info/AP202611031831378259.html"
+        },
+        {
+          "eventId": "emreport:AP202611011831293589",
+          "date": "11-01",
+          "title": "2026年三季报点评：净息差企稳，业绩增速逐季回升",
+          "sourceUrl": "https://data.eastmoney.com/report/info/AP202611011831293589.html"
+        },
+        {
+          "eventId": "emreport:AP202609281829964281",
+          "date": "09-28",
+          "title": "招商银行2026年中报点评：财富管理带动中收提速，息差降幅收窄",
+          "sourceUrl": "https://data.eastmoney.com/report/info/AP202609281829964281.html"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "label": "相关报道",
+      "count": 91,
+      "moreCount": 88,
+      "items": [
+        {
+          "eventId": "emnews:202612233962291812",
+          "date": "12-23",
+          "title": "大资金尾盘再度出手 但市场还是下跌了！发生了什么？",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612233962291812.html"
+        },
+        {
+          "eventId": "emnews:202612233962285988",
+          "date": "12-23",
+          "title": "两大头部股份行相继换董秘！新规之下，还有哪些股份行待调整",
+          "sourceUrl": "https://bank.eastmoney.com/a/202612233962285988.html"
+        },
+        {
+          "eventId": "emnews:202612233962280636",
+          "date": "12-23",
+          "title": "A股尾盘回暖跌幅收窄，银行股逆势上涨",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612233962280636.html"
+        }
+      ]
+    },
+    {
+      "id": "echo",
+      "label": "ABC 材料",
+      "count": 3,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "local:招商银行_月报_2026年10月.pdf",
+          "date": "10-30",
+          "title": "招商银行 2026年10月跟踪月报",
+          "sourceUrl": "招商银行_月报_2026年10月.pdf"
+        },
+        {
+          "eventId": "local:招商银行_月报_2026年9月.pdf",
+          "date": "10-12",
+          "title": "招商银行 2026年9月跟踪月报",
+          "sourceUrl": "招商银行_月报_2026年9月.pdf"
+        },
+        {
+          "eventId": "local:招商银行_月报_2026年8月.pdf",
+          "date": "09-21",
+          "title": "招商银行 2026年8月跟踪月报",
+          "sourceUrl": "招商银行_月报_2026年8月.pdf"
+        }
+      ]
+    }
+  ],
+  "supportingTotal": 109,
+  "excludedMarketTrading": [
+    "emnews:202612233961836351",
+    "emnews:202612223960702656",
+    "emnews:202612193959590954",
+    "emnews:202612183958416277",
+    "emnews:202612173957369929",
+    "emnews:202612163956680910",
+    "emnews:202612163956279823",
+    "emnews:202612153955158749"
+  ],
+  "dataUpdates": [
+    {
+      "metricId": "eps",
+      "metricName": "基本每股收益",
+      "periodLabel": "2026 H1",
+      "valueText": "2.98 元",
+      "comparisonText": "上年同期 2.89 元 · 同比 +3.11%",
+      "publishedAt": "2026-09-21T12:36:16.707458+00:00",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225530237.PDF",
+      "sourceDocumentId": "local:招商银行_600036_2026年半年度报告.pdf"
+    }
+  ],
+  "dataUpdatesHidden": 0,
+  "hotTopics": [
+    {
+      "id": "governance",
+      "name": "公司治理",
+      "eventCount": 15,
+      "sourceCount": 2,
+      "rangeStart": "2026-11-28",
+      "rangeEnd": "2026-12-19",
+      "status": null,
+      "detail": "15 事件 · 2 来源 · 11-28 ~ 12-19"
+    },
+    {
+      "id": "buyback_dividend",
+      "name": "回购与分红",
+      "eventCount": 3,
+      "sourceCount": 2,
+      "rangeStart": "2026-12-05",
+      "rangeEnd": "2026-12-23",
+      "status": null,
+      "detail": "3 事件 · 2 来源 · 12-05 ~ 12-23"
+    },
+    {
+      "id": "capital_operations",
+      "name": "融资与资本运作",
+      "eventCount": 2,
+      "sourceCount": 1,
+      "rangeStart": "2026-12-18",
+      "rangeEnd": "2026-12-22",
+      "status": null,
+      "detail": "2 事件 · 1 来源 · 12-18 ~ 12-22"
+    }
+  ],
+  "sourceFilters": [
+    {
+      "id": "all",
+      "name": "全部",
+      "count": 112
+    },
+    {
+      "id": "filing",
+      "name": "公司公告",
+      "count": 9
+    },
+    {
+      "id": "financial",
+      "name": "财报",
+      "count": 1
+    },
+    {
+      "id": "report",
+      "name": "研报",
+      "count": 3
+    },
+    {
+      "id": "news",
+      "name": "新闻",
+      "count": 96
+    },
+    {
+      "id": "echo",
+      "name": "ABC",
+      "count": 3
+    }
+  ],
+  "timeline": [
+    {
+      "eventId": "emnews:202612233962291812",
+      "clusterId": "emnews:202612233962291812",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "大资金尾盘再度出手 但市场还是下跌了！发生了什么？",
+      "originalTitle": "大资金尾盘再度出手 但市场还是下跌了！发生了什么？",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T15:46:00+00:00",
+      "availableAt": "2026-12-23T15:46:00+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853543+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612233962291812.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612233962285988",
+      "clusterId": "emnews:202612233962285988",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "两大头部股份行相继换董秘！新规之下，还有哪些股份行待调整",
+      "originalTitle": "两大头部股份行相继换董秘！新规之下，还有哪些股份行待调整",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T15:40:00+00:00",
+      "availableAt": "2026-12-23T15:40:00+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853560+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612233962285988.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612233962280636",
+      "clusterId": "emnews:202612233962280636",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "A股尾盘回暖跌幅收窄，银行股逆势上涨",
+      "originalTitle": "A股尾盘回暖跌幅收窄，银行股逆势上涨",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T15:27:27+00:00",
+      "availableAt": "2026-12-23T15:27:27+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853572+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612233962280636.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612233962250616",
+      "clusterId": "emnews:202612233962250616",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "现金分红（分派）实施公告",
+      "originalTitle": "财富管理与高分红共振 东北证券首予招商银行“买入”评级",
+      "summary": "公司披露现金分红相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T14:41:43+00:00",
+      "availableAt": "2026-12-23T14:41:43+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853585+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612233962250616.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612233962185248",
+      "clusterId": "emnews:202612233962185248",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "银行红利资产重新定价",
+      "originalTitle": "银行红利资产重新定价",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T12:05:11+00:00",
+      "availableAt": "2026-12-23T12:05:11+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853596+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612233962185248.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612233961952183",
+      "clusterId": "emnews:202612233961952183",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "又出手！平安人寿增持招行H股",
+      "originalTitle": "又出手！平安人寿增持招行H股",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T08:49:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.853610+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853610+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612233961952183.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612233961623259",
+      "clusterId": "emnews:202612233961623259",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "息差磨底、资本潮起、词元登场 中国银行业讲述2026新故事",
+      "originalTitle": "息差磨底、资本潮起、词元登场 中国银行业讲述2026新故事",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T01:52:59+00:00",
+      "availableAt": "2026-12-23T09:17:36.853633+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853633+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612233961623259.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961443329",
+      "clusterId": "emnews:202612223961443329",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "举牌退潮仓位却创新高 险资换了进场方式",
+      "originalTitle": "举牌退潮仓位却创新高 险资换了进场方式",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T20:12:29+00:00",
+      "availableAt": "2026-12-23T09:17:36.853644+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853644+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612223961443329.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961587229",
+      "clusterId": "emnews:202612223961587229",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "“打工人”年终奖怎么理？多家银行上线年终奖主题专区",
+      "originalTitle": "“打工人”年终奖怎么理？多家银行上线年终奖主题专区",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T20:03:01+00:00",
+      "availableAt": "2026-12-23T09:17:36.853660+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853660+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961587229.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961426564",
+      "clusterId": "emnews:202612223961426564",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "年终盘点｜举牌退潮仓位却创新高，险资换了进场方式",
+      "originalTitle": "年终盘点｜举牌退潮仓位却创新高，险资换了进场方式",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T19:32:39+00:00",
+      "availableAt": "2026-12-23T09:17:36.853680+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853680+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612223961426564.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961380896",
+      "clusterId": "emnews:202612223961380896",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "年终奖到手，银行劝你“切四份”？专家：多数人第一步就做错了",
+      "originalTitle": "年终奖到手，银行劝你“切四份”？专家：多数人第一步就做错了",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T19:01:13+00:00",
+      "availableAt": "2026-12-23T09:17:36.853699+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853699+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612223961380896.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961346266",
+      "clusterId": "emnews:202612223961346266",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "丁雪峰拟履职江苏银行 上市银行董秘密集调整",
+      "originalTitle": "丁雪峰拟履职江苏银行 上市银行董秘密集调整",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T18:00:53+00:00",
+      "availableAt": "2026-12-23T09:17:36.853728+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853728+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612223961346266.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961342876",
+      "clusterId": "emnews:202612223961342876",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "平安人寿继续增持招商银行H股 所持股份占该行H股总数突破22%",
+      "originalTitle": "平安人寿继续增持招商银行H股 所持股份占该行H股总数突破22%",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T17:54:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.853751+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853751+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612223961342876.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961335863",
+      "clusterId": "emnews:202612223961335863",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "李公正出任招商信诺人寿总经理兼首席执行官",
+      "originalTitle": "李公正出任招商信诺人寿总经理兼首席执行官",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T17:48:50+00:00",
+      "availableAt": "2026-12-23T09:17:36.853771+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853771+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612223961335863.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961590169",
+      "clusterId": "emnews:202612223961590169",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "招商银行兰州分行向会宁地震灾区捐赠50万元",
+      "originalTitle": "招商银行兰州分行向会宁地震灾区捐赠50万元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T17:28:36+00:00",
+      "availableAt": "2026-12-23T09:17:36.853788+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853788+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961590169.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961317222",
+      "clusterId": "emnews:202612223961317222",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "香港交易所信息显示，中国平安保险（集团）股份有限公司在招商银行H股的持股比例于12月18日从21.96%升至22.06%，购买的平均股价为51.2918港元",
+      "originalTitle": "香港交易所信息显示，中国平安保险（集团）股份有限公司在招商银行H股的持股比例于12月18日从21.96%升至22.06%，购买的平均股价为51.2918港元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T17:06:58+00:00",
+      "availableAt": "2026-12-23T09:17:36.853806+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853806+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961317222.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961285637",
+      "clusterId": "emnews:202612223961285637",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "银行争夺年终奖，理财指南满天飞，打工人照抄就对了吗？",
+      "originalTitle": "银行争夺年终奖，理财指南满天飞，打工人照抄就对了吗？",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T16:31:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.853822+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853822+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612223961285637.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961269118",
+      "clusterId": "emnews:202612223961269118",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "2027年全国煤炭产运需衔接大会在河北邯郸召开",
+      "originalTitle": "2027年全国煤炭产运需衔接大会在河北邯郸召开",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T16:16:10+00:00",
+      "availableAt": "2026-12-23T09:17:36.853834+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853834+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961269118.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961273828",
+      "clusterId": "emnews:202612223961273828",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "江苏强化财政金融协同支持实体经济高质量发展",
+      "originalTitle": "江苏强化财政金融协同支持实体经济高质量发展",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T16:10:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.853847+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853847+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961273828.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961157195",
+      "clusterId": "emnews:202612223961157195",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "11月理财单品平均募集规模回落30%，仅1只信银产品超50亿",
+      "originalTitle": "11月理财单品平均募集规模回落30%，仅1只信银产品超50亿",
+      "summary": "公司披露融资或资本运作相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-22T12:18:42+00:00",
+      "availableAt": "2026-12-23T09:17:36.853866+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853866+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612223961157195.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "capital_operations"
+      ],
+      "topics": [
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612223961098084",
+      "clusterId": "emnews:202612223961098084",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "多个红利指数调降银行股权重 释放哪些信号？大资金如何看？",
+      "originalTitle": "多个红利指数调降银行股权重 释放哪些信号？大资金如何看？",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-22T09:56:02+00:00",
+      "availableAt": "2026-12-23T09:17:36.853887+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853887+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961098084.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213960548825",
+      "clusterId": "emnews:202612213960548825",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "银行打响年终奖理财“争夺战” 财富管理业务转向“拼适配”",
+      "originalTitle": "银行打响年终奖理财“争夺战” 财富管理业务转向“拼适配”",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T22:34:38+00:00",
+      "availableAt": "2026-12-23T09:17:36.853924+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853924+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612213960548825.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213960476358",
+      "clusterId": "emnews:202612213960476358",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "最高涨7.67%！年终奖理财攻略：三笔钱和分层配置",
+      "originalTitle": "最高涨7.67%！年终奖理财攻略：三笔钱和分层配置",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T21:24:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.853941+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853941+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612213960476358.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213960454819",
+      "clusterId": "emnews:202612213960454819",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "告别只看收益率，“XX宝”“天天X”要亮明身份了！14家头部公司现金类产品上月增约5800亿元",
+      "originalTitle": "告别只看收益率，“XX宝”“天天X”要亮明身份了！14家头部公司现金类产品上月增约5800亿元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T21:00:52+00:00",
+      "availableAt": "2026-12-23T09:17:36.853969+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853969+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612213960454819.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213960420371",
+      "clusterId": "emnews:202612213960420371",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "银行业年内领3418张罚单：罚没超20亿，绩效考评指标成监管新靶点",
+      "originalTitle": "银行业年内领3418张罚单：罚没超20亿，绩效考评指标成监管新靶点",
+      "summary": "公司披露监管或诉讼相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T20:18:04+00:00",
+      "availableAt": "2026-12-23T09:17:36.853986+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853986+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612213960420371.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "regulation_litigation"
+      ],
+      "topics": [
+        {
+          "id": "regulation_litigation",
+          "name": "监管与诉讼"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612213960412633",
+      "clusterId": "emnews:202612213960412633",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "15家A+H股银行中仅1家H股更贵，年内董秘密集换任",
+      "originalTitle": "15家A+H股银行中仅1家H股更贵，年内董秘密集换任",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T20:14:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.853999+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853999+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612213960412633.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213960393253",
+      "clusterId": "emnews:202612213960393253",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "年化回报率均超2%！首批养老理财试点产品陆续“交卷”",
+      "originalTitle": "年化回报率均超2%！首批养老理财试点产品陆续“交卷”",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T19:47:18+00:00",
+      "availableAt": "2026-12-23T09:17:36.854013+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.854013+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612213960393253.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213960393837",
+      "clusterId": "emnews:202612213960393837",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中国飞鹤全资子公司认购招商银行3亿元大额存单，预期年收益率2.60%",
+      "originalTitle": "中国飞鹤全资子公司认购招商银行3亿元大额存单，预期年收益率2.60%",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T19:43:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.854025+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.854025+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612213960393837.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213960304790",
+      "clusterId": "emnews:202612213960304790",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "比“说错话”更可怕的是“不听话”：金融AI迎来控制力大考",
+      "originalTitle": "比“说错话”更可怕的是“不听话”：金融AI迎来控制力大考",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T17:29:45+00:00",
+      "availableAt": "2026-12-23T09:17:36.854041+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.854041+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612213960304790.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213960284229",
+      "clusterId": "emnews:202612213960284229",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "33股特大单净流入资金超2亿元",
+      "originalTitle": "33股特大单净流入资金超2亿元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T17:11:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.854053+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.854053+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213960284229.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213960270442",
+      "clusterId": "emnews:202612213960270442",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "银行行业12月21日资金流向日报",
+      "originalTitle": "银行行业12月21日资金流向日报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T16:53:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.854064+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.854064+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213960270442.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213960216535",
+      "clusterId": "emnews:202612213960216535",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "招行迎近十年首位专职董秘，上市银行董秘专职化整改提速",
+      "originalTitle": "招行迎近十年首位专职董秘，上市银行董秘专职化整改提速",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-21",
+      "publishedAt": "2026-12-21T15:48:13+00:00",
+      "availableAt": "2026-12-23T09:17:36.854077+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.854077+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612213960216535.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213960098674",
+      "clusterId": "emnews:202612213960098674",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "标的、交易制度、税收与定价",
+      "originalTitle": "中泰证券：标的、交易制度、税收与定价",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-21",
+      "publishedAt": "2026-12-21T11:27:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.854089+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.854089+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213960098674.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213959931025",
+      "clusterId": "emnews:202612213959931025",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "银行密集调整理财产品规则",
+      "originalTitle": "银行密集调整理财产品规则",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-21",
+      "publishedAt": "2026-12-21T01:02:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.854104+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.854104+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612213959931025.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612203959872772",
+      "clusterId": "emnews:202612203959872772",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "年终奖到账前，银行先忙起来了",
+      "originalTitle": "年终奖到账前，银行先忙起来了",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-21",
+      "publishedAt": "2026-12-20T18:09:43+00:00",
+      "availableAt": "2026-12-23T09:17:36.854117+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.854117+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612203959872772.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612203959834828",
+      "clusterId": "emnews:202612203959834828",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "招行老将获批出任总经理，招商信诺进入“嫡系主导”新周期",
+      "originalTitle": "招行老将获批出任总经理，招商信诺进入“嫡系主导”新周期",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-20",
+      "publishedAt": "2026-12-20T14:43:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.854139+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.854139+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612203959834828.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612193959770532",
+      "clusterId": "emnews:202612193959770532",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "招商信诺人寿迎新任总经理，招行“老将”李公正获批出任",
+      "originalTitle": "招商信诺人寿迎新任总经理，招行“老将”李公正获批出任",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-20",
+      "publishedAt": "2026-12-19T19:28:12+00:00",
+      "availableAt": "2026-12-23T09:17:36.854156+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.854156+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612193959770532.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612193959753185",
+      "clusterId": "emnews:202612193959753185",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "十年来首次！招商银行聘任专职董秘，有何深意？",
+      "originalTitle": "十年来首次！招商银行聘任专职董秘，有何深意？",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-19",
+      "publishedAt": "2026-12-19T15:56:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.854167+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.854167+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612193959753185.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612183959420942",
+      "clusterId": "emnews:202612183959420942",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "多只存量产品退场 银行理财转向“精耕细作”",
+      "originalTitle": "多只存量产品退场 银行理财转向“精耕细作”",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-19",
+      "publishedAt": "2026-12-18T23:07:35+00:00",
+      "availableAt": "2026-12-23T09:17:36.854193+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.854193+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612183959420942.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612183959389959",
+      "clusterId": "emnews:202612183959389959",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "招商银行12月18日大宗交易成交354.65万元",
+      "originalTitle": "招商银行12月18日大宗交易成交354.65万元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-19",
+      "publishedAt": "2026-12-18T22:10:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.854204+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.854204+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612183959389959.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612183959373286",
+      "clusterId": "emnews:202612183959373286",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "空缺近9个月后，招行“老将”李公正获批出任招商信诺人寿总经理",
+      "originalTitle": "空缺近9个月后，招行“老将”李公正获批出任招商信诺人寿总经理",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-19",
+      "publishedAt": "2026-12-18T22:04:48+00:00",
+      "availableAt": "2026-12-23T09:17:36.854216+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.854216+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612183959373286.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612183959229177",
+      "clusterId": "emnews:202612183959229177",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "政策换挡下的两条选股主线",
+      "originalTitle": "中泰证券：政策换挡下的两条选股主线",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-19",
+      "publishedAt": "2026-12-18T19:34:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.854232+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.854232+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612183959229177.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612183959207730",
+      "clusterId": "emnews:202612183959207730",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "空缺9个月后，招行“老将”李公正履新招商信诺人寿总经理",
+      "originalTitle": "空缺9个月后，招行“老将”李公正履新招商信诺人寿总经理",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-19",
+      "publishedAt": "2026-12-18T19:21:51+00:00",
+      "availableAt": "2026-12-23T09:17:36.854243+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.854243+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612183959207730.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612183959204019",
+      "clusterId": "emnews:202612183959204019",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "董事会会议决议公告",
+      "originalTitle": "招商银行近十年来首位专职董秘！杨盛获聘担任董事会秘书",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-19",
+      "publishedAt": "2026-12-18T19:18:41+00:00",
+      "availableAt": "2026-12-23T09:17:36.854262+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.854262+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612183959204019.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612183959138718",
+      "clusterId": "emnews:202612183959138718",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "不讲高收益，改讲“过日子”",
+      "originalTitle": "年终奖没到账，银行先开抢：不讲高收益，改讲“过日子”",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-19",
+      "publishedAt": "2026-12-18T17:39:01+00:00",
+      "availableAt": "2026-12-23T09:17:36.854274+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.854274+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612183959138718.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612183959126041",
+      "clusterId": "emnews:202612183959126041",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "银行行业今日净流入资金4.72亿元，招商银行等5股净流入资金超5000万元",
+      "originalTitle": "银行行业今日净流入资金4.72亿元，招商银行等5股净流入资金超5000万元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-19",
+      "publishedAt": "2026-12-18T17:36:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.854286+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.854286+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612183959126041.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612183959022820",
+      "clusterId": "emnews:202612183959022820",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "李公正获批出任招商信诺人寿总经理，曾在招行任职近28年",
+      "originalTitle": "李公正获批出任招商信诺人寿总经理，曾在招行任职近28年",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-19",
+      "publishedAt": "2026-12-18T16:04:15+00:00",
+      "availableAt": "2026-12-23T09:17:36.854300+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.854300+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612183959022820.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612183959001126",
+      "clusterId": "emnews:202612183959001126",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "港股内银股再度走强 机构看好板块股息率有望达5%",
+      "originalTitle": "港股内银股再度走强 机构看好板块股息率有望达5%",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-18T15:40:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.854315+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.854315+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612183959001126.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612183958962533",
+      "clusterId": "emnews:202612183958962533",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "分层配置取代收益率大战",
+      "originalTitle": "银行“年终奖”营销变向：分层配置取代收益率大战",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-18T14:36:13+00:00",
+      "availableAt": "2026-12-23T09:17:36.854343+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.854343+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612183958962533.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612183958950135",
+      "clusterId": "emnews:202612183958950135",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "年末银行理财有点“卖不动” 新发产品募集频频折戟",
+      "originalTitle": "年末银行理财有点“卖不动” 新发产品募集频频折戟",
+      "summary": "公司披露融资或资本运作相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-18T14:12:53+00:00",
+      "availableAt": "2026-12-23T09:17:36.854362+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.854362+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612183958950135.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "capital_operations"
+      ],
+      "topics": [
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612183958899577",
+      "clusterId": "emnews:202612183958899577",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "同意招银金租注册资本由180亿元增至220亿元",
+      "originalTitle": "招商银行：同意招银金租注册资本由180亿元增至220亿元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-18T12:10:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.854379+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.854379+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612183958899577.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612183958899461",
+      "clusterId": "emnews:202612183958899461",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "李公正获批出任招商信诺总经理，来自招商银行",
+      "originalTitle": "李公正获批出任招商信诺总经理，来自招商银行",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-18T12:10:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.854393+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.854393+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612183958899461.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612183958371090",
+      "clusterId": "emnews:202612183958371090",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "商业银行AAA级金融债票面利率跌破1.5%，债市回暖银行重新下场吸纳低息长钱",
+      "originalTitle": "商业银行AAA级金融债票面利率跌破1.5%，债市回暖银行重新下场吸纳低息长钱",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-18T07:21:53+00:00",
+      "availableAt": "2026-12-23T09:17:36.854421+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.854421+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612183958371090.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612171832830649",
+      "clusterId": "em:AN202612171832830649",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "董事会会议决议公告",
+      "originalTitle": "[高管人员任职变动] 招商银行:招商银行股份有限公司董事会决议公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-18T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.855199+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.855199+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600036/AN202612171832830649.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202612171832830651",
+      "clusterId": "em:AN202612171832830651",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "董事会会议决议公告",
+      "originalTitle": "[高管人员任职变动] 招商银行:招商银行股份有限公司关于聘任董事会秘书的公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-18T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.855216+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.855216+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600036/AN202612171832830651.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612173958240669",
+      "clusterId": "emnews:202612173958240669",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "招商银行大宗交易成交3253.32万元",
+      "originalTitle": "招商银行大宗交易成交3253.32万元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-17T22:18:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.854433+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.854433+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612173958240669.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612173958173091",
+      "clusterId": "emnews:202612173958173091",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "“喜气洋洋‘交’好运，年终奖好去处”“咱们‘纯过日子’人的年终奖不能躺平”，交行、招行、邮储、中信等银行出手，年终奖争夺战来了",
+      "originalTitle": "“喜气洋洋‘交’好运，年终奖好去处”“咱们‘纯过日子’人的年终奖不能躺平”，交行、招行、邮储、中信等银行出手，年终奖争夺战来了",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-17T21:26:39+00:00",
+      "availableAt": "2026-12-23T09:17:36.854447+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.854447+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612173958173091.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612173958114020",
+      "clusterId": "emnews:202612173958114020",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "老将杨盛升任，招商银行聘任近十年来首位专职董秘，上市银行“高管兼董秘”整改步入过渡期",
+      "originalTitle": "老将杨盛升任，招商银行聘任近十年来首位专职董秘，上市银行“高管兼董秘”整改步入过渡期",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-17T20:23:22+00:00",
+      "availableAt": "2026-12-23T09:17:36.854459+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.854459+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612173958114020.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612173958110796",
+      "clusterId": "emnews:202612173958110796",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "董事会会议决议公告",
+      "originalTitle": "招商银行：聘任杨盛担任公司董事会秘书",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-17T20:19:22+00:00",
+      "availableAt": "2026-12-23T09:17:36.854472+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.854472+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612173958110796.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612173958124410",
+      "clusterId": "emnews:202612173958124410",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "董事会会议决议公告",
+      "originalTitle": "招商银行：董事会审议通过《关于聘任招商银行董事会秘书的议案》等议案",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-17T20:05:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.854486+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.854486+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612173958124410.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612173958123874",
+      "clusterId": "emnews:202612173958123874",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "董事会会议决议公告",
+      "originalTitle": "招商银行：公司聘任杨盛担任董事会秘书",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-17T20:04:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.854515+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.854515+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612173958123874.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612173958134051",
+      "clusterId": "emnews:202612173958134051",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "董事会会议决议公告",
+      "originalTitle": "招商银行：聘任杨盛担任董事会秘书，接替彭家文",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-17T19:41:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.854547+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.854547+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612173958134051.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612173958071191",
+      "clusterId": "emnews:202612173958071191",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "招银金租拟将注册资本由180亿元增至220亿元",
+      "originalTitle": "招银金租拟将注册资本由180亿元增至220亿元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-17T19:24:25+00:00",
+      "availableAt": "2026-12-23T09:17:36.854570+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.854570+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612173958071191.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612173958034365",
+      "clusterId": "emnews:202612173958034365",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "纯北交所打新产品备案收紧！理财年化收益降至1.98%，打新转为组合\"子策略\"",
+      "originalTitle": "纯北交所打新产品备案收紧！理财年化收益降至1.98%，打新转为组合\"子策略\"",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-17T18:42:42+00:00",
+      "availableAt": "2026-12-23T09:17:36.854586+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.854586+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612173958034365.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612173958036957",
+      "clusterId": "emnews:202612173958036957",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "11月理财缩水6350亿元，现金类理财、货币类基金逆势增长",
+      "originalTitle": "11月理财缩水6350亿元，现金类理财、货币类基金逆势增长",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-17T18:15:27+00:00",
+      "availableAt": "2026-12-23T09:17:36.854610+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.854610+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612173958036957.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612173958018497",
+      "clusterId": "emnews:202612173958018497",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "董事会会议决议公告",
+      "originalTitle": "招商银行：聘任杨盛担任董事会秘书",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-17T18:07:13+00:00",
+      "availableAt": "2026-12-23T09:17:36.854622+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.854622+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612173958018497.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612173957993937",
+      "clusterId": "emnews:202612173957993937",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "年内发行破1760亿创新高 单日6单齐发 不良ABS年末开启冲量模式",
+      "originalTitle": "年内发行破1760亿创新高 单日6单齐发 不良ABS年末开启冲量模式",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-17T17:32:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.854634+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.854634+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612173957993937.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612173957968472",
+      "clusterId": "emnews:202612173957968472",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "董事会会议决议公告",
+      "originalTitle": "招商银行：聘任杨盛担任公司董事会秘书，接替彭家文",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-17T16:51:34+00:00",
+      "availableAt": "2026-12-23T09:17:36.854650+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.854650+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612173957968472.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612173957967597",
+      "clusterId": "emnews:202612173957967597",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "董事会会议决议公告",
+      "originalTitle": "招商银行：聘任杨盛为董事会秘书",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-17T16:47:42+00:00",
+      "availableAt": "2026-12-23T09:17:36.854669+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.854669+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612173957967597.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612173957905955",
+      "clusterId": "emnews:202612173957905955",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "现金分红（分派）实施公告",
+      "originalTitle": "上市银行岁末开撒“红包雨”！六大国有行成绝对主力，合计实施中期分红超2200亿元",
+      "summary": "公司披露现金分红相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-17T15:32:07+00:00",
+      "availableAt": "2026-12-23T09:17:36.854687+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.854687+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612173957905955.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612173957857553",
+      "clusterId": "emnews:202612173957857553",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "14家理财公司管理资产规模缩水8000亿：银行理财产品“不好卖了”？",
+      "originalTitle": "14家理财公司管理资产规模缩水8000亿：银行理财产品“不好卖了”？",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-17T14:00:16+00:00",
+      "availableAt": "2026-12-23T09:17:36.854708+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.854708+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612173957857553.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612173957502671",
+      "clusterId": "emnews:202612173957502671",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "社保基金托管人纳入非银机构，头部信托、实力派券商有望入围 | 券商基金早参",
+      "originalTitle": "社保基金托管人纳入非银机构，头部信托、实力派券商有望入围 | 券商基金早参",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-17T08:59:41+00:00",
+      "availableAt": "2026-12-23T09:17:36.854727+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.854727+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612173957502671.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612173957294477",
+      "clusterId": "emnews:202612173957294477",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "年终奖争夺战提前 银行、储户开始“纯过日子”",
+      "originalTitle": "年终奖争夺战提前 银行、储户开始“纯过日子”",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-17T08:47:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.854741+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.854741+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612173957294477.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612081832487816",
+      "clusterId": "em:AN202612081832487816",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "招商银行股份有限公司关于对2021年无固定期限资本债券行使赎回选择权",
+      "originalTitle": "[其他] 招商银行:招商银行股份有限公司关于对2021年无固定期限资本债券行使赎回选择权的公告",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-09",
+      "publishedAt": "2026-12-09T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.855237+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.855237+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600036/AN202612081832487816.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612071832451905",
+      "clusterId": "em:AN202612071832451905",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "招商银行股份有限公司关于无固定期限资本债券发行完毕",
+      "originalTitle": "[其他] 招商银行:招商银行股份有限公司关于无固定期限资本债券发行完毕的公告",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-08",
+      "publishedAt": "2026-12-08T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.855251+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.855251+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600036/AN202612071832451905.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612041832390986",
+      "clusterId": "em:AN202612041832390986",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "董事会会议决议公告",
+      "originalTitle": "[分配预案] 招商银行:招商银行股份有限公司董事会决议公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-05",
+      "publishedAt": "2026-12-05T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.855291+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.855291+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600036/AN202612041832390986.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202612041832390982",
+      "clusterId": "em:AN202612041832390982",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "招商银行董事和高级管理人员所持本行股份及其变动管理办法",
+      "originalTitle": "[管理办法/制度] 招商银行:招商银行董事和高级管理人员所持本行股份及其变动管理办法",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-05",
+      "publishedAt": "2026-12-05T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.855279+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.855279+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600036/AN202612041832390982.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202612041832390987",
+      "clusterId": "em:AN202612041832390987",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "现金分红（分派）实施公告",
+      "originalTitle": "[分配预案] 招商银行:招商银行股份有限公司2026年半年度利润分配方案公告",
+      "summary": "公司披露现金分红相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-05",
+      "publishedAt": "2026-12-05T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.855266+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.855266+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600036/AN202612041832390987.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202611271832112084",
+      "clusterId": "em:AN202611271832112084",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "董事会会议决议公告",
+      "originalTitle": "[董事会决议公告] 招商银行:招商银行股份有限公司董事会决议公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-28",
+      "publishedAt": "2026-11-28T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.855303+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.855303+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600036/AN202611271832112084.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202611111831628879",
+      "clusterId": "em:AN202611111831628879",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "2026年11月2日投资者调研报告",
+      "originalTitle": "[调研活动] 招商银行:2026年11月2日投资者调研报告",
+      "summary": "公司披露业绩说明会活动记录。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-11",
+      "publishedAt": "2026-11-11T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.855316+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.855316+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600036/AN202611111831628879.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "management_communication"
+      ],
+      "topics": [
+        {
+          "id": "management_communication",
+          "name": "管理层沟通"
+        }
+      ]
+    }
+  ],
+  "newBoundaryIndex": null,
+  "importantUpdates": [
+    {
+      "eventId": "em:AN202612041832390987",
+      "title": "现金分红（分派）实施公告",
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600036/AN202612041832390987.html",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "date": "12-05"
+    }
+  ],
+  "recentReports": [
+    {
+      "title": "公司简评报告：息差企稳延续，资产质量稳健",
+      "sourceName": "东海证券",
+      "date": "11-03",
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202611031831378259.html"
+    },
+    {
+      "title": "2026年三季报点评：净息差企稳，业绩增速逐季回升",
+      "sourceName": "国信证券",
+      "date": "11-01",
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202611011831293589.html"
+    },
+    {
+      "title": "招商银行2026年中报点评：财富管理带动中收提速，息差降幅收窄",
+      "sourceName": "太平洋",
+      "date": "09-28",
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202609281829964281.html"
+    }
+  ],
+  "topicNames": {
+    "financial_results": "业绩披露",
+    "buyback_dividend": "回购与分红",
+    "governance": "公司治理",
+    "equity_incentive": "股权激励与员工持股",
+    "capital_operations": "融资与资本运作",
+    "operations": "经营进展",
+    "regulation_litigation": "监管与诉讼",
+    "management_communication": "管理层沟通"
+  },
+  "sourceNames": {
+    "filing": "公司公告",
+    "financial": "财报",
+    "call": "业绩会",
+    "echo": "ABC",
+    "report": "研报",
+    "news": "新闻",
+    "repost": "转载"
+  },
+  "filters": {
+    "topic": null,
+    "source": null
+  },
+  "icp": {
+    "title": "公司 ICP",
+    "subtitle": "信息与事实画像",
+    "subtitleEn": "Company Information & Context Profile",
+    "sections": [
+      {
+        "id": "icp-business-objects",
+        "no": 1,
+        "kind": "business_objects",
+        "title": "关键业务对象",
+        "objects": [
+          {
+            "object_id": "CMB-NIM",
+            "label": "净息差（行业领先）",
+            "source": "2025 年报 + 2026 H1 业绩说明会",
+            "fields": [
+              {
+                "field_id": "nim_2020",
+                "label": "2020 净息差",
+                "value": 2.49,
+                "unit": "%"
+              },
+              {
+                "field_id": "nim_2025",
+                "label": "2025 净息差",
+                "value": 1.92,
+                "unit": "%",
+                "note": "行业持续下行，2025 见底"
+              },
+              {
+                "field_id": "nim_2026h1",
+                "label": "2026 H1 净息差",
+                "value": 1.87,
+                "unit": "%",
+                "yoy_pct": -5,
+                "source": "2026 H1 业绩说明会",
+                "note": "存款利率下调开始见效"
+              },
+              {
+                "field_id": "nim_industry_avg",
+                "label": "行业平均（2025）",
+                "value": 1.52,
+                "unit": "%",
+                "note": "招行较行业高 40bp"
+              }
+            ]
+          },
+          {
+            "object_id": "CMB-NPL",
+            "label": "资产质量（不良 + 拨备）",
+            "source": "2025 年报 + 2026 H1 业绩说明会",
+            "fields": [
+              {
+                "field_id": "npl_2020",
+                "label": "2020 不良率",
+                "value": 1.07,
+                "unit": "%"
+              },
+              {
+                "field_id": "npl_2025",
+                "label": "2025 不良率",
+                "value": 0.95,
+                "unit": "%",
+                "note": "逆势改善（行业普遍上行）"
+              },
+              {
+                "field_id": "npl_2026h1",
+                "label": "2026 H1 不良率",
+                "value": 0.93,
+                "unit": "%",
+                "source": "2026 H1 业绩说明会"
+              },
+              {
+                "field_id": "coverage_2025",
+                "label": "2025 拨备覆盖率",
+                "value": 412,
+                "unit": "%",
+                "note": "行业最高之一（工行 200% / 建行 240%）"
+              },
+              {
+                "field_id": "real_estate_exposure",
+                "label": "房地产对公贷款占比",
+                "value": 4.5,
+                "unit": "%",
+                "note": "低于同业平均 6-7%"
+              }
+            ]
+          },
+          {
+            "object_id": "CMB-AUM",
+            "label": "零售 AUM（零售之王）",
+            "source": "2025 年报",
+            "fields": [
+              {
+                "field_id": "retail_aum_2025",
+                "label": "2025 零售 AUM",
+                "value": 14.93,
+                "unit": "万亿元",
+                "yoy_pct": 12,
+                "source": "2025 年报"
+              },
+              {
+                "field_id": "sunflower_aum_2025",
+                "label": "金葵花客户 AUM",
+                "value": 7.5,
+                "unit": "万亿元",
+                "yoy_pct": 12,
+                "note": "占零售 AUM 50%+"
+              },
+              {
+                "field_id": "private_bank_aum",
+                "label": "私行客户 AUM",
+                "value": 4.2,
+                "unit": "万亿元",
+                "yoy_pct": 15,
+                "note": "中国第一私行"
+              },
+              {
+                "field_id": "customer_count",
+                "label": "零售客户数",
+                "value": "1.97 亿",
+                "yoy_pct": 5
+              }
+            ]
+          },
+          {
+            "object_id": "CMB-FEE",
+            "label": "非息收入（财富管理 + 信用卡）",
+            "source": "2025 年报",
+            "fields": [
+              {
+                "field_id": "fee_income_2025",
+                "label": "2025 非息收入",
+                "value": 1200,
+                "unit": "亿元",
+                "yoy_pct": -8,
+                "note": "受降费 + 资本市场疲软影响"
+              },
+              {
+                "field_id": "wealth_mgmt_fee",
+                "label": "财富管理手续费",
+                "value": 280,
+                "unit": "亿元",
+                "yoy_pct": -15
+              },
+              {
+                "field_id": "credit_card_fee",
+                "label": "信用卡手续费",
+                "value": 200,
+                "unit": "亿元",
+                "yoy_pct": -10
+              },
+              {
+                "field_id": "fee_share",
+                "label": "非息收入占比",
+                "value": 35,
+                "unit": "%",
+                "note": "行业最高之一"
+              }
+            ]
+          },
+          {
+            "object_id": "CMB-DIVIDEND",
+            "label": "5 年分红率（高分红银行代表）",
+            "source": "历年年报",
+            "fields": [
+              {
+                "field_id": "payout_2021",
+                "label": "2021 分红率",
+                "value": 32,
+                "unit": "%"
+              },
+              {
+                "field_id": "payout_2022",
+                "label": "2022 分红率",
+                "value": 33,
+                "unit": "%"
+              },
+              {
+                "field_id": "payout_2023",
+                "label": "2023 分红率",
+                "value": 35,
+                "unit": "%"
+              },
+              {
+                "field_id": "payout_2024",
+                "label": "2024 分红率",
+                "value": 35,
+                "unit": "%",
+                "note": "对应股息率 ~5%"
+              },
+              {
+                "field_id": "payout_2025",
+                "label": "2025 分红率",
+                "value": 35,
+                "unit": "%",
+                "yoy_pct": 0,
+                "note": "维持 35%"
+              }
+            ]
+          }
+        ],
+        "factory_source": "v1.5.11 ICPUpdater"
+      },
+      {
+        "id": "icp-overview",
+        "no": 2,
+        "kind": "overview",
+        "title": "公司与披露概览",
+        "facts": [
+          {
+            "k": "证券",
+            "v": "600036.SH 招商银行"
+          },
+          {
+            "k": "市场",
+            "v": "A股"
+          },
+          {
+            "k": "最新报告期",
+            "v": "2026 H1"
+          },
+          {
+            "k": "本窗口",
+            "v": "112 个独立事件 · 1 项数据更新"
+          },
+          {
+            "k": "最近更新",
+            "v": "2026-12-23 17:17"
+          }
+        ],
+        "boundary": [
+          "本页仅按公司公告与定期报告披露的事实进行组织，不含评级、目标价、买卖建议、收益预测、护城河判断、资本配置判断或“1 美元测试”结论。",
+          "未披露的字段仅显示「公司未单独披露」，不做推断。"
+        ]
+      },
+      {
+        "id": "icp-stock-finance",
+        "kind": "static_finance_capital",
+        "title": "财务事实（6 期）",
+        "periods": [
+          "2025 年报",
+          "2024 年报",
+          "2023 年报",
+          "2022 年报",
+          "2021 年报",
+          "2020 年报"
+        ],
+        "rows": [],
+        "table": [
+          {
+            "label": "营业收入",
+            "key": "revenue",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 3375.32,
+                "display": "3,375.32 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 3374.88,
+                "display": "3,374.88 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 3391.23,
+                "display": "3,391.23 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 3447.83,
+                "display": "3,447.83 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 3312.53,
+                "display": "3,312.53 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 2904.82,
+                "display": "2,904.82 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "归母净利润",
+            "key": "net_income_parent",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 1501.81,
+                "display": "1,501.81 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 1483.91,
+                "display": "1,483.91 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 1466.02,
+                "display": "1,466.02 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 1380.12,
+                "display": "1,380.12 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 1199.22,
+                "display": "1,199.22 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 973.42,
+                "display": "973.42 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "经营现金流净额",
+            "key": "ocf",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 4514.57,
+                "display": "4,514.57 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 4470.23,
+                "display": "4,470.23 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 3577.53,
+                "display": "3,577.53 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 5701.43,
+                "display": "5,701.43 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 1820.48,
+                "display": "1,820.48 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 4213.28,
+                "display": "4,213.28 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "基本每股收益",
+            "key": "eps",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 5.7,
+                "display": "5.70 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 5.66,
+                "display": "5.66 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 5.63,
+                "display": "5.63 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 5.26,
+                "display": "5.26 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 4.61,
+                "display": "4.61 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 3.79,
+                "display": "3.79 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "每股净资产",
+            "key": "bps",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 43.434496,
+                "display": "43.43 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 41.45789,
+                "display": "41.46 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 36.713877,
+                "display": "36.71 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 32.714393,
+                "display": "32.71 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 29.012767,
+                "display": "29.01 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 25.364631,
+                "display": "25.36 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "ROE（净资产收益率）",
+            "key": "roe",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 13.44,
+                "display": "13.44%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 14.49,
+                "display": "14.49%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 16.22,
+                "display": "16.22%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 17.06,
+                "display": "17.06%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 16.96,
+                "display": "16.96%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 15.73,
+                "display": "15.73%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "毛利率",
+            "key": "gross_margin",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 53.106668,
+                "display": "53.11%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 53.044552,
+                "display": "53.04%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 52.094077,
+                "display": "52.09%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 47.901433,
+                "display": "47.90%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 44.684576,
+                "display": "44.68%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 42.220516,
+                "display": "42.22%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "销售净利率",
+            "key": "net_margin",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 44.773828,
+                "display": "44.77%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 44.315353,
+                "display": "44.32%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 43.643751,
+                "display": "43.64%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 40.400483,
+                "display": "40.40%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 36.477858,
+                "display": "36.48%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 33.722915,
+                "display": "33.72%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "投入资本回报率",
+            "key": "roic",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": null,
+                "display": "公司未单独披露",
+                "is_missing": true,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": null,
+                "display": "公司未单独披露",
+                "is_missing": true,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": null,
+                "display": "公司未单独披露",
+                "is_missing": true,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": null,
+                "display": "公司未单独披露",
+                "is_missing": true,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": null,
+                "display": "公司未单独披露",
+                "is_missing": true,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": null,
+                "display": "公司未单独披露",
+                "is_missing": true,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "资产负债率",
+            "key": "debt_ratio",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 90.200093,
+                "display": "90.20%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 89.849643,
+                "display": "89.85%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 90.155228,
+                "display": "90.16%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 90.588358,
+                "display": "90.59%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 90.640295,
+                "display": "90.64%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 91.265221,
+                "display": "91.27%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "应收账款周转天数",
+            "key": "ar_days",
+            "unit": "天",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": null,
+                "display": "公司未单独披露",
+                "is_missing": true,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": null,
+                "display": "公司未单独披露",
+                "is_missing": true,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": null,
+                "display": "公司未单独披露",
+                "is_missing": true,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": null,
+                "display": "公司未单独披露",
+                "is_missing": true,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": null,
+                "display": "公司未单独披露",
+                "is_missing": true,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": null,
+                "display": "公司未单独披露",
+                "is_missing": true,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          }
+        ],
+        "boundary": [
+          "数据源：交易所披露的定期报告（akshare 结构化整理）；单位为人民币亿元/元与百分比。",
+          "未披露字段显示「公司未单独披露」，不推测、不插值。"
+        ],
+        "meta": {
+          "fetched_at": "2026-12-23",
+          "source": "akshare 财务摘要"
+        },
+        "no": 3
+      },
+      {
+        "id": "icp-stock-valuation",
+        "kind": "market_capital",
+        "title": "估值事实（当前 vs 近五年分位）",
+        "fields": [
+          {
+            "fieldId": "valuation:市盈率(TTM)",
+            "label": "PE（TTM）",
+            "value": "7.25倍（近5年分位 76.6%）｜区间 4.74~11.1",
+            "period": null,
+            "asOf": "2026-12-23",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 914 个交易日"
+          },
+          {
+            "fieldId": "valuation:市净率",
+            "label": "PB",
+            "value": "0.92倍（近5年分位 36.1%）｜区间 0.76~1.89",
+            "period": null,
+            "asOf": "2026-12-22",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 913 个交易日"
+          },
+          {
+            "fieldId": "valuation:总市值",
+            "label": "总市值",
+            "value": "10,826.88亿元（近5年分位 83.2%）｜区间 6816.92~13305.99",
+            "period": null,
+            "asOf": "2026-12-22",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 913 个交易日"
+          }
+        ],
+        "boundary": [
+          "分位 = 当前值在近五年日度样本中的百分位（数值越低，表示当前值相对自身历史处于更低的分位区间）。这是事实描述，不构成评级或买卖建议。"
+        ],
+        "meta": {
+          "fetched_at": "2026-12-23"
+        },
+        "no": 4
+      },
+      {
+        "id": "icp-period-facts",
+        "no": 5,
+        "kind": "period_facts",
+        "title": "本期事实更新",
+        "items": [
+          {
+            "text": "公司披露投资者活动 / 业绩说明会材料（2026-11-11）。",
+            "eventId": "em:AN202611111831628879",
+            "sourceUrl": "https://data.eastmoney.com/notices/detail/600036/AN202611111831628879.html"
+          },
+          {
+            "text": "公司披露董事会 / 股东大会相关治理文件。",
+            "eventId": "emnews:202612193959753185",
+            "sourceUrl": "https://bank.eastmoney.com/a/202612193959753185.html"
+          },
+          {
+            "text": "公司披露融资或资本运作相关材料。",
+            "eventId": "emnews:202612223961157195",
+            "sourceUrl": "https://bank.eastmoney.com/a/202612223961157195.html"
+          }
+        ]
+      },
+      {
+        "id": "icp-financials",
+        "no": 6,
+        "kind": "financials",
+        "title": "财务与经营数据",
+        "updates": [
+          {
+            "metricId": "eps",
+            "metricName": "基本每股收益",
+            "periodLabel": "2026 H1",
+            "valueText": "2.98 元",
+            "comparisonText": "上年同期 2.89 元 · 同比 +3.11%",
+            "publishedAt": "2026-09-21T12:36:16.707458+00:00",
+            "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225530237.PDF",
+            "sourceDocumentId": "local:招商银行_600036_2026年半年度报告.pdf"
+          }
+        ],
+        "snapshot": []
+      },
+      {
+        "id": "icp-market-capital",
+        "no": 7,
+        "kind": "market_capital",
+        "title": "市场与资本事实",
+        "fields": [
+          {
+            "fieldId": "dividend",
+            "label": "最近现金分红",
+            "value": "财富管理与高分红共振 东北证券首予招商银行“买入”评级",
+            "period": null,
+            "asOf": "2026-12-23",
+            "source": "公司公告",
+            "sourceKind": "company_disclosure",
+            "freshness": "fresh",
+            "basis": null
+          }
+        ]
+      },
+      {
+        "id": "icp-topics",
+        "no": 8,
+        "kind": "topics",
+        "title": "近期主题",
+        "topics": [
+          {
+            "id": "governance",
+            "name": "公司治理",
+            "eventCount": 15,
+            "sourceCount": 2,
+            "rangeStart": "2026-11-28",
+            "rangeEnd": "2026-12-19",
+            "status": null,
+            "detail": "15 事件 · 2 来源 · 11-28 ~ 12-19"
+          },
+          {
+            "id": "buyback_dividend",
+            "name": "回购与分红",
+            "eventCount": 3,
+            "sourceCount": 2,
+            "rangeStart": "2026-12-05",
+            "rangeEnd": "2026-12-23",
+            "status": null,
+            "detail": "3 事件 · 2 来源 · 12-05 ~ 12-23"
+          },
+          {
+            "id": "capital_operations",
+            "name": "融资与资本运作",
+            "eventCount": 2,
+            "sourceCount": 1,
+            "rangeStart": "2026-12-18",
+            "rangeEnd": "2026-12-22",
+            "status": null,
+            "detail": "2 事件 · 1 来源 · 12-18 ~ 12-22"
+          }
+        ]
+      },
+      {
+        "id": "icp-timeline",
+        "no": 9,
+        "kind": "timeline",
+        "title": "动态事实记录"
+      }
+    ],
+    "toc": [
+      {
+        "id": "icp-business-objects",
+        "no": 1,
+        "label": "关键业务对象"
+      },
+      {
+        "id": "icp-overview",
+        "no": 2,
+        "label": "公司与披露概览"
+      },
+      {
+        "id": "icp-stock-finance",
+        "no": 3,
+        "label": "财务事实（6 期）"
+      },
+      {
+        "id": "icp-stock-valuation",
+        "no": 4,
+        "label": "估值事实（当前 vs 近五年分位）"
+      },
+      {
+        "id": "icp-period-facts",
+        "no": 5,
+        "label": "本期事实更新"
+      },
+      {
+        "id": "icp-financials",
+        "no": 6,
+        "label": "财务与经营数据"
+      },
+      {
+        "id": "icp-market-capital",
+        "no": 7,
+        "label": "市场与资本事实"
+      },
+      {
+        "id": "icp-topics",
+        "no": 8,
+        "label": "近期主题"
+      },
+      {
+        "id": "icp-timeline",
+        "no": 9,
+        "label": "动态事实记录"
+      }
+    ]
+  }
+}

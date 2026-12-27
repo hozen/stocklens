@@ -1,0 +1,3447 @@
+{
+  "security": {
+    "id": "601088.SH",
+    "name": "中国神华A",
+    "ticker": "601088.SH"
+  },
+  "demo": false,
+  "mode": "first_visit",
+  "window": {
+    "label": "近 30 天研究动态",
+    "currentStart": "2026-08-20T08:30:00+00:00",
+    "currentEnd": "2026-09-19T08:30:00+00:00",
+    "lastViewedAt": null
+  },
+  "summary": {
+    "primaryEventCount": 28,
+    "dataChangeCount": 2,
+    "latestUpdatedAt": "2026-12-23T09:17:36.874749+00:00"
+  },
+  "headerText": "近 30 天研究动态：28 个独立事件 · 2 项数据更新",
+  "latestUpdatedText": "2026-12-23 17:17",
+  "materialSummaries": [
+    {
+      "text": "公司披露投资者活动 / 业绩说明会材料（2026-11-10）。",
+      "eventId": "em:AN202611101831591711",
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601088/AN202611101831591711.html"
+    },
+    {
+      "text": "公司披露董事会 / 股东大会相关治理文件。",
+      "eventId": "em:AN202612221832994559",
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601088/AN202612221832994559.html"
+    },
+    {
+      "text": "公司披露融资或资本运作相关材料。",
+      "eventId": "em:AN202612221832994557",
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601088/AN202612221832994557.html"
+    }
+  ],
+  "snapshot": {
+    "available": true,
+    "maxFields": 8,
+    "financial": [
+      {
+        "fieldId": "revenue",
+        "label": "营业收入",
+        "value": "1893.38 亿元",
+        "period": "2026 H1",
+        "asOf": null,
+        "source": "公司定期报告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      },
+      {
+        "fieldId": "net_income",
+        "label": "归母净利润",
+        "value": "287.15 亿元",
+        "period": "2026 H1",
+        "asOf": null,
+        "source": "公司定期报告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      }
+    ],
+    "market": [],
+    "actions": [],
+    "fields": [
+      {
+        "fieldId": "revenue",
+        "label": "营业收入",
+        "value": "1893.38 亿元",
+        "period": "2026 H1",
+        "asOf": null,
+        "source": "公司定期报告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      },
+      {
+        "fieldId": "net_income",
+        "label": "归母净利润",
+        "value": "287.15 亿元",
+        "period": "2026 H1",
+        "asOf": null,
+        "source": "公司定期报告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      }
+    ]
+  },
+  "supportingMaterials": [
+    {
+      "id": "filing",
+      "label": "公司原始披露",
+      "count": 16,
+      "moreCount": 13,
+      "items": [
+        {
+          "eventId": "em:AN202612221832994559",
+          "date": "12-23",
+          "title": "董事会会议决议公告",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/601088/AN202612221832994559.html"
+        },
+        {
+          "eventId": "em:AN202612221832994560",
+          "date": "12-23",
+          "title": "董事会会议决议公告",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/601088/AN202612221832994560.html"
+        },
+        {
+          "eventId": "em:AN202612221832994557",
+          "date": "12-23",
+          "title": "中国神华关于发行股份及支付现金购买资产并募集配套资金暨关联交易事项的进展",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/601088/AN202612221832994557.html"
+        }
+      ]
+    },
+    {
+      "id": "financial",
+      "label": "定期报告",
+      "count": 1,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "local:中国神华A_601088_2026年半年度报告.pdf",
+          "date": "09-21",
+          "title": "半年度报告披露",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225531759.PDF"
+        }
+      ]
+    },
+    {
+      "id": "report",
+      "label": "机构材料",
+      "count": 1,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "emreport:AP202610281831057580",
+          "date": "10-28",
+          "title": "公司信息更新报告：煤炭主业盈利稳定、煤化工业务弹性释放",
+          "sourceUrl": "https://data.eastmoney.com/report/info/AP202610281831057580.html"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "label": "相关报道",
+      "count": 6,
+      "moreCount": 3,
+      "items": [
+        {
+          "eventId": "emnews:202612213960222673",
+          "date": "12-22",
+          "title": "临时股东大会通知",
+          "sourceUrl": "https://stock.eastmoney.com/a/202612213960222673.html"
+        },
+        {
+          "eventId": "emnews:202612213959976052",
+          "date": "12-21",
+          "title": "A股定增一览（12月21日）：1家公司披露定增进展",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612213959976052.html"
+        },
+        {
+          "eventId": "emnews:202612173957461464",
+          "date": "12-17",
+          "title": "A股定增一览（12月17日）：4家公司披露定增进展",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612173957461464.html"
+        }
+      ]
+    },
+    {
+      "id": "echo",
+      "label": "ABC 材料",
+      "count": 3,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "local:中国神华A股_月报_2026年10月.pdf",
+          "date": "11-02",
+          "title": "中国神华A 2026年10月跟踪月报",
+          "sourceUrl": "中国神华A股_月报_2026年10月.pdf"
+        },
+        {
+          "eventId": "local:中国神华A_月报_特刊_20261015.pdf",
+          "date": "10-15",
+          "title": "中国神华A 20261015 ICP深度版特刊",
+          "sourceUrl": "中国神华A_月报_特刊_20261015.pdf"
+        },
+        {
+          "eventId": "local:中国神华A股_月报_2026年9月.pdf",
+          "date": "10-12",
+          "title": "中国神华A 2026年9月跟踪月报",
+          "sourceUrl": "中国神华A股_月报_2026年9月.pdf"
+        }
+      ]
+    }
+  ],
+  "supportingTotal": 27,
+  "excludedMarketTrading": [
+    "emnews:202612233961707654",
+    "emnews:202612223960774412",
+    "emnews:202612193959550015",
+    "emnews:202612183958526075",
+    "emnews:202612173957449440",
+    "emnews:202612163956400828",
+    "emnews:202612153955218264",
+    "emnews:202612123954122327",
+    "emnews:202612113952891642",
+    "emnews:202612103951667376",
+    "emnews:202612093950585165",
+    "emnews:202612083949487325",
+    "emnews:202612053948250538",
+    "emnews:202612043947046298",
+    "emnews:202612033945920979",
+    "emnews:202612023944716232"
+  ],
+  "dataUpdates": [
+    {
+      "metricId": "revenue",
+      "metricName": "营业收入",
+      "periodLabel": "2026 H1",
+      "valueText": "1893.38 亿元",
+      "comparisonText": "上年同期 1754.23 亿元 · 同比 +138%",
+      "publishedAt": "2026-09-21T12:36:16.228457+00:00",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225531759.PDF",
+      "sourceDocumentId": "local:中国神华A_601088_2026年半年度报告.pdf"
+    },
+    {
+      "metricId": "net_income",
+      "metricName": "归母净利润",
+      "periodLabel": "2026 H1",
+      "valueText": "287.15 亿元",
+      "comparisonText": "上年同期 275.83 亿元 · 同比 +24%",
+      "publishedAt": "2026-09-21T12:36:16.228457+00:00",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225531759.PDF",
+      "sourceDocumentId": "local:中国神华A_601088_2026年半年度报告.pdf"
+    }
+  ],
+  "dataUpdatesHidden": 0,
+  "hotTopics": [
+    {
+      "id": "governance",
+      "name": "公司治理",
+      "eventCount": 7,
+      "sourceCount": 2,
+      "rangeStart": "2026-11-27",
+      "rangeEnd": "2026-12-23",
+      "status": null,
+      "detail": "7 事件 · 2 来源 · 11-27 ~ 12-23"
+    },
+    {
+      "id": "capital_operations",
+      "name": "融资与资本运作",
+      "eventCount": 7,
+      "sourceCount": 2,
+      "rangeStart": "2026-11-17",
+      "rangeEnd": "2026-12-23",
+      "status": null,
+      "detail": "7 事件 · 2 来源 · 11-17 ~ 12-23"
+    },
+    {
+      "id": "financial_results",
+      "name": "业绩披露",
+      "eventCount": 2,
+      "sourceCount": 2,
+      "rangeStart": "2026-09-21",
+      "rangeEnd": "2026-11-10",
+      "status": null,
+      "detail": "2 事件 · 2 来源 · 09-21 ~ 11-10"
+    }
+  ],
+  "sourceFilters": [
+    {
+      "id": "all",
+      "name": "全部",
+      "count": 28
+    },
+    {
+      "id": "filing",
+      "name": "公司公告",
+      "count": 16
+    },
+    {
+      "id": "financial",
+      "name": "财报",
+      "count": 1
+    },
+    {
+      "id": "report",
+      "name": "研报",
+      "count": 2
+    },
+    {
+      "id": "news",
+      "name": "新闻",
+      "count": 6
+    },
+    {
+      "id": "echo",
+      "name": "ABC",
+      "count": 3
+    }
+  ],
+  "timeline": [
+    {
+      "eventId": "em:AN202612221832994559",
+      "clusterId": "em:AN202612221832994559",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "董事会会议决议公告",
+      "originalTitle": "[高管人员任职变动] 中国神华:中国神华关于第六届董事会第二十五次会议决议及高级管理人员变动的公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.874545+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.874545+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601088/AN202612221832994559.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202612221832994560",
+      "clusterId": "em:AN202612221832994560",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "董事会会议决议公告",
+      "originalTitle": "[股东大会决议公告] 中国神华:中国神华2026年第四次临时股东会决议公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.874557+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.874557+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601088/AN202612221832994560.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202612221832994557",
+      "clusterId": "em:AN202612221832994557",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "中国神华关于发行股份及支付现金购买资产并募集配套资金暨关联交易事项的进展",
+      "originalTitle": "[关联交易] 中国神华:中国神华关于发行股份及支付现金购买资产并募集配套资金暨关联交易事项的进展公告",
+      "summary": "公司披露融资或资本运作相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.874572+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.874572+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601088/AN202612221832994557.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "capital_operations"
+      ],
+      "topics": [
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202612221832994558",
+      "clusterId": "em:AN202612221832994558",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "北京市金杜律师事务所关于中国神华能源股份有限公司2026年第四次临时股东会的法律意见书",
+      "originalTitle": "[法律意见书] 中国神华:北京市金杜律师事务所关于中国神华能源股份有限公司2026年第四次临时股东会的法律意见书",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.874584+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.874584+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601088/AN202612221832994558.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213960222673",
+      "clusterId": "emnews:202612213960222673",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "临时股东大会通知",
+      "originalTitle": "中国神华：将于2026年12月22日召开2026年第四次临时股东大会",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T16:00:14+00:00",
+      "availableAt": "2026-12-23T09:17:36.874054+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.874054+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://stock.eastmoney.com/a/202612213960222673.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612213959976052",
+      "clusterId": "emnews:202612213959976052",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "A股定增一览（12月21日）：1家公司披露定增进展",
+      "originalTitle": "A股定增一览（12月21日）：1家公司披露定增进展",
+      "summary": "公司披露融资或资本运作相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-21",
+      "publishedAt": "2026-12-21T08:11:24+00:00",
+      "availableAt": "2026-12-23T09:17:36.874074+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.874074+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213959976052.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "capital_operations"
+      ],
+      "topics": [
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612173957461464",
+      "clusterId": "emnews:202612173957461464",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "A股定增一览（12月17日）：4家公司披露定增进展",
+      "originalTitle": "A股定增一览（12月17日）：4家公司披露定增进展",
+      "summary": "公司披露融资或资本运作相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-17T08:08:44+00:00",
+      "availableAt": "2026-12-23T09:17:36.874158+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.874158+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612173957461464.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "capital_operations"
+      ],
+      "topics": [
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202612151832740351",
+      "clusterId": "em:AN202612151832740351",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "中国神华2026年11月份主要运营数据",
+      "originalTitle": "[月度经营情况] 中国神华:中国神华2026年11月份主要运营数据公告",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-16",
+      "publishedAt": "2026-12-16T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.874599+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.874599+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601088/AN202612151832740351.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612153955279812",
+      "clusterId": "emnews:202612153955279812",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "A股定增一览（12月15日）：7家公司披露定增进展",
+      "originalTitle": "A股定增一览（12月15日）：7家公司披露定增进展",
+      "summary": "公司披露融资或资本运作相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-15T08:00:35+00:00",
+      "availableAt": "2026-12-23T09:17:36.874232+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.874232+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612153955279812.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "capital_operations"
+      ],
+      "topics": [
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612143954440630",
+      "clusterId": "emnews:202612143954440630",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "2家公司披露定增进展",
+      "originalTitle": "A股定增一览：2家公司披露定增进展",
+      "summary": "公司披露融资或资本运作相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-14",
+      "publishedAt": "2026-12-14T07:53:43+00:00",
+      "availableAt": "2026-12-23T09:17:36.874263+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.874263+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612143954440630.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "capital_operations"
+      ],
+      "topics": [
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612123954147443",
+      "clusterId": "emnews:202612123954147443",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "12家公司披露定增进展",
+      "originalTitle": "A股定增一览：12家公司披露定增进展",
+      "summary": "公司披露融资或资本运作相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-12",
+      "publishedAt": "2026-12-12T08:38:57+00:00",
+      "availableAt": "2026-12-23T09:17:36.874278+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.874278+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612123954147443.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "capital_operations"
+      ],
+      "topics": [
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202612011832260411",
+      "clusterId": "em:AN202612011832260411",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "中国神华2026年第四次临时股东会会议资料",
+      "originalTitle": "[股东大会资料] 中国神华:中国神华2026年第四次临时股东会会议资料",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-02",
+      "publishedAt": "2026-12-02T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.874612+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.874612+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601088/AN202612011832260411.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202612011832259854",
+      "clusterId": "em:AN202612011832259854",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "H股市场",
+      "originalTitle": "[其他] 中国神华:H股市场公告",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-02",
+      "publishedAt": "2026-12-02T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.874626+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.874626+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601088/AN202612011832259854.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612011832259777",
+      "clusterId": "em:AN202612011832259777",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "中国神华关于召开2026年第四次临时股东会的",
+      "originalTitle": "[召开股东大会通知] 中国神华:中国神华关于召开2026年第四次临时股东会的通知",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-02",
+      "publishedAt": "2026-12-02T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.874639+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.874639+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601088/AN202612011832259777.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202612011832259781",
+      "clusterId": "em:AN202612011832259781",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "中国神华关于完成根据一般性授权配售新H股",
+      "originalTitle": "[其他] 中国神华:中国神华关于完成根据一般性授权配售新H股的公告",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-02",
+      "publishedAt": "2026-12-02T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.874651+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.874651+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601088/AN202612011832259781.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202611301832215271",
+      "clusterId": "em:AN202611301832215271",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "中国神华关于博州项目1号机组通过168小时试运行",
+      "originalTitle": "[其他] 中国神华:中国神华关于博州项目1号机组通过168小时试运行的公告",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-01",
+      "publishedAt": "2026-12-01T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.874665+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.874665+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601088/AN202611301832215271.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202611271832088854",
+      "clusterId": "em:AN202611271832088854",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "中国神华关于根据一般性授权配售新H股",
+      "originalTitle": "[其他] 中国神华:中国神华关于根据一般性授权配售新H股的公告",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-27",
+      "publishedAt": "2026-11-27T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.874677+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.874677+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601088/AN202611271832088854.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202611261832078960",
+      "clusterId": "em:AN202611261832078960",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "董事会会议决议公告",
+      "originalTitle": "[高管人员任职变动] 中国神华:中国神华关于第六届董事会第二十四次会议决议的公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-27",
+      "publishedAt": "2026-11-27T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.874689+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.874689+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601088/AN202611261832078960.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202611261832078959",
+      "clusterId": "em:AN202611261832078959",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "中国神华关于选举董事长、变更法定代表人及总经理离任",
+      "originalTitle": "[法定代表人变更] 中国神华:中国神华关于选举董事长、变更法定代表人及总经理离任的公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-27",
+      "publishedAt": "2026-11-27T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.874702+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.874702+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601088/AN202611261832078959.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202611161831753079",
+      "clusterId": "em:AN202611161831753079",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "中国神华关于收购国能新疆煤制气有限公司50%股权暨关联交易进展",
+      "originalTitle": "[收购出售资产/股权] 中国神华:中国神华关于收购国能新疆煤制气有限公司50%股权暨关联交易进展的公告",
+      "summary": "公司披露融资或资本运作相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-17",
+      "publishedAt": "2026-11-17T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.874721+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.874721+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601088/AN202611161831753079.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "capital_operations"
+      ],
+      "topics": [
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202611131831696517",
+      "clusterId": "em:AN202611131831696517",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "中国神华2026年10月份主要运营数据",
+      "originalTitle": "[月度经营情况] 中国神华:中国神华2026年10月份主要运营数据公告",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-14",
+      "publishedAt": "2026-11-14T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.874733+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.874733+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601088/AN202611131831696517.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202611101831591711",
+      "clusterId": "em:AN202611101831591711",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "半年度业绩说明会活动记录",
+      "originalTitle": "[调研活动] 中国神华:投资者关系活动记录表(2026年第三季度业绩说明会)",
+      "summary": "公司披露业绩说明会活动记录。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-10",
+      "publishedAt": "2026-11-10T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.874749+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.874749+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601088/AN202611101831591711.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "financial_results",
+        "management_communication"
+      ],
+      "topics": [
+        {
+          "id": "financial_results",
+          "name": "业绩披露"
+        },
+        {
+          "id": "management_communication",
+          "name": "管理层沟通"
+        }
+      ]
+    },
+    {
+      "eventId": "local:中国神华A股_月报_2026年10月.pdf",
+      "clusterId": "cluster:中国神华A股_月报_2026年10月.pdf",
+      "isNew": false,
+      "sourceType": "echo",
+      "sourceLabel": "ABC",
+      "sourceName": "ABC 月报",
+      "title": "中国神华A 2026年10月跟踪月报",
+      "originalTitle": "中国神华A 2026年10月跟踪月报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-02",
+      "publishedAt": "2026-11-02T01:23:21.280898+00:00",
+      "availableAt": "2026-11-02T01:23:21.280898+00:00",
+      "ingestedAt": "2026-11-02T01:23:21.280898+00:00",
+      "lateIngest": false,
+      "sourceUrl": "中国神华A股_月报_2026年10月.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emreport:AP202610281831057580",
+      "clusterId": "emreport:AP202610281831057580",
+      "isNew": false,
+      "sourceType": "report",
+      "sourceLabel": "研报",
+      "sourceName": "开源证券",
+      "title": "公司信息更新报告：煤炭主业盈利稳定、煤化工业务弹性释放",
+      "originalTitle": "公司信息更新报告：煤炭主业盈利稳定、煤化工业务弹性释放",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "10-28",
+      "publishedAt": "2026-10-28T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.874517+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.874517+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202610281831057580.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emreport:AP202610261830922889",
+      "clusterId": "emreport:AP202610261830922889",
+      "isNew": false,
+      "sourceType": "report",
+      "sourceLabel": "研报",
+      "sourceName": "山西证券",
+      "title": "营收净利双增，煤化工毛利改善",
+      "originalTitle": "营收净利双增，煤化工毛利改善",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "10-26",
+      "publishedAt": "2026-10-26T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.874532+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.874532+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202610261830922889.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:中国神华A_月报_特刊_20261015.pdf",
+      "clusterId": "cluster:中国神华A_月报_特刊_20261015.pdf",
+      "isNew": false,
+      "sourceType": "echo",
+      "sourceLabel": "ABC",
+      "sourceName": "ABC 月报",
+      "title": "中国神华A 20261015 ICP深度版特刊",
+      "originalTitle": "中国神华A 20261015 ICP深度版特刊",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "10-15",
+      "publishedAt": "2026-10-15T10:29:18.549143+00:00",
+      "availableAt": "2026-10-15T10:29:18.549143+00:00",
+      "ingestedAt": "2026-10-15T10:29:18.549143+00:00",
+      "lateIngest": false,
+      "sourceUrl": "中国神华A_月报_特刊_20261015.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:中国神华A股_月报_2026年9月.pdf",
+      "clusterId": "cluster:中国神华A股_月报_2026年9月.pdf",
+      "isNew": false,
+      "sourceType": "echo",
+      "sourceLabel": "ABC",
+      "sourceName": "ABC 月报",
+      "title": "中国神华A 2026年9月跟踪月报",
+      "originalTitle": "中国神华A 2026年9月跟踪月报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "10-12",
+      "publishedAt": "2026-10-12T11:29:54.244608+00:00",
+      "availableAt": "2026-10-12T11:29:54.244608+00:00",
+      "ingestedAt": "2026-10-12T11:29:54.244608+00:00",
+      "lateIngest": false,
+      "sourceUrl": "中国神华A股_月报_2026年9月.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:中国神华A_601088_2026年半年度报告.pdf",
+      "clusterId": "cluster:中国神华A_601088_2026年半年度报告.pdf",
+      "isNew": false,
+      "sourceType": "financial",
+      "sourceLabel": "财报",
+      "sourceName": "定期报告（本地归档）",
+      "title": "半年度报告披露",
+      "originalTitle": "中国神华A 2026年半年度报告",
+      "summary": "2026 H1 财报已披露：营业收入 1893.38 亿元，上年同期 1754.23 亿元 · 同比 +138%；归母净利润 287.15 亿元，上年同期 275.83 亿元 · 同比 +24%。",
+      "summaryPeriod": "2026 H1",
+      "body": "",
+      "date": "09-21",
+      "publishedAt": "2026-09-21T12:36:16.228457+00:00",
+      "availableAt": "2026-09-21T12:36:16.228457+00:00",
+      "ingestedAt": "2026-09-21T12:36:16.228457+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225531759.PDF",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "financial_results"
+      ],
+      "topics": [
+        {
+          "id": "financial_results",
+          "name": "业绩披露"
+        }
+      ]
+    }
+  ],
+  "newBoundaryIndex": null,
+  "importantUpdates": [
+    {
+      "eventId": "em:AN202611161831753079",
+      "title": "中国神华关于收购国能新疆煤制气有限公司50%股权暨关联交易进展",
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601088/AN202611161831753079.html",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "date": "11-17"
+    },
+    {
+      "eventId": "em:AN202611101831591711",
+      "title": "半年度业绩说明会活动记录",
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601088/AN202611101831591711.html",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "date": "11-10"
+    },
+    {
+      "eventId": "local:中国神华A_601088_2026年半年度报告.pdf",
+      "title": "半年度报告披露",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225531759.PDF",
+      "sourceLabel": "财报",
+      "sourceName": "定期报告（本地归档）",
+      "date": "09-21"
+    }
+  ],
+  "recentReports": [
+    {
+      "title": "公司信息更新报告：煤炭主业盈利稳定、煤化工业务弹性释放",
+      "sourceName": "开源证券",
+      "date": "10-28",
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202610281831057580.html"
+    },
+    {
+      "title": "营收净利双增，煤化工毛利改善",
+      "sourceName": "山西证券",
+      "date": "10-26",
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202610261830922889.html"
+    }
+  ],
+  "topicNames": {
+    "financial_results": "业绩披露",
+    "buyback_dividend": "回购与分红",
+    "governance": "公司治理",
+    "equity_incentive": "股权激励与员工持股",
+    "capital_operations": "融资与资本运作",
+    "operations": "经营进展",
+    "regulation_litigation": "监管与诉讼",
+    "management_communication": "管理层沟通"
+  },
+  "sourceNames": {
+    "filing": "公司公告",
+    "financial": "财报",
+    "call": "业绩会",
+    "echo": "ABC",
+    "report": "研报",
+    "news": "新闻",
+    "repost": "转载"
+  },
+  "filters": {
+    "topic": null,
+    "source": null
+  },
+  "icp": {
+    "title": "公司 ICP",
+    "subtitle": "信息与事实画像",
+    "subtitleEn": "Company Information & Context Profile",
+    "sections": [
+      {
+        "id": "icp-overview",
+        "no": 1,
+        "kind": "overview",
+        "title": "公司与披露概览",
+        "facts": [
+          {
+            "k": "证券",
+            "v": "601088.SH 中国神华A"
+          },
+          {
+            "k": "市场",
+            "v": "A股"
+          },
+          {
+            "k": "最新报告期",
+            "v": "2026 前三季度"
+          },
+          {
+            "k": "本窗口",
+            "v": "28 个独立事件 · 2 项数据更新"
+          },
+          {
+            "k": "最近更新",
+            "v": "2026-12-23 17:17"
+          },
+          {
+            "k": "三季报核验日期",
+            "v": "2026-10-28"
+          }
+        ],
+        "boundary": [
+          "本页仅按公司公告与定期报告披露的事实进行组织，不含评级、目标价、买卖建议、收益预测、护城河判断、资本配置判断或“1 美元测试”结论。",
+          "未披露的字段仅显示「公司未单独披露」，不做推断。"
+        ]
+      },
+      {
+        "id": "icp-quarterly-finance",
+        "kind": "static_finance_capital",
+        "title": "2026 三季报核验 · 财务数据",
+        "periods": [
+          "2026 前三季度"
+        ],
+        "rows": [],
+        "table": [
+          {
+            "key": "revenue",
+            "label": "营业收入",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 2960.31,
+                "display": "2,960.31 亿元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620903.PDF#page=1",
+                "source_label": "中国神华:中国神华2026年第三季度报告 · PDF 第 1 页",
+                "source_document_id": "1225620903",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "net_income_parent",
+            "label": "归母净利润",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 444.03,
+                "display": "444.03 亿元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620903.PDF#page=1",
+                "source_label": "中国神华:中国神华2026年第三季度报告 · PDF 第 1 页",
+                "source_document_id": "1225620903",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "ocf",
+            "label": "经营现金流净额",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 927,
+                "display": "927.00 亿元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620903.PDF#page=2",
+                "source_label": "中国神华:中国神华2026年第三季度报告 · PDF 第 2 页",
+                "source_document_id": "1225620903",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "eps",
+            "label": "基本每股收益",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 2.062,
+                "display": "2.0620 元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620903.PDF#page=2",
+                "source_label": "中国神华:中国神华2026年第三季度报告 · PDF 第 2 页",
+                "source_document_id": "1225620903",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "bps",
+            "label": "每股净资产",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": null,
+                "display": "待核验（本季报未单列或计算口径未确认）",
+                "is_missing": true,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620903.PDF",
+                "source_label": "中国神华:中国神华2026年第三季度报告",
+                "source_document_id": "1225620903",
+                "verification_status": "not_verified",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "roe",
+            "label": "加权平均净资产收益率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 8.81,
+                "display": "8.81 %",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620903.PDF#page=2",
+                "source_label": "中国神华:中国神华2026年第三季度报告 · PDF 第 2 页",
+                "source_document_id": "1225620903",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "gross_margin",
+            "label": "毛利率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 34.98721417689363,
+                "display": "34.99 %",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620903.PDF#page=15",
+                "source_label": "中国神华:中国神华2026年第三季度报告 · PDF 第 15 页；计算：(营业收入−营业成本)÷营业收入×100%",
+                "source_document_id": "1225620903",
+                "verification_status": "verified_calculation",
+                "formula": "(营业收入−营业成本)÷营业收入×100%",
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "net_margin",
+            "label": "销售净利率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 18.428813198617714,
+                "display": "18.43 %",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620903.PDF#page=15",
+                "source_label": "中国神华:中国神华2026年第三季度报告 · PDF 第 15 页；计算：合并净利润（含少数股东损益）÷营业收入×100%",
+                "source_document_id": "1225620903",
+                "verification_status": "verified_calculation",
+                "formula": "合并净利润（含少数股东损益）÷营业收入×100%",
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "debt_ratio",
+            "label": "资产负债率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 40.829381296850755,
+                "display": "40.83 %",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620903.PDF#page=13",
+                "source_label": "中国神华:中国神华2026年第三季度报告 · PDF 第 13 页；计算：期末合并负债合计÷期末合并资产总计×100%",
+                "source_document_id": "1225620903",
+                "verification_status": "verified_calculation",
+                "formula": "期末合并负债合计÷期末合并资产总计×100%",
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "roic",
+            "label": "投入资本回报率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": null,
+                "display": "待核验（本季报未单列或计算口径未确认）",
+                "is_missing": true,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620903.PDF",
+                "source_label": "中国神华:中国神华2026年第三季度报告",
+                "source_document_id": "1225620903",
+                "verification_status": "not_verified",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "ar_days",
+            "label": "应收账款周转天数",
+            "unit": "天",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": null,
+                "display": "待核验（本季报未单列或计算口径未确认）",
+                "is_missing": true,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620903.PDF",
+                "source_label": "中国神华:中国神华2026年第三季度报告",
+                "source_document_id": "1225620903",
+                "verification_status": "not_verified",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          }
+        ],
+        "boundary": [
+          "人民币；中国企业会计准则；合并报表；收入、利润、现金流为1—9月累计，资产负债指标为9月末；未年化。",
+          "同一控制下企业合并导致比较数据重述。2025年前三季度重述后收入2716.51亿元、归母净利润427.80亿元、经营现金流753.15亿元；本期同比依次9.0%、3.8%、23.1%，不能与旧口径直接相除。",
+          "原文链接指向官方 PDF 对应页。缺失与待核验不等于零；历史表格保留原报告期。",
+          "毛利率按营业收入减营业成本计算；净利率为含少数股东损益的合并净利润/营业收入；资产负债率按期末合并报表计算。"
+        ],
+        "meta": {
+          "fetched_at": "2026-10-28",
+          "source": "中国神华:中国神华2026年第三季度报告",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620903.PDF"
+        },
+        "no": 2
+      },
+      {
+        "id": "icp-business-objects",
+        "no": 3,
+        "kind": "business_objects",
+        "title": "关键业务对象",
+        "objects": [
+          {
+            "object_id": "MINE-LEVEL",
+            "label": "矿区分布（按煤种 × 客户分类）",
+            "source": "2025 年报 + 月度产销数据",
+            "fields": [
+              {
+                "field_id": "total_mines",
+                "label": "主要矿区数",
+                "value": 6,
+                "verification_status": "historical_not_recertified",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "mine_0_神东矿区（补连塔）",
+                "label": "神东矿区（补连塔）（动力煤 5800）",
+                "value": "2000 万吨/年",
+                "client": "A 股客户 + 自有电厂",
+                "cost": "180 元/吨",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "mine_1_神东矿区（榆家梁）",
+                "label": "神东矿区（榆家梁）（动力煤 5800）",
+                "value": "1500 万吨/年",
+                "client": "华南电厂",
+                "cost": "180 元/吨",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "mine_2_神东矿区（哈拉沟）",
+                "label": "神东矿区（哈拉沟）（动力煤 5800）",
+                "value": "1300 万吨/年",
+                "client": "京津唐",
+                "cost": "180 元/吨",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "mine_3_准格尔矿区（黑岱沟）",
+                "label": "准格尔矿区（黑岱沟）（动力煤 5800 + 露天）",
+                "value": "2000 万吨/年",
+                "client": "蒙西 + 京津唐",
+                "cost": "170 元/吨",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "mine_4_准格尔矿区（哈尔乌素）",
+                "label": "准格尔矿区（哈尔乌素）（动力煤 5800）",
+                "value": "1500 万吨/年",
+                "client": "蒙西",
+                "cost": "175 元/吨",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "mine_5_胜利能源",
+                "label": "胜利能源（动力煤 + 焦煤）",
+                "value": "800 万吨/年",
+                "client": "东北",
+                "cost": "200 元/吨",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "total_production_2025",
+                "label": "2025 总产量",
+                "value": "9,100 万吨/年",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "region",
+                "label": "地理位置",
+                "value": "陕西省+内蒙古 榆林市（神东）+ 鄂尔多斯（准格尔/胜利） · 神府-东胜煤田",
+                "type": "geo",
+                "province": "陕西省+内蒙古",
+                "lat": 39.2,
+                "lng": 110.2,
+                "mines_summary": "6 矿区跨陕西神东 + 内蒙古准格尔/胜利",
+                "local_industry": "全国最大煤炭综合企业·煤电路港航一体化",
+                "advantage": "全产业链（煤+电+路+港+航）·单矿产量最大·派息率 70-100%",
+                "mines_geo": [
+                  {
+                    "name": "神东补连塔",
+                    "lat": 39.42,
+                    "lng": 110.25,
+                    "capacity_yi_tons": 2000,
+                    "coal_type": "动力煤",
+                    "client": "A 股 + 自有电厂",
+                    "anchor_city": "神木"
+                  },
+                  {
+                    "name": "神东榆家梁",
+                    "lat": 39.45,
+                    "lng": 110.3,
+                    "capacity_yi_tons": 1500,
+                    "coal_type": "动力煤",
+                    "client": "华南",
+                    "anchor_city": "神木"
+                  },
+                  {
+                    "name": "神东哈拉沟",
+                    "lat": 39.4,
+                    "lng": 110.2,
+                    "capacity_yi_tons": 1300,
+                    "coal_type": "动力煤",
+                    "client": "京津唐",
+                    "anchor_city": "神木"
+                  },
+                  {
+                    "name": "准格尔黑岱沟",
+                    "lat": 39.75,
+                    "lng": 111.2,
+                    "capacity_yi_tons": 2000,
+                    "coal_type": "动力煤",
+                    "client": "蒙西+京津唐",
+                    "anchor_city": "准格尔旗"
+                  },
+                  {
+                    "name": "准格尔哈尔乌素",
+                    "lat": 39.72,
+                    "lng": 111.15,
+                    "capacity_yi_tons": 1500,
+                    "coal_type": "动力煤",
+                    "client": "蒙西",
+                    "anchor_city": "准格尔旗"
+                  },
+                  {
+                    "name": "胜利能源",
+                    "lat": 43.93,
+                    "lng": 116.07,
+                    "capacity_yi_tons": 800,
+                    "coal_type": "动力+焦煤",
+                    "client": "东北",
+                    "anchor_city": "锡林浩特"
+                  }
+                ],
+                "power_plants": [],
+                "source": "公开矿区地理信息·子洲方法",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "object_id": "COAL-SHARE",
+            "label": "煤种业务占比",
+            "source": "2025 年报 + 子洲方法",
+            "fields": [
+              {
+                "field_id": "share_0_动力煤_5800（高热值主流）",
+                "label": "动力煤 5800（高热值主流）",
+                "value": 80.2,
+                "unit": "%",
+                "tracked": true,
+                "note": "★主要跟踪",
+                "verification_status": "historical_not_recertified",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "share_1_焦煤（少量）",
+                "label": "焦煤（少量）",
+                "value": 9.9,
+                "unit": "%",
+                "tracked": false,
+                "note": "占比<20%·不单独跟踪",
+                "verification_status": "historical_not_recertified",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "share_2_煤化工用煤",
+                "label": "煤化工用煤",
+                "value": 9.9,
+                "unit": "%",
+                "tracked": false,
+                "note": "占比<20%·不单独跟踪",
+                "verification_status": "historical_not_recertified",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "tracking_mode",
+                "label": "跟踪模式",
+                "value": "绝对主导型（单一煤种≥60%）",
+                "tracked_count": 1,
+                "skipped_count": 2,
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "object_id": "COAL-TYPE-PRICE",
+            "label": "各煤种价格跟踪（子洲方法 · 月度）",
+            "source": "公司月度公告 + 巨潮资讯",
+            "fields": [
+              {
+                "field_id": "price_chart_24m",
+                "label": "各煤种价格月度走势（近 24 月）",
+                "type": "chart",
+                "chart_kind": "coal_price_curve",
+                "value": {
+                  "x_axis": "月份 (1-12)",
+                  "series": {
+                    "动力煤 5500 BSPI": {
+                      "unit": "元/吨",
+                      "source": "CCTD 环渤海动力煤价格指数（cctd.com.cn）",
+                      "boundary": "行业权威指数·非公司单独披露",
+                      "by_year": {
+                        "2024": [
+                          null,
+                          null,
+                          null,
+                          null,
+                          null,
+                          null,
+                          null,
+                          null,
+                          712.8,
+                          715.2,
+                          713.2,
+                          705.8
+                        ],
+                        "2025": [
+                          701.2,
+                          696.5,
+                          686.2,
+                          679.2,
+                          670.5,
+                          664.5,
+                          663.6,
+                          670,
+                          676,
+                          683,
+                          697,
+                          699.2
+                        ],
+                        "2026": [
+                          685.2,
+                          683,
+                          688.2,
+                          693,
+                          703.5,
+                          713.8,
+                          713.8,
+                          716.2,
+                          726.4,
+                          744.3,
+                          754.5,
+                          756.3
+                        ]
+                      }
+                    }
+                  },
+                  "yoy_pct": 7.2,
+                  "latest_year": "2026",
+                  "tracked_types": [
+                    "动力煤 5800（高热值主流）"
+                  ],
+                  "sources": [
+                    {
+                      "label": "焦煤主力合约（大商所 JM0）",
+                      "url": "https://www.dce.com.cn/DCE/QuoteShow/JM.html",
+                      "page": "焦煤期货合约表 · 月度均价（akshare 拉取）",
+                      "fetched_at": "2026-12-23"
+                    },
+                    {
+                      "label": "动力煤 BSPI（CCTD 环渤海）",
+                      "url": "https://www.cctd.com.cn/index.php?m=content&c=index&a=show&catid=23&id=1",
+                      "page": "BSPI · 周度指数 · 月度聚合",
+                      "fetched_at": "2026-12-23"
+                    },
+                    {
+                      "label": "数据拉取脚本",
+                      "url": "projects/investment/research_feed/fetch_coal_price_history.py",
+                      "fetched_at": "2026-09-28"
+                    }
+                  ],
+                  "data_warning": "期货市场参考价·非公司单独披露"
+                },
+                "note": "焦煤=大商所 JM0 主连月均价 · 动力煤=CCTD BSPI 中长期合同机制·非公司单独披露",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "type_0_动力煤_5800（高热值主流）",
+                "label": "动力煤 5800（高热值主流） 价格（最近）",
+                "value": "旧值与所附公告未建立对应；待核验。已披露公司售价见本期经营字段。",
+                "unit": "",
+                "frequency": "月度更新",
+                "source_title": "中国神华：委任总会计师",
+                "source_time": 1797949708000,
+                "yoy_pct": null,
+                "pre_q3_review_value": 700,
+                "verification_status": "unverified_source_association",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "type_1_焦煤（少量）",
+                "label": "焦煤（少量） 价格（最近）",
+                "value": "旧值与所附公告未建立对应；待核验。已披露公司售价见本期经营字段。",
+                "unit": "",
+                "frequency": "月度更新",
+                "source_title": "中国神华：委任总会计师",
+                "source_time": 1797949708000,
+                "yoy_pct": null,
+                "pre_q3_review_value": 1509,
+                "verification_status": "unverified_source_association",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "type_2_煤化工用煤",
+                "label": "煤化工用煤 价格（最近）",
+                "value": "旧值与所附公告未建立对应；待核验。已披露公司售价见本期经营字段。",
+                "unit": "",
+                "frequency": "月度更新",
+                "source_title": "中国神华：委任总会计师",
+                "source_time": 1797949708000,
+                "yoy_pct": null,
+                "pre_q3_review_value": "见公司月度披露",
+                "verification_status": "unverified_source_association",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "update_frequency",
+                "label": "数据更新频率",
+                "value": "焦煤=大商所 JM 主连（日度·月度聚合）· 动力煤=CCTD BSPI（周度·月度聚合）",
+                "source": "源头数据定期拉取（akshare + CCTD）",
+                "note": "v1.5.24 重命名：不是跟踪子洲，而是拉源头价格数据定期更新",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "latest_disclosure",
+                "label": "最新公司公告",
+                "value": "中国神华：委任总会计师",
+                "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=01088&announcementId=1225739745",
+                "time": 1797949708000,
+                "note": "v1.5.16 接入（巨潮资讯全文检索）",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "object_id": "LONG-TERM-CONTRACT",
+            "label": "长协 vs 现货（价格机制）",
+            "source": "2025 年报",
+            "fields": [
+              {
+                "field_id": "long_term_share",
+                "label": "长协合同占比",
+                "value": 80,
+                "unit": "%",
+                "note": "5500 大卡基准价 675 元/吨",
+                "verification_status": "historical_not_recertified",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "spot_share",
+                "label": "现货占比",
+                "value": 20,
+                "unit": "%",
+                "verification_status": "historical_not_recertified",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "long_term_price_2025",
+                "label": "2025 长协价（5500 大卡）",
+                "value": 675,
+                "unit": "元/吨",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "object_id": "DIVIDEND",
+            "label": "5 年分红率",
+            "source": "上市公司公告（akshare.stock_history_dividend_detail）",
+            "fields": [
+              {
+                "field_id": "payout_2021",
+                "label": "2021 派息率",
+                "value": 100.8,
+                "unit": "%",
+                "per_10_shares": "25.4 元",
+                "net_profit": "500.84 亿",
+                "source": "akshare.stock_history_dividend_detail + stock_financial_report_sina",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "payout_2022",
+                "label": "2022 派息率",
+                "value": 72.7,
+                "unit": "%",
+                "per_10_shares": "25.5 元",
+                "net_profit": "696.48 亿",
+                "source": "akshare.stock_history_dividend_detail + stock_financial_report_sina",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "payout_2023",
+                "label": "2023 派息率",
+                "value": 75.2,
+                "unit": "%",
+                "per_10_shares": "22.6 元",
+                "net_profit": "596.94 亿",
+                "source": "akshare.stock_history_dividend_detail + stock_financial_report_sina",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "payout_2024",
+                "label": "2024 派息率",
+                "value": 115.4,
+                "unit": "%",
+                "per_10_shares": "32.4 元",
+                "net_profit": "558.05 亿",
+                "source": "akshare.stock_history_dividend_detail + stock_financial_report_sina",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "payout_2025",
+                "label": "2025 派息率",
+                "value": 75.6,
+                "unit": "%",
+                "per_10_shares": "20.1 元",
+                "net_profit": "528.49 亿",
+                "source": "akshare.stock_history_dividend_detail + stock_financial_report_sina",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "avg_payout_5y",
+                "label": "5 年累计派息率",
+                "value": 86.9,
+                "unit": "%",
+                "total_dividend": "2503.62 亿",
+                "total_net_profit": "2880.8 亿",
+                "note": "累计现金分红 / 累计归母净利润",
+                "verification_status": "historical_not_recertified",
+                "q3_reviewed_at": "2026-10-28"
+              }
+            ]
+          }
+        ],
+        "factory_source": "v1.5.11 ICPUpdater",
+        "_updated": "2026-10-30",
+        "boundary": [
+          "本节原有年度/历史字段保留原期；三季报未覆盖的字段未重新认证。当前已核实数据见“三季报原文与经营字段”。"
+        ]
+      },
+      {
+        "id": "icp-quarterly-operations",
+        "kind": "business_objects",
+        "title": "三季报原文与经营字段",
+        "objects": [
+          {
+            "object_id": "VERIFIED-Q3",
+            "label": "2026 前三季度 · 已核实披露",
+            "fields": [
+              {
+                "field_id": "q3_report",
+                "label": "三季报 PDF",
+                "value": "中国神华:中国神华2026年第三季度报告",
+                "period_or_as_of": "2026-09-30",
+                "status": "disclosed",
+                "source": {
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620903.PDF",
+                  "doc_name": "公司/交易所原始披露",
+                  "doc_id": "1225620903"
+                }
+              },
+              {
+                "field_id": "q3_basis",
+                "label": "口径与核验说明",
+                "value": "人民币；中国企业会计准则；合并报表；收入、利润、现金流为1—9月累计，资产负债指标为9月末；未年化。；同一控制下企业合并导致比较数据重述。2025年前三季度重述后收入2716.51亿元、归母净利润427.80亿元、经营现金流753.15亿元；本期同比依次9.0%、3.8%、23.1%，不能与旧口径直接相除。；原文链接指向官方 PDF 对应页。缺失与待核验不等于零；历史表格保留原报告期。；毛利率按营业收入减营业成本计算；净利率为含少数股东损益的合并净利润/营业收入；资产负债率按期末合并报表计算。",
+                "status": "disclosed"
+              },
+              {
+                "field_id": "q3_coal_production",
+                "label": "商品煤产量（重述后集团范围）",
+                "value": 38190,
+                "unit": "万吨",
+                "period": "2026 前三季度",
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620903.PDF#page=8",
+                "source_label": "中国神华:中国神华2026年第三季度报告 第8页",
+                "status": "disclosed",
+                "evidence": "381.9",
+                "period_or_as_of": "2026 前三季度",
+                "source": {
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620903.PDF#page=8",
+                  "doc_name": "中国神华:中国神华2026年第三季度报告 第8页",
+                  "doc_id": "1225620903"
+                }
+              },
+              {
+                "field_id": "q3_power_sales",
+                "label": "总售电量",
+                "value": 2036.8,
+                "unit": "亿千瓦时",
+                "period": "2026 前三季度",
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620903.PDF#page=8",
+                "source_label": "中国神华:中国神华2026年第三季度报告 第8页",
+                "status": "disclosed",
+                "evidence": "203.68",
+                "period_or_as_of": "2026 前三季度",
+                "source": {
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620903.PDF#page=8",
+                  "doc_name": "中国神华:中国神华2026年第三季度报告 第8页",
+                  "doc_id": "1225620903"
+                }
+              },
+              {
+                "field_id": "q3_unit_cost",
+                "label": "自产煤单位生产成本",
+                "value": 157.5,
+                "unit": "元/吨",
+                "period": "2026 前三季度",
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620903.PDF#page=10",
+                "source_label": "中国神华:中国神华2026年第三季度报告 第10页",
+                "status": "disclosed",
+                "evidence": "157.5",
+                "period_or_as_of": "2026 前三季度",
+                "source": {
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620903.PDF#page=10",
+                  "doc_name": "中国神华:中国神华2026年第三季度报告 第10页",
+                  "doc_id": "1225620903"
+                }
+              }
+            ]
+          },
+          {
+            "object_id": "Q3-HISTORY-NOTE",
+            "label": "历史字段核验范围",
+            "fields": [
+              {
+                "field_id": "historical_review_scope",
+                "label": "核验状态",
+                "value": "本节旧字段保留原期；三季报未覆盖的历史值尚未重新认证，不代表本期最新值。已核实的本期数据及PDF见本页三季报区。",
+                "status": "disclosed"
+              }
+            ]
+          }
+        ],
+        "no": 4
+      },
+      {
+        "id": "icp-resource-reserves",
+        "kind": "business_objects",
+        "title": "资源储备与接续投入",
+        "objects": [
+          {
+            "name": "中国神华",
+            "object_id": "RESOURCE-RESERVES",
+            "label": "资源储备与接续投入",
+            "source": "2025 年报基线；潞安补充 2026 年中报。不是全部公司截至今日的最新储量。",
+            "fields": [
+              {
+                "field_id": "reserve_basis",
+                "label": "储量基线与口径",
+                "value": "中国标准：保有资源量 414.1 亿吨、可采储量 173.1 亿吨；JORC 可售储量 111.3 亿吨，三者不相加。",
+                "status": "disclosed",
+                "period_or_as_of": "2025-12-31",
+                "source": {
+                  "doc_id": "中国神华_601088_2025年度报告",
+                  "doc_name": "中国神华_601088_2025年度报告 · PDF第30页",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225064293.PDF#page=30",
+                  "local_extract": "tmp\\a100\\中国神华_601088_2025年度报告.txt"
+                },
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "reserve_followup",
+                "label": "接续资源事实与待跟踪项",
+                "value": "2025 年资源量增加 70.5 亿吨，其中收购杭锦能源增加 38.2 亿吨、台格庙南区核实增加 34.9 亿吨。收购增储与地质重估分别列示；年末基数不混入后续尚未完成的交易。",
+                "status": "tracking_scope",
+                "period_or_as_of": "2025年报；跟踪要求更新于2026-10-28",
+                "source": {
+                  "doc_id": "中国神华_601088_2025年度报告",
+                  "doc_name": "中国神华_601088_2025年度报告 · PDF第30页",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225064293.PDF#page=30",
+                  "local_extract": "tmp\\a100\\中国神华_601088_2025年度报告.txt"
+                },
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "reserve_shenhua_spend",
+                "label": "勘探与开发支出",
+                "value": "2025年煤炭勘探支出1.91亿元；煤矿开发和开采相关资本支出93.86亿元。该资本支出包含工程、土地及征地等，不等于矿权收购价格。",
+                "status": "disclosed",
+                "period_or_as_of": "2025",
+                "source": {
+                  "doc_id": "中国神华_601088_2025年度报告",
+                  "doc_name": "中国神华_601088_2025年度报告 · PDF第30页",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225064293.PDF#page=30",
+                  "local_extract": "tmp\\a100\\中国神华_601088_2025年度报告.txt"
+                },
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "reserve_life",
+                "label": "可用年限与消耗",
+                "value": "待补同范围年度开采量及逐矿服务年限。储采比仅用同口径可采储量÷年度开采量；不以资源量、贸易量或设计产能代替，不视作确定关矿日期。",
+                "status": "tracking_scope",
+                "period_or_as_of": "跟踪要求",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "reserve_full_cost",
+                "label": "补充资源的全成本",
+                "value": "逐项目记录矿权/股权对价、承担净债务、勘探、建设配套、资本化利息和复垦弃置；注明权益比例、已付款与未付承诺，排除重复计算。",
+                "status": "tracking_scope",
+                "period_or_as_of": "跟踪要求",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "reserve_cash",
+                "label": "资金占用与分红空间",
+                "value": "同时列经营现金流、维持性和接替性投入、扩张投入、购矿付款、债务融资及分红。矿权支出属于资源接续现金需求；利润与折旧不能代替实际现金流。",
+                "status": "tracking_scope",
+                "period_or_as_of": "跟踪要求",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "reserve_gaps",
+                "label": "待补证的项目数据",
+                "value": "各项目最新总预算、后续投入、投产及达产日期、归母权益可采储量和实际现金回报尚未逐项核验；暂不计算统一每吨购入成本或项目IRR。",
+                "status": "pending_verification",
+                "period_or_as_of": "核验状态 2026-10-28",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              }
+            ]
+          }
+        ],
+        "factory_source": "RESOURCE_RESERVES_20261028",
+        "no": 5,
+        "boundary": [
+          "本节原有年度/历史字段保留原期；三季报未覆盖的字段未重新认证。当前已核实数据见“三季报原文与经营字段”。"
+        ]
+      },
+      {
+        "id": "icp-stock-finance",
+        "kind": "static_finance_capital",
+        "title": "财务事实（6 期）",
+        "periods": [
+          "2025 年报",
+          "2024 年报",
+          "2023 年报",
+          "2022 年报",
+          "2021 年报",
+          "2020 年报"
+        ],
+        "rows": [],
+        "table": [
+          {
+            "label": "营业收入",
+            "key": "revenue",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 2949.16,
+                "display": "2,949.16 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 3397.88,
+                "display": "3,397.88 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 3430.74,
+                "display": "3,430.74 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 3445.33,
+                "display": "3,445.33 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 3356.4,
+                "display": "3,356.40 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 2332.63,
+                "display": "2,332.63 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "归母净利润",
+            "key": "net_income_parent",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 528.49,
+                "display": "528.49 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 558.05,
+                "display": "558.05 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 596.94,
+                "display": "596.94 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 696.48,
+                "display": "696.48 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 500.84,
+                "display": "500.84 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 391.7,
+                "display": "391.70 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "经营现金流净额",
+            "key": "ocf",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 750.59,
+                "display": "750.59 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 910.86,
+                "display": "910.86 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 896.87,
+                "display": "896.87 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 1097.34,
+                "display": "1,097.34 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 943.5,
+                "display": "943.50 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 812.89,
+                "display": "812.89 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "基本每股收益",
+            "key": "eps",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 2.66,
+                "display": "2.66 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 2.809,
+                "display": "2.81 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 3.004,
+                "display": "3.00 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 3.505,
+                "display": "3.50 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 2.521,
+                "display": "2.52 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 1.97,
+                "display": "1.97 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "每股净资产",
+            "key": "bps",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 20.590215,
+                "display": "20.59 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 21.48402,
+                "display": "21.48 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 20.569329,
+                "display": "20.57 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 19.822537,
+                "display": "19.82 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 18.96799,
+                "display": "18.97 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 18.109049,
+                "display": "18.11 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "ROE（净资产收益率）",
+            "key": "roe",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 12.76,
+                "display": "12.76%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 13.55,
+                "display": "13.55%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 14.88,
+                "display": "14.88%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 18.08,
+                "display": "18.08%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 13.59,
+                "display": "13.59%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 11,
+                "display": "11.00%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "毛利率",
+            "key": "gross_margin",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 35.078123,
+                "display": "35.08%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 34.040044,
+                "display": "34.04%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 35.896628,
+                "display": "35.90%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 39.030804,
+                "display": "39.03%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 33.042575,
+                "display": "33.04%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 40.400749,
+                "display": "40.40%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "销售净利率",
+            "key": "net_margin",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 21.288434,
+                "display": "21.29%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 20.35168,
+                "display": "20.35%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 20.286585,
+                "display": "20.29%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 23.700197,
+                "display": "23.70%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 17.707686,
+                "display": "17.71%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 20.262536,
+                "display": "20.26%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "投入资本回报率",
+            "key": "roic",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 12.125403,
+                "display": "12.13%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 13.298561,
+                "display": "13.30%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 13.845447,
+                "display": "13.85%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 16.320094,
+                "display": "16.32%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 12.198821,
+                "display": "12.20%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 10.027215,
+                "display": "10.03%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "资产负债率",
+            "key": "debt_ratio",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 23.30664,
+                "display": "23.31%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 23.419464,
+                "display": "23.42%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 24.084039,
+                "display": "24.08%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 26.130889,
+                "display": "26.13%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 26.583554,
+                "display": "26.58%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 23.872811,
+                "display": "23.87%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "应收账款周转天数",
+            "key": "ar_days",
+            "unit": "天",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 15.743194,
+                "display": "16 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 12.948297,
+                "display": "13 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 11.984994,
+                "display": "12 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 11.089445,
+                "display": "11 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 9.695479,
+                "display": "10 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 12.072639,
+                "display": "12 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          }
+        ],
+        "boundary": [
+          "数据源：交易所披露的定期报告（akshare 结构化整理）；单位为人民币亿元/元与百分比。",
+          "未披露字段显示「公司未单独披露」，不推测、不插值。"
+        ],
+        "meta": {
+          "fetched_at": "2026-12-23",
+          "source": "akshare 财务摘要"
+        },
+        "no": 6
+      },
+      {
+        "id": "icp-stock-valuation",
+        "kind": "market_capital",
+        "title": "估值事实（当前 vs 近五年分位）",
+        "fields": [
+          {
+            "fieldId": "valuation:市盈率(TTM)",
+            "label": "PE（TTM）",
+            "value": "19.19倍（近5年分位 95.3%）｜区间 7.78~20.61",
+            "period": null,
+            "asOf": "2026-12-22",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 913 个交易日"
+          },
+          {
+            "fieldId": "valuation:市净率",
+            "label": "PB",
+            "value": "2.51倍（近5年分位 99.0%）｜区间 1.19~2.59",
+            "period": null,
+            "asOf": "2026-12-22",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 913 个交易日"
+          },
+          {
+            "fieldId": "valuation:总市值",
+            "label": "总市值",
+            "value": "11,169.37亿元（近5年分位 99.2%）｜区间 4359.15~11495.4",
+            "period": null,
+            "asOf": "2026-12-22",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 913 个交易日"
+          }
+        ],
+        "boundary": [
+          "分位 = 当前值在近五年日度样本中的百分位（数值越低，表示当前值相对自身历史处于更低的分位区间）。这是事实描述，不构成评级或买卖建议。"
+        ],
+        "meta": {
+          "fetched_at": "2026-12-23"
+        },
+        "no": 7
+      },
+      {
+        "id": "icp-period-facts",
+        "no": 8,
+        "kind": "period_facts",
+        "title": "本期事实更新",
+        "items": [
+          {
+            "text": "公司披露投资者活动 / 业绩说明会材料（2026-11-10）。",
+            "eventId": "em:AN202611101831591711",
+            "sourceUrl": "https://data.eastmoney.com/notices/detail/601088/AN202611101831591711.html"
+          },
+          {
+            "text": "公司披露董事会 / 股东大会相关治理文件。",
+            "eventId": "em:AN202612221832994559",
+            "sourceUrl": "https://data.eastmoney.com/notices/detail/601088/AN202612221832994559.html"
+          },
+          {
+            "text": "公司披露融资或资本运作相关材料。",
+            "eventId": "em:AN202612221832994557",
+            "sourceUrl": "https://data.eastmoney.com/notices/detail/601088/AN202612221832994557.html"
+          }
+        ]
+      },
+      {
+        "id": "icp-financials",
+        "no": 9,
+        "kind": "financials",
+        "title": "财务与经营数据",
+        "updates": [
+          {
+            "metricId": "revenue",
+            "metricName": "营业收入",
+            "periodLabel": "2026 H1",
+            "valueText": "1893.38 亿元",
+            "comparisonText": "上年同期 1754.23 亿元 · 同比 +138%",
+            "publishedAt": "2026-09-21T12:36:16.228457+00:00",
+            "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225531759.PDF",
+            "sourceDocumentId": "local:中国神华A_601088_2026年半年度报告.pdf"
+          },
+          {
+            "metricId": "net_income",
+            "metricName": "归母净利润",
+            "periodLabel": "2026 H1",
+            "valueText": "287.15 亿元",
+            "comparisonText": "上年同期 275.83 亿元 · 同比 +24%",
+            "publishedAt": "2026-09-21T12:36:16.228457+00:00",
+            "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225531759.PDF",
+            "sourceDocumentId": "local:中国神华A_601088_2026年半年度报告.pdf"
+          }
+        ],
+        "snapshot": [
+          {
+            "fieldId": "revenue",
+            "label": "营业收入",
+            "value": "1893.38 亿元",
+            "period": "2026 H1",
+            "asOf": null,
+            "source": "公司定期报告",
+            "sourceKind": "company_disclosure",
+            "freshness": "fresh",
+            "basis": null
+          },
+          {
+            "fieldId": "net_income",
+            "label": "归母净利润",
+            "value": "287.15 亿元",
+            "period": "2026 H1",
+            "asOf": null,
+            "source": "公司定期报告",
+            "sourceKind": "company_disclosure",
+            "freshness": "fresh",
+            "basis": null
+          }
+        ]
+      },
+      {
+        "id": "icp-topics",
+        "no": 10,
+        "kind": "topics",
+        "title": "近期主题",
+        "topics": [
+          {
+            "id": "governance",
+            "name": "公司治理",
+            "eventCount": 7,
+            "sourceCount": 2,
+            "rangeStart": "2026-11-27",
+            "rangeEnd": "2026-12-23",
+            "status": null,
+            "detail": "7 事件 · 2 来源 · 11-27 ~ 12-23"
+          },
+          {
+            "id": "capital_operations",
+            "name": "融资与资本运作",
+            "eventCount": 7,
+            "sourceCount": 2,
+            "rangeStart": "2026-11-17",
+            "rangeEnd": "2026-12-23",
+            "status": null,
+            "detail": "7 事件 · 2 来源 · 11-17 ~ 12-23"
+          },
+          {
+            "id": "financial_results",
+            "name": "业绩披露",
+            "eventCount": 2,
+            "sourceCount": 2,
+            "rangeStart": "2026-09-21",
+            "rangeEnd": "2026-11-10",
+            "status": null,
+            "detail": "2 事件 · 2 来源 · 09-21 ~ 11-10"
+          }
+        ]
+      },
+      {
+        "id": "icp-timeline",
+        "no": 11,
+        "kind": "timeline",
+        "title": "动态事实记录"
+      }
+    ],
+    "toc": [
+      {
+        "id": "icp-overview",
+        "no": 1,
+        "label": "公司与披露概览"
+      },
+      {
+        "id": "icp-quarterly-finance",
+        "no": 2,
+        "label": "2026 三季报核验 · 财务数据"
+      },
+      {
+        "id": "icp-business-objects",
+        "no": 3,
+        "label": "关键业务对象"
+      },
+      {
+        "id": "icp-quarterly-operations",
+        "no": 4,
+        "label": "三季报原文与经营字段"
+      },
+      {
+        "id": "icp-resource-reserves",
+        "no": 5,
+        "label": "资源储备与接续投入"
+      },
+      {
+        "id": "icp-stock-finance",
+        "no": 6,
+        "label": "财务事实（6 期）"
+      },
+      {
+        "id": "icp-stock-valuation",
+        "no": 7,
+        "label": "估值事实（当前 vs 近五年分位）"
+      },
+      {
+        "id": "icp-period-facts",
+        "no": 8,
+        "label": "本期事实更新"
+      },
+      {
+        "id": "icp-financials",
+        "no": 9,
+        "label": "财务与经营数据"
+      },
+      {
+        "id": "icp-topics",
+        "no": 10,
+        "label": "近期主题"
+      },
+      {
+        "id": "icp-timeline",
+        "no": 11,
+        "label": "动态事实记录"
+      }
+    ]
+  },
+  "quarterlyReview": {
+    "as_of": "2026-10-28",
+    "report_end": "2026-09-30",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620903.PDF",
+    "basis": "人民币；中国企业会计准则；合并报表；收入、利润、现金流为1—9月累计，资产负债指标为9月末；未年化。"
+  },
+  "businessObjects": [
+    {
+      "object_id": "MINE-LEVEL",
+      "label": "矿区分布（按煤种 × 客户分类）",
+      "source": "2025 年报 + 月度产销数据",
+      "fields": [
+        {
+          "field_id": "total_mines",
+          "label": "主要矿区数",
+          "value": 6
+        },
+        {
+          "field_id": "mine_0_神东矿区（补连塔）",
+          "label": "神东矿区（补连塔）（动力煤 5800）",
+          "value": "2000 万吨/年",
+          "client": "A 股客户 + 自有电厂",
+          "cost": "180 元/吨"
+        },
+        {
+          "field_id": "mine_1_神东矿区（榆家梁）",
+          "label": "神东矿区（榆家梁）（动力煤 5800）",
+          "value": "1500 万吨/年",
+          "client": "华南电厂",
+          "cost": "180 元/吨"
+        },
+        {
+          "field_id": "mine_2_神东矿区（哈拉沟）",
+          "label": "神东矿区（哈拉沟）（动力煤 5800）",
+          "value": "1300 万吨/年",
+          "client": "京津唐",
+          "cost": "180 元/吨"
+        },
+        {
+          "field_id": "mine_3_准格尔矿区（黑岱沟）",
+          "label": "准格尔矿区（黑岱沟）（动力煤 5800 + 露天）",
+          "value": "2000 万吨/年",
+          "client": "蒙西 + 京津唐",
+          "cost": "170 元/吨"
+        },
+        {
+          "field_id": "mine_4_准格尔矿区（哈尔乌素）",
+          "label": "准格尔矿区（哈尔乌素）（动力煤 5800）",
+          "value": "1500 万吨/年",
+          "client": "蒙西",
+          "cost": "175 元/吨"
+        },
+        {
+          "field_id": "mine_5_胜利能源",
+          "label": "胜利能源（动力煤 + 焦煤）",
+          "value": "800 万吨/年",
+          "client": "东北",
+          "cost": "200 元/吨"
+        },
+        {
+          "field_id": "total_production_2025",
+          "label": "2025 总产量",
+          "value": "9,100 万吨/年"
+        },
+        {
+          "field_id": "region",
+          "label": "地理位置",
+          "value": "陕西省+内蒙古 榆林市（神东）+ 鄂尔多斯（准格尔/胜利） · 神府-东胜煤田",
+          "type": "geo",
+          "province": "陕西省+内蒙古",
+          "lat": 39.2,
+          "lng": 110.2,
+          "mines_summary": "6 矿区跨陕西神东 + 内蒙古准格尔/胜利",
+          "local_industry": "全国最大煤炭综合企业·煤电路港航一体化",
+          "advantage": "全产业链（煤+电+路+港+航）·单矿产量最大·派息率 70-100%",
+          "mines_geo": [
+            {
+              "name": "神东补连塔",
+              "lat": 39.42,
+              "lng": 110.25,
+              "capacity_yi_tons": 2000,
+              "coal_type": "动力煤",
+              "client": "A 股 + 自有电厂",
+              "anchor_city": "神木"
+            },
+            {
+              "name": "神东榆家梁",
+              "lat": 39.45,
+              "lng": 110.3,
+              "capacity_yi_tons": 1500,
+              "coal_type": "动力煤",
+              "client": "华南",
+              "anchor_city": "神木"
+            },
+            {
+              "name": "神东哈拉沟",
+              "lat": 39.4,
+              "lng": 110.2,
+              "capacity_yi_tons": 1300,
+              "coal_type": "动力煤",
+              "client": "京津唐",
+              "anchor_city": "神木"
+            },
+            {
+              "name": "准格尔黑岱沟",
+              "lat": 39.75,
+              "lng": 111.2,
+              "capacity_yi_tons": 2000,
+              "coal_type": "动力煤",
+              "client": "蒙西+京津唐",
+              "anchor_city": "准格尔旗"
+            },
+            {
+              "name": "准格尔哈尔乌素",
+              "lat": 39.72,
+              "lng": 111.15,
+              "capacity_yi_tons": 1500,
+              "coal_type": "动力煤",
+              "client": "蒙西",
+              "anchor_city": "准格尔旗"
+            },
+            {
+              "name": "胜利能源",
+              "lat": 43.93,
+              "lng": 116.07,
+              "capacity_yi_tons": 800,
+              "coal_type": "动力+焦煤",
+              "client": "东北",
+              "anchor_city": "锡林浩特"
+            }
+          ],
+          "power_plants": [],
+          "source": "公开矿区地理信息·子洲方法"
+        }
+      ]
+    },
+    {
+      "object_id": "COAL-SHARE",
+      "label": "煤种业务占比",
+      "source": "2025 年报 + 子洲方法",
+      "fields": [
+        {
+          "field_id": "share_0_动力煤_5800（高热值主流）",
+          "label": "动力煤 5800（高热值主流）",
+          "value": 80.2,
+          "unit": "%",
+          "tracked": true,
+          "note": "★主要跟踪"
+        },
+        {
+          "field_id": "share_1_焦煤（少量）",
+          "label": "焦煤（少量）",
+          "value": 9.9,
+          "unit": "%",
+          "tracked": false,
+          "note": "占比<20%·不单独跟踪"
+        },
+        {
+          "field_id": "share_2_煤化工用煤",
+          "label": "煤化工用煤",
+          "value": 9.9,
+          "unit": "%",
+          "tracked": false,
+          "note": "占比<20%·不单独跟踪"
+        },
+        {
+          "field_id": "tracking_mode",
+          "label": "跟踪模式",
+          "value": "绝对主导型（单一煤种≥60%）",
+          "tracked_count": 1,
+          "skipped_count": 2
+        }
+      ]
+    },
+    {
+      "object_id": "COAL-TYPE-PRICE",
+      "label": "各煤种价格跟踪（子洲方法 · 月度）",
+      "source": "公司月度公告 + 巨潮资讯",
+      "fields": [
+        {
+          "field_id": "price_chart_24m",
+          "label": "各煤种价格月度走势（近 24 月）",
+          "type": "chart",
+          "chart_kind": "coal_price_curve",
+          "value": {
+            "x_axis": "月份 (1-12)",
+            "series": {
+              "动力煤 5500 BSPI": {
+                "unit": "元/吨",
+                "source": "CCTD 环渤海动力煤价格指数（cctd.com.cn）",
+                "boundary": "行业权威指数·非公司单独披露",
+                "by_year": {
+                  "2024": [
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    712.8,
+                    715.2,
+                    713.2,
+                    705.8
+                  ],
+                  "2025": [
+                    701.2,
+                    696.5,
+                    686.2,
+                    679.2,
+                    670.5,
+                    664.5,
+                    663.6,
+                    670,
+                    676,
+                    683,
+                    697,
+                    699.2
+                  ],
+                  "2026": [
+                    685.2,
+                    683,
+                    688.2,
+                    693,
+                    703.5,
+                    713.8,
+                    713.8,
+                    716.2,
+                    726.4,
+                    744.3,
+                    754.5,
+                    756.3
+                  ]
+                }
+              }
+            },
+            "yoy_pct": 7.2,
+            "latest_year": "2026",
+            "tracked_types": [
+              "动力煤 5800（高热值主流）"
+            ],
+            "sources": [
+              {
+                "label": "焦煤主力合约（大商所 JM0）",
+                "url": "https://www.dce.com.cn/DCE/QuoteShow/JM.html",
+                "page": "焦煤期货合约表 · 月度均价（akshare 拉取）",
+                "fetched_at": "2026-12-23"
+              },
+              {
+                "label": "动力煤 BSPI（CCTD 环渤海）",
+                "url": "https://www.cctd.com.cn/index.php?m=content&c=index&a=show&catid=23&id=1",
+                "page": "BSPI · 周度指数 · 月度聚合",
+                "fetched_at": "2026-12-23"
+              },
+              {
+                "label": "数据拉取脚本",
+                "url": "projects/investment/research_feed/fetch_coal_price_history.py",
+                "fetched_at": "2026-09-28"
+              }
+            ],
+            "data_warning": "期货市场参考价·非公司单独披露"
+          },
+          "note": "焦煤=大商所 JM0 主连月均价 · 动力煤=CCTD BSPI 中长期合同机制·非公司单独披露"
+        },
+        {
+          "field_id": "type_0_动力煤_5800（高热值主流）",
+          "label": "动力煤 5800（高热值主流） 价格（最近）",
+          "value": 700,
+          "unit": "元/吨",
+          "frequency": "月度更新",
+          "source_url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=01088&announcementId=1225739745",
+          "source_title": "中国神华：委任总会计师",
+          "source_time": 1797949708000,
+          "yoy_pct": null
+        },
+        {
+          "field_id": "type_1_焦煤（少量）",
+          "label": "焦煤（少量） 价格（最近）",
+          "value": 1509,
+          "unit": "元/吨",
+          "frequency": "月度更新",
+          "source_url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=01088&announcementId=1225739745",
+          "source_title": "中国神华：委任总会计师",
+          "source_time": 1797949708000,
+          "yoy_pct": null
+        },
+        {
+          "field_id": "type_2_煤化工用煤",
+          "label": "煤化工用煤 价格（最近）",
+          "value": "见公司月度披露",
+          "unit": "元/吨",
+          "frequency": "月度更新",
+          "source_url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=01088&announcementId=1225739745",
+          "source_title": "中国神华：委任总会计师",
+          "source_time": 1797949708000,
+          "yoy_pct": null
+        },
+        {
+          "field_id": "update_frequency",
+          "label": "数据更新频率",
+          "value": "焦煤=大商所 JM 主连（日度·月度聚合）· 动力煤=CCTD BSPI（周度·月度聚合）",
+          "source": "源头数据定期拉取（akshare + CCTD）",
+          "note": "v1.5.24 重命名：不是跟踪子洲，而是拉源头价格数据定期更新"
+        },
+        {
+          "field_id": "latest_disclosure",
+          "label": "最新公司公告",
+          "value": "中国神华：委任总会计师",
+          "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=01088&announcementId=1225739745",
+          "time": 1797949708000,
+          "note": "v1.5.16 接入（巨潮资讯全文检索）"
+        }
+      ]
+    },
+    {
+      "object_id": "LONG-TERM-CONTRACT",
+      "label": "长协 vs 现货（价格机制）",
+      "source": "2025 年报",
+      "fields": [
+        {
+          "field_id": "long_term_share",
+          "label": "长协合同占比",
+          "value": 80,
+          "unit": "%",
+          "note": "5500 大卡基准价 675 元/吨"
+        },
+        {
+          "field_id": "spot_share",
+          "label": "现货占比",
+          "value": 20,
+          "unit": "%"
+        },
+        {
+          "field_id": "long_term_price_2025",
+          "label": "2025 长协价（5500 大卡）",
+          "value": 675,
+          "unit": "元/吨"
+        }
+      ]
+    },
+    {
+      "object_id": "DIVIDEND",
+      "label": "5 年分红率",
+      "source": "上市公司公告（akshare.stock_history_dividend_detail）",
+      "fields": [
+        {
+          "field_id": "payout_2021",
+          "label": "2021 派息率",
+          "value": 100.8,
+          "unit": "%",
+          "per_10_shares": "25.4 元",
+          "net_profit": "500.84 亿",
+          "source": "akshare.stock_history_dividend_detail + stock_financial_report_sina"
+        },
+        {
+          "field_id": "payout_2022",
+          "label": "2022 派息率",
+          "value": 72.7,
+          "unit": "%",
+          "per_10_shares": "25.5 元",
+          "net_profit": "696.48 亿",
+          "source": "akshare.stock_history_dividend_detail + stock_financial_report_sina"
+        },
+        {
+          "field_id": "payout_2023",
+          "label": "2023 派息率",
+          "value": 75.2,
+          "unit": "%",
+          "per_10_shares": "22.6 元",
+          "net_profit": "596.94 亿",
+          "source": "akshare.stock_history_dividend_detail + stock_financial_report_sina"
+        },
+        {
+          "field_id": "payout_2024",
+          "label": "2024 派息率",
+          "value": 115.4,
+          "unit": "%",
+          "per_10_shares": "32.4 元",
+          "net_profit": "558.05 亿",
+          "source": "akshare.stock_history_dividend_detail + stock_financial_report_sina"
+        },
+        {
+          "field_id": "payout_2025",
+          "label": "2025 派息率",
+          "value": 75.6,
+          "unit": "%",
+          "per_10_shares": "20.1 元",
+          "net_profit": "528.49 亿",
+          "source": "akshare.stock_history_dividend_detail + stock_financial_report_sina"
+        },
+        {
+          "field_id": "avg_payout_5y",
+          "label": "5 年累计派息率",
+          "value": 86.9,
+          "unit": "%",
+          "total_dividend": "2503.62 亿",
+          "total_net_profit": "2880.8 亿",
+          "note": "累计现金分红 / 累计归母净利润"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1172 @@
+{
+  "00700.HK": [
+    {
+      "currency": "CNY",
+      "deriveFcf": false,
+      "endDate": "2026-06-30",
+      "period": "2026 H1",
+      "scope": "简明合并现金流量表 · 1–6 月累计；资本开支持公司披露的付现口径，不含媒体内容",
+      "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500556.pdf#page=34",
+      "sourceUrls": {
+        "capex": "https://www.tencent.com/wp-content/uploads/2026/10/c700_Joshua-PS-Publication-Announcement.pdf#page=19",
+        "cff": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500556.pdf#page=35",
+        "eps": "https://www.tencent.com/wp-content/uploads/2026/08/E700_IRA.pdf#page=2",
+        "netIncome": "https://www.tencent.com/wp-content/uploads/2026/08/E700_IRA.pdf#page=2",
+        "revenue": "https://www.tencent.com/wp-content/uploads/2026/08/E700_IRA.pdf#page=2"
+      },
+      "summary": {
+        "eps": 12.639,
+        "netIncome": 114115,
+        "revenue": 401243
+      },
+      "unit": "百万元",
+      "values": {
+        "capex": 96300,
+        "cff": -9469,
+        "icf": -74724,
+        "ocf": 154061
+      }
+    },
+    {
+      "currency": "CNY",
+      "deriveFcf": false,
+      "endDate": "2025-12-31",
+      "period": "2025 年报",
+      "scope": "公司披露的合并现金流；资本开支为现金付款，不含媒体内容",
+      "sourceUrl": "https://www.tencent.com/wp-content/uploads/2026/10/c700_Joshua-PS-Publication-Announcement.pdf#page=19",
+      "sourceUrls": {},
+      "unit": "百万元",
+      "values": {
+        "capex": 88300,
+        "cff": -87155,
+        "icf": -205732,
+        "ocf": 303052
+      }
+    },
+    {
+      "currency": "CNY",
+      "deriveFcf": false,
+      "endDate": "2025-06-30",
+      "period": "2025 H1",
+      "scope": "简明合并现金流量表 · 1–6 月累计；资本开支持公司披露的付现口径，不含媒体内容",
+      "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500556.pdf#page=34",
+      "sourceUrls": {
+        "capex": "https://www.tencent.com/wp-content/uploads/2026/10/c700_Joshua-PS-Publication-Announcement.pdf#page=19",
+        "cff": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500556.pdf#page=35",
+        "eps": "https://www.tencent.com/wp-content/uploads/2026/08/E700_IRA.pdf#page=2",
+        "netIncome": "https://www.tencent.com/wp-content/uploads/2026/08/E700_IRA.pdf#page=2",
+        "revenue": "https://www.tencent.com/wp-content/uploads/2026/08/E700_IRA.pdf#page=2"
+      },
+      "summary": {
+        "eps": 11.367,
+        "netIncome": 103449,
+        "revenue": 364526
+      },
+      "unit": "百万元",
+      "values": {
+        "capex": 45900,
+        "cff": -30111,
+        "icf": -72407,
+        "ocf": 151265
+      }
+    },
+    {
+      "currency": "CNY",
+      "deriveFcf": false,
+      "endDate": "2024-12-31",
+      "period": "2024 年报",
+      "scope": "公司披露的合并现金流；资本开支为现金付款，不含媒体内容",
+      "sourceUrl": "https://www.tencent.com/wp-content/uploads/2026/10/c700_Joshua-PS-Publication-Announcement.pdf#page=19",
+      "sourceUrls": {},
+      "unit": "百万元",
+      "values": {
+        "capex": 72100,
+        "cff": -176494,
+        "icf": -122187,
+        "ocf": 258521
+      }
+    },
+    {
+      "currency": "CNY",
+      "deriveFcf": false,
+      "endDate": "2023-12-31",
+      "period": "2023 年报",
+      "scope": "公司披露的合并现金流；资本开支为现金付款，不含媒体内容",
+      "sourceUrl": "https://www.tencent.com/wp-content/uploads/2026/10/c700_Joshua-PS-Publication-Announcement.pdf#page=19",
+      "sourceUrls": {},
+      "unit": "百万元",
+      "values": {
+        "capex": 22700,
+        "cff": -82573,
+        "icf": -125161,
+        "ocf": 221962
+      }
+    }
+  ],
+  "600123.SH": [
+    {
+      "currency": "CNY",
+      "endDate": "2026-09-30",
+      "period": "2026 前三季度",
+      "scope": "合并现金流量表 · 1–9 月累计",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225626795.PDF#page=9",
+      "sourceUrls": {
+        "capex": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225626795.PDF#page=10",
+        "cff": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225626795.PDF#page=10",
+        "icf": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225626795.PDF#page=10"
+      },
+      "unit": "元",
+      "values": {
+        "capex": 1059493535.52,
+        "cff": 130470044.01,
+        "icf": -1227849812.18,
+        "ocf": 1615043613.63
+      }
+    },
+    {
+      "currency": "CNY",
+      "endDate": "2025-09-30",
+      "period": "2025 前三季度",
+      "scope": "合并现金流量表 · 1–9 月累计",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225626795.PDF#page=9",
+      "sourceUrls": {
+        "capex": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225626795.PDF#page=10",
+        "cff": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225626795.PDF#page=10",
+        "icf": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225626795.PDF#page=10"
+      },
+      "unit": "元",
+      "values": {
+        "capex": 7508428524.28,
+        "cff": 6492895037.32,
+        "icf": -7178827162.65,
+        "ocf": -251450834.88
+      }
+    }
+  ],
+  "600745.SH": [
+    {
+      "currency": "CNY",
+      "endDate": "2026-09-30",
+      "period": "2026 前三季度",
+      "scope": "合并现金流量表 · 1–9 月累计",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620733.PDF#page=13",
+      "sourceUrls": {
+        "capex": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620733.PDF#page=14",
+        "cff": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620733.PDF#page=15",
+        "icf": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620733.PDF#page=14",
+        "ocf": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620733.PDF#page=14"
+      },
+      "unit": "元",
+      "values": {
+        "capex": 244191563.75,
+        "cff": -189285968.72,
+        "icf": -109064644.45,
+        "ocf": -495083600.33
+      }
+    },
+    {
+      "currency": "CNY",
+      "endDate": "2025-09-30",
+      "period": "2025 前三季度",
+      "scope": "合并现金流量表 · 1–9 月累计",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620733.PDF#page=13",
+      "sourceUrls": {
+        "capex": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620733.PDF#page=14",
+        "cff": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620733.PDF#page=15",
+        "icf": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620733.PDF#page=14",
+        "ocf": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620733.PDF#page=14"
+      },
+      "unit": "元",
+      "values": {
+        "capex": 1967733413.85,
+        "cff": -8956917412.93,
+        "icf": 2029901282.05,
+        "ocf": 5422301325.22
+      }
+    }
+  ],
+  "600795.SH": [
+    {
+      "currency": "CNY",
+      "endDate": "2026-09-30",
+      "period": "2026 前三季度",
+      "scope": "合并现金流量表 · 1–9 月累计",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623604.PDF#page=10",
+      "sourceUrls": {
+        "capex": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623604.PDF#page=11",
+        "cff": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623604.PDF#page=12",
+        "icf": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623604.PDF#page=11",
+        "ocf": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623604.PDF#page=11"
+      },
+      "unit": "元",
+      "values": {
+        "capex": 25434147112.19,
+        "cff": -13851556417.86,
+        "icf": -24516479556.96,
+        "ocf": 37652255152.06
+      }
+    },
+    {
+      "currency": "CNY",
+      "endDate": "2025-09-30",
+      "period": "2025 前三季度",
+      "scope": "合并现金流量表 · 1–9 月累计",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623604.PDF#page=10",
+      "sourceUrls": {
+        "capex": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623604.PDF#page=11",
+        "cff": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623604.PDF#page=12",
+        "icf": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623604.PDF#page=11",
+        "ocf": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623604.PDF#page=11"
+      },
+      "unit": "元",
+      "values": {
+        "capex": 32667474161.75,
+        "cff": -5778233142.55,
+        "icf": -33152832306.37,
+        "ocf": 42783284543.15
+      }
+    }
+  ],
+  "600863.SH": [
+    {
+      "currency": "CNY",
+      "endDate": "2026-09-30",
+      "period": "2026 前三季度",
+      "scope": "合并现金流量表 · 1–9 月累计",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225629198.PDF#page=12",
+      "sourceUrls": {
+        "capex": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225629198.PDF#page=13",
+        "cff": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225629198.PDF#page=13",
+        "icf": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225629198.PDF#page=13",
+        "ocf": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225629198.PDF#page=13"
+      },
+      "unit": "元",
+      "values": {
+        "capex": 2702525833.93,
+        "cff": 488649053.72,
+        "icf": -5098901982.48,
+        "ocf": 4469416112.89
+      }
+    },
+    {
+      "currency": "CNY",
+      "endDate": "2025-09-30",
+      "period": "2025 前三季度",
+      "scope": "合并现金流量表 · 1–9 月累计",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225629198.PDF#page=12",
+      "sourceUrls": {
+        "capex": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225629198.PDF#page=13",
+        "cff": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225629198.PDF#page=13",
+        "icf": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225629198.PDF#page=13",
+        "ocf": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225629198.PDF#page=13"
+      },
+      "unit": "元",
+      "values": {
+        "capex": 2186651112.34,
+        "cff": -3863129008.22,
+        "icf": -1226598508.24,
+        "ocf": 5588724740.17
+      }
+    }
+  ],
+  "601088.SH": [
+    {
+      "currency": "CNY",
+      "endDate": "2026-09-30",
+      "period": "2026 前三季度",
+      "scope": "合并现金流量表 · 1–9 月累计",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620903.PDF#page=17",
+      "sourceUrls": {
+        "cff": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620903.PDF#page=18"
+      },
+      "unit": "元",
+      "values": {
+        "capex": 47181000000.0,
+        "cff": -48215000000.0,
+        "icf": -34869000000.0,
+        "ocf": 92700000000.0
+      }
+    },
+    {
+      "currency": "CNY",
+      "endDate": "2025-09-30",
+      "period": "2025 前三季度",
+      "scope": "合并现金流量表 · 1–9 月累计 · 上年同期重述",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620903.PDF#page=17",
+      "sourceUrls": {
+        "cff": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620903.PDF#page=18"
+      },
+      "unit": "元",
+      "values": {
+        "capex": 40047000000.0,
+        "cff": -66440000000.0,
+        "icf": -28857000000.0,
+        "ocf": 75315000000.0
+      }
+    }
+  ],
+  "601225.SH": [
+    {
+      "currency": "CNY",
+      "endDate": "2026-09-30",
+      "period": "2026 前三季度",
+      "scope": "合并现金流量表 · 1–9 月累计",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225627982.PDF#page=12",
+      "sourceUrls": {
+        "capex": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225627982.PDF#page=13",
+        "cff": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225627982.PDF#page=14",
+        "eps": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225627982.PDF#page=12",
+        "icf": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225627982.PDF#page=13",
+        "netIncome": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225627982.PDF#page=11",
+        "ocf": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225627982.PDF#page=13",
+        "revenue": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225627982.PDF#page=10"
+      },
+      "summary": {
+        "eps": 1.76,
+        "netIncome": 17065044169.32,
+        "revenue": 122766308786.34
+      },
+      "unit": "元",
+      "values": {
+        "capex": 11228861660.94,
+        "cff": -4977113596.9,
+        "icf": -4926070334.09,
+        "ocf": 40923351363.99
+      }
+    },
+    {
+      "currency": "CNY",
+      "deriveFcf": true,
+      "endDate": "2026-06-30",
+      "period": "2026 H1",
+      "scope": "合并现金流量表 · 1–6 月累计",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225516359.PDF#page=53",
+      "sourceUrls": {
+        "cff": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225516359.PDF#page=54",
+        "eps": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225516377.PDF#page=3",
+        "icf": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225516359.PDF#page=54",
+        "netIncome": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225516359.PDF#page=50",
+        "revenue": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225516359.PDF#page=49"
+      },
+      "summary": {
+        "eps": 1.16,
+        "netIncome": 11272422101.47,
+        "revenue": 78894514047.07
+      },
+      "unit": "元",
+      "values": {
+        "capex": 6901860207.81,
+        "cff": -7641550648.56,
+        "icf": -1615262741.42,
+        "ocf": 20536917361.36
+      }
+    },
+    {
+      "currency": "CNY",
+      "deriveFcf": true,
+      "endDate": "2025-12-31",
+      "period": "2025 年报",
+      "scope": "合并现金流量表",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225178190.PDF#page=88",
+      "sourceUrls": {
+        "cff": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225178190.PDF#page=89",
+        "icf": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225178190.PDF#page=89"
+      },
+      "unit": "元",
+      "values": {
+        "capex": 17059636816.82,
+        "cff": -24604161122.39,
+        "icf": -9523029673.51,
+        "ocf": 35269272762.06
+      }
+    },
+    {
+      "currency": "CNY",
+      "endDate": "2025-09-30",
+      "period": "2025 前三季度",
+      "scope": "合并现金流量表 · 1–9 月累计",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225627982.PDF#page=12",
+      "sourceUrls": {
+        "capex": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225627982.PDF#page=13",
+        "cff": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225627982.PDF#page=14",
+        "eps": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225627982.PDF#page=12",
+        "icf": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225627982.PDF#page=13",
+        "netIncome": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225627982.PDF#page=11",
+        "ocf": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225627982.PDF#page=13",
+        "revenue": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225627982.PDF#page=10"
+      },
+      "summary": {
+        "eps": 1.31,
+        "netIncome": 12713003978.99,
+        "revenue": 118083109267.01
+      },
+      "unit": "元",
+      "values": {
+        "capex": 9893992578.01,
+        "cff": -18920416673.09,
+        "icf": -4113070062.07,
+        "ocf": 27724204366.72
+      }
+    },
+    {
+      "currency": "CNY",
+      "deriveFcf": true,
+      "endDate": "2025-06-30",
+      "period": "2025 H1",
+      "scope": "合并现金流量表 · 1–6 月累计",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225516359.PDF#page=53",
+      "sourceUrls": {
+        "cff": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225516359.PDF#page=54",
+        "eps": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225516377.PDF#page=3",
+        "icf": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225516359.PDF#page=54",
+        "netIncome": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225516359.PDF#page=50",
+        "revenue": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225516359.PDF#page=49"
+      },
+      "summary": {
+        "eps": 0.79,
+        "netIncome": 7638458049.06,
+        "revenue": 77982698531.11
+      },
+      "unit": "元",
+      "values": {
+        "capex": 6204984015.06,
+        "cff": -11901317633.25,
+        "icf": -5980213046.38,
+        "ocf": 15815129646.71
+      }
+    },
+    {
+      "currency": "CNY",
+      "deriveFcf": true,
+      "endDate": "2024-12-31",
+      "period": "2024 年报",
+      "scope": "合并现金流量表",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225178190.PDF#page=88",
+      "sourceUrls": {
+        "cff": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225178190.PDF#page=89",
+        "icf": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225178190.PDF#page=89"
+      },
+      "unit": "元",
+      "values": {
+        "capex": 13893188369.12,
+        "cff": -35461181735.1,
+        "icf": -5854147639.2,
+        "ocf": 42350239402.91
+      }
+    }
+  ],
+  "601699.SH": [
+    {
+      "currency": "CNY",
+      "endDate": "2026-09-30",
+      "period": "2026 前三季度",
+      "scope": "合并现金流量表 · 1–9 月累计",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225636383.PDF#page=10",
+      "sourceUrls": {
+        "capex": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225636383.PDF#page=11",
+        "cff": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225636383.PDF#page=12",
+        "icf": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225636383.PDF#page=11",
+        "ocf": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225636383.PDF#page=11"
+      },
+      "unit": "元",
+      "values": {
+        "capex": 8266611697.86,
+        "cff": 3236981497.5,
+        "icf": -8273863353.15,
+        "ocf": 2303963602.55
+      }
+    },
+    {
+      "currency": "CNY",
+      "endDate": "2025-09-30",
+      "period": "2025 前三季度",
+      "scope": "合并现金流量表 · 1–9 月累计",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225636383.PDF#page=10",
+      "sourceUrls": {
+        "capex": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225636383.PDF#page=11",
+        "cff": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225636383.PDF#page=12",
+        "icf": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225636383.PDF#page=11",
+        "ocf": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225636383.PDF#page=11"
+      },
+      "unit": "元",
+      "values": {
+        "capex": 141428850.34,
+        "cff": -1612757223.4,
+        "icf": -107670955.27,
+        "ocf": 2678233752.9
+      }
+    }
+  ],
+  "601728.SH": [
+    {
+      "currency": "CNY",
+      "endDate": "2026-09-30",
+      "period": "2026 前三季度",
+      "scope": "合并现金流量表 · 1–9 月累计",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225617197.PDF#page=10",
+      "sourceUrls": {
+        "cff": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225617197.PDF#page=11"
+      },
+      "unit": "元",
+      "values": {
+        "capex": 43961731004.0,
+        "cff": -45216780026.14,
+        "icf": -77861425565.9,
+        "ocf": 97716517478.12
+      }
+    },
+    {
+      "currency": "CNY",
+      "endDate": "2025-09-30",
+      "period": "2025 前三季度",
+      "scope": "合并现金流量表 · 1–9 月累计",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225617197.PDF#page=10",
+      "sourceUrls": {
+        "cff": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225617197.PDF#page=11"
+      },
+      "unit": "元",
+      "values": {
+        "capex": 44835836369.14,
+        "cff": -41488540593.19,
+        "icf": -83391560614.79,
+        "ocf": 87311582156.6
+      }
+    }
+  ],
+  "601898.SH": [
+    {
+      "currency": "CNY",
+      "endDate": "2026-09-30",
+      "period": "2026 前三季度",
+      "scope": "合并现金流量表 · 1–9 月累计",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225619050.PDF#page=15",
+      "sourceUrls": {
+        "capex": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225619050.PDF#page=16",
+        "cff": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225619050.PDF#page=16",
+        "icf": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225619050.PDF#page=16"
+      },
+      "unit": "元",
+      "values": {
+        "capex": 10609544000.0,
+        "cff": -3980812000.0,
+        "icf": -15836202000.0,
+        "ocf": 22575075000.0
+      }
+    },
+    {
+      "currency": "CNY",
+      "endDate": "2025-09-30",
+      "period": "2025 前三季度",
+      "scope": "合并现金流量表 · 1–9 月累计 · 上年同期重述",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225619050.PDF#page=15",
+      "sourceUrls": {
+        "capex": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225619050.PDF#page=16",
+        "cff": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225619050.PDF#page=16",
+        "icf": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225619050.PDF#page=16"
+      },
+      "unit": "元",
+      "values": {
+        "capex": 15369951000.0,
+        "cff": -2210205000.0,
+        "icf": -23608454000.0,
+        "ocf": 21118089000.0
+      }
+    }
+  ],
+  "601918.SH": [
+    {
+      "currency": "CNY",
+      "endDate": "2026-09-30",
+      "period": "2026 前三季度",
+      "scope": "合并现金流量表 · 1–9 月累计",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225618069.PDF#page=10",
+      "sourceUrls": {
+        "capex": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225618069.PDF#page=11",
+        "cff": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225618069.PDF#page=11",
+        "icf": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225618069.PDF#page=11",
+        "ocf": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225618069.PDF#page=11"
+      },
+      "unit": "元",
+      "values": {
+        "capex": 3543504842.92,
+        "cff": 688653867.74,
+        "icf": -3576726680.69,
+        "ocf": 4006223583.2
+      }
+    },
+    {
+      "currency": "CNY",
+      "endDate": "2025-09-30",
+      "period": "2025 前三季度",
+      "scope": "合并现金流量表 · 1–9 月累计",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225618069.PDF#page=10",
+      "sourceUrls": {
+        "capex": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225618069.PDF#page=11",
+        "cff": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225618069.PDF#page=11",
+        "icf": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225618069.PDF#page=11",
+        "ocf": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225618069.PDF#page=11"
+      },
+      "unit": "元",
+      "values": {
+        "capex": 5270349406.22,
+        "cff": 3021025743.35,
+        "icf": -5220972760.0,
+        "ocf": 2623275108.84
+      }
+    }
+  ],
+  "603323.SH": [
+    {
+      "currency": "CNY",
+      "deriveFcf": false,
+      "endDate": "2026-09-30",
+      "period": "2026 前三季度",
+      "scope": "合并现金流量表 · 1–9 月累计",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225635009.PDF#page=13",
+      "sourceUrls": {
+        "cff": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225635009.PDF#page=14"
+      },
+      "unit": "元",
+      "values": {
+        "capex": 103753000.0,
+        "cff": 1142416000.0,
+        "icf": 3500319000.0,
+        "ocf": 927342000.0
+      }
+    },
+    {
+      "currency": "CNY",
+      "deriveFcf": false,
+      "endDate": "2025-09-30",
+      "period": "2025 前三季度",
+      "scope": "合并现金流量表 · 1–9 月累计",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225635009.PDF#page=13",
+      "sourceUrls": {
+        "cff": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225635009.PDF#page=14"
+      },
+      "unit": "元",
+      "values": {
+        "capex": 149599000.0,
+        "cff": -8322961000.0,
+        "icf": 941935000.0,
+        "ocf": 7056444000.0
+      }
+    }
+  ],
+  "603877.SH": [
+    {
+      "currency": "CNY",
+      "endDate": "2026-09-30",
+      "period": "2026 前三季度",
+      "scope": "合并现金流量表 · 1–9 月累计",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225627995.PDF#page=13",
+      "sourceUrls": {
+        "capex": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225627995.PDF#page=14",
+        "cff": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225627995.PDF#page=14",
+        "icf": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225627995.PDF#page=14"
+      },
+      "unit": "元",
+      "values": {
+        "capex": 182307016.3,
+        "cff": -95175666.09,
+        "icf": -583013774.1,
+        "ocf": 247640546.2
+      }
+    },
+    {
+      "currency": "CNY",
+      "endDate": "2025-09-30",
+      "period": "2025 前三季度",
+      "scope": "合并现金流量表 · 1–9 月累计",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225627995.PDF#page=13",
+      "sourceUrls": {
+        "capex": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225627995.PDF#page=14",
+        "cff": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225627995.PDF#page=14",
+        "icf": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225627995.PDF#page=14"
+      },
+      "unit": "元",
+      "values": {
+        "capex": 235833954.34,
+        "cff": -500802973.05,
+        "icf": -14353872.62,
+        "ocf": -74468440.32
+      }
+    }
+  ],
+  "603916.SH": [
+    {
+      "currency": "CNY",
+      "endDate": "2026-09-30",
+      "period": "2026 前三季度",
+      "scope": "合并现金流量表 · 1–9 月累计",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-22/1225613523.PDF#page=10",
+      "sourceUrls": {
+        "capex": "https://static.cninfo.com.cn/finalpage/2026-10-22/1225613523.PDF#page=11",
+        "cff": "https://static.cninfo.com.cn/finalpage/2026-10-22/1225613523.PDF#page=11",
+        "icf": "https://static.cninfo.com.cn/finalpage/2026-10-22/1225613523.PDF#page=11",
+        "ocf": "https://static.cninfo.com.cn/finalpage/2026-10-22/1225613523.PDF#page=11"
+      },
+      "unit": "元",
+      "values": {
+        "capex": 80324370.79,
+        "cff": -207974699.11,
+        "icf": -276862137.34,
+        "ocf": 278301286.74
+      }
+    },
+    {
+      "currency": "CNY",
+      "endDate": "2025-09-30",
+      "period": "2025 前三季度",
+      "scope": "合并现金流量表 · 1–9 月累计",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-22/1225613523.PDF#page=10",
+      "sourceUrls": {
+        "capex": "https://static.cninfo.com.cn/finalpage/2026-10-22/1225613523.PDF#page=11",
+        "cff": "https://static.cninfo.com.cn/finalpage/2026-10-22/1225613523.PDF#page=11",
+        "icf": "https://static.cninfo.com.cn/finalpage/2026-10-22/1225613523.PDF#page=11",
+        "ocf": "https://static.cninfo.com.cn/finalpage/2026-10-22/1225613523.PDF#page=11"
+      },
+      "unit": "元",
+      "values": {
+        "capex": 153701262.79,
+        "cff": 740179412.7,
+        "icf": -874200278.6,
+        "ocf": 179483670.22
+      }
+    }
+  ],
+  "VLTO.US": [
+    {
+      "period": "2023 年报",
+      "endDate": "2023-12-31",
+      "currency": "USD",
+      "unit": "百万元",
+      "scope": "Veralto 合并报表 · US GAAP · 2023 年含分拆前合并呈报",
+      "deriveFcf": true,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1967680/000196768026000011/R8.htm",
+      "sourceUrls": {
+        "reportedFcf": "https://www.sec.gov/Archives/edgar/data/1967680/000196768024000005/vlto-202426xex991.htm"
+      },
+      "reportedFcfFormula": "公司自由现金流 = 经营现金流 − 购建固定资产付现 + 出售固定资产收现。",
+      "values": {
+        "ocf": 963,
+        "icf": -55,
+        "cff": -135,
+        "capex": 54,
+        "reportedFcf": 911
+      }
+    },
+    {
+      "period": "2024 年报",
+      "endDate": "2024-12-31",
+      "currency": "USD",
+      "unit": "百万元",
+      "scope": "Veralto 合并报表 · US GAAP",
+      "deriveFcf": true,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1967680/000196768026000011/R8.htm",
+      "sourceUrls": {
+        "reportedFcf": "https://www.sec.gov/Archives/edgar/data/1967680/000196768026000003/vlto-202625xex991.htm"
+      },
+      "reportedFcfFormula": "公司自由现金流 = 经营现金流 − 购建固定资产付现 + 出售固定资产收现。",
+      "values": {
+        "ocf": 875,
+        "icf": -434,
+        "cff": -65,
+        "capex": 55,
+        "reportedFcf": 820
+      }
+    },
+    {
+      "period": "2025 年报",
+      "endDate": "2025-12-31",
+      "currency": "USD",
+      "unit": "百万元",
+      "scope": "Veralto 合并报表 · US GAAP",
+      "deriveFcf": true,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1967680/000196768026000011/R8.htm",
+      "sourceUrls": {
+        "reportedFcf": "https://www.sec.gov/Archives/edgar/data/1967680/000196768026000003/vlto-202625xex991.htm"
+      },
+      "reportedFcfFormula": "公司自由现金流 = 经营现金流 − 购建固定资产付现 + 出售固定资产收现。",
+      "values": {
+        "ocf": 1077,
+        "icf": -98,
+        "cff": -102,
+        "capex": 63,
+        "reportedFcf": 1014
+      }
+    },
+    {
+      "period": "2025 H1",
+      "endDate": "2025-07-04",
+      "currency": "USD",
+      "unit": "百万元",
+      "scope": "Veralto 合并报表 · US GAAP",
+      "deriveFcf": true,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1967680/000196768026000044/R7.htm",
+      "sourceUrls": {
+        "reportedFcf": "https://investors.veralto.com/download/VLTO_2Q26_Earnings_Slide_Presentation.pdf#page=32",
+        "revenue": "https://www.sec.gov/Archives/edgar/data/1967680/000196768026000044/R4.htm",
+        "grossProfit": "https://www.sec.gov/Archives/edgar/data/1967680/000196768026000044/R4.htm",
+        "operatingProfit": "https://www.sec.gov/Archives/edgar/data/1967680/000196768026000044/R4.htm",
+        "netIncome": "https://www.sec.gov/Archives/edgar/data/1967680/000196768026000044/R4.htm",
+        "eps": "https://www.sec.gov/Archives/edgar/data/1967680/000196768026000044/R4.htm"
+      },
+      "reportedFcfFormula": "公司自由现金流 = 经营现金流 − 购建固定资产付现 + 出售固定资产收现。",
+      "values": {
+        "ocf": 496,
+        "icf": -51,
+        "cff": -41,
+        "capex": 31,
+        "reportedFcf": 465
+      },
+      "summary": {
+        "revenue": 2703,
+        "grossProfit": 1627,
+        "operatingProfit": 635,
+        "netIncome": 447,
+        "eps": 1.8
+      },
+      "summaryLabels": {
+        "netIncome": "净利润（GAAP）"
+      }
+    },
+    {
+      "period": "2026 H1",
+      "endDate": "2026-07-03",
+      "currency": "USD",
+      "unit": "百万元",
+      "scope": "Veralto 合并报表 · US GAAP",
+      "deriveFcf": true,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1967680/000196768026000044/R7.htm",
+      "sourceUrls": {
+        "reportedFcf": "https://investors.veralto.com/download/VLTO_2Q26_Earnings_Slide_Presentation.pdf#page=32",
+        "revenue": "https://www.sec.gov/Archives/edgar/data/1967680/000196768026000044/R4.htm",
+        "grossProfit": "https://www.sec.gov/Archives/edgar/data/1967680/000196768026000044/R4.htm",
+        "operatingProfit": "https://www.sec.gov/Archives/edgar/data/1967680/000196768026000044/R4.htm",
+        "netIncome": "https://www.sec.gov/Archives/edgar/data/1967680/000196768026000044/R4.htm",
+        "eps": "https://www.sec.gov/Archives/edgar/data/1967680/000196768026000044/R4.htm"
+      },
+      "reportedFcfFormula": "公司自由现金流 = 经营现金流 − 购建固定资产付现 + 出售固定资产收现。",
+      "values": {
+        "ocf": 522,
+        "icf": -645,
+        "cff": 226,
+        "capex": 24,
+        "reportedFcf": 498
+      },
+      "summary": {
+        "revenue": 2896,
+        "grossProfit": 1756,
+        "operatingProfit": 653,
+        "netIncome": 495,
+        "eps": 2.01
+      },
+      "summaryLabels": {
+        "netIncome": "净利润（GAAP）"
+      }
+    },
+    {
+      "period": "2025 前三季度",
+      "endDate": "2025-10-03",
+      "currency": "USD",
+      "unit": "百万元",
+      "scope": "Veralto 合并报表 · US GAAP",
+      "deriveFcf": true,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1967680/000196768026000048/R7.htm",
+      "sourceUrls": {
+        "reportedFcf": "https://filecache.investorroom.com/mr5ir_veralto/295/download/VLTO_3Q_2026_Earnings_Slide_Presentation.pdf#page=33",
+        "revenue": "https://www.sec.gov/Archives/edgar/data/1967680/000196768026000048/vlto-20261002.htm",
+        "grossProfit": "https://www.sec.gov/Archives/edgar/data/1967680/000196768026000048/vlto-20261002.htm",
+        "operatingProfit": "https://www.sec.gov/Archives/edgar/data/1967680/000196768026000048/vlto-20261002.htm",
+        "netIncome": "https://www.sec.gov/Archives/edgar/data/1967680/000196768026000048/vlto-20261002.htm",
+        "eps": "https://www.sec.gov/Archives/edgar/data/1967680/000196768026000048/vlto-20261002.htm"
+      },
+      "reportedFcfFormula": "公司自由现金流 = 经营现金流 − 购建固定资产付现 + 出售固定资产收现。",
+      "values": {
+        "ocf": 766,
+        "icf": -63,
+        "cff": -77,
+        "capex": 43,
+        "reportedFcf": 723
+      },
+      "summary": {
+        "revenue": 4107,
+        "grossProfit": 2471,
+        "operatingProfit": 961,
+        "netIncome": 686,
+        "eps": 2.76
+      },
+      "summaryLabels": {
+        "netIncome": "净利润（GAAP）"
+      }
+    },
+    {
+      "period": "2026 前三季度",
+      "endDate": "2026-10-02",
+      "currency": "USD",
+      "unit": "百万元",
+      "scope": "Veralto 合并报表 · US GAAP",
+      "deriveFcf": true,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1967680/000196768026000048/R7.htm",
+      "sourceUrls": {
+        "reportedFcf": "https://filecache.investorroom.com/mr5ir_veralto/295/download/VLTO_3Q_2026_Earnings_Slide_Presentation.pdf#page=33",
+        "revenue": "https://www.sec.gov/Archives/edgar/data/1967680/000196768026000048/vlto-20261002.htm",
+        "grossProfit": "https://www.sec.gov/Archives/edgar/data/1967680/000196768026000048/vlto-20261002.htm",
+        "operatingProfit": "https://www.sec.gov/Archives/edgar/data/1967680/000196768026000048/vlto-20261002.htm",
+        "netIncome": "https://www.sec.gov/Archives/edgar/data/1967680/000196768026000048/vlto-20261002.htm",
+        "eps": "https://www.sec.gov/Archives/edgar/data/1967680/000196768026000048/vlto-20261002.htm"
+      },
+      "reportedFcfFormula": "公司自由现金流 = 经营现金流 − 购建固定资产付现 + 出售固定资产收现。",
+      "values": {
+        "ocf": 845,
+        "icf": -729,
+        "cff": -339,
+        "capex": 43,
+        "reportedFcf": 802
+      },
+      "summary": {
+        "revenue": 4405,
+        "grossProfit": 2664,
+        "operatingProfit": 951,
+        "netIncome": 748,
+        "eps": 3.05
+      },
+      "summaryLabels": {
+        "netIncome": "净利润（GAAP）"
+      }
+    }
+  ],
+  "JD.US": [
+    {
+      "period": "2020 年报",
+      "endDate": "2020-12-31",
+      "currency": "CNY",
+      "unit": "百万元",
+      "scope": "京东集团合并报表 · US GAAP",
+      "deriveFcf": false,
+      "sourceUrl": "https://ir.jd.com/static-files/47b38d84-ab91-446e-bbf3-397e8bbff1ed",
+      "sourceUrls": {
+        "reportedFcf": "https://ir.jd.com/news-releases/news-release-details/jdcom-announces-fourth-quarter-and-full-year-2021-results"
+      },
+      "reportedFcfFormula": "京东披露的自由现金流为经营现金流调整消费金融应收款影响，再减去扣除相关出售所得后的资本开支。",
+      "values": {
+        "ocf": 42544,
+        "icf": -57811,
+        "cff": 71072,
+        "reportedFcf": 34922.245
+      }
+    },
+    {
+      "period": "2021 年报",
+      "endDate": "2021-12-31",
+      "currency": "CNY",
+      "unit": "百万元",
+      "scope": "京东集团合并报表 · US GAAP",
+      "deriveFcf": false,
+      "sourceUrl": "https://ir.jd.com/static-files/47b38d84-ab91-446e-bbf3-397e8bbff1ed",
+      "sourceUrls": {
+        "reportedFcf": "https://ir.jd.com/news-releases/news-release-details/jdcom-announces-fourth-quarter-and-full-year-2021-results"
+      },
+      "reportedFcfFormula": "京东披露的自由现金流为经营现金流调整消费金融应收款影响，再减去扣除相关出售所得后的资本开支。",
+      "values": {
+        "ocf": 42301,
+        "icf": -74248,
+        "cff": 19503,
+        "reportedFcf": 26227.641
+      }
+    },
+    {
+      "period": "2022 年报",
+      "endDate": "2022-12-31",
+      "currency": "CNY",
+      "unit": "百万元",
+      "scope": "京东集团合并报表 · US GAAP",
+      "deriveFcf": false,
+      "sourceUrl": "https://ir.jd.com/static-files/47b38d84-ab91-446e-bbf3-397e8bbff1ed",
+      "sourceUrls": {
+        "reportedFcf": "https://ir.jd.com/news-releases/news-release-details/jdcom-announces-fourth-quarter-and-full-year-2022-results-and"
+      },
+      "reportedFcfFormula": "京东披露的自由现金流为经营现金流调整消费金融应收款影响，再减去扣除相关出售所得后的资本开支。",
+      "values": {
+        "ocf": 57819,
+        "icf": -54026,
+        "cff": 1180,
+        "reportedFcf": 35595
+      }
+    },
+    {
+      "period": "2023 年报",
+      "endDate": "2023-12-31",
+      "currency": "CNY",
+      "unit": "百万元",
+      "scope": "京东集团合并报表 · US GAAP",
+      "deriveFcf": false,
+      "sourceUrl": "https://ir.jd.com/static-files/59161341-5e71-4da8-81c9-864836e00c0b",
+      "sourceUrls": {
+        "reportedFcf": "https://ir.jd.com/news-releases/news-release-details/jdcom-announces-fourth-quarter-and-full-year-2024-results-and"
+      },
+      "reportedFcfFormula": "京东披露的自由现金流为经营现金流调整消费金融应收款影响，再减去扣除相关出售所得后的资本开支。",
+      "values": {
+        "ocf": 59521,
+        "icf": -59543,
+        "cff": -5808,
+        "reportedFcf": 40651
+      }
+    },
+    {
+      "period": "2024 年报",
+      "endDate": "2024-12-31",
+      "currency": "CNY",
+      "unit": "百万元",
+      "scope": "京东集团合并报表 · US GAAP",
+      "deriveFcf": false,
+      "sourceUrl": "https://ir.jd.com/static-files/59161341-5e71-4da8-81c9-864836e00c0b",
+      "sourceUrls": {
+        "reportedFcf": "https://ir.jd.com/news-releases/news-release-details/jdcom-announces-fourth-quarter-and-full-year-2025-results-and"
+      },
+      "reportedFcfFormula": "京东披露的自由现金流为经营现金流调整消费金融应收款影响，再减去扣除相关出售所得后的资本开支。",
+      "values": {
+        "ocf": 58095,
+        "icf": -871,
+        "cff": -21004,
+        "reportedFcf": 43740
+      }
+    },
+    {
+      "period": "2025 年报",
+      "endDate": "2025-12-31",
+      "currency": "CNY",
+      "unit": "百万元",
+      "scope": "京东集团合并报表 · US GAAP",
+      "deriveFcf": false,
+      "sourceUrl": "https://ir.jd.com/static-files/59161341-5e71-4da8-81c9-864836e00c0b",
+      "sourceUrls": {
+        "reportedFcf": "https://ir.jd.com/news-releases/news-release-details/jdcom-announces-fourth-quarter-and-full-year-2025-results-and"
+      },
+      "reportedFcfFormula": "京东披露的自由现金流为经营现金流调整消费金融应收款影响，再减去扣除相关出售所得后的资本开支。",
+      "values": {
+        "ocf": 18991,
+        "icf": 41832,
+        "cff": -26728,
+        "reportedFcf": 6476
+      }
+    },
+    {
+      "period": "2025 H1",
+      "endDate": "2025-06-30",
+      "currency": "CNY",
+      "unit": "百万元",
+      "scope": "京东集团合并报表 · US GAAP · 未经审计 · 累计",
+      "deriveFcf": false,
+      "sourceUrl": "https://ir.jd.com/news-releases/news-release-details/jdcom-announces-second-quarter-and-interim-2026-results",
+      "sourceUrls": {
+        "reportedFcf": "https://ir.jd.com/news-releases/news-release-details/jdcom-announces-second-quarter-and-interim-2026-results"
+      },
+      "reportedFcfFormula": "京东披露的自由现金流为经营现金流调整消费金融应收款影响，再减去扣除相关出售所得后的资本开支。",
+      "values": {
+        "ocf": 6147,
+        "icf": 24454,
+        "cff": -19727,
+        "reportedFcf": 415
+      },
+      "summary": {
+        "revenue": 657742,
+        "grossProfit": 104488,
+        "operatingProfit": 9674,
+        "netIncome": 17068,
+        "eps": 5.95
+      },
+      "summaryLabels": {
+        "eps": "基本每股收益（普通股）"
+      }
+    },
+    {
+      "period": "2026 H1",
+      "endDate": "2026-06-30",
+      "currency": "CNY",
+      "unit": "百万元",
+      "scope": "京东集团合并报表 · US GAAP · 未经审计 · 累计",
+      "deriveFcf": false,
+      "sourceUrl": "https://ir.jd.com/news-releases/news-release-details/jdcom-announces-second-quarter-and-interim-2026-results",
+      "sourceUrls": {
+        "reportedFcf": "https://ir.jd.com/news-releases/news-release-details/jdcom-announces-second-quarter-and-interim-2026-results"
+      },
+      "reportedFcfFormula": "京东披露的自由现金流为经营现金流调整消费金融应收款影响，再减去扣除相关出售所得后的资本开支。",
+      "values": {
+        "ocf": 38273,
+        "icf": -57385,
+        "cff": -25330,
+        "reportedFcf": 25354
+      },
+      "summary": {
+        "revenue": 662095,
+        "grossProfit": 112334,
+        "operatingProfit": 8354,
+        "netIncome": 12231,
+        "eps": 4.5
+      },
+      "summaryLabels": {
+        "eps": "基本每股收益（普通股）"
+      }
+    },
+    {
+      "period": "2025 前三季度",
+      "endDate": "2025-09-30",
+      "currency": "CNY",
+      "unit": "百万元",
+      "scope": "京东集团合并报表 · US GAAP · 未经审计 · 累计",
+      "deriveFcf": false,
+      "sourceUrl": "https://ir.jd.com/news-releases/news-release-details/jdcom-announces-third-quarter-2026-results",
+      "sourceUrls": {
+        "reportedFcf": "https://ir.jd.com/news-releases/news-release-details/jdcom-announces-third-quarter-2026-results"
+      },
+      "reportedFcfFormula": "京东披露的自由现金流为经营现金流调整消费金融应收款影响，再减去扣除相关出售所得后的资本开支。",
+      "values": {
+        "ocf": -1888,
+        "icf": 24300,
+        "cff": -11723,
+        "reportedFcf": -10834
+      },
+      "summary": {
+        "revenue": 956801,
+        "grossProfit": 154962,
+        "operatingProfit": 8623,
+        "netIncome": 22344,
+        "eps": 7.81
+      },
+      "summaryLabels": {
+        "eps": "基本每股收益（普通股）"
+      }
+    },
+    {
+      "period": "2026 前三季度",
+      "endDate": "2026-09-30",
+      "currency": "CNY",
+      "unit": "百万元",
+      "scope": "京东集团合并报表 · US GAAP · 未经审计 · 累计",
+      "deriveFcf": false,
+      "sourceUrl": "https://ir.jd.com/news-releases/news-release-details/jdcom-announces-third-quarter-2026-results",
+      "sourceUrls": {
+        "reportedFcf": "https://ir.jd.com/news-releases/news-release-details/jdcom-announces-third-quarter-2026-results"
+      },
+      "reportedFcfFormula": "京东披露的自由现金流为经营现金流调整消费金融应收款影响，再减去扣除相关出售所得后的资本开支。",
+      "values": {
+        "ocf": 19565,
+        "icf": -52599,
+        "cff": -20071,
+        "reportedFcf": 1493
+      },
+      "summary": {
+        "revenue": 971688,
+        "grossProfit": 168295,
+        "operatingProfit": 13508,
+        "netIncome": 18734,
+        "eps": 6.92
+      },
+      "summaryLabels": {
+        "eps": "基本每股收益（普通股）"
+      }
+    }
+  ]
+}

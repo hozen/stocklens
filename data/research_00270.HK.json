@@ -1,0 +1,2568 @@
+{
+  "security": {
+    "id": "00270.HK",
+    "name": "粤海投资",
+    "ticker": "00270.HK"
+  },
+  "demo": false,
+  "mode": "first_visit",
+  "window": {
+    "label": "近 30 天研究动态",
+    "currentStart": "2026-08-20T08:30:00+00:00",
+    "currentEnd": "2026-09-19T08:30:00+00:00",
+    "lastViewedAt": null
+  },
+  "summary": {
+    "primaryEventCount": 16,
+    "dataChangeCount": 0,
+    "latestUpdatedAt": "2026-12-23T09:17:36.878852+00:00"
+  },
+  "headerText": "近 30 天研究动态：16 个独立事件 · 0 项数据更新",
+  "latestUpdatedText": "2026-12-23 17:17",
+  "materialSummaries": [],
+  "snapshot": {
+    "available": true,
+    "maxFields": 8,
+    "financial": [],
+    "market": [],
+    "actions": [
+      {
+        "fieldId": "dividend",
+        "label": "最近现金分红",
+        "value": "粤海投资 分红公告：2025末期 每股 0.1963 港元/股",
+        "period": null,
+        "asOf": "2026-06-25",
+        "source": "公司公告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      }
+    ],
+    "fields": [
+      {
+        "fieldId": "dividend",
+        "label": "最近现金分红",
+        "value": "粤海投资 分红公告：2025末期 每股 0.1963 港元/股",
+        "period": null,
+        "asOf": "2026-06-25",
+        "source": "公司公告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      }
+    ]
+  },
+  "supportingMaterials": [
+    {
+      "id": "filing",
+      "label": "公司原始披露",
+      "count": 6,
+      "moreCount": 3,
+      "items": [
+        {
+          "eventId": "em:AN202612161832792179",
+          "date": "12-16",
+          "title": "根据《上市规则》第14.36条作出的公告 - 有关银瓶项目的第四份补充协议",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/00270/AN202612161832792179.html"
+        },
+        {
+          "eventId": "em:AN202612031832342566",
+          "date": "12-03",
+          "title": "截至二零二六年十一月三十日止之股份发行人的证券变动月报表",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/00270/AN202612031832342566.html"
+        },
+        {
+          "eventId": "em:AN202612011832263132",
+          "date": "12-01",
+          "title": "自愿性公告 - 2027-29年东江水供水协议",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/00270/AN202612011832263132.html"
+        }
+      ]
+    },
+    {
+      "id": "financial",
+      "label": "定期报告",
+      "count": 4,
+      "moreCount": 1,
+      "items": [
+        {
+          "eventId": "local:粤海投资_00270_2024年报.pdf",
+          "date": "10-20",
+          "title": "年度报告披露",
+          "sourceUrl": "粤海投资_00270_2024年报.pdf"
+        },
+        {
+          "eventId": "local:粤海投资HK_00270_2025年报.pdf",
+          "date": "09-30",
+          "title": "年度报告披露",
+          "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042403929_c.pdf"
+        },
+        {
+          "eventId": "local:粤海投资_00270_2026年中期报告.pdf",
+          "date": "09-21",
+          "title": "半年度报告披露",
+          "sourceUrl": "粤海投资_00270_2026年中期报告.pdf"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "label": "相关报道",
+      "count": 4,
+      "moreCount": 1,
+      "items": [
+        {
+          "eventId": "emnews:202612043947720914",
+          "date": "12-05",
+          "title": "粤海投资(00270)盘中涨超4%",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612043947720914.html"
+        },
+        {
+          "eventId": "emnews:202612023945452111",
+          "date": "12-03",
+          "title": "粤港新供水协议未来三年将连续降价 2028年或以人民币支付",
+          "sourceUrl": "http://finance.eastmoney.com/a/202612023945452111.html"
+        },
+        {
+          "eventId": "emnews:202612023945111974",
+          "date": "12-02",
+          "title": "恒生指数跌0.73%，恒生科技指数跌0.56%",
+          "sourceUrl": "http://finance.eastmoney.com/a/202612023945111974.html"
+        }
+      ]
+    },
+    {
+      "id": "echo",
+      "label": "ABC 材料",
+      "count": 3,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "local:粤海投资HK_月报_2026年10月.pdf",
+          "date": "10-30",
+          "title": "粤海投资 2026年10月跟踪月报",
+          "sourceUrl": "粤海投资HK_月报_2026年10月.pdf"
+        },
+        {
+          "eventId": "local:粤海投资HK_月报_2026年9月.pdf",
+          "date": "10-12",
+          "title": "粤海投资 2026年9月跟踪月报",
+          "sourceUrl": "粤海投资HK_月报_2026年9月.pdf"
+        },
+        {
+          "eventId": "local:粤海投资HK_月报_2026年8月.pdf",
+          "date": "09-21",
+          "title": "粤海投资 2026年8月跟踪月报",
+          "sourceUrl": "粤海投资HK_月报_2026年8月.pdf"
+        }
+      ]
+    }
+  ],
+  "supportingTotal": 17,
+  "excludedMarketTrading": [],
+  "dataUpdates": [],
+  "dataUpdatesHidden": 0,
+  "hotTopics": [
+    {
+      "id": "financial_results",
+      "name": "业绩披露",
+      "eventCount": 4,
+      "sourceCount": 2,
+      "rangeStart": "2026-09-21",
+      "rangeEnd": "2026-10-20",
+      "status": null,
+      "detail": "4 事件 · 2 来源 · 09-21 ~ 10-20"
+    }
+  ],
+  "sourceFilters": [
+    {
+      "id": "all",
+      "name": "全部",
+      "count": 16
+    },
+    {
+      "id": "filing",
+      "name": "公司公告",
+      "count": 5
+    },
+    {
+      "id": "financial",
+      "name": "财报",
+      "count": 4
+    },
+    {
+      "id": "news",
+      "name": "新闻",
+      "count": 4
+    },
+    {
+      "id": "echo",
+      "name": "ABC",
+      "count": 3
+    }
+  ],
+  "timeline": [
+    {
+      "eventId": "em:AN202612161832792179",
+      "clusterId": "em:AN202612161832792179",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "根据《上市规则》第14.36条作出的公告 - 有关银瓶项目的第四份补充协议",
+      "originalTitle": "[須予披露的交易] 根据《上市规则》第14.36条作出的公告 - 有关银瓶项目的第四份补充协议",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-16",
+      "publishedAt": "2026-12-16T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.878801+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878801+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/00270/AN202612161832792179.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612043947720914",
+      "clusterId": "emnews:202612043947720914",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "粤海投资(00270)盘中涨超4%",
+      "originalTitle": "粤海投资(00270)盘中涨超4%",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-05",
+      "publishedAt": "2026-12-04T16:50:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.878722+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878722+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612043947720914.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612031832342566",
+      "clusterId": "em:AN202612031832342566",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "截至二零二六年十一月三十日止之股份发行人的证券变动月报表",
+      "originalTitle": "[月報表] 截至二零二六年十一月三十日止之股份发行人的证券变动月报表",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-03",
+      "publishedAt": "2026-12-03T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.878814+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878814+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/00270/AN202612031832342566.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612023945452111",
+      "clusterId": "emnews:202612023945452111",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "粤港新供水协议未来三年将连续降价 2028年或以人民币支付",
+      "originalTitle": "粤港新供水协议未来三年将连续降价 2028年或以人民币支付",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-03",
+      "publishedAt": "2026-12-02T17:36:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.878739+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878739+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202612023945452111.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612023945111974",
+      "clusterId": "emnews:202612023945111974",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "恒生指数跌0.73%，恒生科技指数跌0.56%",
+      "originalTitle": "港股开盘：恒生指数跌0.73%，恒生科技指数跌0.56%",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-02",
+      "publishedAt": "2026-12-02T09:21:21+00:00",
+      "availableAt": "2026-12-23T09:17:36.878752+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878752+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202612023945111974.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612011832263132",
+      "clusterId": "em:AN202612011832263132",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "自愿性公告 - 2027-29年东江水供水协议",
+      "originalTitle": "[其他-雜項] 自愿性公告 - 2027-29年东江水供水协议",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-01",
+      "publishedAt": "2026-12-01T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.878827+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878827+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/00270/AN202612011832263132.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611303942893619",
+      "clusterId": "emnews:202611303942893619",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "与粤海物业管理签订2027年物业管理服务框架协议",
+      "originalTitle": "粤海投资：与粤海物业管理签订2027年物业管理服务框架协议",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-01",
+      "publishedAt": "2026-11-30T16:40:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.878766+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878766+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611303942893619.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202611301832212797",
+      "clusterId": "em:AN202611301832212797",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "持续关连交易 - 2027年物业管理服务框架协议",
+      "originalTitle": "[持續關連交易] 持续关连交易 - 2027年物业管理服务框架协议",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-30",
+      "publishedAt": "2026-11-30T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.878839+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878839+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/00270/AN202611301832212797.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202611121831660011",
+      "clusterId": "em:AN202611121831660011",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "本金1,950,000,000港元承诺性定期贷款及根据《上市规则》第13.18条披露资料",
+      "originalTitle": "[附有特定履行契諾的借貸協議] 本金1,950,000,000港元承诺性定期贷款及根据《上市规则》第13.18条披露资料",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-12",
+      "publishedAt": "2026-11-12T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.878852+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878852+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/00270/AN202611121831660011.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:粤海投资HK_月报_2026年10月.pdf",
+      "clusterId": "cluster:粤海投资HK_月报_2026年10月.pdf",
+      "isNew": false,
+      "sourceType": "echo",
+      "sourceLabel": "ABC",
+      "sourceName": "ABC 月报",
+      "title": "粤海投资 2026年10月跟踪月报",
+      "originalTitle": "粤海投资 2026年10月跟踪月报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "10-30",
+      "publishedAt": "2026-10-30T10:42:07.867265+00:00",
+      "availableAt": "2026-10-30T10:42:07.867265+00:00",
+      "ingestedAt": "2026-10-30T10:42:07.867265+00:00",
+      "lateIngest": false,
+      "sourceUrl": "粤海投资HK_月报_2026年10月.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:粤海投资_00270_2024年报.pdf",
+      "clusterId": "cluster:粤海投资_00270_2024年报.pdf",
+      "isNew": false,
+      "sourceType": "financial",
+      "sourceLabel": "财报",
+      "sourceName": "年度报告（本地归档）",
+      "title": "年度报告披露",
+      "originalTitle": "粤海投资 2024年报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "10-20",
+      "publishedAt": "2026-10-20T05:07:02.448769+00:00",
+      "availableAt": "2026-10-20T05:07:02.448769+00:00",
+      "ingestedAt": "2026-10-20T05:07:02.448769+00:00",
+      "lateIngest": false,
+      "sourceUrl": "粤海投资_00270_2024年报.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "financial_results"
+      ],
+      "topics": [
+        {
+          "id": "financial_results",
+          "name": "业绩披露"
+        }
+      ]
+    },
+    {
+      "eventId": "local:粤海投资HK_月报_2026年9月.pdf",
+      "clusterId": "cluster:粤海投资HK_月报_2026年9月.pdf",
+      "isNew": false,
+      "sourceType": "echo",
+      "sourceLabel": "ABC",
+      "sourceName": "ABC 月报",
+      "title": "粤海投资 2026年9月跟踪月报",
+      "originalTitle": "粤海投资 2026年9月跟踪月报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "10-12",
+      "publishedAt": "2026-10-11T22:53:03.344725+00:00",
+      "availableAt": "2026-10-11T22:53:03.344725+00:00",
+      "ingestedAt": "2026-10-11T22:53:03.344725+00:00",
+      "lateIngest": false,
+      "sourceUrl": "粤海投资HK_月报_2026年9月.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:粤海投资HK_00270_2025年报.pdf",
+      "clusterId": "cluster:粤海投资HK_00270_2025年报.pdf",
+      "isNew": false,
+      "sourceType": "financial",
+      "sourceLabel": "财报",
+      "sourceName": "年度报告（本地归档）",
+      "title": "年度报告披露",
+      "originalTitle": "粤海投资 2025年报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "09-30",
+      "publishedAt": "2026-09-30T00:18:29.277000+00:00",
+      "availableAt": "2026-09-30T00:18:29.277000+00:00",
+      "ingestedAt": "2026-09-30T00:18:29.277000+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042403929_c.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "financial_results"
+      ],
+      "topics": [
+        {
+          "id": "financial_results",
+          "name": "业绩披露"
+        }
+      ]
+    },
+    {
+      "eventId": "local:粤海投资_00270_2026年中期报告.pdf",
+      "clusterId": "cluster:粤海投资_00270_2026年中期报告.pdf",
+      "isNew": false,
+      "sourceType": "financial",
+      "sourceLabel": "财报",
+      "sourceName": "定期报告（本地归档）",
+      "title": "半年度报告披露",
+      "originalTitle": "粤海投资 2026年中期报告",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "09-21",
+      "publishedAt": "2026-09-21T12:36:16.876459+00:00",
+      "availableAt": "2026-09-21T12:36:16.876459+00:00",
+      "ingestedAt": "2026-09-21T12:36:16.876459+00:00",
+      "lateIngest": false,
+      "sourceUrl": "粤海投资_00270_2026年中期报告.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "financial_results"
+      ],
+      "topics": [
+        {
+          "id": "financial_results",
+          "name": "业绩披露"
+        }
+      ]
+    },
+    {
+      "eventId": "local:粤海投资HK_月报_2026年8月.pdf",
+      "clusterId": "cluster:粤海投资HK_月报_2026年8月.pdf",
+      "isNew": false,
+      "sourceType": "echo",
+      "sourceLabel": "ABC",
+      "sourceName": "ABC 月报",
+      "title": "粤海投资 2026年8月跟踪月报",
+      "originalTitle": "粤海投资 2026年8月跟踪月报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "09-21",
+      "publishedAt": "2026-09-21T12:36:16.872459+00:00",
+      "availableAt": "2026-09-21T12:36:16.872459+00:00",
+      "ingestedAt": "2026-09-21T12:36:16.872459+00:00",
+      "lateIngest": false,
+      "sourceUrl": "粤海投资HK_月报_2026年8月.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:粤海投资HK_2025年报.pdf",
+      "clusterId": "cluster:粤海投资HK_2025年报.pdf",
+      "isNew": false,
+      "sourceType": "financial",
+      "sourceLabel": "财报",
+      "sourceName": "年度报告（本地归档）",
+      "title": "年度报告披露",
+      "originalTitle": "粤海投资 2025年报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "09-21",
+      "publishedAt": "2026-09-21T12:36:16.871459+00:00",
+      "availableAt": "2026-09-21T12:36:16.871459+00:00",
+      "ingestedAt": "2026-09-21T12:36:16.871459+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0330/2026033002807_c.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "financial_results"
+      ],
+      "topics": [
+        {
+          "id": "financial_results",
+          "name": "业绩披露"
+        }
+      ]
+    }
+  ],
+  "newBoundaryIndex": null,
+  "importantUpdates": [
+    {
+      "eventId": "em:AN202611301832212797",
+      "title": "持续关连交易 - 2027年物业管理服务框架协议",
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/00270/AN202611301832212797.html",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "date": "11-30"
+    },
+    {
+      "eventId": "local:粤海投资_00270_2024年报.pdf",
+      "title": "年度报告披露",
+      "sourceUrl": "粤海投资_00270_2024年报.pdf",
+      "sourceLabel": "财报",
+      "sourceName": "年度报告（本地归档）",
+      "date": "10-20"
+    },
+    {
+      "eventId": "local:粤海投资HK_00270_2025年报.pdf",
+      "title": "年度报告披露",
+      "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042403929_c.pdf",
+      "sourceLabel": "财报",
+      "sourceName": "年度报告（本地归档）",
+      "date": "09-30"
+    },
+    {
+      "eventId": "local:粤海投资_00270_2026年中期报告.pdf",
+      "title": "半年度报告披露",
+      "sourceUrl": "粤海投资_00270_2026年中期报告.pdf",
+      "sourceLabel": "财报",
+      "sourceName": "定期报告（本地归档）",
+      "date": "09-21"
+    },
+    {
+      "eventId": "local:粤海投资HK_2025年报.pdf",
+      "title": "年度报告披露",
+      "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0330/2026033002807_c.pdf",
+      "sourceLabel": "财报",
+      "sourceName": "年度报告（本地归档）",
+      "date": "09-21"
+    }
+  ],
+  "recentReports": [],
+  "topicNames": {
+    "financial_results": "业绩披露",
+    "buyback_dividend": "回购与分红",
+    "governance": "公司治理",
+    "equity_incentive": "股权激励与员工持股",
+    "capital_operations": "融资与资本运作",
+    "operations": "经营进展",
+    "regulation_litigation": "监管与诉讼",
+    "management_communication": "管理层沟通"
+  },
+  "sourceNames": {
+    "filing": "公司公告",
+    "financial": "财报",
+    "call": "业绩会",
+    "echo": "ABC",
+    "report": "研报",
+    "news": "新闻",
+    "repost": "转载"
+  },
+  "filters": {
+    "topic": null,
+    "source": null
+  },
+  "icp": {
+    "title": "公司 ICP",
+    "subtitle": "信息与事实画像",
+    "subtitleEn": "Company Information & Context Profile",
+    "sections": [
+      {
+        "id": "icp-overview",
+        "no": 1,
+        "kind": "overview",
+        "title": "公司与披露概览",
+        "facts": [
+          {
+            "k": "证券",
+            "v": "00270.HK 粤海投资"
+          },
+          {
+            "k": "市场",
+            "v": "港股"
+          },
+          {
+            "k": "本窗口",
+            "v": "16 个独立事件 · 0 项数据更新"
+          },
+          {
+            "k": "最近更新",
+            "v": "2026-12-23 17:17"
+          }
+        ],
+        "boundary": [
+          "本页仅按公司公告与定期报告披露的事实进行组织，不含评级、目标价、买卖建议、收益预测、护城河判断、资本配置判断或“1 美元测试”结论。",
+          "未披露的字段仅显示「公司未单独披露」，不做推断。"
+        ]
+      },
+      {
+        "id": "icp-business-objects",
+        "no": 2,
+        "kind": "business_objects",
+        "title": "关键业务对象",
+        "objects": [
+          {
+            "object_id": "PLANT-LEVEL",
+            "label": "水厂分布（按类型 × 服务区）",
+            "source": "粤海投資 · 年报业务回顾章节",
+            "fields": [
+              {
+                "field_id": "total_plants",
+                "label": "水厂总数",
+                "value": 18,
+                "unit": "座"
+              },
+              {
+                "field_id": "plant_0_东深供水工程_深圳_香港_",
+                "label": "东深供水工程（深圳→香港）（原水供应）",
+                "value": "2247 千吨/日",
+                "client": "香港特区政府（统包 8.2 亿吨/年上限）",
+                "source_type": "东江原水",
+                "city": "深圳 · 香港",
+                "kind": "原水供应"
+              },
+              {
+                "field_id": "plant_1_汕头粤海水务_联营_",
+                "label": "汕头粤海水务（联营）（供水）",
+                "value": "920 千吨/日",
+                "client": "汕头市中心城区",
+                "source_type": "韩江原水",
+                "city": "汕头",
+                "kind": "供水"
+              },
+              {
+                "field_id": "plant_2_江河港武水务_常州_联营_",
+                "label": "江河港武水务（常州，联营）（供水）",
+                "value": "600 千吨/日",
+                "client": "常州市区",
+                "source_type": "长江原水",
+                "city": "常州",
+                "kind": "供水"
+              },
+              {
+                "field_id": "plant_3_兴化粤海水务_联营_",
+                "label": "兴化粤海水务（联营）（供水）",
+                "value": "430 千吨/日",
+                "client": "兴化市",
+                "source_type": "里下河原水",
+                "city": "兴化",
+                "kind": "供水"
+              },
+              {
+                "field_id": "plant_4_汕尾粤海供水_在建_",
+                "label": "汕尾粤海供水（在建）（供水）",
+                "value": "410 千吨/日",
+                "client": "汕尾市",
+                "source_type": "市政供水",
+                "city": "汕尾",
+                "kind": "供水"
+              },
+              {
+                "field_id": "plant_5_梅州粤海水务",
+                "label": "梅州粤海水务（供水）",
+                "value": "310 千吨/日",
+                "client": "梅州市区",
+                "source_type": "梅江原水",
+                "city": "梅州",
+                "kind": "供水"
+              },
+              {
+                "field_id": "plant_6_东莞市清溪粤海水务",
+                "label": "东莞市清溪粤海水务（供水）",
+                "value": "290 千吨/日",
+                "client": "清溪镇",
+                "source_type": "东江原水",
+                "city": "东莞 · 清溪镇",
+                "kind": "供水"
+              },
+              {
+                "field_id": "plant_7_揭阳粤海国业水务_在建_",
+                "label": "揭阳粤海国业水务（在建）（供水）",
+                "value": "270 千吨/日",
+                "client": "揭阳市",
+                "source_type": "榕江原水",
+                "city": "揭阳",
+                "kind": "供水"
+              },
+              {
+                "field_id": "plant_8_梅州粤海水务_污水_",
+                "label": "梅州粤海水务（污水）（污水处理）",
+                "value": "250 千吨/日",
+                "client": "梅州市政",
+                "source_type": "市政污水",
+                "city": "梅州",
+                "kind": "污水处理"
+              },
+              {
+                "field_id": "plant_9_广州南沙粤海水务_在建_",
+                "label": "广州南沙粤海水务（在建）（供水）",
+                "value": "200 千吨/日",
+                "client": "南沙区",
+                "source_type": "东江原水",
+                "city": "广州 · 南沙",
+                "kind": "供水"
+              },
+              {
+                "field_id": "plant_10_茂名新水资源项目_污水_",
+                "label": "茂名新水资源项目（污水）（污水处理）",
+                "value": "194 千吨/日",
+                "client": "茂名市政",
+                "source_type": "市政污水",
+                "city": "茂名",
+                "kind": "污水处理"
+              },
+              {
+                "field_id": "plant_11_江西粤海公用_在建扩建_",
+                "label": "江西粤海公用（在建扩建）（供排水）",
+                "value": "155 千吨/日",
+                "client": "江西多地",
+                "source_type": "市政供排水",
+                "city": "南昌",
+                "kind": "供排水"
+              },
+              {
+                "field_id": "total_capacity",
+                "label": "总处理能力",
+                "value": "6916 千吨/日",
+                "note": "供水：3990 千吨/日（57.7%） · 原水供应：2247 千吨/日（32.5%） · 污水处理：524 千吨/日（7.6%）"
+              },
+              {
+                "field_id": "region",
+                "label": "地理分布",
+                "value": "广东（核心）+ 全国多省 · 香港",
+                "type": "water_geo",
+                "province": "广东（核心）+ 全国多省",
+                "lat": 23.13,
+                "lng": 113.27,
+                "plants_summary": "运营中供水 1,659.52 万吨/日 + 污水处理 309.49 万吨/日 · 共 61 运营项目 · 4 在建",
+                "local_industry": "中国水务行业头部企业·粵港東江供水龍頭·廣東省水務市占率领先",
+                "advantage": "東深供水项目独家经营（对港供水 70%+）· 政信合作模式· 高现金流低杠杆",
+                "mines_geo": [
+                  {
+                    "name": "东深供水工程（深圳 → 香港）",
+                    "kind": "原水供应",
+                    "capacity_kt_per_day": 2247,
+                    "city": "深圳 · 香港",
+                    "province": "广东",
+                    "lat": 22.65,
+                    "lng": 114.13,
+                    "client": "香港特区政府（統包 8.2 亿吨/年上限）",
+                    "source_type": "东江原水",
+                    "note": "核心资产·2025 年对港供水 20.78 亿吨·收入 52.59 亿港元",
+                    "kind_zh": "原水供应",
+                    "capacity_yi_tons": 2247
+                  },
+                  {
+                    "name": "汕头粤海水务（联营）",
+                    "kind": "供水",
+                    "capacity_kt_per_day": 920,
+                    "city": "汕头",
+                    "province": "广东",
+                    "lat": 23.35,
+                    "lng": 116.68,
+                    "client": "汕头市中心城区",
+                    "source_type": "韩江原水",
+                    "note": "粤东地区龙头",
+                    "kind_zh": "供水",
+                    "capacity_yi_tons": 920
+                  },
+                  {
+                    "name": "江河港武水务（常州，联营）",
+                    "kind": "供水",
+                    "capacity_kt_per_day": 600,
+                    "city": "常州",
+                    "province": "江苏",
+                    "lat": 31.78,
+                    "lng": 119.95,
+                    "client": "常州市区",
+                    "source_type": "长江原水",
+                    "note": "江苏省政信合作项目",
+                    "kind_zh": "供水",
+                    "capacity_yi_tons": 600
+                  },
+                  {
+                    "name": "兴化粤海水务（联营）",
+                    "kind": "供水",
+                    "capacity_kt_per_day": 430,
+                    "city": "兴化",
+                    "province": "江苏",
+                    "lat": 32.91,
+                    "lng": 119.85,
+                    "client": "兴化市",
+                    "source_type": "里下河原水",
+                    "note": "",
+                    "kind_zh": "供水",
+                    "capacity_yi_tons": 430
+                  },
+                  {
+                    "name": "梅州粤海水务",
+                    "kind": "供水",
+                    "capacity_kt_per_day": 310,
+                    "city": "梅州",
+                    "province": "广东",
+                    "lat": 24.3,
+                    "lng": 116.12,
+                    "client": "梅州市区",
+                    "source_type": "梅江原水",
+                    "note": "",
+                    "kind_zh": "供水",
+                    "capacity_yi_tons": 310
+                  },
+                  {
+                    "name": "梅州粤海水务（污水）",
+                    "kind": "污水处理",
+                    "capacity_kt_per_day": 250,
+                    "city": "梅州",
+                    "province": "广东",
+                    "lat": 24.32,
+                    "lng": 116.1,
+                    "client": "梅州市政",
+                    "source_type": "市政污水",
+                    "note": "",
+                    "kind_zh": "污水处理",
+                    "capacity_yi_tons": 250
+                  },
+                  {
+                    "name": "东莞市清溪粤海水务",
+                    "kind": "供水",
+                    "capacity_kt_per_day": 290,
+                    "city": "东莞 · 清溪镇",
+                    "province": "广东",
+                    "lat": 22.84,
+                    "lng": 114.16,
+                    "client": "清溪镇",
+                    "source_type": "东江原水",
+                    "note": "深莞供水网络",
+                    "kind_zh": "供水",
+                    "capacity_yi_tons": 290
+                  },
+                  {
+                    "name": "仪征粤海水务",
+                    "kind": "供水",
+                    "capacity_kt_per_day": 150,
+                    "city": "仪征",
+                    "province": "江苏",
+                    "lat": 32.27,
+                    "lng": 119.18,
+                    "client": "仪征市",
+                    "source_type": "长江原水",
+                    "note": "",
+                    "kind_zh": "供水",
+                    "capacity_yi_tons": 150
+                  },
+                  {
+                    "name": "高邮粤海水务",
+                    "kind": "供水",
+                    "capacity_kt_per_day": 150,
+                    "city": "高邮",
+                    "province": "江苏",
+                    "lat": 32.78,
+                    "lng": 119.45,
+                    "client": "高邮市",
+                    "source_type": "高邮湖原水",
+                    "note": "",
+                    "kind_zh": "供水",
+                    "capacity_yi_tons": 150
+                  },
+                  {
+                    "name": "宝应粤海水务",
+                    "kind": "供水",
+                    "capacity_kt_per_day": 130,
+                    "city": "宝应",
+                    "province": "江苏",
+                    "lat": 33.23,
+                    "lng": 119.32,
+                    "client": "宝应县",
+                    "source_type": "里下河原水",
+                    "note": "",
+                    "kind_zh": "供水",
+                    "capacity_yi_tons": 130
+                  }
+                ],
+                "in_construction": [
+                  {
+                    "name": "汕尾粤海供水",
+                    "capacity_kt_per_day": 410,
+                    "city": "汕尾",
+                    "province": "广东",
+                    "lat": 22.78,
+                    "lng": 115.37,
+                    "expected_year": "2026"
+                  },
+                  {
+                    "name": "揭阳粤海国业水务",
+                    "capacity_kt_per_day": 270,
+                    "city": "揭阳",
+                    "province": "广东",
+                    "lat": 23.55,
+                    "lng": 116.37,
+                    "expected_year": "2026"
+                  },
+                  {
+                    "name": "江西粤海公用事业",
+                    "capacity_kt_per_day": 155,
+                    "city": "南昌",
+                    "province": "江西",
+                    "lat": 28.68,
+                    "lng": 115.86,
+                    "expected_year": "2026"
+                  },
+                  {
+                    "name": "荔浦粤海水务",
+                    "capacity_kt_per_day": 80,
+                    "city": "荔浦",
+                    "province": "广西",
+                    "lat": 24.5,
+                    "lng": 110.4,
+                    "expected_year": "2026"
+                  }
+                ],
+                "source": "粤海投資 · 年报业务回顾"
+              }
+            ]
+          },
+          {
+            "object_id": "WATER-KIND-SHARE",
+            "label": "水务类型产能占比",
+            "source": "粤海投資 · 年报披露规模",
+            "fields": [
+              {
+                "field_id": "share_0_供水",
+                "label": "供水",
+                "value": 57.7,
+                "unit": "%",
+                "tracked": true,
+                "note": "主要跟踪"
+              },
+              {
+                "field_id": "share_1_原水供应",
+                "label": "原水供应",
+                "value": 32.5,
+                "unit": "%",
+                "tracked": true,
+                "note": "主要跟踪"
+              },
+              {
+                "field_id": "share_2_污水处理",
+                "label": "污水处理",
+                "value": 7.6,
+                "unit": "%",
+                "tracked": false,
+                "note": "占比<15%·不单独跟踪"
+              },
+              {
+                "field_id": "share_3_供排水",
+                "label": "供排水",
+                "value": 2.2,
+                "unit": "%",
+                "tracked": false,
+                "note": "占比<15%·不单独跟踪"
+              },
+              {
+                "field_id": "tracking_mode",
+                "label": "跟踪模式",
+                "value": "均匀多类型",
+                "tracked_count": 2
+              }
+            ]
+          },
+          {
+            "object_id": "TREATMENT-CAPACITY",
+            "label": "总处理能力 · 服务人口",
+            "source": "粤海投資 · 年报 + ESG",
+            "fields": [
+              {
+                "field_id": "capacity_供水",
+                "label": "供水总规模",
+                "value": "3990 千吨/日",
+                "note": "13 座水厂"
+              },
+              {
+                "field_id": "capacity_原水供应",
+                "label": "原水供应总规模",
+                "value": "2247 千吨/日",
+                "note": "1 座水厂"
+              },
+              {
+                "field_id": "capacity_污水处理",
+                "label": "污水处理总规模",
+                "value": "524 千吨/日",
+                "note": "3 座水厂"
+              },
+              {
+                "field_id": "facts_only_chart",
+                "label": "水量事实数据点（年度 + 半年·不含估算）",
+                "type": "chart",
+                "chart_kind": "water_volume_curve",
+                "value": {
+                  "series": {
+                    "对港/深莞供水量（亿吨）": {
+                      "unit": "亿 吨",
+                      "source": "公司年报披露的东深供水项目年度总供水量（香港 + 深圳 + 东莞）",
+                      "source_url": "https://stockn.xueqiu.com/00270/20260424113047.pdf",
+                      "source_label": "粤海投資 2025 年報",
+                      "boundary": "公司直接披露·无估算",
+                      "by_year": {
+                        "2022": 22.49,
+                        "2023": 22.09,
+                        "2024": 21.46,
+                        "2025": 20.78
+                      }
+                    },
+                    "对港/深莞供水量 H1（亿吨）": {
+                      "unit": "亿 吨",
+                      "source": "公司中期业绩公告披露的上半年东深供水累计",
+                      "source_url": "http://static.cninfo.com.cn/finalpage/2025-08-25/1224573375.PDF",
+                      "source_label": "粤海投資中期業績公告",
+                      "boundary": "公司直接披露·H1 = 1-6月累计",
+                      "by_year": {
+                        "2024-H1": 11.59,
+                        "2025-H1": 11.47
+                      }
+                    },
+                    "对港/深莞供水量 Q1-Q3（亿吨）": {
+                      "unit": "亿 吨",
+                      "source": "公司三季度业绩披露的累计供水量",
+                      "source_url": "https://pdf.dfcfw.com/pdf/H3_AP202510281770837025_1.pdf",
+                      "source_label": "粤海投資三季報點評",
+                      "boundary": "公司直接披露·Q1-Q3 = 1-9月累计",
+                      "by_year": {
+                        "2024-Q3": 16.45,
+                        "2025-Q3": 16.7
+                      }
+                    },
+                    "年末运营中污水产能（万吨/日）": {
+                      "unit": "万吨/日",
+                      "source": "公司年报披露的运营中污水产能",
+                      "source_url": "https://stockn.xueqiu.com/00270/20260424113047.pdf",
+                      "source_label": "粤海投資 2025 年報",
+                      "boundary": "公司直接披露·无估算",
+                      "by_year": {
+                        "2022": 334.29,
+                        "2023": 334.59,
+                        "2024": 334.59,
+                        "2025": 309.49
+                      }
+                    },
+                    "年末运营中供水产能（万吨/日）": {
+                      "unit": "万吨/日",
+                      "source": "公司年报披露的运营中供水产能",
+                      "source_url": "https://www.gdi.com.hk/zh_CN/core-businesses/water-resources",
+                      "source_label": "粤海投資年報",
+                      "boundary": "公司直接披露·无估算",
+                      "by_year": {
+                        "2022": 1589.32,
+                        "2023": 1615.02,
+                        "2024": 1615.02,
+                        "2025": 1659.52
+                      }
+                    }
+                  },
+                  "sources": [
+                    {
+                      "label": "粤海投資 2025 年報",
+                      "url": "https://stockn.xueqiu.com/00270/20260424113047.pdf",
+                      "page": "業務回顧 · 水資源",
+                      "fetched_at": "2026-09-29"
+                    },
+                    {
+                      "label": "粤海投資 2025 中期業績公告",
+                      "url": "http://static.cninfo.com.cn/finalpage/2025-08-25/1224573375.PDF",
+                      "page": "水資源 · 東深供水項目",
+                      "fetched_at": "2026-09-29"
+                    },
+                    {
+                      "label": "粤海投資 2025 三季報點評（東吳證券）",
+                      "url": "https://pdf.dfcfw.com/pdf/H3_AP202510281770837025_1.pdf",
+                      "page": "水資源業務",
+                      "fetched_at": "2026-09-29"
+                    },
+                    {
+                      "label": "粤海投資 2024 中期業績",
+                      "url": "https://www.gdi.com.hk/zh_CN/core-businesses/water-resources",
+                      "page": "水资源业务回顾",
+                      "fetched_at": "2026-09-29"
+                    },
+                    {
+                      "label": "粤海投資 2024 年報",
+                      "url": "https://www.gdi.com.hk/zh_CN/core-businesses/water-resources",
+                      "page": "水资源 · 东深供水项目",
+                      "fetched_at": "2026-09-29"
+                    },
+                    {
+                      "label": "粤海投資 2023 年報",
+                      "url": "https://www.gdi.com.hk/zh_CN/core-businesses/water-resources",
+                      "page": "水资源 · 东深供水项目",
+                      "fetched_at": "2026-09-29"
+                    },
+                    {
+                      "label": "粤海投資 2022 年報",
+                      "url": "https://www.gdi.com.hk/zh_CN/core-businesses/water-resources",
+                      "page": "水资源 · 东深供水项目",
+                      "fetched_at": "2026-09-29"
+                    }
+                  ],
+                  "data_warning": "本图所有数据点均来自公司年报/中期业绩公告披露的实际值，不含任何估算或预测",
+                  "boundaries": [
+                    "✅ 所有数据点均为公司年报/中期业绩披露的事实值",
+                    "❌ 不含任何估算/插值/外推/月度拆分",
+                    "📌 对港/深莞供水量：年度 4 年（2022-2025）+ H1 半年累计 2 年（24H1 + 25H1）+ Q3 累计 2 年（24Q3 + 25Q3）",
+                    "📌 末产能：年度 3-4 年",
+                    "📌 X 轴不强行连续·断点处保留缺口让 Mr. Buffett 自己判断",
+                    "📌 趋势判断/未来预测由 Mr. Buffett 自行判断"
+                  ],
+                  "yoy_summary": {
+                    "对港/深莞供水量_yoy_pct": {
+                      "2023": -1.78,
+                      "2024": -2.85,
+                      "2025": -3.17
+                    },
+                    "comment": "YoY 由事实数据计算·不是估算"
+                  }
+                },
+                "note": "✅ 所有数据点均为公司年报/中报披露的原始值·❌ 无任何估算/插值/外推·📌 趋势判断由 Mr. Buffett 自行判断"
+              }
+            ]
+          },
+          {
+            "object_id": "DIVIDEND",
+            "label": "5 年分红率",
+            "source": "上市公司公告（akshare）",
+            "fields": []
+          }
+        ],
+        "factory_source": "v1.5.11 ICPUpdater",
+        "_updated": "2026-10-30"
+      },
+      {
+        "id": "icp-stock-finance",
+        "kind": "static_finance_capital",
+        "title": "财务事实（6 期）",
+        "periods": [
+          "2025 年报",
+          "2024 年报",
+          "2023 年报",
+          "2022 年报",
+          "2021 年报",
+          "2020 年报"
+        ],
+        "rows": [],
+        "table": [
+          {
+            "label": "营业收入",
+            "key": "revenue",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 170.0303340376,
+                "display": "170.03 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 171.3664152972,
+                "display": "171.37 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 184.1663601316,
+                "display": "184.17 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 207.20503518259997,
+                "display": "207.21 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 242.953862592,
+                "display": "242.95 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 195.03594728080003,
+                "display": "195.04 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "归母净利润",
+            "key": "net_income_parent",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 42.0562806042,
+                "display": "42.06 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 29.0974547352,
+                "display": "29.10 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 28.2928136918,
+                "display": "28.29 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 42.5509432481,
+                "display": "42.55 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 38.402361312,
+                "display": "38.40 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 37.9574926816,
+                "display": "37.96 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "基本每股收益",
+            "key": "eps",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 0.643273284,
+                "display": "0.64 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 0.445054824,
+                "display": "0.45 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 0.43272005,
+                "display": "0.43 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 0.650836522,
+                "display": "0.65 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 0.58736384,
+                "display": "0.59 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 0.580563272,
+                "display": "0.58 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "每股净资产",
+            "key": "bps",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 5.930127014322,
+                "display": "5.93 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 5.900588888668,
+                "display": "5.90 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 5.794284700776,
+                "display": "5.79 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 5.920041774549,
+                "display": "5.92 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 5.778968886125,
+                "display": "5.78 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 5.69362198866,
+                "display": "5.69 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "ROE（净资产收益率）",
+            "key": "roe",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 11.010005964365,
+                "display": "11.01%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 7.529664965953,
+                "display": "7.53%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 7.334753327736,
+                "display": "7.33%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 10.64002258672,
+                "display": "10.64%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 10.38708560567,
+                "display": "10.39%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 10.563888514926,
+                "display": "10.56%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "毛利率",
+            "key": "gross_margin",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 53.303357445359,
+                "display": "53.30%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 53.079197395037,
+                "display": "53.08%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 41.63318236022,
+                "display": "41.63%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 42.348086788901,
+                "display": "42.35%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 39.164069704786,
+                "display": "39.16%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 40.494966582694,
+                "display": "40.49%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "销售净利率",
+            "key": "net_margin",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 27.8628347081,
+                "display": "27.86%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 17.0100468012,
+                "display": "17.01%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 11.6275509306,
+                "display": "11.63%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 23.8150384558,
+                "display": "23.82%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 18.4670878073,
+                "display": "18.47%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 24.331276284,
+                "display": "24.33%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "投入资本回报率",
+            "key": "roic",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 5.168830248328,
+                "display": "5.17%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 2.86209794425,
+                "display": "2.86%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 2.831285169292,
+                "display": "2.83%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 4.449016089294,
+                "display": "4.45%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 5.453769642228,
+                "display": "5.45%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 7.390564516271,
+                "display": "7.39%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "资产负债率",
+            "key": "debt_ratio",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 42.8558479733,
+                "display": "42.86%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 58.2025114819,
+                "display": "58.20%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 58.5401907544,
+                "display": "58.54%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 56.1775953824,
+                "display": "56.18%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 52.392151667,
+                "display": "52.39%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 37.5495284392,
+                "display": "37.55%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "每股经营现金流",
+            "key": "ocf_per_share",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 1.216496081309,
+                "display": "1.22 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 1.570218631777,
+                "display": "1.57 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 1.484610483011,
+                "display": "1.48 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": -0.191126197683,
+                "display": "-0.19 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": -0.617688033768,
+                "display": "-0.62 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 0.439334433276,
+                "display": "0.44 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          }
+        ],
+        "boundary": [
+          "数据源：交易所披露的定期报告（akshare 结构化整理）；单位为人民币亿元/元与百分比。",
+          "未披露字段显示「公司未单独披露」，不推测、不插值。"
+        ],
+        "meta": {
+          "fetched_at": "2026-12-23",
+          "source": "akshare 财务摘要"
+        },
+        "no": 3
+      },
+      {
+        "id": "icp-stock-valuation",
+        "kind": "market_capital",
+        "title": "估值事实（当前 vs 近五年分位）",
+        "fields": [
+          {
+            "fieldId": "valuation:市盈率(TTM)",
+            "label": "PE（TTM）",
+            "value": "9.05倍（近5年分位 16.8%）｜区间 7.02~15.19",
+            "period": null,
+            "asOf": "2026-12-22",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 913 个交易日"
+          },
+          {
+            "fieldId": "valuation:市净率",
+            "label": "PB",
+            "value": "0.97倍（近5年分位 38.8%）｜区间 0.52~1.6",
+            "period": null,
+            "asOf": "2026-12-22",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 913 个交易日"
+          },
+          {
+            "fieldId": "valuation:总市值",
+            "label": "总市值",
+            "value": "448.17亿元（近5年分位 45.9%）｜区间 219.02~728.31",
+            "period": null,
+            "asOf": "2026-12-22",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 913 个交易日"
+          }
+        ],
+        "boundary": [
+          "分位 = 当前值在近五年日度样本中的百分位（数值越低，表示当前值相对自身历史处于更低的分位区间）。这是事实描述，不构成评级或买卖建议。"
+        ],
+        "meta": {
+          "fetched_at": "2026-12-23"
+        },
+        "no": 4
+      },
+      {
+        "id": "icp-market-capital",
+        "no": 5,
+        "kind": "market_capital",
+        "title": "市场与资本事实",
+        "fields": [
+          {
+            "fieldId": "dividend",
+            "label": "最近现金分红",
+            "value": "粤海投资 分红公告：2025末期 每股 0.1963 港元/股",
+            "period": null,
+            "asOf": "2026-06-25",
+            "source": "公司公告",
+            "sourceKind": "company_disclosure",
+            "freshness": "fresh",
+            "basis": null
+          }
+        ]
+      },
+      {
+        "id": "icp-topics",
+        "no": 6,
+        "kind": "topics",
+        "title": "近期主题",
+        "topics": [
+          {
+            "id": "financial_results",
+            "name": "业绩披露",
+            "eventCount": 4,
+            "sourceCount": 2,
+            "rangeStart": "2026-09-21",
+            "rangeEnd": "2026-10-20",
+            "status": null,
+            "detail": "4 事件 · 2 来源 · 09-21 ~ 10-20"
+          }
+        ]
+      },
+      {
+        "id": "icp-timeline",
+        "no": 7,
+        "kind": "timeline",
+        "title": "动态事实记录"
+      }
+    ],
+    "toc": [
+      {
+        "id": "icp-overview",
+        "no": 1,
+        "label": "公司与披露概览"
+      },
+      {
+        "id": "icp-business-objects",
+        "no": 2,
+        "label": "关键业务对象"
+      },
+      {
+        "id": "icp-stock-finance",
+        "no": 3,
+        "label": "财务事实（6 期）"
+      },
+      {
+        "id": "icp-stock-valuation",
+        "no": 4,
+        "label": "估值事实（当前 vs 近五年分位）"
+      },
+      {
+        "id": "icp-market-capital",
+        "no": 5,
+        "label": "市场与资本事实"
+      },
+      {
+        "id": "icp-topics",
+        "no": 6,
+        "label": "近期主题"
+      },
+      {
+        "id": "icp-timeline",
+        "no": 7,
+        "label": "动态事实记录"
+      }
+    ]
+  },
+  "businessObjects": [
+    {
+      "object_id": "PLANT-LEVEL",
+      "label": "水厂分布（按类型 × 服务区）",
+      "source": "粤海投資 · 年报业务回顾章节",
+      "fields": [
+        {
+          "field_id": "total_plants",
+          "label": "水厂总数",
+          "value": 18,
+          "unit": "座"
+        },
+        {
+          "field_id": "plant_0_东深供水工程_深圳_香港_",
+          "label": "东深供水工程（深圳→香港）（原水供应）",
+          "value": "2247 千吨/日",
+          "client": "香港特区政府（统包 8.2 亿吨/年上限）",
+          "source_type": "东江原水",
+          "city": "深圳 · 香港",
+          "kind": "原水供应"
+        },
+        {
+          "field_id": "plant_1_汕头粤海水务_联营_",
+          "label": "汕头粤海水务（联营）（供水）",
+          "value": "920 千吨/日",
+          "client": "汕头市中心城区",
+          "source_type": "韩江原水",
+          "city": "汕头",
+          "kind": "供水"
+        },
+        {
+          "field_id": "plant_2_江河港武水务_常州_联营_",
+          "label": "江河港武水务（常州，联营）（供水）",
+          "value": "600 千吨/日",
+          "client": "常州市区",
+          "source_type": "长江原水",
+          "city": "常州",
+          "kind": "供水"
+        },
+        {
+          "field_id": "plant_3_兴化粤海水务_联营_",
+          "label": "兴化粤海水务（联营）（供水）",
+          "value": "430 千吨/日",
+          "client": "兴化市",
+          "source_type": "里下河原水",
+          "city": "兴化",
+          "kind": "供水"
+        },
+        {
+          "field_id": "plant_4_汕尾粤海供水_在建_",
+          "label": "汕尾粤海供水（在建）（供水）",
+          "value": "410 千吨/日",
+          "client": "汕尾市",
+          "source_type": "市政供水",
+          "city": "汕尾",
+          "kind": "供水"
+        },
+        {
+          "field_id": "plant_5_梅州粤海水务",
+          "label": "梅州粤海水务（供水）",
+          "value": "310 千吨/日",
+          "client": "梅州市区",
+          "source_type": "梅江原水",
+          "city": "梅州",
+          "kind": "供水"
+        },
+        {
+          "field_id": "plant_6_东莞市清溪粤海水务",
+          "label": "东莞市清溪粤海水务（供水）",
+          "value": "290 千吨/日",
+          "client": "清溪镇",
+          "source_type": "东江原水",
+          "city": "东莞 · 清溪镇",
+          "kind": "供水"
+        },
+        {
+          "field_id": "plant_7_揭阳粤海国业水务_在建_",
+          "label": "揭阳粤海国业水务（在建）（供水）",
+          "value": "270 千吨/日",
+          "client": "揭阳市",
+          "source_type": "榕江原水",
+          "city": "揭阳",
+          "kind": "供水"
+        },
+        {
+          "field_id": "plant_8_梅州粤海水务_污水_",
+          "label": "梅州粤海水务（污水）（污水处理）",
+          "value": "250 千吨/日",
+          "client": "梅州市政",
+          "source_type": "市政污水",
+          "city": "梅州",
+          "kind": "污水处理"
+        },
+        {
+          "field_id": "plant_9_广州南沙粤海水务_在建_",
+          "label": "广州南沙粤海水务（在建）（供水）",
+          "value": "200 千吨/日",
+          "client": "南沙区",
+          "source_type": "东江原水",
+          "city": "广州 · 南沙",
+          "kind": "供水"
+        },
+        {
+          "field_id": "plant_10_茂名新水资源项目_污水_",
+          "label": "茂名新水资源项目（污水）（污水处理）",
+          "value": "194 千吨/日",
+          "client": "茂名市政",
+          "source_type": "市政污水",
+          "city": "茂名",
+          "kind": "污水处理"
+        },
+        {
+          "field_id": "plant_11_江西粤海公用_在建扩建_",
+          "label": "江西粤海公用（在建扩建）（供排水）",
+          "value": "155 千吨/日",
+          "client": "江西多地",
+          "source_type": "市政供排水",
+          "city": "南昌",
+          "kind": "供排水"
+        },
+        {
+          "field_id": "total_capacity",
+          "label": "总处理能力",
+          "value": "6916 千吨/日",
+          "note": "供水：3990 千吨/日（57.7%） · 原水供应：2247 千吨/日（32.5%） · 污水处理：524 千吨/日（7.6%）"
+        },
+        {
+          "field_id": "region",
+          "label": "地理分布",
+          "value": "广东（核心）+ 全国多省 · 香港",
+          "type": "water_geo",
+          "province": "广东（核心）+ 全国多省",
+          "lat": 23.13,
+          "lng": 113.27,
+          "plants_summary": "运营中供水 1,659.52 万吨/日 + 污水处理 309.49 万吨/日 · 共 61 运营项目 · 4 在建",
+          "local_industry": "中国水务行业头部企业·粵港東江供水龍頭·廣東省水務市占率领先",
+          "advantage": "東深供水项目独家经营（对港供水 70%+）· 政信合作模式· 高现金流低杠杆",
+          "mines_geo": [
+            {
+              "name": "东深供水工程（深圳 → 香港）",
+              "kind": "原水供应",
+              "capacity_kt_per_day": 2247,
+              "city": "深圳 · 香港",
+              "province": "广东",
+              "lat": 22.65,
+              "lng": 114.13,
+              "client": "香港特区政府（統包 8.2 亿吨/年上限）",
+              "source_type": "东江原水",
+              "note": "核心资产·2025 年对港供水 20.78 亿吨·收入 52.59 亿港元",
+              "kind_zh": "原水供应",
+              "capacity_yi_tons": 2247
+            },
+            {
+              "name": "汕头粤海水务（联营）",
+              "kind": "供水",
+              "capacity_kt_per_day": 920,
+              "city": "汕头",
+              "province": "广东",
+              "lat": 23.35,
+              "lng": 116.68,
+              "client": "汕头市中心城区",
+              "source_type": "韩江原水",
+              "note": "粤东地区龙头",
+              "kind_zh": "供水",
+              "capacity_yi_tons": 920
+            },
+            {
+              "name": "江河港武水务（常州，联营）",
+              "kind": "供水",
+              "capacity_kt_per_day": 600,
+              "city": "常州",
+              "province": "江苏",
+              "lat": 31.78,
+              "lng": 119.95,
+              "client": "常州市区",
+              "source_type": "长江原水",
+              "note": "江苏省政信合作项目",
+              "kind_zh": "供水",
+              "capacity_yi_tons": 600
+            },
+            {
+              "name": "兴化粤海水务（联营）",
+              "kind": "供水",
+              "capacity_kt_per_day": 430,
+              "city": "兴化",
+              "province": "江苏",
+              "lat": 32.91,
+              "lng": 119.85,
+              "client": "兴化市",
+              "source_type": "里下河原水",
+              "note": "",
+              "kind_zh": "供水",
+              "capacity_yi_tons": 430
+            },
+            {
+              "name": "梅州粤海水务",
+              "kind": "供水",
+              "capacity_kt_per_day": 310,
+              "city": "梅州",
+              "province": "广东",
+              "lat": 24.3,
+              "lng": 116.12,
+              "client": "梅州市区",
+              "source_type": "梅江原水",
+              "note": "",
+              "kind_zh": "供水",
+              "capacity_yi_tons": 310
+            },
+            {
+              "name": "梅州粤海水务（污水）",
+              "kind": "污水处理",
+              "capacity_kt_per_day": 250,
+              "city": "梅州",
+              "province": "广东",
+              "lat": 24.32,
+              "lng": 116.1,
+              "client": "梅州市政",
+              "source_type": "市政污水",
+              "note": "",
+              "kind_zh": "污水处理",
+              "capacity_yi_tons": 250
+            },
+            {
+              "name": "东莞市清溪粤海水务",
+              "kind": "供水",
+              "capacity_kt_per_day": 290,
+              "city": "东莞 · 清溪镇",
+              "province": "广东",
+              "lat": 22.84,
+              "lng": 114.16,
+              "client": "清溪镇",
+              "source_type": "东江原水",
+              "note": "深莞供水网络",
+              "kind_zh": "供水",
+              "capacity_yi_tons": 290
+            },
+            {
+              "name": "仪征粤海水务",
+              "kind": "供水",
+              "capacity_kt_per_day": 150,
+              "city": "仪征",
+              "province": "江苏",
+              "lat": 32.27,
+              "lng": 119.18,
+              "client": "仪征市",
+              "source_type": "长江原水",
+              "note": "",
+              "kind_zh": "供水",
+              "capacity_yi_tons": 150
+            },
+            {
+              "name": "高邮粤海水务",
+              "kind": "供水",
+              "capacity_kt_per_day": 150,
+              "city": "高邮",
+              "province": "江苏",
+              "lat": 32.78,
+              "lng": 119.45,
+              "client": "高邮市",
+              "source_type": "高邮湖原水",
+              "note": "",
+              "kind_zh": "供水",
+              "capacity_yi_tons": 150
+            },
+            {
+              "name": "宝应粤海水务",
+              "kind": "供水",
+              "capacity_kt_per_day": 130,
+              "city": "宝应",
+              "province": "江苏",
+              "lat": 33.23,
+              "lng": 119.32,
+              "client": "宝应县",
+              "source_type": "里下河原水",
+              "note": "",
+              "kind_zh": "供水",
+              "capacity_yi_tons": 130
+            }
+          ],
+          "in_construction": [
+            {
+              "name": "汕尾粤海供水",
+              "capacity_kt_per_day": 410,
+              "city": "汕尾",
+              "province": "广东",
+              "lat": 22.78,
+              "lng": 115.37,
+              "expected_year": "2026"
+            },
+            {
+              "name": "揭阳粤海国业水务",
+              "capacity_kt_per_day": 270,
+              "city": "揭阳",
+              "province": "广东",
+              "lat": 23.55,
+              "lng": 116.37,
+              "expected_year": "2026"
+            },
+            {
+              "name": "江西粤海公用事业",
+              "capacity_kt_per_day": 155,
+              "city": "南昌",
+              "province": "江西",
+              "lat": 28.68,
+              "lng": 115.86,
+              "expected_year": "2026"
+            },
+            {
+              "name": "荔浦粤海水务",
+              "capacity_kt_per_day": 80,
+              "city": "荔浦",
+              "province": "广西",
+              "lat": 24.5,
+              "lng": 110.4,
+              "expected_year": "2026"
+            }
+          ],
+          "source": "粤海投資 · 年报业务回顾"
+        }
+      ]
+    },
+    {
+      "object_id": "WATER-KIND-SHARE",
+      "label": "水务类型产能占比",
+      "source": "粤海投資 · 年报披露规模",
+      "fields": [
+        {
+          "field_id": "share_0_供水",
+          "label": "供水",
+          "value": 57.7,
+          "unit": "%",
+          "tracked": true,
+          "note": "主要跟踪"
+        },
+        {
+          "field_id": "share_1_原水供应",
+          "label": "原水供应",
+          "value": 32.5,
+          "unit": "%",
+          "tracked": true,
+          "note": "主要跟踪"
+        },
+        {
+          "field_id": "share_2_污水处理",
+          "label": "污水处理",
+          "value": 7.6,
+          "unit": "%",
+          "tracked": false,
+          "note": "占比<15%·不单独跟踪"
+        },
+        {
+          "field_id": "share_3_供排水",
+          "label": "供排水",
+          "value": 2.2,
+          "unit": "%",
+          "tracked": false,
+          "note": "占比<15%·不单独跟踪"
+        },
+        {
+          "field_id": "tracking_mode",
+          "label": "跟踪模式",
+          "value": "均匀多类型",
+          "tracked_count": 2
+        }
+      ]
+    },
+    {
+      "object_id": "TREATMENT-CAPACITY",
+      "label": "总处理能力 · 服务人口",
+      "source": "粤海投資 · 年报 + ESG",
+      "fields": [
+        {
+          "field_id": "capacity_供水",
+          "label": "供水总规模",
+          "value": "3990 千吨/日",
+          "note": "13 座水厂"
+        },
+        {
+          "field_id": "capacity_原水供应",
+          "label": "原水供应总规模",
+          "value": "2247 千吨/日",
+          "note": "1 座水厂"
+        },
+        {
+          "field_id": "capacity_污水处理",
+          "label": "污水处理总规模",
+          "value": "524 千吨/日",
+          "note": "3 座水厂"
+        },
+        {
+          "field_id": "facts_only_chart",
+          "label": "水量事实数据点（年度 + 半年·不含估算）",
+          "type": "chart",
+          "chart_kind": "water_volume_curve",
+          "value": {
+            "series": {
+              "对港/深莞供水量（亿吨）": {
+                "unit": "亿 吨",
+                "source": "公司年报披露的东深供水项目年度总供水量（香港 + 深圳 + 东莞）",
+                "source_url": "https://stockn.xueqiu.com/00270/20260424113047.pdf",
+                "source_label": "粤海投資 2025 年報",
+                "boundary": "公司直接披露·无估算",
+                "by_year": {
+                  "2022": 22.49,
+                  "2023": 22.09,
+                  "2024": 21.46,
+                  "2025": 20.78
+                }
+              },
+              "对港/深莞供水量 H1（亿吨）": {
+                "unit": "亿 吨",
+                "source": "公司中期业绩公告披露的上半年东深供水累计",
+                "source_url": "http://static.cninfo.com.cn/finalpage/2025-08-25/1224573375.PDF",
+                "source_label": "粤海投資中期業績公告",
+                "boundary": "公司直接披露·H1 = 1-6月累计",
+                "by_year": {
+                  "2024-H1": 11.59,
+                  "2025-H1": 11.47
+                }
+              },
+              "对港/深莞供水量 Q1-Q3（亿吨）": {
+                "unit": "亿 吨",
+                "source": "公司三季度业绩披露的累计供水量",
+                "source_url": "https://pdf.dfcfw.com/pdf/H3_AP202510281770837025_1.pdf",
+                "source_label": "粤海投資三季報點評",
+                "boundary": "公司直接披露·Q1-Q3 = 1-9月累计",
+                "by_year": {
+                  "2024-Q3": 16.45,
+                  "2025-Q3": 16.7
+                }
+              },
+              "年末运营中污水产能（万吨/日）": {
+                "unit": "万吨/日",
+                "source": "公司年报披露的运营中污水产能",
+                "source_url": "https://stockn.xueqiu.com/00270/20260424113047.pdf",
+                "source_label": "粤海投資 2025 年報",
+                "boundary": "公司直接披露·无估算",
+                "by_year": {
+                  "2022": 334.29,
+                  "2023": 334.59,
+                  "2024": 334.59,
+                  "2025": 309.49
+                }
+              },
+              "年末运营中供水产能（万吨/日）": {
+                "unit": "万吨/日",
+                "source": "公司年报披露的运营中供水产能",
+                "source_url": "https://www.gdi.com.hk/zh_CN/core-businesses/water-resources",
+                "source_label": "粤海投資年報",
+                "boundary": "公司直接披露·无估算",
+                "by_year": {
+                  "2022": 1589.32,
+                  "2023": 1615.02,
+                  "2024": 1615.02,
+                  "2025": 1659.52
+                }
+              }
+            },
+            "sources": [
+              {
+                "label": "粤海投資 2025 年報",
+                "url": "https://stockn.xueqiu.com/00270/20260424113047.pdf",
+                "page": "業務回顧 · 水資源",
+                "fetched_at": "2026-09-29"
+              },
+              {
+                "label": "粤海投資 2025 中期業績公告",
+                "url": "http://static.cninfo.com.cn/finalpage/2025-08-25/1224573375.PDF",
+                "page": "水資源 · 東深供水項目",
+                "fetched_at": "2026-09-29"
+              },
+              {
+                "label": "粤海投資 2025 三季報點評（東吳證券）",
+                "url": "https://pdf.dfcfw.com/pdf/H3_AP202510281770837025_1.pdf",
+                "page": "水資源業務",
+                "fetched_at": "2026-09-29"
+              },
+              {
+                "label": "粤海投資 2024 中期業績",
+                "url": "https://www.gdi.com.hk/zh_CN/core-businesses/water-resources",
+                "page": "水资源业务回顾",
+                "fetched_at": "2026-09-29"
+              },
+              {
+                "label": "粤海投資 2024 年報",
+                "url": "https://www.gdi.com.hk/zh_CN/core-businesses/water-resources",
+                "page": "水资源 · 东深供水项目",
+                "fetched_at": "2026-09-29"
+              },
+              {
+                "label": "粤海投資 2023 年報",
+                "url": "https://www.gdi.com.hk/zh_CN/core-businesses/water-resources",
+                "page": "水资源 · 东深供水项目",
+                "fetched_at": "2026-09-29"
+              },
+              {
+                "label": "粤海投資 2022 年報",
+                "url": "https://www.gdi.com.hk/zh_CN/core-businesses/water-resources",
+                "page": "水资源 · 东深供水项目",
+                "fetched_at": "2026-09-29"
+              }
+            ],
+            "data_warning": "本图所有数据点均来自公司年报/中期业绩公告披露的实际值，不含任何估算或预测",
+            "boundaries": [
+              "✅ 所有数据点均为公司年报/中期业绩披露的事实值",
+              "❌ 不含任何估算/插值/外推/月度拆分",
+              "📌 对港/深莞供水量：年度 4 年（2022-2025）+ H1 半年累计 2 年（24H1 + 25H1）+ Q3 累计 2 年（24Q3 + 25Q3）",
+              "📌 末产能：年度 3-4 年",
+              "📌 X 轴不强行连续·断点处保留缺口让 Mr. Buffett 自己判断",
+              "📌 趋势判断/未来预测由 Mr. Buffett 自行判断"
+            ],
+            "yoy_summary": {
+              "对港/深莞供水量_yoy_pct": {
+                "2023": -1.78,
+                "2024": -2.85,
+                "2025": -3.17
+              },
+              "comment": "YoY 由事实数据计算·不是估算"
+            }
+          },
+          "note": "✅ 所有数据点均为公司年报/中报披露的原始值·❌ 无任何估算/插值/外推·📌 趋势判断由 Mr. Buffett 自行判断"
+        }
+      ]
+    },
+    {
+      "object_id": "DIVIDEND",
+      "label": "5 年分红率",
+      "source": "上市公司公告（akshare）",
+      "fields": []
+    }
+  ]
+}

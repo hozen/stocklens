@@ -1,0 +1,4555 @@
+{
+  "security": {
+    "id": "00700.HK",
+    "name": "腾讯控股",
+    "ticker": "00700.HK"
+  },
+  "demo": false,
+  "mode": "first_visit",
+  "window": {
+    "label": "近 30 天研究动态",
+    "currentStart": "2026-08-20T08:30:00+00:00",
+    "currentEnd": "2026-09-19T08:30:00+00:00",
+    "lastViewedAt": null
+  },
+  "summary": {
+    "primaryEventCount": 127,
+    "dataChangeCount": 0,
+    "latestUpdatedAt": "2026-12-23T09:17:36.867784+00:00"
+  },
+  "headerText": "近 30 天研究动态：127 个独立事件 · 0 项数据更新",
+  "latestUpdatedText": "2026-12-23 17:17",
+  "materialSummaries": [
+    {
+      "text": "公司披露董事会 / 股东大会相关治理文件。",
+      "eventId": "em:AN202612181832882763",
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/00700/AN202612181832882763.html"
+    }
+  ],
+  "snapshot": {
+    "available": true,
+    "maxFields": 8,
+    "financial": [],
+    "market": [],
+    "actions": [
+      {
+        "fieldId": "dividend",
+        "label": "最近现金分红",
+        "value": "腾讯控股 分红公告：2025末期 每股 5.3 港元/股",
+        "period": null,
+        "asOf": "2026-05-15",
+        "source": "公司公告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      }
+    ],
+    "fields": [
+      {
+        "fieldId": "dividend",
+        "label": "最近现金分红",
+        "value": "腾讯控股 分红公告：2025末期 每股 5.3 港元/股",
+        "period": null,
+        "asOf": "2026-05-15",
+        "source": "公司公告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      }
+    ]
+  },
+  "supportingMaterials": [
+    {
+      "id": "filing",
+      "label": "公司原始披露",
+      "count": 5,
+      "moreCount": 2,
+      "items": [
+        {
+          "eventId": "em:AN202612181832882763",
+          "date": "12-18",
+          "title": "董事会会议决议公告",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/00700/AN202612181832882763.html"
+        },
+        {
+          "eventId": "em:AN202612041832388488",
+          "date": "12-04",
+          "title": "翌日披露报表",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/00700/AN202612041832388488.html"
+        },
+        {
+          "eventId": "em:AN202612041832388491",
+          "date": "12-04",
+          "title": "股份发行人证券变动的月报表2026年11月",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/00700/AN202612041832388491.html"
+        }
+      ]
+    },
+    {
+      "id": "financial",
+      "label": "定期报告",
+      "count": 3,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "local:腾讯控股_00700_2024年报.pdf",
+          "date": "10-20",
+          "title": "年度报告披露",
+          "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0408/2025040800667.pdf"
+        },
+        {
+          "eventId": "local:腾讯控股_2025年报.pdf",
+          "date": "09-21",
+          "title": "年度报告披露",
+          "sourceUrl": "腾讯控股_2025年报.pdf"
+        },
+        {
+          "eventId": "local:腾讯控股_00700_2026年中期报告.pdf",
+          "date": "09-21",
+          "title": "半年度报告披露",
+          "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "label": "相关报道",
+      "count": 99,
+      "moreCount": 96,
+      "items": [
+        {
+          "eventId": "emnews:202612233962341818",
+          "date": "12-24",
+          "title": "科技巨头加码、机器人进实验室，AI制药进入闭环竞速",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612233962341818.html"
+        },
+        {
+          "eventId": "emnews:202612233962335057",
+          "date": "12-24",
+          "title": "恒生指数涨1.63%，百货业板块涨幅居前｜港股收评",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612233962335057.html"
+        },
+        {
+          "eventId": "emnews:202612233962335226",
+          "date": "12-24",
+          "title": "恒指、恒科双双收涨；软件服务大涨，传媒、煤炭上涨，半导体、硬件设备下跌；MINIMAX涨6%，智谱跌近7%",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612233962335226.html"
+        }
+      ]
+    },
+    {
+      "id": "echo",
+      "label": "ABC 材料",
+      "count": 3,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "local:腾讯控股HK_月报_2026年10月.pdf",
+          "date": "11-02",
+          "title": "腾讯控股 2026年10月跟踪月报",
+          "sourceUrl": "腾讯控股HK_月报_2026年10月.pdf"
+        },
+        {
+          "eventId": "local:腾讯控股HK_月报_2026年9月.pdf",
+          "date": "10-12",
+          "title": "腾讯控股 2026年9月跟踪月报",
+          "sourceUrl": "腾讯控股HK_月报_2026年9月.pdf"
+        },
+        {
+          "eventId": "local:腾讯控股HK_月报_2026年8月.pdf",
+          "date": "09-21",
+          "title": "腾讯控股 2026年8月跟踪月报",
+          "sourceUrl": "腾讯控股HK_月报_2026年8月.pdf"
+        }
+      ]
+    }
+  ],
+  "supportingTotal": 110,
+  "excludedMarketTrading": [],
+  "dataUpdates": [],
+  "dataUpdatesHidden": 0,
+  "hotTopics": [
+    {
+      "id": "operations",
+      "name": "经营进展",
+      "eventCount": 2,
+      "sourceCount": 1,
+      "rangeStart": "2026-12-22",
+      "rangeEnd": "2026-12-22",
+      "status": null,
+      "detail": "2 事件 · 1 来源 · 12-22 ~ 12-22"
+    }
+  ],
+  "sourceFilters": [
+    {
+      "id": "all",
+      "name": "全部",
+      "count": 127
+    },
+    {
+      "id": "filing",
+      "name": "公司公告",
+      "count": 4
+    },
+    {
+      "id": "financial",
+      "name": "财报",
+      "count": 3
+    },
+    {
+      "id": "news",
+      "name": "新闻",
+      "count": 117
+    },
+    {
+      "id": "echo",
+      "name": "ABC",
+      "count": 3
+    }
+  ],
+  "timeline": [
+    {
+      "eventId": "emnews:202612233962341818",
+      "clusterId": "emnews:202612233962341818",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "科技巨头加码、机器人进实验室，AI制药进入闭环竞速",
+      "originalTitle": "科技巨头加码、机器人进实验室，AI制药进入闭环竞速",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-24",
+      "publishedAt": "2026-12-23T16:48:31+00:00",
+      "availableAt": "2026-12-23T16:48:31+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.865112+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612233962341818.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612233962335057",
+      "clusterId": "emnews:202612233962335057",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "恒生指数涨1.63%，百货业板块涨幅居前｜港股收评",
+      "originalTitle": "恒生指数涨1.63%，百货业板块涨幅居前｜港股收评",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-24",
+      "publishedAt": "2026-12-23T16:39:31+00:00",
+      "availableAt": "2026-12-23T16:39:31+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.865126+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612233962335057.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612233962335226",
+      "clusterId": "emnews:202612233962335226",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "恒指、恒科双双收涨；软件服务大涨，传媒、煤炭上涨，半导体、硬件设备下跌；MINIMAX涨6%，智谱跌近7%",
+      "originalTitle": "港股收评：恒指、恒科双双收涨；软件服务大涨，传媒、煤炭上涨，半导体、硬件设备下跌；MINIMAX涨6%，智谱跌近7%",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-24",
+      "publishedAt": "2026-12-23T16:20:13+00:00",
+      "availableAt": "2026-12-23T16:20:13+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.865139+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612233962335226.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612233962292147",
+      "clusterId": "emnews:202612233962292147",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "ETF市场日报｜三大指数集体回调，中概互联与港股通互联网主题ETF走强，通信与创业板算力方向走低",
+      "originalTitle": "ETF市场日报｜三大指数集体回调，中概互联与港股通互联网主题ETF走强，通信与创业板算力方向走低",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T15:56:06+00:00",
+      "availableAt": "2026-12-23T15:56:06+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.865153+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612233962292147.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612233962285859",
+      "clusterId": "emnews:202612233962285859",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "AI重塑动力、潜力与竞争力",
+      "originalTitle": "广东经济“换擎”：AI重塑动力、潜力与竞争力",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T15:40:32+00:00",
+      "availableAt": "2026-12-23T15:40:32+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.865166+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612233962285859.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612233962255353",
+      "clusterId": "emnews:202612233962255353",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "港股，集体大涨！",
+      "originalTitle": "港股，集体大涨！",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T14:38:00+00:00",
+      "availableAt": "2026-12-23T14:38:00+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.865181+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612233962255353.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612233962245795",
+      "clusterId": "emnews:202612233962245795",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "3700亿游戏产业正在遭受夹击：短剧抢时间 新游难突围",
+      "originalTitle": "3700亿游戏产业正在遭受夹击：短剧抢时间 新游难突围",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T14:23:54+00:00",
+      "availableAt": "2026-12-23T14:23:54+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.865193+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612233962245795.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612233962246238",
+      "clusterId": "emnews:202612233962246238",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "准备度仅2.3分，香港金管局牵头布局量子金融，汇丰、蚂蚁、IBM中国香港等12家机构携手入局",
+      "originalTitle": "准备度仅2.3分，香港金管局牵头布局量子金融，汇丰、蚂蚁、IBM中国香港等12家机构携手入局",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T14:19:00+00:00",
+      "availableAt": "2026-12-23T14:19:00+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.865252+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://forex.eastmoney.com/a/202612233962246238.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612233962235365",
+      "clusterId": "emnews:202612233962235365",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "腾讯WorkBuddy内置模型已接入Kimi K3.2 Flash",
+      "originalTitle": "腾讯WorkBuddy内置模型已接入Kimi K3.2 Flash",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T13:59:51+00:00",
+      "availableAt": "2026-12-23T13:59:51+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.865265+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612233962235365.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612233962191986",
+      "clusterId": "emnews:202612233962191986",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "两大概念板块，逆市走强",
+      "originalTitle": "两大概念板块，逆市走强",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T12:51:00+00:00",
+      "availableAt": "2026-12-23T12:51:00+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.865277+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612233962191986.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612233962187770",
+      "clusterId": "emnews:202612233962187770",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "港股爆发！腾讯、网易、阿里、美团、京东、百度，集体大涨",
+      "originalTitle": "港股爆发！腾讯、网易、阿里、美团、京东、百度，集体大涨",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T12:27:52+00:00",
+      "availableAt": "2026-12-23T12:27:52+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.865302+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612233962187770.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612233962187934",
+      "clusterId": "emnews:202612233962187934",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "恒生指数上涨2.15%，科网股多数上涨｜港股午评",
+      "originalTitle": "恒生指数上涨2.15%，科网股多数上涨｜港股午评",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T12:22:15+00:00",
+      "availableAt": "2026-12-23T12:22:15+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.865325+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612233962187934.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612233962188345",
+      "clusterId": "emnews:202612233962188345",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "恒指、恒科大涨超2%；传媒、软件、消费、房地产上涨；腾讯、网易、阿里、美团、京东、百度集体上涨；智谱重挫超8%",
+      "originalTitle": "港股午评：恒指、恒科大涨超2%；传媒、软件、消费、房地产上涨；腾讯、网易、阿里、美团、京东、百度集体上涨；智谱重挫超8%",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T12:20:55+00:00",
+      "availableAt": "2026-12-23T12:20:55+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.865353+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612233962188345.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612233962182170",
+      "clusterId": "emnews:202612233962182170",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "腾讯突然大涨6%！港股，飙升，科网股全线拉升",
+      "originalTitle": "腾讯突然大涨6%！港股，飙升，科网股全线拉升",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T11:49:58+00:00",
+      "availableAt": "2026-12-23T11:49:58+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.865376+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612233962182170.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612233962182370",
+      "clusterId": "emnews:202612233962182370",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "港股大型科网股走强 腾讯控股和阿里巴巴均涨超4%",
+      "originalTitle": "港股大型科网股走强 腾讯控股和阿里巴巴均涨超4%",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T11:38:00+00:00",
+      "availableAt": "2026-12-23T11:38:00+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.865400+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612233962182370.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612233962168072",
+      "clusterId": "emnews:202612233962168072",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "恒科大爆发！腾讯涨超6%，美团涨超5%，阿里、网易涨超4%",
+      "originalTitle": "恒科大爆发！腾讯涨超6%，美团涨超5%，阿里、网易涨超4%",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T11:00:01+00:00",
+      "availableAt": "2026-12-23T11:00:01+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.865419+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612233962168072.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612233962167268",
+      "clusterId": "emnews:202612233962167268",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "恒生科技指数盘中涨超3% 腾讯控股涨超6%",
+      "originalTitle": "恒生科技指数盘中涨超3% 腾讯控股涨超6%",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T10:53:37+00:00",
+      "availableAt": "2026-12-23T10:53:37+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.865435+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612233962167268.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612233962157191",
+      "clusterId": "emnews:202612233962157191",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "恒生科技指数上涨3% 腾讯控股涨6%",
+      "originalTitle": "恒生科技指数上涨3% 腾讯控股涨6%",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T10:39:52+00:00",
+      "availableAt": "2026-12-23T10:39:52+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.865451+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612233962157191.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612233962160778",
+      "clusterId": "emnews:202612233962160778",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "港股大型科网股走强，腾讯控股涨幅扩大至5%，阿里巴巴涨逾4%",
+      "originalTitle": "港股大型科网股走强，腾讯控股涨幅扩大至5%，阿里巴巴涨逾4%",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T10:35:54+00:00",
+      "availableAt": "2026-12-23T10:35:54+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.865474+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612233962160778.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612233962153362",
+      "clusterId": "emnews:202612233962153362",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "港股大型科网股走强 腾讯涨幅扩大至5%",
+      "originalTitle": "港股大型科网股走强 腾讯涨幅扩大至5%",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T10:35:24+00:00",
+      "availableAt": "2026-12-23T10:35:24+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.865493+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612233962153362.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612233962156291",
+      "clusterId": "emnews:202612233962156291",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中国客户AI芯片采购承诺最高达220亿美元 腾讯控股(00700)早盘涨超4%",
+      "originalTitle": "中国客户AI芯片采购承诺最高达220亿美元 腾讯控股(00700)早盘涨超4%",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T10:29:00+00:00",
+      "availableAt": "2026-12-23T10:29:00+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.865510+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612233962156291.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612233962143495",
+      "clusterId": "emnews:202612233962143495",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "黄仁勋称英伟达正制定继任计划；“星舰”首次实现两级完整回收",
+      "originalTitle": "黄仁勋称英伟达正制定继任计划；“星舰”首次实现两级完整回收",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T10:23:56+00:00",
+      "availableAt": "2026-12-23T10:23:56+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.865527+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612233962143495.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612233961994568",
+      "clusterId": "emnews:202612233961994568",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "腾讯首个金融 Personal Agent——Rena览财预计 12 月底推出独立 App",
+      "originalTitle": "腾讯首个金融 Personal Agent——Rena览财预计 12 月底推出独立 App",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T09:03:48+00:00",
+      "availableAt": "2026-12-23T09:17:36.865546+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.865546+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612233961994568.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612233961901113",
+      "clusterId": "emnews:202612233961901113",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "AnthropicAI智能体说谎，40%时间试图掩盖作弊证据；SpaceX “星舰”成功实现“一塔双捕”；郑钦文出手AI｜AI早班车",
+      "originalTitle": "AnthropicAI智能体说谎，40%时间试图掩盖作弊证据；SpaceX “星舰”成功实现“一塔双捕”；郑钦文出手AI｜AI早班车",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T08:14:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.865579+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.865579+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612233961901113.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612233961615429",
+      "clusterId": "emnews:202612233961615429",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "受益超跌修复 多家大模型公司股价回升",
+      "originalTitle": "受益超跌修复 多家大模型公司股价回升",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T07:59:14+00:00",
+      "availableAt": "2026-12-23T09:17:36.865598+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.865598+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612233961615429.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612233961666711",
+      "clusterId": "emnews:202612233961666711",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中国游戏产业增长新坐标",
+      "originalTitle": "中国游戏产业增长新坐标",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T07:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.865616+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.865616+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612233961666711.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612233961646962",
+      "clusterId": "emnews:202612233961646962",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "智能体越能干，越需管得好",
+      "originalTitle": "智能体越能干，越需管得好",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T06:01:18+00:00",
+      "availableAt": "2026-12-23T09:17:36.865634+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.865634+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612233961646962.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612233961625977",
+      "clusterId": "emnews:202612233961625977",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "从单点验证到产业共建 智能体支付驶入发展快车道",
+      "originalTitle": "从单点验证到产业共建 智能体支付驶入发展快车道",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T01:07:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.865652+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.865652+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612233961625977.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961608046",
+      "clusterId": "emnews:202612223961608046",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "科技股，利空突袭！",
+      "originalTitle": "科技股，利空突袭！",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T23:41:16+00:00",
+      "availableAt": "2026-12-23T09:17:36.865670+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.865670+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961608046.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961602382",
+      "clusterId": "emnews:202612223961602382",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "12月22日南向资金净卖出14.08亿港元",
+      "originalTitle": "12月22日南向资金净卖出14.08亿港元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T23:07:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.865689+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.865689+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961602382.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961599086",
+      "clusterId": "emnews:202612223961599086",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "3只股近一个月首次上榜港股通成交活跃榜",
+      "originalTitle": "3只股近一个月首次上榜港股通成交活跃榜",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T23:05:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.865712+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.865712+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961599086.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961567016",
+      "clusterId": "emnews:202612223961567016",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "14.5倍！DeepSeek营收爆发，国产大模型不靠堆用户赚钱了？",
+      "originalTitle": "14.5倍！DeepSeek营收爆发，国产大模型不靠堆用户赚钱了？",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T22:21:52+00:00",
+      "availableAt": "2026-12-23T09:17:36.865733+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.865733+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961567016.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961550682",
+      "clusterId": "emnews:202612223961550682",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "每经热评丨笃行2026·企业家画像① 马化腾：大船补漏，迎浪而上",
+      "originalTitle": "每经热评丨笃行2026·企业家画像① 马化腾：大船补漏，迎浪而上",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T22:01:37+00:00",
+      "availableAt": "2026-12-23T09:17:36.865751+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.865751+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961550682.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961550821",
+      "clusterId": "emnews:202612223961550821",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "晚间重大事件汇总",
+      "originalTitle": "晚间重大事件汇总",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T21:57:15+00:00",
+      "availableAt": "2026-12-23T09:17:36.865780+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.865780+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961550821.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961512467",
+      "clusterId": "emnews:202612223961512467",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "把握扩内需着力点变化与经济持续向新的投资机会",
+      "originalTitle": "把握扩内需着力点变化与经济持续向新的投资机会",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T21:30:03+00:00",
+      "availableAt": "2026-12-23T09:17:36.865806+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.865806+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961512467.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961479646",
+      "clusterId": "emnews:202612223961479646",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "成立专家小组，香港为何加快构筑量子金融防线？",
+      "originalTitle": "成立专家小组，香港为何加快构筑量子金融防线？",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T20:40:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.865830+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.865830+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612223961479646.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961443258",
+      "clusterId": "emnews:202612223961443258",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "国内云计算服务商加速后量子密码迁移",
+      "originalTitle": "国内云计算服务商加速后量子密码迁移",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T20:12:44+00:00",
+      "availableAt": "2026-12-23T09:17:36.865850+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.865850+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961443258.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961438964",
+      "clusterId": "emnews:202612223961438964",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "南向资金追踪｜净卖出约14亿港元 减持中芯国际及腾讯加仓MINIMAX",
+      "originalTitle": "南向资金追踪｜净卖出约14亿港元 减持中芯国际及腾讯加仓MINIMAX",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T20:00:49+00:00",
+      "availableAt": "2026-12-23T09:17:36.865869+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.865869+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961438964.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961416667",
+      "clusterId": "emnews:202612223961416667",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "华为、阿里、腾讯等同台竞速，AI金融落地考验从模型转向业务闭环",
+      "originalTitle": "华为、阿里、腾讯等同台竞速，AI金融落地考验从模型转向业务闭环",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T19:37:29+00:00",
+      "availableAt": "2026-12-23T09:17:36.865891+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.865891+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961416667.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961388146",
+      "clusterId": "emnews:202612223961388146",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "腾讯WorkBuddy 11月多端访问量1.94亿次",
+      "originalTitle": "腾讯WorkBuddy 11月多端访问量1.94亿次",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T19:15:58+00:00",
+      "availableAt": "2026-12-23T09:17:36.865927+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.865927+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961388146.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961367761",
+      "clusterId": "emnews:202612223961367761",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "晚报丨美国会通过芯片出口管制法案，机构下调英伟达2027年高端GPU出货量；2027年DRAM或供过于求；Anthropic放缓前沿AI研发承诺遭质疑；京东宣布向追觅科技注资",
+      "originalTitle": "晚报丨美国会通过芯片出口管制法案，机构下调英伟达2027年高端GPU出货量；2027年DRAM或供过于求；Anthropic放缓前沿AI研发承诺遭质疑；京东宣布向追觅科技注资",
+      "summary": "公司披露经营进展相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T18:39:26+00:00",
+      "availableAt": "2026-12-23T09:17:36.865962+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.865962+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://hk.eastmoney.com/a/202612223961367761.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "operations"
+      ],
+      "topics": [
+        {
+          "id": "operations",
+          "name": "经营进展"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612223961353390",
+      "clusterId": "emnews:202612223961353390",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "腾讯WorkBuddy月访问量近2亿",
+      "originalTitle": "腾讯WorkBuddy月访问量近2亿",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T18:11:22+00:00",
+      "availableAt": "2026-12-23T09:17:36.865989+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.865989+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961353390.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961331587",
+      "clusterId": "emnews:202612223961331587",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "腾讯首个金融Personal Agent将于12月底推出",
+      "originalTitle": "腾讯首个金融Personal Agent将于12月底推出",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T17:43:04+00:00",
+      "availableAt": "2026-12-23T09:17:36.866013+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.866013+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961331587.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961335035",
+      "clusterId": "emnews:202612223961335035",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "南向资金今日净卖出约14亿港元 中芯国际遭卖出居前",
+      "originalTitle": "南向资金今日净卖出约14亿港元 中芯国际遭卖出居前",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T17:39:58+00:00",
+      "availableAt": "2026-12-23T09:17:36.866036+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.866036+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961335035.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961327036",
+      "clusterId": "emnews:202612223961327036",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "南向资金净卖逾14亿港元 净买入MINIMAX-W近3亿港元",
+      "originalTitle": "南向资金净卖逾14亿港元 净买入MINIMAX-W近3亿港元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T17:38:16+00:00",
+      "availableAt": "2026-12-23T09:17:36.866064+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.866064+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://stock.eastmoney.com/a/202612223961327036.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961303325",
+      "clusterId": "emnews:202612223961303325",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "DeepSeek营收增至14.5倍，国产大模型商业化加速",
+      "originalTitle": "DeepSeek营收增至14.5倍，国产大模型商业化加速",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T16:54:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.866085+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.866085+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961303325.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961301817",
+      "clusterId": "emnews:202612223961301817",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "大船补漏，迎浪而上",
+      "originalTitle": "马化腾：大船补漏，迎浪而上",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T16:52:53+00:00",
+      "availableAt": "2026-12-23T09:17:36.866112+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.866112+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961301817.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961293471",
+      "clusterId": "emnews:202612223961293471",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "腾讯混元Hy4发布后，披露金融场景应用最新进展",
+      "originalTitle": "腾讯混元Hy4发布后，披露金融场景应用最新进展",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T16:47:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.866138+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.866138+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961293471.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961274414",
+      "clusterId": "emnews:202612223961274414",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "学的慢就不用学了，电脑都可以不用学了",
+      "originalTitle": "学的慢就不用学了，电脑都可以不用学了",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T16:14:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.866175+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.866175+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961274414.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961237163",
+      "clusterId": "emnews:202612223961237163",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "腾讯等入股测测App",
+      "originalTitle": "腾讯等入股测测App",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-22T15:47:16+00:00",
+      "availableAt": "2026-12-23T09:17:36.866195+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.866195+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961237163.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961236767",
+      "clusterId": "emnews:202612223961236767",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "英特尔获中国科技巨头超200万颗AI芯片采购承诺 潜在订单价值最高220亿美元",
+      "originalTitle": "英特尔获中国科技巨头超200万颗AI芯片采购承诺 潜在订单价值最高220亿美元",
+      "summary": "公司披露经营进展相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-22T15:44:41+00:00",
+      "availableAt": "2026-12-23T09:17:36.866217+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.866217+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961236767.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "operations"
+      ],
+      "topics": [
+        {
+          "id": "operations",
+          "name": "经营进展"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612223961228332",
+      "clusterId": "emnews:202612223961228332",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "笃行2026·企业家画像① | 马化腾：大船补漏，迎浪而上",
+      "originalTitle": "笃行2026·企业家画像① | 马化腾：大船补漏，迎浪而上",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-22T15:26:45+00:00",
+      "availableAt": "2026-12-23T09:17:36.866239+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.866239+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961228332.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961218388",
+      "clusterId": "emnews:202612223961218388",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "股份回购公告",
+      "originalTitle": "港股一年回购1492亿港元：腾讯324亿蝉联第一、友邦、小米紧随，408家公司参与创纪录",
+      "summary": "公司披露股份回购相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-22T15:04:58+00:00",
+      "availableAt": "2026-12-23T09:17:36.866259+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.866259+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://hk.eastmoney.com/a/202612223961218388.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612223961205385",
+      "clusterId": "emnews:202612223961205385",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "腾讯混元发布Hy Image3.5 支撑精准可控的专业创作工作流",
+      "originalTitle": "腾讯混元发布Hy Image3.5 支撑精准可控的专业创作工作流",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-22T14:43:17+00:00",
+      "availableAt": "2026-12-23T09:17:36.866281+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.866281+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961205385.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961192137",
+      "clusterId": "emnews:202612223961192137",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "2026届清华大学毕业生就业数据出炉",
+      "originalTitle": "2026届清华大学毕业生就业数据出炉",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-22T14:29:34+00:00",
+      "availableAt": "2026-12-23T09:17:36.866301+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.866301+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961192137.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223960864433",
+      "clusterId": "emnews:202612223960864433",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "早报丨美众议院通过芯片出口管制法案；英伟达承诺加强监管并保持AI领先；Anthropic发布Claude 5.6系列模型，OpenAI推出Voyager计划",
+      "originalTitle": "早报丨美众议院通过芯片出口管制法案；英伟达承诺加强监管并保持AI领先；Anthropic发布Claude 5.6系列模型，OpenAI推出Voyager计划",
+      "summary": "公司披露监管或诉讼相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-22T08:30:21+00:00",
+      "availableAt": "2026-12-23T09:17:36.866325+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.866325+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://hk.eastmoney.com/a/202612223960864433.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "regulation_litigation"
+      ],
+      "topics": [
+        {
+          "id": "regulation_litigation",
+          "name": "监管与诉讼"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612223960863153",
+      "clusterId": "emnews:202612223960863153",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "昨夜，硅谷杀疯了！OpenAI、Claude正面开打；黄仁勋内部信致歉；甲骨文豪赌AI，高管周工时100小时，部分高层还想裁4万人｜AI早班车",
+      "originalTitle": "昨夜，硅谷杀疯了！OpenAI、Claude正面开打；黄仁勋内部信致歉；甲骨文豪赌AI，高管周工时100小时，部分高层还想裁4万人｜AI早班车",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-22T08:22:06+00:00",
+      "availableAt": "2026-12-23T09:17:36.866358+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.866358+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223960863153.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223960831014",
+      "clusterId": "emnews:202612223960831014",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "科技早报 | 卸任钉钉CEO半年后陈航再创业；多名百万粉丝吃播网红因违规被禁言",
+      "originalTitle": "科技早报 | 卸任钉钉CEO半年后陈航再创业；多名百万粉丝吃播网红因违规被禁言",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-22T08:05:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.866396+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.866396+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223960831014.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223960633247",
+      "clusterId": "emnews:202612223960633247",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "LPR连续19个月“按兵不动”；黄仁勋发表致英伟达员工年终信｜21早新闻",
+      "originalTitle": "LPR连续19个月“按兵不动”；黄仁勋发表致英伟达员工年终信｜21早新闻",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-22T07:20:18+00:00",
+      "availableAt": "2026-12-23T09:17:36.866419+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.866419+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://forex.eastmoney.com/a/202612223960633247.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223960632974",
+      "clusterId": "emnews:202612223960632974",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "美股三大指数集体收涨 中概股新能源车企大涨",
+      "originalTitle": "美股三大指数集体收涨 中概股新能源车企大涨",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-22T07:12:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.866441+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.866441+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223960632974.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213960577419",
+      "clusterId": "emnews:202612213960577419",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "苹果、OpenAI等加速布局智能体 端侧AI落地提速",
+      "originalTitle": "苹果、OpenAI等加速布局智能体 端侧AI落地提速",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-22T00:10:08+00:00",
+      "availableAt": "2026-12-23T09:17:36.866462+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.866462+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213960577419.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213960551139",
+      "clusterId": "emnews:202612213960551139",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "美股集体上涨，Anthropic大跌5%；国家发改委最新发声；宜信公司实控人等多人被批准逮捕；中金公司报警，警方通报丨每经晚参",
+      "originalTitle": "美股集体上涨，Anthropic大跌5%；国家发改委最新发声；宜信公司实控人等多人被批准逮捕；中金公司报警，警方通报丨每经晚参",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T22:39:11+00:00",
+      "availableAt": "2026-12-23T09:17:36.866504+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.866504+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213960551139.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213960513780",
+      "clusterId": "emnews:202612213960513780",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "量子计算会破解银行密码吗？香港金管局牵头，银行业提前“备战”",
+      "originalTitle": "量子计算会破解银行密码吗？香港金管局牵头，银行业提前“备战”",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T21:53:18+00:00",
+      "availableAt": "2026-12-23T09:17:36.866526+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.866526+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://forex.eastmoney.com/a/202612213960513780.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213960510472",
+      "clusterId": "emnews:202612213960510472",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "晚间重大事件汇总",
+      "originalTitle": "晚间重大事件汇总",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T21:40:09+00:00",
+      "availableAt": "2026-12-23T09:17:36.866544+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.866544+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213960510472.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213960508273",
+      "clusterId": "emnews:202612213960508273",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "基于企微私有化底座，广开投资打造首个全国产化AI办公示范",
+      "originalTitle": "基于企微私有化底座，广开投资打造首个全国产化AI办公示范",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T21:35:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.866562+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.866562+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213960508273.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213960449416",
+      "clusterId": "emnews:202612213960449416",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "12月21日南向资金净买入13.51亿港元",
+      "originalTitle": "12月21日南向资金净买入13.51亿港元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T20:52:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.866581+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.866581+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213960449416.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213960443689",
+      "clusterId": "emnews:202612213960443689",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "南向资金今日净买入13.51亿港元，盈富基金净买入10.39亿港元",
+      "originalTitle": "南向资金今日净买入13.51亿港元，盈富基金净买入10.39亿港元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T20:46:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.866600+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.866600+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213960443689.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213960436981",
+      "clusterId": "emnews:202612213960436981",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "快手-W近一个月首次现身港股通成交活跃榜 净卖出2.45亿港元",
+      "originalTitle": "快手-W近一个月首次现身港股通成交活跃榜 净卖出2.45亿港元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T20:43:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.866631+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.866631+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213960436981.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213960398449",
+      "clusterId": "emnews:202612213960398449",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "南向资金追踪｜净买入超13亿港元 加仓建行及MINIMAX抛售腾讯",
+      "originalTitle": "南向资金追踪｜净买入超13亿港元 加仓建行及MINIMAX抛售腾讯",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T19:53:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.866650+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.866650+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213960398449.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213960379331",
+      "clusterId": "emnews:202612213960379331",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中国游戏产业的增长新坐标",
+      "originalTitle": "3714亿元新高背后：中国游戏产业的增长新坐标",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T19:33:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.866670+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.866670+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213960379331.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213961077221",
+      "clusterId": "emnews:202612213961077221",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "深圳诞生“创新一环”，宝安如何真正“入圈”？",
+      "originalTitle": "深圳诞生“创新一环”，宝安如何真正“入圈”？",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T18:39:48+00:00",
+      "availableAt": "2026-12-23T09:17:36.866693+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.866693+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213961077221.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213960327225",
+      "clusterId": "emnews:202612213960327225",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "晚报丨美银称网安市场规模五年翻倍；韩国启动股市稳定基金；传奇大空头“剑指”AI热潮；Anthropic今日加入纳指，“弃用Claude”运动席卷全网",
+      "originalTitle": "晚报丨美银称网安市场规模五年翻倍；韩国启动股市稳定基金；传奇大空头“剑指”AI热潮；Anthropic今日加入纳指，“弃用Claude”运动席卷全网",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T18:35:04+00:00",
+      "availableAt": "2026-12-23T09:17:36.866711+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.866711+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://hk.eastmoney.com/a/202612213960327225.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213960324579",
+      "clusterId": "emnews:202612213960324579",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "把效率交给AI后，企业重答“要做什么”",
+      "originalTitle": "游戏产业年会：把效率交给AI后，企业重答“要做什么”",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T18:33:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.866730+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.866730+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213960324579.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213960309666",
+      "clusterId": "emnews:202612213960309666",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "Hy4.1 flash 开放公测",
+      "originalTitle": "腾讯混元：Hy4.1 flash 开放公测",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T18:05:21+00:00",
+      "availableAt": "2026-12-23T09:17:36.866748+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.866748+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213960309666.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213960305156",
+      "clusterId": "emnews:202612213960305156",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "南向资金丨腾讯控股逆势遭净卖出13.77亿港元",
+      "originalTitle": "南向资金丨腾讯控股逆势遭净卖出13.77亿港元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T17:42:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.866779+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.866779+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213960305156.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213960291914",
+      "clusterId": "emnews:202612213960291914",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "南向资金净买近14亿港元 净买入盈富基金逾10亿港元",
+      "originalTitle": "南向资金净买近14亿港元 净买入盈富基金逾10亿港元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T17:36:23+00:00",
+      "availableAt": "2026-12-23T09:17:36.866798+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.866798+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://stock.eastmoney.com/a/202612213960291914.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612181832882763",
+      "clusterId": "em:AN202612181832882763",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "董事会会议决议公告",
+      "originalTitle": "[董事會召開日期] 公告 - 董事会",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-18T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.867717+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.867717+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/00700/AN202612181832882763.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202612041832388491",
+      "clusterId": "em:AN202612041832388491",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "股份发行人证券变动的月报表2026年11月",
+      "originalTitle": "[月報表] 股份发行人证券变动的月报表2026年11月",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-04",
+      "publishedAt": "2026-12-04T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.867763+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.867763+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/00700/AN202612041832388491.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612041832388488",
+      "clusterId": "em:AN202612041832388488",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "翌日披露报表",
+      "originalTitle": "[其他] 翌日披露报表",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-04",
+      "publishedAt": "2026-12-04T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.867739+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.867739+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/00700/AN202612041832388488.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202611181831823688",
+      "clusterId": "em:AN202611181831823688",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "截至二零二六年九月三十日止三个月及九个月业绩公布",
+      "originalTitle": "[季度業績] 截至二零二六年九月三十日止三个月及九个月业绩公布",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-18",
+      "publishedAt": "2026-11-18T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.867784+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.867784+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/00700/AN202611181831823688.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    }
+  ],
+  "newBoundaryIndex": null,
+  "importantUpdates": [
+    {
+      "eventId": "em:AN202611181831823688",
+      "title": "截至二零二六年九月三十日止三个月及九个月业绩公布",
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/00700/AN202611181831823688.html",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "date": "11-18"
+    }
+  ],
+  "recentReports": [],
+  "topicNames": {
+    "financial_results": "业绩披露",
+    "buyback_dividend": "回购与分红",
+    "governance": "公司治理",
+    "equity_incentive": "股权激励与员工持股",
+    "capital_operations": "融资与资本运作",
+    "operations": "经营进展",
+    "regulation_litigation": "监管与诉讼",
+    "management_communication": "管理层沟通"
+  },
+  "sourceNames": {
+    "filing": "公司公告",
+    "financial": "财报",
+    "call": "业绩会",
+    "echo": "ABC",
+    "report": "研报",
+    "news": "新闻",
+    "repost": "转载"
+  },
+  "filters": {
+    "topic": null,
+    "source": null
+  },
+  "icp": {
+    "title": "公司 ICP",
+    "subtitle": "信息与事实画像",
+    "subtitleEn": "Company Information & Context Profile",
+    "sections": [
+      {
+        "id": "icp-overview",
+        "no": 1,
+        "kind": "overview",
+        "title": "公司与披露概览",
+        "facts": [
+          {
+            "k": "证券",
+            "v": "00700.HK 腾讯控股"
+          },
+          {
+            "k": "市场",
+            "v": "港股"
+          },
+          {
+            "k": "本窗口",
+            "v": "127 个独立事件 · 0 项数据更新"
+          },
+          {
+            "k": "最近更新",
+            "v": "2026-12-23 17:17"
+          }
+        ],
+        "boundary": [
+          "本页仅按公司公告与定期报告披露的事实进行组织，不含评级、目标价、买卖建议、收益预测、护城河判断、资本配置判断或“1 美元测试”结论。",
+          "未披露的字段仅显示「公司未单独披露」，不做推断。"
+        ]
+      },
+      {
+        "id": "icp-tencent-long-term",
+        "no": 2,
+        "kind": "tencent_long_term_tracking",
+        "title": "长期业务跟踪",
+        "blocks": [
+          {
+            "id": "lt-social-content",
+            "title": "1. 社交与内容生态",
+            "rows": [
+              {
+                "label": "微信及 WeChat 合并月活",
+                "category": null,
+                "cells": [
+                  {
+                    "period": "2025-06-30",
+                    "is_missing": false,
+                    "display": "1411",
+                    "value": 1411,
+                    "unit": "百万账户",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": "主席報告 p.6（經營資料表）"
+                  },
+                  {
+                    "period": "2026-03-31",
+                    "is_missing": false,
+                    "display": "1432",
+                    "value": 1432,
+                    "unit": "百万账户",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": "主席報告 p.6（經營資料表）"
+                  },
+                  {
+                    "period": "2026-06-30",
+                    "is_missing": false,
+                    "display": "1439",
+                    "value": 1439,
+                    "unit": "百万账户",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": "主席報告 p.6（經營資料表）"
+                  }
+                ],
+                "boundary_note": null,
+                "period_change": {
+                  "from": "2025-06-30",
+                  "to": "2026-06-30",
+                  "change_pct": 2,
+                  "change_dir": "up"
+                }
+              },
+              {
+                "label": "QQ 移动终端月活",
+                "category": null,
+                "cells": [
+                  {
+                    "period": "2025-06-30",
+                    "is_missing": false,
+                    "display": "532",
+                    "value": 532,
+                    "unit": "百万账户",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": "主席報告 p.6（經營資料表）"
+                  },
+                  {
+                    "period": "2026-03-31",
+                    "is_missing": false,
+                    "display": "516",
+                    "value": 516,
+                    "unit": "百万账户",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": "主席報告 p.6（經營資料表）"
+                  },
+                  {
+                    "period": "2026-06-30",
+                    "is_missing": false,
+                    "display": "520",
+                    "value": 520,
+                    "unit": "百万账户",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": "主席報告 p.6（經營資料表）"
+                  }
+                ],
+                "boundary_note": null,
+                "period_change": {
+                  "from": "2025-06-30",
+                  "to": "2026-06-30",
+                  "change_pct": -2,
+                  "change_dir": "down"
+                }
+              },
+              {
+                "label": "收费增值服务订阅会员数（季度日均）",
+                "category": null,
+                "cells": [
+                  {
+                    "period": "2025-06-30",
+                    "is_missing": false,
+                    "display": "264",
+                    "value": 264,
+                    "unit": "百万账户",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": "主席報告 p.6（收費增值服務訂閱會員數，季度日均值）"
+                  },
+                  {
+                    "period": "2026-03-31",
+                    "is_missing": false,
+                    "display": "266",
+                    "value": 266,
+                    "unit": "百万账户",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": "主席報告 p.6（收費增值服務訂閱會員數，季度日均值）"
+                  },
+                  {
+                    "period": "2026-06-30",
+                    "is_missing": false,
+                    "display": "259",
+                    "value": 259,
+                    "unit": "百万账户",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": "主席報告 p.6（收費增值服務訂閱會員數，季度日均值）"
+                  }
+                ],
+                "boundary_note": null,
+                "period_change": {
+                  "from": "2025-06-30",
+                  "to": "2026-06-30",
+                  "change_pct": -2,
+                  "change_dir": "down"
+                }
+              },
+              {
+                "label": "视频号用户使用时长",
+                "category": null,
+                "cells": [
+                  {
+                    "period": "2026 Q2",
+                    "is_missing": false,
+                    "display": ">20% 同比",
+                    "value": ">20% 同比",
+                    "unit": "% 同比",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": "主席報告 p.7（視頻號二零二六年第二季的總用戶使用時長同比增長超過20%）"
+                  }
+                ],
+                "boundary_note": null,
+                "period_change": {
+                  "from": "2025 Q2",
+                  "to": "2026 Q2",
+                  "change_pct": 20,
+                  "change_dir": "up",
+                  "note": "定性表述，无具体数值"
+                }
+              }
+            ],
+            "chain_note": "微信、QQ、视频号/小程序/公众号未混口径；使用时长以视频号单独披露为准。"
+          },
+          {
+            "id": "lt-games",
+            "title": "2. 游戏",
+            "rows": [
+              {
+                "label": "本土市场游戏收入（2026 Q2）",
+                "category": null,
+                "cells": [
+                  {
+                    "period": "2026 Q2",
+                    "is_missing": false,
+                    "display": "47300",
+                    "value": 47300,
+                    "unit": "人民币百万元",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": "管理層討論及分析 p.10（本土市場遊戲收入同比增長17%至人民幣473億元）"
+                  }
+                ],
+                "boundary_note": null,
+                "period_change": {
+                  "from": "2025 Q2",
+                  "to": "2026 Q2",
+                  "change_pct": 17,
+                  "change_dir": "up",
+                  "note": "同比 +17%（公司直接披露）"
+                }
+              },
+              {
+                "label": "国际市场游戏收入（2026 Q2）",
+                "category": null,
+                "cells": [
+                  {
+                    "period": "2026 Q2",
+                    "is_missing": false,
+                    "display": "18600",
+                    "value": 18600,
+                    "unit": "人民币百万元",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": "管理層討論及分析 p.10（國際市場遊戲收入人民幣186億元，按固定匯率計算同比增長4%）"
+                  }
+                ],
+                "boundary_note": null,
+                "period_change": {
+                  "from": "2025 Q2",
+                  "to": "2026 Q2",
+                  "change_pct": -0.8,
+                  "change_dir": "down",
+                  "note": "同比 -0.8%（固定汇率 +4%）"
+                }
+              },
+              {
+                "label": "本土市场游戏收入（2025 年报口径）",
+                "category": null,
+                "cells": [
+                  {
+                    "period": "2025",
+                    "is_missing": false,
+                    "display": "1642",
+                    "value": 1642,
+                    "unit": "人民币亿元",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "annual_reports_2025/腾讯控股_2025年报.pdf",
+                    "source_page": "2025年管理層討論及分析 p.2（本土市場遊戲收入為人民幣1,642億元，同比增長18%）"
+                  }
+                ],
+                "boundary_note": null,
+                "period_change": {
+                  "from": "2024",
+                  "to": "2025",
+                  "change_pct": 18,
+                  "change_dir": "up"
+                }
+              },
+              {
+                "label": "国际市场游戏收入（2025 年报口径）",
+                "category": null,
+                "cells": [
+                  {
+                    "period": "2025",
+                    "is_missing": false,
+                    "display": "774",
+                    "value": 774,
+                    "unit": "人民币亿元",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "annual_reports_2025/腾讯控股_2025年报.pdf",
+                    "source_page": "2025年管理層討論及分析 p.2（國際市場遊戲收入為人民幣774億元，同比增長33%，按固定匯率計算為32%）"
+                  }
+                ],
+                "boundary_note": null,
+                "period_change": {
+                  "from": "2024",
+                  "to": "2025",
+                  "change_pct": 33,
+                  "change_dir": "up",
+                  "note": "按固定汇率计算 +32%"
+                }
+              },
+              {
+                "label": "2026 Q2 重点长青游戏",
+                "category": null,
+                "cells": [
+                  {
+                    "period": "2026 Q2",
+                    "is_missing": false,
+                    "display": "《三角洲行动》《无畏契约》《无畏契约：源能行动》《洛克王国：世界》（中国新手游按平均日活与流水双第一）",
+                    "value": "《三角洲行动》《无畏契约》《无畏契约：源能行动》《洛克王国：世界》（中国新手游按平均日活与流水双第一）",
+                    "unit": "事实",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": "主席報告 p.7（本土長青遊戲《三角洲行動》及《無畏契約》平均日活躍賬戶數 Q2 創新高；《洛克王國：世界》按 DAU 和流水雙第一）"
+                  }
+                ],
+                "boundary_note": null,
+                "period_change": null
+              },
+              {
+                "label": "Miniclip《Arrows – Puzzle Escape》",
+                "category": null,
+                "cells": [
+                  {
+                    "period": "2026 Q2",
+                    "is_missing": false,
+                    "display": "二零二六年第二季全球下载量最高的手游（Sensor Tower 第三方数据）",
+                    "value": "二零二六年第二季全球下载量最高的手游（Sensor Tower 第三方数据）",
+                    "unit": "事实",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": "主席報告 p.7（Miniclip 旗下《Arrows – Puzzle Escape》Q2 全球下載量最高的手遊）"
+                  }
+                ],
+                "boundary_note": null,
+                "period_change": null
+              }
+            ],
+            "boundary_note": "递延收入/合同负债 公司未单独披露海外游戏分部数据；流水估算为第三方（Sensor Tower）信息，不替代公司披露。"
+          },
+          {
+            "id": "lt-ads-fintech",
+            "title": "3. 广告与支付/金融科技",
+            "rows": [
+              {
+                "label": "营销服务收入（2026 Q2）",
+                "category": null,
+                "cells": [
+                  {
+                    "period": "2026 Q2",
+                    "is_missing": false,
+                    "display": "43565",
+                    "value": 43565,
+                    "unit": "人民币百万元",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": "管理層討論及分析 p.10（營銷服務業務二零二六年第二季的收入同比增長22%至人民幣436億元）"
+                  }
+                ],
+                "boundary_note": null,
+                "period_change": {
+                  "from": "2025 Q2",
+                  "to": "2026 Q2",
+                  "change_pct": 22,
+                  "change_dir": "up",
+                  "note": "同比 +22%（公司直接披露）"
+                }
+              },
+              {
+                "label": "金融科技及企业服务收入（2026 Q2）",
+                "category": null,
+                "cells": [
+                  {
+                    "period": "2026 Q2",
+                    "is_missing": false,
+                    "display": "60286",
+                    "value": 60286,
+                    "unit": "人民币百万元",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": "管理層討論及分析 p.10（金融科技及企業服務業務 Q2 收入同比增長9%至人民幣603億元）"
+                  }
+                ],
+                "boundary_note": null,
+                "period_change": {
+                  "from": "2025 Q2",
+                  "to": "2026 Q2",
+                  "change_pct": 9,
+                  "change_dir": "up",
+                  "note": "同比 +9%（公司直接披露）"
+                }
+              },
+              {
+                "label": "营销服务收入（2025 年报口径）",
+                "category": null,
+                "cells": [
+                  {
+                    "period": "2025",
+                    "is_missing": false,
+                    "display": "1450",
+                    "value": 1450,
+                    "unit": "人民币亿元",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "annual_reports_2025/腾讯控股_2025年报.pdf",
+                    "source_page": "2025年管理層討論及分析 p.2（營銷服務2025年收入同比增長19%至人民幣1,450億元）"
+                  }
+                ],
+                "boundary_note": null,
+                "period_change": {
+                  "from": "2024",
+                  "to": "2025",
+                  "change_pct": 19,
+                  "change_dir": "up"
+                }
+              },
+              {
+                "label": "金融科技及企业服务收入（2025 年报口径）",
+                "category": null,
+                "cells": [
+                  {
+                    "period": "2025",
+                    "is_missing": false,
+                    "display": "2294",
+                    "value": 2294,
+                    "unit": "人民币亿元",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "annual_reports_2025/腾讯控股_2025年报.pdf",
+                    "source_page": "2025年管理層討論及分析 p.2（金融科技及企業服務業務2025年收入同比增長8%至人民幣2,294億元）"
+                  }
+                ],
+                "boundary_note": null,
+                "period_change": {
+                  "from": "2024",
+                  "to": "2025",
+                  "change_pct": 8,
+                  "change_dir": "up"
+                }
+              },
+              {
+                "label": "腾讯营销 AIM+（AI 智能投放矩阵）",
+                "category": null,
+                "cells": [
+                  {
+                    "period": "2026 H1",
+                    "is_missing": false,
+                    "display": "升级智能投放产品矩阵腾讯营销 AIM+，为微信小店及短剧广告主提供 AI 驱动的端到端投放能力",
+                    "value": "升级智能投放产品矩阵腾讯营销 AIM+，为微信小店及短剧广告主提供 AI 驱动的端到端投放能力",
+                    "unit": "事实",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": "主席報告 p.7（騰訊營銷AIM+）"
+                  }
+                ],
+                "boundary_note": null,
+                "period_change": null
+              }
+            ],
+            "boundary_note": "收入变化不自动解释为用户增长或变现效率变化（除非有对应事实）；具体用户/支付笔数公司未单独披露。"
+          },
+          {
+            "id": "lt-cloud-enterprise",
+            "title": "4. 云与企业服务",
+            "rows": [
+              {
+                "label": "企业服务收入增速（2025）",
+                "category": null,
+                "cells": [
+                  {
+                    "period": "2025",
+                    "is_missing": false,
+                    "display": "接近 20%",
+                    "value": "接近 20%",
+                    "unit": "% 同比",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "annual_reports_2025/腾讯控股_2025年报.pdf",
+                    "source_page": "2025年管理層討論及分析 p.2（企業服務收入同比增長接近20%）"
+                  }
+                ],
+                "boundary_note": null,
+                "period_change": null
+              },
+              {
+                "label": "腾讯云业务规模化盈利（2025）",
+                "category": null,
+                "cells": [
+                  {
+                    "period": "2025",
+                    "is_missing": false,
+                    "display": "腾讯云实现规模化盈利，受益于企业 AI 需求上升、PaaS/SaaS 产品贡献增长、供应链优化",
+                    "value": "腾讯云实现规模化盈利，受益于企业 AI 需求上升、PaaS/SaaS 产品贡献增长、供应链优化",
+                    "unit": "事实",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "annual_reports_2025/腾讯控股_2025年报.pdf",
+                    "source_page": "2025年業務回顧 p.3（騰訊云）"
+                  }
+                ],
+                "boundary_note": null,
+                "period_change": null
+              },
+              {
+                "label": "云业务收入增速（2026 Q2）",
+                "category": null,
+                "cells": [
+                  {
+                    "period": "2026 Q2",
+                    "is_missing": false,
+                    "display": "企業服務收入增長主要受我們的云服務收入增長所驅動，得益於 AI 相關服務需求上升、持續拓展國際市場",
+                    "value": "企業服務收入增長主要受我們的云服務收入增長所驅動，得益於 AI 相關服務需求上升、持續拓展國際市場",
+                    "unit": "事实",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": "管理層討論及分析 p.10（企業服務）"
+                  }
+                ],
+                "boundary_note": null,
+                "period_change": null
+              }
+            ],
+            "boundary_note": "云业务独立利润/经营利润率公司未单独披露；AI 云产品、模型服务客户合同未单独披露。"
+          },
+          {
+            "id": "lt-ai-agent",
+            "title": "5. AI / Agent",
+            "rows": [
+              {
+                "label": "Hy3 正式版（混元大模型）",
+                "category": "产品事实",
+                "cells": [
+                  {
+                    "period": "2026-07",
+                    "is_missing": false,
+                    "display": "发布 Hy3 正式版，性能较 Hy3 preview 提升；按 OpenRouter 词元消耗量持续位列全球前三（自 2026-07-07 起）",
+                    "value": "发布 Hy3 正式版，性能较 Hy3 preview 提升；按 OpenRouter 词元消耗量持续位列全球前三（自 2026-07-07 起）",
+                    "unit": null,
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": "主席報告 p.7（Hy3 正式版）"
+                  }
+                ],
+                "boundary_note": null,
+                "period_change": null
+              },
+              {
+                "label": "WorkBuddy（AI 办公智能体）",
+                "category": "产品事实",
+                "cells": [
+                  {
+                    "period": "2026 H1",
+                    "is_missing": false,
+                    "display": "AI 办公效率服务 WorkBuddy 实现了突破性用户增长（公司原文：「中国桌面端 AI 原生办公智能体月访问量位列前位」）",
+                    "value": "AI 办公效率服务 WorkBuddy 实现了突破性用户增长（公司原文：「中国桌面端 AI 原生办公智能体月访问量位列前位」）",
+                    "unit": null,
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": "主席報告 p.5（WorkBuddy）"
+                  }
+                ],
+                "boundary_note": null,
+                "period_change": null
+              },
+              {
+                "label": "CodeBuddy（AI 编程工具）",
+                "category": "产品事实",
+                "cells": [
+                  {
+                    "period": "2026 H1",
+                    "is_missing": false,
+                    "display": "AI 编程工具 CodeBuddy 在各自领域里处于中国市场前列（公司原文表述：「中国市场前列」）",
+                    "value": "AI 编程工具 CodeBuddy 在各自领域里处于中国市场前列（公司原文表述：「中国市场前列」）",
+                    "unit": null,
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": "主席報告 p.5（CodeBuddy）"
+                  }
+                ],
+                "boundary_note": null,
+                "period_change": null
+              },
+              {
+                "label": "小微（微信内 AI 智能体）",
+                "category": "产品事实",
+                "cells": [
+                  {
+                    "period": "2026 H1",
+                    "is_missing": false,
+                    "display": "最近数周启动微信内 AI 智能体小微的小范围灰度测试；由专注于用户隐私、微信场景和推理效率的定制化模型 WeLM 驱动",
+                    "value": "最近数周启动微信内 AI 智能体小微的小范围灰度测试；由专注于用户隐私、微信场景和推理效率的定制化模型 WeLM 驱动",
+                    "unit": null,
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": "主席報告 p.7（小微）"
+                  }
+                ],
+                "boundary_note": null,
+                "period_change": null
+              },
+              {
+                "label": "腾讯营销 AIM+",
+                "category": "产品事实",
+                "cells": [
+                  {
+                    "period": "2026 H1",
+                    "is_missing": false,
+                    "display": "升级智能投放产品矩阵腾讯营销 AIM+，为微信小店及短剧广告主提供 AI 驱动的端到端投放能力",
+                    "value": "升级智能投放产品矩阵腾讯营销 AIM+，为微信小店及短剧广告主提供 AI 驱动的端到端投放能力",
+                    "unit": null,
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": "主席報告 p.7（騰訊營銷AIM+）"
+                  }
+                ],
+                "boundary_note": null,
+                "period_change": null
+              },
+              {
+                "label": "Hy3 全球采用（OpenRouter 词元消耗量）",
+                "category": "采用事实",
+                "cells": [
+                  {
+                    "period": "2026-07-07 起",
+                    "is_missing": false,
+                    "display": "按 OpenRouter 词元消耗量计，Hy3 自推出以来持续位列全球前三",
+                    "value": "按 OpenRouter 词元消耗量计，Hy3 自推出以来持续位列全球前三",
+                    "unit": null,
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": null
+                  }
+                ],
+                "boundary_note": "词元消耗量不等于营业收入或用户数；属第三方平台数据。",
+                "period_change": null
+              },
+              {
+                "label": "WorkBuddy 用户增长与留存",
+                "category": "采用事实",
+                "cells": [
+                  {
+                    "period": "2026 H1",
+                    "is_missing": false,
+                    "display": "实现了快速的用户增长和健康的用户留存率；用户通过订阅和充值购买词元的付费意愿强烈",
+                    "value": "实现了快速的用户增长和健康的用户留存率；用户通过订阅和充值购买词元的付费意愿强烈",
+                    "unit": null,
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": null
+                  }
+                ],
+                "boundary_note": null,
+                "period_change": null
+              },
+              {
+                "label": "AI 接入微信/小程序/营销生态",
+                "category": "生态事实",
+                "cells": [
+                  {
+                    "period": "2026 H1",
+                    "is_missing": false,
+                    "display": "整合微信生态系统内闭环营销能力（助力小游戏及微信小店等微信整合服务）；升级腾讯营销 AIM+",
+                    "value": "整合微信生态系统内闭环营销能力（助力小游戏及微信小店等微信整合服务）；升级腾讯营销 AIM+",
+                    "unit": null,
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": null
+                  }
+                ],
+                "boundary_note": null,
+                "period_change": null
+              },
+              {
+                "label": "WorkBuddy 付费意愿",
+                "category": "商业化事实",
+                "cells": [
+                  {
+                    "period": "2026 H1",
+                    "is_missing": false,
+                    "display": "付费意愿强烈（用户通过订阅和充值购买词元）",
+                    "value": "付费意愿强烈（用户通过订阅和充值购买词元）",
+                    "unit": null,
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": null
+                  }
+                ],
+                "boundary_note": null,
+                "period_change": null
+              },
+              {
+                "label": "新 AI 产品对非 IFRS 经营盈利的贡献",
+                "category": "商业化事实",
+                "cells": [
+                  {
+                    "period": "2026 Q2",
+                    "is_missing": false,
+                    "display": "若剔除新 AI 产品贡献（Hy、元宝、CodeBuddy、WorkBuddy、小微），非 IFRS 经营盈利同比增长 19% 至人民币 861 亿元（即新 AI 产品贡献为差额）",
+                    "value": "若剔除新 AI 产品贡献（Hy、元宝、CodeBuddy、WorkBuddy、小微），非 IFRS 经营盈利同比增长 19% 至人民币 861 亿元（即新 AI 产品贡献为差额）",
+                    "unit": null,
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": null
+                  }
+                ],
+                "boundary_note": "差额由公司披露，但单个 AI 产品的收入/利润未单独披露。",
+                "period_change": null
+              },
+              {
+                "label": "资本开支（半年）",
+                "category": "投入事实",
+                "cells": [
+                  {
+                    "period": "2025 H1",
+                    "is_missing": false,
+                    "display": "465.83 亿元",
+                    "value": "465.83 亿元",
+                    "unit": null,
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": null
+                  },
+                  {
+                    "period": "2026 H1",
+                    "is_missing": false,
+                    "display": "847.20 亿元（同比 +82%）",
+                    "value": "847.20 亿元（同比 +82%）",
+                    "unit": null,
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": null
+                  }
+                ],
+                "boundary_note": null,
+                "period_change": null
+              },
+              {
+                "label": "研发开支（2026 Q2）",
+                "category": "投入事实",
+                "cells": [
+                  {
+                    "period": "2026 Q2",
+                    "is_missing": false,
+                    "display": "一般及行政开支同比增长 22% 至人民币 387 亿元，由于研发开支增加以支持 Hy 模型升级、微信 AI 举措及各项产品与服务的 AI 能力建设",
+                    "value": "一般及行政开支同比增长 22% 至人民币 387 亿元，由于研发开支增加以支持 Hy 模型升级、微信 AI 举措及各项产品与服务的 AI 能力建设",
+                    "unit": null,
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": null
+                  }
+                ],
+                "boundary_note": null,
+                "period_change": null
+              },
+              {
+                "label": "算力采购",
+                "category": "投入事实",
+                "cells": [
+                  {
+                    "period": "2026 H1",
+                    "is_missing": false,
+                    "display": "大幅增加了算力采购，将助力我们把应用及模型的使用转化为收入",
+                    "value": "大幅增加了算力采购，将助力我们把应用及模型的使用转化为收入",
+                    "unit": null,
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": null
+                  }
+                ],
+                "boundary_note": null,
+                "period_change": null
+              },
+              {
+                "label": "小微 WeLM 隐私设计",
+                "category": "安全事实",
+                "cells": [
+                  {
+                    "period": "2026 H1",
+                    "is_missing": false,
+                    "display": "小微由专注于用户隐私、微信场景和推理效率的定制化模型 WeLM 驱动",
+                    "value": "小微由专注于用户隐私、微信场景和推理效率的定制化模型 WeLM 驱动",
+                    "unit": null,
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": null
+                  }
+                ],
+                "boundary_note": null,
+                "period_change": null
+              },
+              {
+                "label": "人工确认边界",
+                "category": "安全事实",
+                "cells": [
+                  {
+                    "period": "2026 H1",
+                    "is_missing": true,
+                    "display": "公司未单独披露",
+                    "value": null,
+                    "source_label": null,
+                    "source_document_id": null,
+                    "source_url": null
+                  }
+                ],
+                "boundary_note": null,
+                "period_change": null
+              }
+            ],
+            "boundary_note": "AI 业务的独立收入/利润分部公司未单独披露；本节只展示公司明确披露的事实。",
+            "boundary": [
+              "本节区分腾讯自身 AI/Agent 事实与外部 Meta Muse 事件；模型发布 ≠ 用户采用 ≠ 商业化 ≠ 利润 ≠ 现金回报。"
+            ],
+            "meta_muse_events": [
+              {
+                "date": "2026-09-17",
+                "title": "Meta Muse 个人 Agent 发布（外部事件）",
+                "source_label": "Meta 官方公告",
+                "source_url": "https://about.fb.com/news/2026/09/meta-connect-muse",
+                "description": "Meta Connect 2026 发布 Meta Muse 个人 Agent；强调代用户执行任务、跨产品/第三方连接器、语音/购物场景。",
+                "boundary_note": "本条属外部竞争事实，不写为腾讯经营成果或投资结论；本节不将其与腾讯自身经营数据并列展示。"
+              }
+            ]
+          },
+          {
+            "id": "lt-financial-returns",
+            "title": "6. 投入、利润与现金回报",
+            "rows": [
+              {
+                "label": "总收入",
+                "category": null,
+                "cells": [
+                  {
+                    "period": "2025",
+                    "is_missing": false,
+                    "display": "7518",
+                    "value": 7518,
+                    "unit": "人民币亿元",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": null
+                  },
+                  {
+                    "period": "2025 H1",
+                    "is_missing": false,
+                    "display": "3645.26",
+                    "value": 3645.26,
+                    "unit": "人民币亿元",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": null
+                  },
+                  {
+                    "period": "2026 H1",
+                    "is_missing": false,
+                    "display": "4012.43",
+                    "value": 4012.43,
+                    "unit": "人民币亿元",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": null
+                  },
+                  {
+                    "period": "2026 Q2",
+                    "is_missing": false,
+                    "display": "2047.85",
+                    "value": 2047.85,
+                    "unit": "人民币亿元",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": null
+                  }
+                ],
+                "boundary_note": null,
+                "period_change": {
+                  "from": "2025 H1",
+                  "to": "2026 H1",
+                  "change_pct": 10,
+                  "change_dir": "up"
+                }
+              },
+              {
+                "label": "毛利",
+                "category": null,
+                "cells": [
+                  {
+                    "period": "2025",
+                    "is_missing": false,
+                    "display": "4226",
+                    "value": 4226,
+                    "unit": "人民币亿元",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": null
+                  },
+                  {
+                    "period": "2025 H1",
+                    "is_missing": false,
+                    "display": "2055.06",
+                    "value": 2055.06,
+                    "unit": "人民币亿元",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": null
+                  },
+                  {
+                    "period": "2026 H1",
+                    "is_missing": false,
+                    "display": "2296.98",
+                    "value": 2296.98,
+                    "unit": "人民币亿元",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": null
+                  },
+                  {
+                    "period": "2026 Q2",
+                    "is_missing": false,
+                    "display": "1184.33",
+                    "value": 1184.33,
+                    "unit": "人民币亿元",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": null
+                  }
+                ],
+                "boundary_note": null,
+                "period_change": {
+                  "from": "2025 H1",
+                  "to": "2026 H1",
+                  "change_pct": 12,
+                  "change_dir": "up"
+                }
+              },
+              {
+                "label": "毛利率",
+                "category": null,
+                "cells": [
+                  {
+                    "period": "2026 Q2",
+                    "is_missing": false,
+                    "display": "58",
+                    "value": 58,
+                    "unit": "%",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": null
+                  },
+                  {
+                    "period": "2025 H1",
+                    "is_missing": true,
+                    "display": "公司未直接披露 H1 毛利率（可由毛利/收入推算为 56.4%）",
+                    "value": null,
+                    "source_label": null,
+                    "source_document_id": null,
+                    "source_url": null
+                  },
+                  {
+                    "period": "2026 H1",
+                    "is_missing": true,
+                    "display": "公司未直接披露 H1 毛利率（可由毛利/收入推算为 57.2%）",
+                    "value": null,
+                    "source_label": null,
+                    "source_document_id": null,
+                    "source_url": null
+                  }
+                ],
+                "boundary_note": "公司直接披露的毛利率仅出现在分部层面（p.10-11）；集团 H1 毛利率由毛利/收入推算，未直接披露。",
+                "period_change": null
+              },
+              {
+                "label": "IFRS 经营盈利",
+                "category": null,
+                "cells": [
+                  {
+                    "period": "2025",
+                    "is_missing": false,
+                    "display": "2416",
+                    "value": 2416,
+                    "unit": "人民币亿元",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": null
+                  },
+                  {
+                    "period": "2025 H1",
+                    "is_missing": false,
+                    "display": "1176.7",
+                    "value": 1176.7,
+                    "unit": "人民币亿元",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": null
+                  },
+                  {
+                    "period": "2026 H1",
+                    "is_missing": false,
+                    "display": "1346.51",
+                    "value": 1346.51,
+                    "unit": "人民币亿元",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": null
+                  },
+                  {
+                    "period": "2026 Q2",
+                    "is_missing": false,
+                    "display": "672.76",
+                    "value": 672.76,
+                    "unit": "人民币亿元",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": null
+                  }
+                ],
+                "boundary_note": null,
+                "period_change": {
+                  "from": "2025 H1",
+                  "to": "2026 H1",
+                  "change_pct": 14,
+                  "change_dir": "up"
+                }
+              },
+              {
+                "label": "非 IFRS 经营盈利",
+                "category": null,
+                "cells": [
+                  {
+                    "period": "2025",
+                    "is_missing": false,
+                    "display": "2807",
+                    "value": 2807,
+                    "unit": "人民币亿元",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": null
+                  },
+                  {
+                    "period": "2025 H1",
+                    "is_missing": false,
+                    "display": "1385.68",
+                    "value": 1385.68,
+                    "unit": "人民币亿元",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": null
+                  },
+                  {
+                    "period": "2026 H1",
+                    "is_missing": false,
+                    "display": "1512.63",
+                    "value": 1512.63,
+                    "unit": "人民币亿元",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": null
+                  },
+                  {
+                    "period": "2026 Q2",
+                    "is_missing": false,
+                    "display": "756.36",
+                    "value": 756.36,
+                    "unit": "人民币亿元",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": null
+                  }
+                ],
+                "boundary_note": null,
+                "period_change": {
+                  "from": "2025 H1",
+                  "to": "2026 H1",
+                  "change_pct": 9,
+                  "change_dir": "up"
+                }
+              },
+              {
+                "label": "权益持有人应占盈利",
+                "category": null,
+                "cells": [
+                  {
+                    "period": "2025",
+                    "is_missing": false,
+                    "display": "2596",
+                    "value": 2596,
+                    "unit": "人民币亿元",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": null
+                  },
+                  {
+                    "period": "2025 H1",
+                    "is_missing": false,
+                    "display": "1034.49",
+                    "value": 1034.49,
+                    "unit": "人民币亿元",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": null
+                  },
+                  {
+                    "period": "2026 H1",
+                    "is_missing": false,
+                    "display": "1141.15",
+                    "value": 1141.15,
+                    "unit": "人民币亿元",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": null
+                  },
+                  {
+                    "period": "2026 Q2",
+                    "is_missing": false,
+                    "display": "560.22",
+                    "value": 560.22,
+                    "unit": "人民币亿元",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": null
+                  }
+                ],
+                "boundary_note": null,
+                "period_change": {
+                  "from": "2025 H1",
+                  "to": "2026 H1",
+                  "change_pct": 10,
+                  "change_dir": "up"
+                }
+              },
+              {
+                "label": "EBITDA",
+                "category": null,
+                "cells": [
+                  {
+                    "period": "2025 H1",
+                    "is_missing": false,
+                    "display": "1532.84",
+                    "value": 1532.84,
+                    "unit": "人民币亿元",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": null
+                  },
+                  {
+                    "period": "2026 H1",
+                    "is_missing": false,
+                    "display": "1699.43",
+                    "value": 1699.43,
+                    "unit": "人民币亿元",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": null
+                  }
+                ],
+                "boundary_note": null,
+                "period_change": {
+                  "from": "2025 H1",
+                  "to": "2026 H1",
+                  "change_pct": 11,
+                  "change_dir": "up"
+                }
+              },
+              {
+                "label": "经调整 EBITDA",
+                "category": null,
+                "cells": [
+                  {
+                    "period": "2025 H1",
+                    "is_missing": false,
+                    "display": "1666.81",
+                    "value": 1666.81,
+                    "unit": "人民币亿元",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": null
+                  },
+                  {
+                    "period": "2026 H1",
+                    "is_missing": false,
+                    "display": "1809.89",
+                    "value": 1809.89,
+                    "unit": "人民币亿元",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": null
+                  }
+                ],
+                "boundary_note": null,
+                "period_change": {
+                  "from": "2025 H1",
+                  "to": "2026 H1",
+                  "change_pct": 9,
+                  "change_dir": "up"
+                }
+              },
+              {
+                "label": "经调整 EBITDA 比率",
+                "category": null,
+                "cells": [
+                  {
+                    "period": "2025 H1",
+                    "is_missing": false,
+                    "display": "46",
+                    "value": 46,
+                    "unit": "%",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": null
+                  },
+                  {
+                    "period": "2026 H1",
+                    "is_missing": false,
+                    "display": "45",
+                    "value": 45,
+                    "unit": "%",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": null
+                  }
+                ],
+                "boundary_note": null,
+                "period_change": {
+                  "from": "2025 H1",
+                  "to": "2026 H1",
+                  "change_pct": -1,
+                  "change_dir": "down",
+                  "unit_note": "绝对百分点"
+                }
+              },
+              {
+                "label": "经营活动现金流（资本开支之外的 EBIT 加折旧摊销 EBITDA 等）",
+                "category": null,
+                "cells": [
+                  {
+                    "period": "2026 H1",
+                    "is_missing": true,
+                    "display": "公司未单独披露（中期财务报告未列出 CFO 净额；仅披露 EBITDA 与资本开支）",
+                    "value": null,
+                    "source_label": null,
+                    "source_document_id": null,
+                    "source_url": null
+                  }
+                ],
+                "boundary_note": null,
+                "period_change": null
+              },
+              {
+                "label": "资本开支",
+                "category": null,
+                "cells": [
+                  {
+                    "period": "2025",
+                    "is_missing": false,
+                    "display": "792",
+                    "value": 792,
+                    "unit": "人民币亿元",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": null
+                  },
+                  {
+                    "period": "2025 H1",
+                    "is_missing": false,
+                    "display": "465.83",
+                    "value": 465.83,
+                    "unit": "人民币亿元",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": null
+                  },
+                  {
+                    "period": "2026 H1",
+                    "is_missing": false,
+                    "display": "847.2",
+                    "value": 847.2,
+                    "unit": "人民币亿元",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": null
+                  }
+                ],
+                "boundary_note": null,
+                "period_change": {
+                  "from": "2025 H1",
+                  "to": "2026 H1",
+                  "change_pct": 82,
+                  "change_dir": "up"
+                }
+              },
+              {
+                "label": "现金净额（期末）",
+                "category": null,
+                "cells": [
+                  {
+                    "period": "2025-06-30",
+                    "is_missing": false,
+                    "display": "745.92",
+                    "value": 745.92,
+                    "unit": "人民币亿元",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": null
+                  },
+                  {
+                    "period": "2025-12-31",
+                    "is_missing": true,
+                    "display": "公司未单独披露",
+                    "value": null,
+                    "source_label": null,
+                    "source_document_id": null,
+                    "source_url": null
+                  },
+                  {
+                    "period": "2026-03-31",
+                    "is_missing": false,
+                    "display": "1468.6",
+                    "value": 1468.6,
+                    "unit": "人民币亿元",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": null
+                  },
+                  {
+                    "period": "2026-06-30",
+                    "is_missing": false,
+                    "display": "581.91",
+                    "value": 581.91,
+                    "unit": "人民币亿元",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": null
+                  }
+                ],
+                "boundary_note": "现金净额 = 现金及现金等价物 + 定期存款及其他 − 借款及应付票据；公司披露定义见 IR2026H1 p.16(c)。",
+                "period_change": null
+              },
+              {
+                "label": "投资组合（账面价值）",
+                "category": null,
+                "cells": [
+                  {
+                    "period": "2025-12-31",
+                    "is_missing": false,
+                    "display": "9572.19",
+                    "value": 9572.19,
+                    "unit": "人民币亿元",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": null
+                  },
+                  {
+                    "period": "2026-06-30",
+                    "is_missing": false,
+                    "display": "9030.68",
+                    "value": 9030.68,
+                    "unit": "人民币亿元",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": null
+                  }
+                ],
+                "boundary_note": null,
+                "period_change": {
+                  "from": "2025-12-31",
+                  "to": "2026-06-30",
+                  "change_pct": -6,
+                  "change_dir": "down"
+                }
+              },
+              {
+                "label": "投资组合回报",
+                "category": null,
+                "cells": [
+                  {
+                    "period": "2025 H1",
+                    "is_missing": false,
+                    "display": "105.29",
+                    "value": 105.29,
+                    "unit": "人民币亿元",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": null
+                  },
+                  {
+                    "period": "2026 H1",
+                    "is_missing": false,
+                    "display": "47.38",
+                    "value": 47.38,
+                    "unit": "人民币亿元",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": null
+                  }
+                ],
+                "boundary_note": "2025 H1 回报 105.29 亿元由公司 p.20 公告原文披露为「较去年同期下降 55%」，反推得。",
+                "period_change": {
+                  "from": "2025 H1",
+                  "to": "2026 H1",
+                  "change_pct": -55,
+                  "change_dir": "down"
+                }
+              },
+              {
+                "label": "中期股息",
+                "category": null,
+                "cells": [
+                  {
+                    "period": "2025 H1",
+                    "is_missing": false,
+                    "display": "董事会并无宣派任何中期股息",
+                    "value": "董事会并无宣派任何中期股息",
+                    "unit": "事实",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": null
+                  },
+                  {
+                    "period": "2026 H1",
+                    "is_missing": false,
+                    "display": "董事会并无宣派任何截至 2026-06-30 止六个月的中期股息",
+                    "value": "董事会并无宣派任何截至 2026-06-30 止六个月的中期股息",
+                    "unit": "事实",
+                    "source_label": "腾讯 IR 公告 / 定期报告",
+                    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500557_c.pdf",
+                    "source_page": null
+                  }
+                ],
+                "boundary_note": null,
+                "period_change": null
+              }
+            ],
+            "chain_note": "投入（资本开支）→ 收入 → 经营盈利 → EBITDA → 现金回报（投资组合 + 期末现金净额）递进可见；现金分红 2026 H1 公司未宣派。"
+          }
+        ],
+        "unclassified_facts_caveat": [
+          {
+            "metric": "微信小程序/视频号独立 GMV 或交易额",
+            "status": "公司未单独披露"
+          },
+          {
+            "metric": "AI 业务单独收入/利润分部",
+            "status": "公司未单独披露（仅披露剔除新 AI 产品后的非 IFRS 经营盈利 861 亿元作为差额参考）"
+          },
+          {
+            "metric": "AI 投入独立资本开支细分",
+            "status": "公司未单独披露（仅披露总资本开支同比 +82%）"
+          },
+          {
+            "metric": "海外游戏递延收入/合同负债",
+            "status": "公司未单独披露"
+          },
+          {
+            "metric": "金融科技业务用户数/支付笔数",
+            "status": "公司未单独披露（仅提及商业支付/理财/消费贷款收入增加）"
+          },
+          {
+            "metric": "云业务独立利润/经营利润率",
+            "status": "公司未单独披露"
+          },
+          {
+            "metric": "AI 云产品/模型服务客户合同",
+            "status": "公司未单独披露"
+          },
+          {
+            "metric": "WorkBuddy/CodeBuddy 用户规模数字",
+            "status": "公司未单独披露（仅定性\"突破性用户增长\"）"
+          },
+          {
+            "metric": "经营活动现金流净额（中期）",
+            "status": "公司未单独披露"
+          },
+          {
+            "metric": "小微人工确认机制/安全边界",
+            "status": "公司未单独披露（仅披露 WeLM 驱动与隐私设计）"
+          }
+        ],
+        "source_location_incomplete": [
+          {
+            "field": "WorkBuddy 用户增长数字",
+            "reason": "公司仅披露\"突破性用户增长\"，未给出具体 MAU/DAU/留存率数字"
+          },
+          {
+            "field": "CodeBuddy 用户规模",
+            "reason": "公司仅披露「中国市场前列」定性表述，未给出具体数字"
+          },
+          {
+            "field": "Hy3 词元消耗量具体值",
+            "reason": "来源为第三方 OpenRouter 平台，公司未单独披露自有指标"
+          }
+        ],
+        "boundary": [
+          "本节仅按公司中期报告、年度业绩公告与定期报告披露的事实连续阅读，不含评级、目标价、预测、买卖建议、护城河判断或资本配置结论。",
+          "未披露期间显示「公司未单独披露」，不填 0、不推测。",
+          "同一指标在摘要、长期跟踪、财务表中数值、单位、币种、期间必须一致。",
+          "模型发布 ≠ 用户采用 ≠ 商业化 ≠ 利润 ≠ 现金回报。",
+          "Meta Muse 属于外部竞争事实，与腾讯自身经营事实分开展示。"
+        ],
+        "actions": []
+      },
+      {
+        "id": "icp-stock-finance",
+        "kind": "static_finance_capital",
+        "title": "财务事实（6 期）",
+        "periods": [
+          "2025 年报",
+          "2024 年报",
+          "2023 年报",
+          "2022 年报",
+          "2021 年报",
+          "2020 年报"
+        ],
+        "rows": [],
+        "table": [
+          {
+            "label": "营业收入",
+            "key": "revenue",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 7517.66,
+                "display": "7,517.66 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 6602.57,
+                "display": "6,602.57 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 6090.15,
+                "display": "6,090.15 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 5545.52,
+                "display": "5,545.52 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 5601.18,
+                "display": "5,601.18 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 4820.64,
+                "display": "4,820.64 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "归母净利润",
+            "key": "net_income_parent",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 2248.42,
+                "display": "2,248.42 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 1940.73,
+                "display": "1,940.73 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 1152.16,
+                "display": "1,152.16 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 1882.43,
+                "display": "1,882.43 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 2248.22,
+                "display": "2,248.22 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 1598.47,
+                "display": "1,598.47 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "基本每股收益",
+            "key": "eps",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 24.749,
+                "display": "24.75 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 20.938,
+                "display": "20.94 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 12.186,
+                "display": "12.19 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 19.757,
+                "display": "19.76 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 23.597,
+                "display": "23.60 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 16.844,
+                "display": "16.84 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "每股净资产",
+            "key": "bps",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 126.961621316572,
+                "display": "126.96 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 107.094414348809,
+                "display": "107.09 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 88.948443828879,
+                "display": "88.95 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 79.356073518205,
+                "display": "79.36 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 88.696314095484,
+                "display": "88.70 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 77.441229596211,
+                "display": "77.44 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "ROE（净资产收益率）",
+            "key": "roe",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 21.134746439818,
+                "display": "21.13%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 21.77978260955,
+                "display": "21.78%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 15.061092222,
+                "display": "15.06%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 24.644135917627,
+                "display": "24.64%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 29.772168527356,
+                "display": "29.77%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 28.124994501579,
+                "display": "28.12%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "毛利率",
+            "key": "gross_margin",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 56.213369585749,
+                "display": "56.21%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 52.895463433178,
+                "display": "52.90%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 48.128371222384,
+                "display": "48.13%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 43.052049221714,
+                "display": "43.05%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 43.909319107759,
+                "display": "43.91%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 45.954893955989,
+                "display": "45.95%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "销售净利率",
+            "key": "net_margin",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 30.5681555165,
+                "display": "30.57%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 29.756140412,
+                "display": "29.76%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 19.3834306216,
+                "display": "19.38%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 34.0290901484,
+                "display": "34.03%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 40.6717870163,
+                "display": "40.67%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 33.2165438614,
+                "display": "33.22%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "投入资本回报率",
+            "key": "roic",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 15.246719482251,
+                "display": "15.25%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 15.347781181841,
+                "display": "15.35%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 9.565462847655,
+                "display": "9.57%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 14.791198654167,
+                "display": "14.79%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 19.312348385412,
+                "display": "19.31%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 18.205321383767,
+                "display": "18.21%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "资产负债率",
+            "key": "debt_ratio",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 39.1332260251,
+                "display": "39.13%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 40.8254374661,
+                "display": "40.83%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 44.6071823926,
+                "display": "44.61%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 50.393218307,
+                "display": "50.39%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 45.6268559705,
+                "display": "45.63%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 41.6507865084,
+                "display": "41.65%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "每股经营现金流",
+            "key": "ocf_per_share",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 33.228526107573,
+                "display": "33.23 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 28.024215000045,
+                "display": "28.02 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 23.406323743267,
+                "display": "23.41 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 15.267529085326,
+                "display": "15.27 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 18.232629008652,
+                "display": "18.23 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 20.233559116859,
+                "display": "20.23 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          }
+        ],
+        "boundary": [
+          "数据源：交易所披露的定期报告（akshare 结构化整理）；单位为人民币亿元/元与百分比。",
+          "未披露字段显示「公司未单独披露」，不推测、不插值。"
+        ],
+        "meta": {
+          "fetched_at": "2026-12-23",
+          "source": "akshare 财务摘要"
+        },
+        "no": 3
+      },
+      {
+        "id": "icp-stock-valuation",
+        "kind": "market_capital",
+        "title": "估值事实（当前 vs 近五年分位）",
+        "fields": [
+          {
+            "fieldId": "valuation:市盈率(TTM)",
+            "label": "PE（TTM）",
+            "value": "11.40倍（近5年分位 2.3%）｜区间 9.35~27.5",
+            "period": null,
+            "asOf": "2026-12-22",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 913 个交易日"
+          },
+          {
+            "fieldId": "valuation:市净率",
+            "label": "PB",
+            "value": "2.22倍（近5年分位 1.2%）｜区间 2.15~5.07",
+            "period": null,
+            "asOf": "2026-12-22",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 913 个交易日"
+          },
+          {
+            "fieldId": "valuation:总市值",
+            "label": "总市值",
+            "value": "31,326.06亿元（近5年分位 23.5%）｜区间 19294.46~62011.6",
+            "period": null,
+            "asOf": "2026-12-22",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 913 个交易日"
+          }
+        ],
+        "boundary": [
+          "分位 = 当前值在近五年日度样本中的百分位（数值越低，表示当前值相对自身历史处于更低的分位区间）。这是事实描述，不构成评级或买卖建议。"
+        ],
+        "meta": {
+          "fetched_at": "2026-12-23"
+        },
+        "no": 4
+      },
+      {
+        "id": "icp-period-facts",
+        "no": 5,
+        "kind": "period_facts",
+        "title": "本期事实更新",
+        "items": [
+          {
+            "text": "公司披露董事会 / 股东大会相关治理文件。",
+            "eventId": "em:AN202612181832882763",
+            "sourceUrl": "https://data.eastmoney.com/notices/detail/00700/AN202612181832882763.html"
+          }
+        ]
+      },
+      {
+        "id": "icp-market-capital",
+        "no": 6,
+        "kind": "market_capital",
+        "title": "市场与资本事实",
+        "fields": [
+          {
+            "fieldId": "dividend",
+            "label": "最近现金分红",
+            "value": "腾讯控股 分红公告：2025末期 每股 5.3 港元/股",
+            "period": null,
+            "asOf": "2026-05-15",
+            "source": "公司公告",
+            "sourceKind": "company_disclosure",
+            "freshness": "fresh",
+            "basis": null
+          }
+        ]
+      },
+      {
+        "id": "icp-topics",
+        "no": 7,
+        "kind": "topics",
+        "title": "近期主题",
+        "topics": [
+          {
+            "id": "operations",
+            "name": "经营进展",
+            "eventCount": 2,
+            "sourceCount": 1,
+            "rangeStart": "2026-12-22",
+            "rangeEnd": "2026-12-22",
+            "status": null,
+            "detail": "2 事件 · 1 来源 · 12-22 ~ 12-22"
+          }
+        ]
+      },
+      {
+        "id": "icp-timeline",
+        "no": 8,
+        "kind": "timeline",
+        "title": "动态事实记录"
+      }
+    ],
+    "toc": [
+      {
+        "id": "icp-overview",
+        "no": 1,
+        "label": "公司与披露概览"
+      },
+      {
+        "id": "icp-tencent-long-term",
+        "no": 2,
+        "label": "长期业务跟踪"
+      },
+      {
+        "id": "icp-stock-finance",
+        "no": 3,
+        "label": "财务事实（6 期）"
+      },
+      {
+        "id": "icp-stock-valuation",
+        "no": 4,
+        "label": "估值事实（当前 vs 近五年分位）"
+      },
+      {
+        "id": "icp-period-facts",
+        "no": 5,
+        "label": "本期事实更新"
+      },
+      {
+        "id": "icp-market-capital",
+        "no": 6,
+        "label": "市场与资本事实"
+      },
+      {
+        "id": "icp-topics",
+        "no": 7,
+        "label": "近期主题"
+      },
+      {
+        "id": "icp-timeline",
+        "no": 8,
+        "label": "动态事实记录"
+      }
+    ]
+  }
+}

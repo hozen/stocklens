@@ -1,0 +1,2974 @@
+{
+  "security": {
+    "id": "002807.SZ",
+    "name": "江阴银行",
+    "ticker": "002807.SZ"
+  },
+  "demo": false,
+  "mode": "first_visit",
+  "window": {
+    "label": "近 30 天研究动态",
+    "currentStart": "2026-08-20T08:30:00+00:00",
+    "currentEnd": "2026-09-19T08:30:00+00:00",
+    "lastViewedAt": null
+  },
+  "summary": {
+    "primaryEventCount": 46,
+    "dataChangeCount": 1,
+    "latestUpdatedAt": "2026-12-23T09:17:36.862993+00:00"
+  },
+  "headerText": "近 30 天研究动态：46 个独立事件 · 1 项数据更新",
+  "latestUpdatedText": "2026-12-23 17:17",
+  "materialSummaries": [
+    {
+      "text": "公司披露董事会 / 股东大会相关治理文件。",
+      "eventId": "em:AN202612041832379002",
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/002807/AN202612041832379002.html"
+    },
+    {
+      "text": "公司披露融资或资本运作相关材料。",
+      "eventId": "emnews:202612233962169642",
+      "sourceUrl": "https://finance.eastmoney.com/a/202612233962169642.html"
+    }
+  ],
+  "snapshot": {
+    "available": true,
+    "maxFields": 8,
+    "financial": [],
+    "market": [],
+    "actions": [
+      {
+        "fieldId": "dividend",
+        "label": "最近现金分红",
+        "value": "国有大行“红包雨”！上市银行中期分红加速落地",
+        "period": null,
+        "asOf": "2026-12-09",
+        "source": "公司公告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      }
+    ],
+    "fields": [
+      {
+        "fieldId": "dividend",
+        "label": "最近现金分红",
+        "value": "国有大行“红包雨”！上市银行中期分红加速落地",
+        "period": null,
+        "asOf": "2026-12-09",
+        "source": "公司公告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      }
+    ]
+  },
+  "supportingMaterials": [
+    {
+      "id": "filing",
+      "label": "公司原始披露",
+      "count": 4,
+      "moreCount": 1,
+      "items": [
+        {
+          "eventId": "em:AN202612041832379002",
+          "date": "12-05",
+          "title": "董事任职资格获核准",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/002807/AN202612041832379002.html"
+        },
+        {
+          "eventId": "em:AN202611121831660446",
+          "date": "11-13",
+          "title": "修订公司章程获核准",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/002807/AN202611121831660446.html"
+        },
+        {
+          "eventId": "em:AN202611121831660493",
+          "date": "11-13",
+          "title": "《江苏江阴农村商业银行股份有限公司章程》",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/002807/AN202611121831660493.html"
+        }
+      ]
+    },
+    {
+      "id": "financial",
+      "label": "定期报告",
+      "count": 2,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "local:江阴银行_2025年报.pdf",
+          "date": "09-21",
+          "title": "年度报告披露",
+          "sourceUrl": "江阴银行_2025年报.pdf"
+        },
+        {
+          "eventId": "local:江阴银行_002807_2026年半年度报告.pdf",
+          "date": "09-21",
+          "title": "半年度报告披露",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-21/1225487134.PDF"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "label": "相关报道",
+      "count": 37,
+      "moreCount": 34,
+      "items": [
+        {
+          "eventId": "emnews:202612233962169642",
+          "date": "12-23",
+          "title": "连续两日走强！银行板块成资金“避风港” 多股获融资客抢筹(名单)",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612233962169642.html"
+        },
+        {
+          "eventId": "emnews:202612213960407390",
+          "date": "12-22",
+          "title": "压降1.63万亿！同业存单备案额度六年来首次收缩，今年使用率仅66%",
+          "sourceUrl": "https://bank.eastmoney.com/a/202612213960407390.html"
+        },
+        {
+          "eventId": "emnews:202612183958940559",
+          "date": "12-18",
+          "title": "同业存单备案额度压降1.63万亿元：股份行退潮、中小行补位",
+          "sourceUrl": "https://forex.eastmoney.com/a/202612183958940559.html"
+        }
+      ]
+    },
+    {
+      "id": "echo",
+      "label": "ABC 材料",
+      "count": 2,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "local:江阴银行_月报_2026年9月.pdf",
+          "date": "10-12",
+          "title": "江阴银行 2026年9月跟踪月报",
+          "sourceUrl": "江阴银行_月报_2026年9月.pdf"
+        },
+        {
+          "eventId": "local:江阴银行_月报_2026年8月.pdf",
+          "date": "09-21",
+          "title": "江阴银行 2026年8月跟踪月报",
+          "sourceUrl": "江阴银行_月报_2026年8月.pdf"
+        }
+      ]
+    }
+  ],
+  "supportingTotal": 45,
+  "excludedMarketTrading": [
+    "emnews:202612233961976069",
+    "emnews:202612223960911527",
+    "emnews:202612183958686675",
+    "emnews:202612173957679530",
+    "emnews:202612163956552055",
+    "emnews:202612153955484518",
+    "emnews:202612113953141876",
+    "emnews:202612103951916795",
+    "emnews:202612093950804581",
+    "emnews:202612083949732225",
+    "emnews:202612043947358748",
+    "emnews:202612033946266383",
+    "emnews:202612023945075162",
+    "emnews:202612013943740928",
+    "emnews:202611273941332330",
+    "emnews:202611263940286023",
+    "emnews:202611253939172553",
+    "emnews:202611243938153229",
+    "emnews:202611203935787331",
+    "emnews:202611193934677047",
+    "emnews:202611183933650958",
+    "emnews:202611173932616128",
+    "emnews:202611133930433190",
+    "emnews:202611123929081095",
+    "emnews:202611113928028063",
+    "emnews:202611103926992752"
+  ],
+  "dataUpdates": [
+    {
+      "metricId": "eps",
+      "metricName": "基本每股收益",
+      "periodLabel": "2026 H1",
+      "valueText": "0.32 元",
+      "comparisonText": "上年同期 0.3125 元 · 同比 +2.34%",
+      "publishedAt": "2026-09-21T12:36:16.778459+00:00",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-21/1225487134.PDF",
+      "sourceDocumentId": "local:江阴银行_002807_2026年半年度报告.pdf"
+    }
+  ],
+  "dataUpdatesHidden": 0,
+  "hotTopics": [
+    {
+      "id": "buyback_dividend",
+      "name": "回购与分红",
+      "eventCount": 8,
+      "sourceCount": 1,
+      "rangeStart": "2026-11-21",
+      "rangeEnd": "2026-12-09",
+      "status": null,
+      "detail": "8 事件 · 1 来源 · 11-21 ~ 12-09"
+    },
+    {
+      "id": "governance",
+      "name": "公司治理",
+      "eventCount": 7,
+      "sourceCount": 2,
+      "rangeStart": "2026-11-11",
+      "rangeEnd": "2026-12-05",
+      "status": null,
+      "detail": "7 事件 · 2 来源 · 11-11 ~ 12-05"
+    },
+    {
+      "id": "financial_results",
+      "name": "业绩披露",
+      "eventCount": 2,
+      "sourceCount": 2,
+      "rangeStart": "2026-09-21",
+      "rangeEnd": "2026-09-21",
+      "status": null,
+      "detail": "2 事件 · 2 来源 · 09-21 ~ 09-21"
+    }
+  ],
+  "sourceFilters": [
+    {
+      "id": "all",
+      "name": "全部",
+      "count": 46
+    },
+    {
+      "id": "filing",
+      "name": "公司公告",
+      "count": 4
+    },
+    {
+      "id": "financial",
+      "name": "财报",
+      "count": 2
+    },
+    {
+      "id": "news",
+      "name": "新闻",
+      "count": 38
+    },
+    {
+      "id": "echo",
+      "name": "ABC",
+      "count": 2
+    }
+  ],
+  "timeline": [
+    {
+      "eventId": "emnews:202612233962169642",
+      "clusterId": "emnews:202612233962169642",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "连续两日走强！银行板块成资金“避风港” 多股获融资客抢筹(名单)",
+      "originalTitle": "连续两日走强！银行板块成资金“避风港” 多股获融资客抢筹(名单)",
+      "summary": "公司披露融资或资本运作相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T11:08:34+00:00",
+      "availableAt": "2026-12-23T11:08:34+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.862064+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612233962169642.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "capital_operations"
+      ],
+      "topics": [
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612213960407390",
+      "clusterId": "emnews:202612213960407390",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "压降1.63万亿！同业存单备案额度六年来首次收缩，今年使用率仅66%",
+      "originalTitle": "压降1.63万亿！同业存单备案额度六年来首次收缩，今年使用率仅66%",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T20:03:39+00:00",
+      "availableAt": "2026-12-23T09:17:36.862109+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.862109+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612213960407390.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612183958940559",
+      "clusterId": "emnews:202612183958940559",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "同业存单备案额度压降1.63万亿元：股份行退潮、中小行补位",
+      "originalTitle": "同业存单备案额度压降1.63万亿元：股份行退潮、中小行补位",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-18T13:46:38+00:00",
+      "availableAt": "2026-12-23T09:17:36.862123+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.862123+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://forex.eastmoney.com/a/202612183958940559.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612103952436680",
+      "clusterId": "emnews:202612103952436680",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "多家银行提前铺排财富管理“开门红”：存款预约锁额、理财跨年排期、基金分层定制",
+      "originalTitle": "多家银行提前铺排财富管理“开门红”：存款预约锁额、理财跨年排期、基金分层定制",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-11",
+      "publishedAt": "2026-12-10T18:30:06+00:00",
+      "availableAt": "2026-12-23T09:17:36.862211+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.862211+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612103952436680.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612093951125233",
+      "clusterId": "emnews:202612093951125233",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "现金分红（分派）实施公告",
+      "originalTitle": "国有大行“红包雨”！上市银行中期分红加速落地",
+      "summary": "公司披露现金分红相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-09",
+      "publishedAt": "2026-12-09T15:54:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.862235+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.862235+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612093951125233.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612093951020061",
+      "clusterId": "emnews:202612093951020061",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "现金分红（分派）实施公告",
+      "originalTitle": "26家上市银行豪派2984亿，招行35%分红率领跑",
+      "summary": "公司披露现金分红相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-09",
+      "publishedAt": "2026-12-09T11:48:49+00:00",
+      "availableAt": "2026-12-23T09:17:36.862247+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.862247+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612093951020061.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612093951005687",
+      "clusterId": "emnews:202612093951005687",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "截至11月30日最新股东户数4.67万户，较上期增加1.87%",
+      "originalTitle": "江阴银行：截至11月30日最新股东户数4.67万户，较上期增加1.87%",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-09",
+      "publishedAt": "2026-12-09T11:24:06+00:00",
+      "availableAt": "2026-12-23T09:17:36.862258+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.862258+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://stock.eastmoney.com/a/202612093951005687.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612083950333138",
+      "clusterId": "emnews:202612083950333138",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "现金分红（分派）实施公告",
+      "originalTitle": "“红包雨”提前到来！26家上市银行中期狂派2984亿，招行35%分红率领跑，国有大行年底集中“撒钱”",
+      "summary": "公司披露现金分红相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-09",
+      "publishedAt": "2026-12-08T21:35:40+00:00",
+      "availableAt": "2026-12-23T09:17:36.862282+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.862282+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612083950333138.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612083950140495",
+      "clusterId": "emnews:202612083950140495",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "招商银行等6股净流出资金超亿元",
+      "originalTitle": "银行行业资金流出榜：招商银行等6股净流出资金超亿元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-09",
+      "publishedAt": "2026-12-08T17:35:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.862294+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.862294+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612083950140495.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612083949992375",
+      "clusterId": "emnews:202612083949992375",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "现金分红（分派）实施公告",
+      "originalTitle": "近3000亿“红包”落地过半 银行中期分红将迎发放高峰 未来一周超1200亿",
+      "summary": "公司披露现金分红相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-08",
+      "publishedAt": "2026-12-08T14:47:01+00:00",
+      "availableAt": "2026-12-23T09:17:36.862306+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.862306+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612083949992375.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612083949321977",
+      "clusterId": "emnews:202612083949321977",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "现金分红（分派）实施公告",
+      "originalTitle": "近3000亿元“红包”落地近半 银行中期分红进入兑付高峰",
+      "summary": "公司披露现金分红相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-08",
+      "publishedAt": "2026-12-08T06:47:27+00:00",
+      "availableAt": "2026-12-23T09:17:36.862329+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.862329+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612083949321977.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612083949326862",
+      "clusterId": "emnews:202612083949326862",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "现金分红（分派）实施公告",
+      "originalTitle": "上市银行中期分红加速落地 国有大行“红包雨”来得比往年更早一些",
+      "summary": "公司披露现金分红相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-08",
+      "publishedAt": "2026-12-08T03:00:06+00:00",
+      "availableAt": "2026-12-23T09:17:36.862351+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.862351+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612083949326862.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612073948933296",
+      "clusterId": "emnews:202612073948933296",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "现金分红（分派）实施公告",
+      "originalTitle": "超500亿元“红包”来了！四家银行分红 银行股投资价值再受关注",
+      "summary": "公司披露现金分红相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-08",
+      "publishedAt": "2026-12-07T16:26:16+00:00",
+      "availableAt": "2026-12-23T09:17:36.862363+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.862363+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612073948933296.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612063948527050",
+      "clusterId": "emnews:202612063948527050",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "一边降息一边发大额存单，银行负债端如何考量？",
+      "originalTitle": "一边降息一边发大额存单，银行负债端如何考量？",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-06",
+      "publishedAt": "2026-12-06T15:51:32+00:00",
+      "availableAt": "2026-12-23T09:17:36.862376+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.862376+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612063948527050.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612041832379002",
+      "clusterId": "em:AN202612041832379002",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "董事任职资格获核准",
+      "originalTitle": "[高管人员任职变动] 江阴银行:关于董事任职资格获核准的公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-05",
+      "publishedAt": "2026-12-05T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.862939+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.862939+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/002807/AN202612041832379002.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612043947742993",
+      "clusterId": "emnews:202612043947742993",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中小银行掀大额存单发行潮 行业竞争格局生变",
+      "originalTitle": "中小银行掀大额存单发行潮 行业竞争格局生变",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-05",
+      "publishedAt": "2026-12-04T17:14:21+00:00",
+      "availableAt": "2026-12-23T09:17:36.862387+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.862387+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612043947742993.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612043947669057",
+      "clusterId": "emnews:202612043947669057",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "董事王安国任职资格获核准",
+      "originalTitle": "江阴银行：董事王安国任职资格获核准",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-04",
+      "publishedAt": "2026-12-04T15:49:45+00:00",
+      "availableAt": "2026-12-23T09:17:36.862399+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.862399+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://bank.eastmoney.com/a/202612043947669057.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612033946909781",
+      "clusterId": "emnews:202612033946909781",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中小型银行掀大额存单发行潮，多家城商行、农商行重启中长期存单发行",
+      "originalTitle": "中小型银行掀大额存单发行潮，多家城商行、农商行重启中长期存单发行",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-04",
+      "publishedAt": "2026-12-03T22:59:14+00:00",
+      "availableAt": "2026-12-23T09:17:36.862424+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.862424+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://bank.eastmoney.com/a/202612033946909781.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612033946737044",
+      "clusterId": "emnews:202612033946737044",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中小银行掀大额存单发行潮",
+      "originalTitle": "中小银行掀大额存单发行潮",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-04",
+      "publishedAt": "2026-12-03T20:27:59+00:00",
+      "availableAt": "2026-12-23T09:17:36.862438+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.862438+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://forex.eastmoney.com/a/202612033946737044.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611303943152775",
+      "clusterId": "emnews:202611303943152775",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "组队下乡催收、加急扩招清收岗，银行业不良处置年末冲刺",
+      "originalTitle": "组队下乡催收、加急扩招清收岗，银行业不良处置年末冲刺",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-30",
+      "publishedAt": "2026-11-30T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.862487+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.862487+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://bank.eastmoney.com/a/202611303943152775.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611263940581163",
+      "clusterId": "emnews:202611263940581163",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "银行股逆势走强！南京银行、中信银行等多股创历史新高",
+      "originalTitle": "银行股逆势走强！南京银行、中信银行等多股创历史新高",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-26",
+      "publishedAt": "2026-11-26T15:15:41+00:00",
+      "availableAt": "2026-12-23T09:17:36.862533+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.862533+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://bank.eastmoney.com/a/202611263940581163.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611263940540680",
+      "clusterId": "emnews:202611263940540680",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "银行板块逆势走强 南京银行等多股创历史新高",
+      "originalTitle": "银行板块逆势走强 南京银行等多股创历史新高",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-26",
+      "publishedAt": "2026-11-26T14:03:52+00:00",
+      "availableAt": "2026-12-23T09:17:36.862550+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.862550+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611263940540680.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611243938372047",
+      "clusterId": "emnews:202611243938372047",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "自7月低点以来银行板块涨超25%！总资产突破500万亿，多只个股创历史新高，机构继续看好“低估值+高股息”",
+      "originalTitle": "自7月低点以来银行板块涨超25%！总资产突破500万亿，多只个股创历史新高，机构继续看好“低估值+高股息”",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-24",
+      "publishedAt": "2026-11-24T14:04:23+00:00",
+      "availableAt": "2026-12-23T09:17:36.862601+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.862601+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://bank.eastmoney.com/a/202611243938372047.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611243938294743",
+      "clusterId": "emnews:202611243938294743",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "银行板块走低 上海银行跌幅居首",
+      "originalTitle": "银行板块走低 上海银行跌幅居首",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-24",
+      "publishedAt": "2026-11-24T11:02:53+00:00",
+      "availableAt": "2026-12-23T09:17:36.862613+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.862613+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611243938294743.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611233937135912",
+      "clusterId": "emnews:202611233937135912",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "截至11月20日最新股东户数4.58万户，较上期增加1.45%",
+      "originalTitle": "江阴银行：截至11月20日最新股东户数4.58万户，较上期增加1.45%",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-23",
+      "publishedAt": "2026-11-23T11:55:09+00:00",
+      "availableAt": "2026-12-23T09:17:36.862647+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.862647+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://stock.eastmoney.com/a/202611233937135912.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611213936556424",
+      "clusterId": "emnews:202611213936556424",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "现金分红（分派）实施公告",
+      "originalTitle": "A股633只个股破净 126只兼具业绩增长与稳定分红",
+      "summary": "公司披露现金分红相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-21",
+      "publishedAt": "2026-11-21T01:54:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.862660+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.862660+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611213936556424.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202611203936142080",
+      "clusterId": "emnews:202611203936142080",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "80股股东户数连续下降 （附股）",
+      "originalTitle": "80股股东户数连续下降 （附股）",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-21",
+      "publishedAt": "2026-11-20T16:38:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.862673+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.862673+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611203936142080.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611193935091488",
+      "clusterId": "emnews:202611193935091488",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "77股筹码连续3期集中",
+      "originalTitle": "77股筹码连续3期集中",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-20",
+      "publishedAt": "2026-11-19T17:14:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.862700+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.862700+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611193935091488.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611173933012132",
+      "clusterId": "emnews:202611173933012132",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "65股筹码连续3期集中",
+      "originalTitle": "65股筹码连续3期集中",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-18",
+      "publishedAt": "2026-11-17T19:07:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.862736+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.862736+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611173933012132.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611163931835023",
+      "clusterId": "emnews:202611163931835023",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "筹码连续集中股名单（附股）",
+      "originalTitle": "筹码连续集中股名单（附股）",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-17",
+      "publishedAt": "2026-11-16T16:45:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.862766+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.862766+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611163931835023.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611133930925027",
+      "clusterId": "emnews:202611133930925027",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "人均单日启动仅2.61次！年内7款独立App关停，银行线上渠道“断舍离”持续",
+      "originalTitle": "人均单日启动仅2.61次！年内7款独立App关停，银行线上渠道“断舍离”持续",
+      "summary": "公司披露经营进展相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-14",
+      "publishedAt": "2026-11-13T21:09:42+00:00",
+      "availableAt": "2026-12-23T09:17:36.862777+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.862777+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://bank.eastmoney.com/a/202611133930925027.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "operations"
+      ],
+      "topics": [
+        {
+          "id": "operations",
+          "name": "经营进展"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202611133930874966",
+      "clusterId": "emnews:202611133930874966",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "银行板块上涨1.46% 青岛银行等5只个股股价创历史新高",
+      "originalTitle": "银行板块上涨1.46% 青岛银行等5只个股股价创历史新高",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-14",
+      "publishedAt": "2026-11-13T19:31:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.862789+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.862789+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611133930874966.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202611121831660446",
+      "clusterId": "em:AN202611121831660446",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "修订公司章程获核准",
+      "originalTitle": "[公司章程修订] 江阴银行:关于修订公司章程获核准的公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-13",
+      "publishedAt": "2026-11-13T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.862965+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.862965+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/002807/AN202611121831660446.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202611121831660493",
+      "clusterId": "em:AN202611121831660493",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "《江苏江阴农村商业银行股份有限公司章程》",
+      "originalTitle": "[公司章程] 江阴银行:《江苏江阴农村商业银行股份有限公司章程》",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-13",
+      "publishedAt": "2026-11-13T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.862980+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.862980+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/002807/AN202611121831660493.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202611123929664025",
+      "clusterId": "emnews:202611123929664025",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "36股股东户数连降 筹码持续集中",
+      "originalTitle": "36股股东户数连降 筹码持续集中",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-13",
+      "publishedAt": "2026-11-12T16:43:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.862815+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.862815+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611123929664025.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611123928812222",
+      "clusterId": "emnews:202611123928812222",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "年末时点，银行开启“双线作战”",
+      "originalTitle": "年末时点，银行开启“双线作战”",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-12",
+      "publishedAt": "2026-11-12T02:52:27+00:00",
+      "availableAt": "2026-12-23T09:17:36.862838+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.862838+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://bank.eastmoney.com/a/202611123928812222.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202611111831629783",
+      "clusterId": "em:AN202611111831629783",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "董事会会议决议公告",
+      "originalTitle": "[高管人员任职变动] 江阴银行:关于独立董事、董事会秘书任职资格获核准的公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-12",
+      "publishedAt": "2026-11-12T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.862993+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.862993+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/002807/AN202611111831629783.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202611113928521544",
+      "clusterId": "emnews:202611113928521544",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "董事会会议决议公告",
+      "originalTitle": "江阴农商行：董事会秘书邓宝国任职资格获批",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-12",
+      "publishedAt": "2026-11-11T18:25:05+00:00",
+      "availableAt": "2026-12-23T09:17:36.862850+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.862850+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://bank.eastmoney.com/a/202611113928521544.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202611113928482933",
+      "clusterId": "emnews:202611113928482933",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "董事会会议决议公告",
+      "originalTitle": "江阴银行：独立董事及董事会秘书任职资格获核准",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-12",
+      "publishedAt": "2026-11-11T17:18:55+00:00",
+      "availableAt": "2026-12-23T09:17:36.862861+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.862861+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://bank.eastmoney.com/a/202611113928482933.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202611113928446240",
+      "clusterId": "emnews:202611113928446240",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "10股筹码连续3期集中",
+      "originalTitle": "10股筹码连续3期集中",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-12",
+      "publishedAt": "2026-11-11T16:38:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.862874+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.862874+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611113928446240.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611113928263030",
+      "clusterId": "emnews:202611113928263030",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "截至11月10日最新股东户数4.51万户，较上期减少1.86%",
+      "originalTitle": "江阴银行：截至11月10日最新股东户数4.51万户，较上期减少1.86%",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-11",
+      "publishedAt": "2026-11-11T11:55:35+00:00",
+      "availableAt": "2026-12-23T09:17:36.862887+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.862887+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://stock.eastmoney.com/a/202611113928263030.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611093926357828",
+      "clusterId": "emnews:202611093926357828",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "一步之遥！银行股再度走强 多只标的逼近新高",
+      "originalTitle": "一步之遥！银行股再度走强 多只标的逼近新高",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-10",
+      "publishedAt": "2026-11-09T18:09:17+00:00",
+      "availableAt": "2026-12-23T09:17:36.862927+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.862927+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611093926357828.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:江阴银行_月报_2026年9月.pdf",
+      "clusterId": "cluster:江阴银行_月报_2026年9月.pdf",
+      "isNew": false,
+      "sourceType": "echo",
+      "sourceLabel": "ABC",
+      "sourceName": "ABC 月报",
+      "title": "江阴银行 2026年9月跟踪月报",
+      "originalTitle": "江阴银行 2026年9月跟踪月报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "10-12",
+      "publishedAt": "2026-10-12T11:29:52.864604+00:00",
+      "availableAt": "2026-10-12T11:29:52.864604+00:00",
+      "ingestedAt": "2026-10-12T11:29:52.864604+00:00",
+      "lateIngest": false,
+      "sourceUrl": "江阴银行_月报_2026年9月.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:江阴银行_月报_2026年8月.pdf",
+      "clusterId": "cluster:江阴银行_月报_2026年8月.pdf",
+      "isNew": false,
+      "sourceType": "echo",
+      "sourceLabel": "ABC",
+      "sourceName": "ABC 月报",
+      "title": "江阴银行 2026年8月跟踪月报",
+      "originalTitle": "江阴银行 2026年8月跟踪月报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "09-21",
+      "publishedAt": "2026-09-21T12:36:16.806458+00:00",
+      "availableAt": "2026-09-21T12:36:16.806458+00:00",
+      "ingestedAt": "2026-09-21T12:36:16.806458+00:00",
+      "lateIngest": false,
+      "sourceUrl": "江阴银行_月报_2026年8月.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:江阴银行_2025年报.pdf",
+      "clusterId": "cluster:江阴银行_2025年报.pdf",
+      "isNew": false,
+      "sourceType": "financial",
+      "sourceLabel": "财报",
+      "sourceName": "年度报告（本地归档）",
+      "title": "年度报告披露",
+      "originalTitle": "江阴银行 2025年报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "09-21",
+      "publishedAt": "2026-09-21T12:36:16.804459+00:00",
+      "availableAt": "2026-09-21T12:36:16.804459+00:00",
+      "ingestedAt": "2026-09-21T12:36:16.804459+00:00",
+      "lateIngest": false,
+      "sourceUrl": "江阴银行_2025年报.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "financial_results"
+      ],
+      "topics": [
+        {
+          "id": "financial_results",
+          "name": "业绩披露"
+        }
+      ]
+    },
+    {
+      "eventId": "local:江阴银行_002807_2026年半年度报告.pdf",
+      "clusterId": "cluster:江阴银行_002807_2026年半年度报告.pdf",
+      "isNew": false,
+      "sourceType": "financial",
+      "sourceLabel": "财报",
+      "sourceName": "定期报告（本地归档）",
+      "title": "半年度报告披露",
+      "originalTitle": "江阴银行 2026年半年度报告",
+      "summary": "2026 H1 财报已披露：基本每股收益 0.32 元，上年同期 0.3125 元 · 同比 +2.34%。",
+      "summaryPeriod": "2026 H1",
+      "body": "",
+      "date": "09-21",
+      "publishedAt": "2026-09-21T12:36:16.778459+00:00",
+      "availableAt": "2026-09-21T12:36:16.778459+00:00",
+      "ingestedAt": "2026-09-21T12:36:16.778459+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-21/1225487134.PDF",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "financial_results"
+      ],
+      "topics": [
+        {
+          "id": "financial_results",
+          "name": "业绩披露"
+        }
+      ]
+    }
+  ],
+  "newBoundaryIndex": null,
+  "importantUpdates": [
+    {
+      "eventId": "local:江阴银行_2025年报.pdf",
+      "title": "年度报告披露",
+      "sourceUrl": "江阴银行_2025年报.pdf",
+      "sourceLabel": "财报",
+      "sourceName": "年度报告（本地归档）",
+      "date": "09-21"
+    },
+    {
+      "eventId": "local:江阴银行_002807_2026年半年度报告.pdf",
+      "title": "半年度报告披露",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-21/1225487134.PDF",
+      "sourceLabel": "财报",
+      "sourceName": "定期报告（本地归档）",
+      "date": "09-21"
+    }
+  ],
+  "recentReports": [],
+  "topicNames": {
+    "financial_results": "业绩披露",
+    "buyback_dividend": "回购与分红",
+    "governance": "公司治理",
+    "equity_incentive": "股权激励与员工持股",
+    "capital_operations": "融资与资本运作",
+    "operations": "经营进展",
+    "regulation_litigation": "监管与诉讼",
+    "management_communication": "管理层沟通"
+  },
+  "sourceNames": {
+    "filing": "公司公告",
+    "financial": "财报",
+    "call": "业绩会",
+    "echo": "ABC",
+    "report": "研报",
+    "news": "新闻",
+    "repost": "转载"
+  },
+  "filters": {
+    "topic": null,
+    "source": null
+  },
+  "icp": {
+    "title": "公司 ICP",
+    "subtitle": "信息与事实画像",
+    "subtitleEn": "Company Information & Context Profile",
+    "sections": [
+      {
+        "id": "icp-business-objects",
+        "no": 1,
+        "kind": "business_objects",
+        "title": "关键业务对象",
+        "objects": [
+          {
+            "object_id": "JIANGYINBANK-CORE",
+            "label": "江阴银行 · 核心业务追踪",
+            "source": "2025 年报 + 2026 H1 业绩说明会",
+            "fields": [
+              {
+                "field_id": "deposit_growth_2025",
+                "label": "2025 存款增速",
+                "value": 8,
+                "unit": "%",
+                "yoy_pct": null,
+                "note": "",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "nim_2025",
+                "label": "2025 净息差",
+                "value": 1.95,
+                "unit": "%",
+                "yoy_pct": null,
+                "note": "",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "npl_2025",
+                "label": "2025 不良率",
+                "value": 0.98,
+                "unit": "%",
+                "yoy_pct": null,
+                "note": "",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "payout_2025",
+                "label": "2025 派息率",
+                "value": 25,
+                "unit": "%",
+                "yoy_pct": null,
+                "note": "",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              }
+            ]
+          }
+        ],
+        "factory_source": "v1.5.11 ICPUpdater",
+        "boundary": [
+          "本节原有年度/历史字段保留原期；三季报未覆盖的字段未重新认证。当前已核实数据见“三季报原文与经营字段”。"
+        ]
+      },
+      {
+        "id": "icp-quarterly-operations",
+        "kind": "business_objects",
+        "title": "三季报原文与经营字段",
+        "objects": [
+          {
+            "object_id": "VERIFIED-Q3",
+            "label": "2026 前三季度 · 已核实披露",
+            "fields": [
+              {
+                "field_id": "q3_report",
+                "label": "三季报 PDF",
+                "value": "江阴银行:2026年三季度报告",
+                "period_or_as_of": "2026-09-30",
+                "status": "disclosed",
+                "source": {
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225630903.PDF",
+                  "doc_name": "公司/交易所原始披露",
+                  "doc_id": null
+                }
+              },
+              {
+                "field_id": "q3_basis",
+                "label": "口径与核验说明",
+                "value": "人民币；中国企业会计准则；合并报表；收入、利润、现金流为1—9月累计，资产负债指标为9月末；未年化。；原文链接指向官方 PDF 对应页。缺失与待核验不等于零；历史表格保留原报告期。；毛利率按营业收入减营业成本计算；净利率为含少数股东损益的合并净利润/营业收入；资产负债率按期末合并报表计算。",
+                "status": "disclosed"
+              },
+              {
+                "field_id": "q3_deposit_total",
+                "label": "存款本金总额",
+                "value": 1758.69063,
+                "unit": "亿元",
+                "period": "2026 前三季度",
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225630903.PDF#page=7",
+                "source_label": "江阴银行:2026年三季度报告 第7页",
+                "status": "disclosed",
+                "evidence": "175,869,063",
+                "period_or_as_of": "2026 前三季度",
+                "source": {
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225630903.PDF#page=7",
+                  "doc_name": "江阴银行:2026年三季度报告 第7页",
+                  "doc_id": null
+                }
+              },
+              {
+                "field_id": "q3_deposit_growth",
+                "label": "存款较年初增长",
+                "value": 5.18,
+                "unit": "%",
+                "period": "2026 前三季度",
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225630903.PDF#page=4",
+                "source_label": "江阴银行:2026年三季度报告 第4页",
+                "status": "disclosed",
+                "evidence": "5.18%",
+                "period_or_as_of": "2026 前三季度",
+                "source": {
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225630903.PDF#page=4",
+                  "doc_name": "江阴银行:2026年三季度报告 第4页",
+                  "doc_id": null
+                }
+              },
+              {
+                "field_id": "q3_nim",
+                "label": "净息差",
+                "value": 1.54,
+                "unit": "%",
+                "period": "2026 前三季度",
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225630903.PDF#page=8",
+                "source_label": "江阴银行:2026年三季度报告 第8页",
+                "status": "disclosed",
+                "evidence": "净息差（%）",
+                "period_or_as_of": "2026 前三季度",
+                "source": {
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225630903.PDF#page=8",
+                  "doc_name": "江阴银行:2026年三季度报告 第8页",
+                  "doc_id": null
+                }
+              },
+              {
+                "field_id": "q3_npl",
+                "label": "不良贷款率",
+                "value": 0.8,
+                "unit": "%",
+                "period": "2026 前三季度",
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225630903.PDF#page=8",
+                "source_label": "江阴银行:2026年三季度报告 第8页",
+                "status": "disclosed",
+                "evidence": "不良贷款率（%）",
+                "period_or_as_of": "2026 前三季度",
+                "source": {
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225630903.PDF#page=8",
+                  "doc_name": "江阴银行:2026年三季度报告 第8页",
+                  "doc_id": null
+                }
+              },
+              {
+                "field_id": "q3_coverage",
+                "label": "拨备覆盖率",
+                "value": 332.39,
+                "unit": "%",
+                "period": "2026 前三季度",
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225630903.PDF#page=4",
+                "source_label": "江阴银行:2026年三季度报告 第4页",
+                "status": "disclosed",
+                "evidence": "332.39",
+                "period_or_as_of": "2026 前三季度",
+                "source": {
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225630903.PDF#page=4",
+                  "doc_name": "江阴银行:2026年三季度报告 第4页",
+                  "doc_id": null
+                }
+              },
+              {
+                "field_id": "q3_cet1",
+                "label": "核心一级资本充足率",
+                "value": 13.64,
+                "unit": "%",
+                "period": "2026 前三季度",
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225630903.PDF#page=8",
+                "source_label": "江阴银行:2026年三季度报告 第8页",
+                "status": "disclosed",
+                "evidence": "核心一级资本充足率",
+                "period_or_as_of": "2026 前三季度",
+                "source": {
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225630903.PDF#page=8",
+                  "doc_name": "江阴银行:2026年三季度报告 第8页",
+                  "doc_id": null
+                }
+              }
+            ]
+          },
+          {
+            "object_id": "Q3-HISTORY-NOTE",
+            "label": "历史字段核验范围",
+            "fields": [
+              {
+                "field_id": "historical_review_scope",
+                "label": "核验状态",
+                "value": "本节旧字段保留原期；三季报未覆盖的历史值尚未重新认证，不代表本期最新值。已核实的本期数据及PDF见本页三季报区。",
+                "status": "disclosed"
+              }
+            ]
+          }
+        ],
+        "no": 2
+      },
+      {
+        "id": "icp-overview",
+        "no": 3,
+        "kind": "overview",
+        "title": "公司与披露概览",
+        "facts": [
+          {
+            "k": "证券",
+            "v": "002807.SZ 江阴银行"
+          },
+          {
+            "k": "市场",
+            "v": "A股"
+          },
+          {
+            "k": "最新报告期",
+            "v": "2026 前三季度"
+          },
+          {
+            "k": "本窗口",
+            "v": "46 个独立事件 · 1 项数据更新"
+          },
+          {
+            "k": "最近更新",
+            "v": "2026-12-23 17:17"
+          },
+          {
+            "k": "三季报核验日期",
+            "v": "2026-10-28"
+          }
+        ],
+        "boundary": [
+          "本页仅按公司公告与定期报告披露的事实进行组织，不含评级、目标价、买卖建议、收益预测、护城河判断、资本配置判断或“1 美元测试”结论。",
+          "未披露的字段仅显示「公司未单独披露」，不做推断。"
+        ]
+      },
+      {
+        "id": "icp-quarterly-finance",
+        "kind": "static_finance_capital",
+        "title": "2026 三季报核验 · 财务数据",
+        "periods": [
+          "2026 前三季度"
+        ],
+        "rows": [],
+        "table": [
+          {
+            "key": "revenue",
+            "label": "营业收入",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 33.81031,
+                "display": "33.81 亿元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225630903.PDF#page=3",
+                "source_label": "江阴银行:2026年三季度报告 · PDF 第 3 页",
+                "source_document_id": "AN202610271831038679",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "net_income_parent",
+            "label": "归母净利润",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 13.25871,
+                "display": "13.26 亿元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225630903.PDF#page=3",
+                "source_label": "江阴银行:2026年三季度报告 · PDF 第 3 页",
+                "source_document_id": "AN202610271831038679",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "ocf",
+            "label": "经营现金流净额",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 106.39489,
+                "display": "106.39 亿元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225630903.PDF#page=3",
+                "source_label": "江阴银行:2026年三季度报告 · PDF 第 3 页",
+                "source_document_id": "AN202610271831038679",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "eps",
+            "label": "基本每股收益",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 0.4897,
+                "display": "0.4897 元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225630903.PDF#page=3",
+                "source_label": "江阴银行:2026年三季度报告 · PDF 第 3 页",
+                "source_document_id": "AN202610271831038679",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "bps",
+            "label": "每股净资产",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": null,
+                "display": "待核验（本季报未单列或计算口径未确认）",
+                "is_missing": true,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225630903.PDF",
+                "source_label": "江阴银行:2026年三季度报告",
+                "source_document_id": "AN202610271831038679",
+                "verification_status": "not_verified",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "roe",
+            "label": "加权平均净资产收益率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 6.55,
+                "display": "6.55 %",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225630903.PDF#page=3",
+                "source_label": "江阴银行:2026年三季度报告 · PDF 第 3 页",
+                "source_document_id": "AN202610271831038679",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "gross_margin",
+            "label": "毛利率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": null,
+                "display": "不适用",
+                "is_missing": true,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225630903.PDF",
+                "source_label": "江阴银行:2026年三季度报告",
+                "source_document_id": "AN202610271831038679",
+                "verification_status": "not_applicable",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "net_margin",
+            "label": "销售净利率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 38.63297911199276,
+                "display": "38.63 %",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225630903.PDF#page=13",
+                "source_label": "江阴银行:2026年三季度报告 · PDF 第 13 页；计算：合并净利润（含少数股东损益）÷营业收入×100%",
+                "source_document_id": "AN202610271831038679",
+                "verification_status": "verified_calculation",
+                "formula": "合并净利润（含少数股东损益）÷营业收入×100%",
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "debt_ratio",
+            "label": "资产负债率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 90.92546556228397,
+                "display": "90.93 %",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225630903.PDF#page=12",
+                "source_label": "江阴银行:2026年三季度报告 · PDF 第 12 页；计算：期末合并负债合计÷期末合并资产总计×100%",
+                "source_document_id": "AN202610271831038679",
+                "verification_status": "verified_calculation",
+                "formula": "期末合并负债合计÷期末合并资产总计×100%",
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "roic",
+            "label": "投入资本回报率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": null,
+                "display": "待核验（本季报未单列或计算口径未确认）",
+                "is_missing": true,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225630903.PDF",
+                "source_label": "江阴银行:2026年三季度报告",
+                "source_document_id": "AN202610271831038679",
+                "verification_status": "not_verified",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "ar_days",
+            "label": "应收账款周转天数",
+            "unit": "天",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": null,
+                "display": "待核验（本季报未单列或计算口径未确认）",
+                "is_missing": true,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225630903.PDF",
+                "source_label": "江阴银行:2026年三季度报告",
+                "source_document_id": "AN202610271831038679",
+                "verification_status": "not_verified",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          }
+        ],
+        "boundary": [
+          "人民币；中国企业会计准则；合并报表；收入、利润、现金流为1—9月累计，资产负债指标为9月末；未年化。",
+          "原文链接指向官方 PDF 对应页。缺失与待核验不等于零；历史表格保留原报告期。",
+          "毛利率按营业收入减营业成本计算；净利率为含少数股东损益的合并净利润/营业收入；资产负债率按期末合并报表计算。"
+        ],
+        "meta": {
+          "fetched_at": "2026-10-28",
+          "source": "江阴银行:2026年三季度报告",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225630903.PDF"
+        },
+        "no": 4
+      },
+      {
+        "id": "icp-stock-finance",
+        "kind": "static_finance_capital",
+        "title": "财务事实（6 期）",
+        "periods": [
+          "2025 年报",
+          "2024 年报",
+          "2023 年报",
+          "2022 年报",
+          "2021 年报",
+          "2020 年报"
+        ],
+        "rows": [],
+        "table": [
+          {
+            "label": "营业收入",
+            "key": "revenue",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 41.24845,
+                "display": "41.25 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 39.61937,
+                "display": "39.62 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 38.64956,
+                "display": "38.65 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 37.79907,
+                "display": "37.80 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 33.6671,
+                "display": "33.67 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 33.51289,
+                "display": "33.51 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "归母净利润",
+            "key": "net_income_parent",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 20.49461,
+                "display": "20.49 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 20.36812,
+                "display": "20.37 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 18.88085,
+                "display": "18.88 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 16.16057,
+                "display": "16.16 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 12.7369,
+                "display": "12.74 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 10.56881,
+                "display": "10.57 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "经营现金流净额",
+            "key": "ocf",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": -23.78655,
+                "display": "-23.79 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 36.85198,
+                "display": "36.85 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": -4.00103,
+                "display": "-4.00 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 3.91601,
+                "display": "3.92 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 40.74399,
+                "display": "40.74 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 33.47884,
+                "display": "33.48 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "基本每股收益",
+            "key": "eps",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 0.8326,
+                "display": "0.83 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 0.8357,
+                "display": "0.84 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 0.8693,
+                "display": "0.87 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 0.744,
+                "display": "0.74 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 0.5864,
+                "display": "0.59 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 0.4866,
+                "display": "0.49 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "每股净资产",
+            "key": "bps",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 7.96139,
+                "display": "7.96 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 7.552507,
+                "display": "7.55 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 7.104395,
+                "display": "7.10 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 6.406622,
+                "display": "6.41 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 5.831603,
+                "display": "5.83 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 5.419877,
+                "display": "5.42 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "ROE（净资产收益率）",
+            "key": "roe",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 10.71,
+                "display": "10.71%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 11.55,
+                "display": "11.55%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 12.55,
+                "display": "12.55%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 11.87,
+                "display": "11.87%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 10.15,
+                "display": "10.15%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 8.85,
+                "display": "8.85%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "毛利率",
+            "key": "gross_margin",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 56.540112,
+                "display": "56.54%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 55.010819,
+                "display": "55.01%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 47.769909,
+                "display": "47.77%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 44.691073,
+                "display": "44.69%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 39.982534,
+                "display": "39.98%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 67.382043,
+                "display": "67.38%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "销售净利率",
+            "key": "net_margin",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 49.045842,
+                "display": "49.05%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 51.036374,
+                "display": "51.04%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 52.263104,
+                "display": "52.26%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 42.775602,
+                "display": "42.78%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 38.159865,
+                "display": "38.16%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 31.931892,
+                "display": "31.93%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "投入资本回报率",
+            "key": "roic",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": null,
+                "display": "公司未单独披露",
+                "is_missing": true,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": null,
+                "display": "公司未单独披露",
+                "is_missing": true,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": null,
+                "display": "公司未单独披露",
+                "is_missing": true,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": null,
+                "display": "公司未单独披露",
+                "is_missing": true,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": null,
+                "display": "公司未单独披露",
+                "is_missing": true,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": null,
+                "display": "公司未单独披露",
+                "is_missing": true,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "资产负债率",
+            "key": "debt_ratio",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 90.956447,
+                "display": "90.96%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 90.581552,
+                "display": "90.58%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 91.358383,
+                "display": "91.36%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 91.457536,
+                "display": "91.46%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 91.402165,
+                "display": "91.40%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 91.4124,
+                "display": "91.41%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "应收账款周转天数",
+            "key": "ar_days",
+            "unit": "天",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": null,
+                "display": "公司未单独披露",
+                "is_missing": true,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": null,
+                "display": "公司未单独披露",
+                "is_missing": true,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": null,
+                "display": "公司未单独披露",
+                "is_missing": true,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": null,
+                "display": "公司未单独披露",
+                "is_missing": true,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": null,
+                "display": "公司未单独披露",
+                "is_missing": true,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": null,
+                "display": "公司未单独披露",
+                "is_missing": true,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          }
+        ],
+        "boundary": [
+          "数据源：交易所披露的定期报告（akshare 结构化整理）；单位为人民币亿元/元与百分比。",
+          "未披露字段显示「公司未单独披露」，不推测、不插值。"
+        ],
+        "meta": {
+          "fetched_at": "2026-12-23",
+          "source": "akshare 财务摘要"
+        },
+        "no": 5
+      },
+      {
+        "id": "icp-stock-valuation",
+        "kind": "market_capital",
+        "title": "估值事实（当前 vs 近五年分位）",
+        "fields": [
+          {
+            "fieldId": "valuation:市盈率(TTM)",
+            "label": "PE（TTM）",
+            "value": "5.58倍（近5年分位 68.8%）｜区间 4.29~7.84",
+            "period": null,
+            "asOf": "2026-12-23",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 914 个交易日"
+          },
+          {
+            "fieldId": "valuation:市净率",
+            "label": "PB",
+            "value": "0.56倍（近5年分位 26.8%）｜区间 0.49~0.83",
+            "period": null,
+            "asOf": "2026-12-23",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 914 个交易日"
+          },
+          {
+            "fieldId": "valuation:总市值",
+            "label": "总市值",
+            "value": "116.97亿元（近5年分位 92.3%）｜区间 75.37~128.73",
+            "period": null,
+            "asOf": "2026-12-23",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 914 个交易日"
+          }
+        ],
+        "boundary": [
+          "分位 = 当前值在近五年日度样本中的百分位（数值越低，表示当前值相对自身历史处于更低的分位区间）。这是事实描述，不构成评级或买卖建议。"
+        ],
+        "meta": {
+          "fetched_at": "2026-12-23"
+        },
+        "no": 6
+      },
+      {
+        "id": "icp-period-facts",
+        "no": 7,
+        "kind": "period_facts",
+        "title": "本期事实更新",
+        "items": [
+          {
+            "text": "公司披露董事会 / 股东大会相关治理文件。",
+            "eventId": "em:AN202612041832379002",
+            "sourceUrl": "https://data.eastmoney.com/notices/detail/002807/AN202612041832379002.html"
+          },
+          {
+            "text": "公司披露融资或资本运作相关材料。",
+            "eventId": "emnews:202612233962169642",
+            "sourceUrl": "https://finance.eastmoney.com/a/202612233962169642.html"
+          }
+        ]
+      },
+      {
+        "id": "icp-financials",
+        "no": 8,
+        "kind": "financials",
+        "title": "财务与经营数据",
+        "updates": [
+          {
+            "metricId": "eps",
+            "metricName": "基本每股收益",
+            "periodLabel": "2026 H1",
+            "valueText": "0.32 元",
+            "comparisonText": "上年同期 0.3125 元 · 同比 +2.34%",
+            "publishedAt": "2026-09-21T12:36:16.778459+00:00",
+            "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-21/1225487134.PDF",
+            "sourceDocumentId": "local:江阴银行_002807_2026年半年度报告.pdf"
+          }
+        ],
+        "snapshot": []
+      },
+      {
+        "id": "icp-market-capital",
+        "no": 9,
+        "kind": "market_capital",
+        "title": "市场与资本事实",
+        "fields": [
+          {
+            "fieldId": "dividend",
+            "label": "最近现金分红",
+            "value": "国有大行“红包雨”！上市银行中期分红加速落地",
+            "period": null,
+            "asOf": "2026-12-09",
+            "source": "公司公告",
+            "sourceKind": "company_disclosure",
+            "freshness": "fresh",
+            "basis": null
+          }
+        ]
+      },
+      {
+        "id": "icp-topics",
+        "no": 10,
+        "kind": "topics",
+        "title": "近期主题",
+        "topics": [
+          {
+            "id": "buyback_dividend",
+            "name": "回购与分红",
+            "eventCount": 8,
+            "sourceCount": 1,
+            "rangeStart": "2026-11-21",
+            "rangeEnd": "2026-12-09",
+            "status": null,
+            "detail": "8 事件 · 1 来源 · 11-21 ~ 12-09"
+          },
+          {
+            "id": "governance",
+            "name": "公司治理",
+            "eventCount": 7,
+            "sourceCount": 2,
+            "rangeStart": "2026-11-11",
+            "rangeEnd": "2026-12-05",
+            "status": null,
+            "detail": "7 事件 · 2 来源 · 11-11 ~ 12-05"
+          },
+          {
+            "id": "financial_results",
+            "name": "业绩披露",
+            "eventCount": 2,
+            "sourceCount": 2,
+            "rangeStart": "2026-09-21",
+            "rangeEnd": "2026-09-21",
+            "status": null,
+            "detail": "2 事件 · 2 来源 · 09-21 ~ 09-21"
+          }
+        ]
+      },
+      {
+        "id": "icp-timeline",
+        "no": 11,
+        "kind": "timeline",
+        "title": "动态事实记录"
+      }
+    ],
+    "toc": [
+      {
+        "id": "icp-business-objects",
+        "no": 1,
+        "label": "关键业务对象"
+      },
+      {
+        "id": "icp-quarterly-operations",
+        "no": 2,
+        "label": "三季报原文与经营字段"
+      },
+      {
+        "id": "icp-overview",
+        "no": 3,
+        "label": "公司与披露概览"
+      },
+      {
+        "id": "icp-quarterly-finance",
+        "no": 4,
+        "label": "2026 三季报核验 · 财务数据"
+      },
+      {
+        "id": "icp-stock-finance",
+        "no": 5,
+        "label": "财务事实（6 期）"
+      },
+      {
+        "id": "icp-stock-valuation",
+        "no": 6,
+        "label": "估值事实（当前 vs 近五年分位）"
+      },
+      {
+        "id": "icp-period-facts",
+        "no": 7,
+        "label": "本期事实更新"
+      },
+      {
+        "id": "icp-financials",
+        "no": 8,
+        "label": "财务与经营数据"
+      },
+      {
+        "id": "icp-market-capital",
+        "no": 9,
+        "label": "市场与资本事实"
+      },
+      {
+        "id": "icp-topics",
+        "no": 10,
+        "label": "近期主题"
+      },
+      {
+        "id": "icp-timeline",
+        "no": 11,
+        "label": "动态事实记录"
+      }
+    ]
+  },
+  "quarterlyReview": {
+    "as_of": "2026-10-28",
+    "report_end": "2026-09-30",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225630903.PDF",
+    "basis": "人民币；中国企业会计准则；合并报表；收入、利润、现金流为1—9月累计，资产负债指标为9月末；未年化。"
+  }
+}

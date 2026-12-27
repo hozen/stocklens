@@ -1,0 +1,3646 @@
+{
+  "security": {
+    "id": "600395.SH",
+    "name": "盘江股份",
+    "ticker": "600395.SH"
+  },
+  "demo": false,
+  "mode": "first_visit",
+  "window": {
+    "label": "近 30 天研究动态",
+    "currentStart": "2026-08-20T08:30:00+00:00",
+    "currentEnd": "2026-09-19T08:30:00+00:00",
+    "lastViewedAt": null
+  },
+  "summary": {
+    "primaryEventCount": 23,
+    "dataChangeCount": 1,
+    "latestUpdatedAt": "2026-12-23T09:17:36.840989+00:00"
+  },
+  "headerText": "近 30 天研究动态：23 个独立事件 · 1 项数据更新",
+  "latestUpdatedText": "2026-12-23 17:17",
+  "materialSummaries": [
+    {
+      "text": "2026 H1 财报已披露：营业收入 48.4533 亿元，上年同期 51.5198 亿元 · 同比 -5.95%。",
+      "eventId": "local:盘江股份_600395_2026年半年度报告.pdf",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225490204.PDF"
+    },
+    {
+      "text": "公司披露董事会 / 股东大会相关治理文件。",
+      "eventId": "em:AN202612181832878678",
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600395/AN202612181832878678.html"
+    },
+    {
+      "text": "公司披露融资或资本运作相关材料。",
+      "eventId": "em:AN202612021832299055",
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600395/AN202612021832299055.html"
+    }
+  ],
+  "snapshot": {
+    "available": true,
+    "maxFields": 8,
+    "financial": [
+      {
+        "fieldId": "revenue",
+        "label": "营业收入",
+        "value": "48.4533 亿元",
+        "period": "2026 H1",
+        "asOf": null,
+        "source": "公司定期报告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      }
+    ],
+    "market": [],
+    "actions": [
+      {
+        "fieldId": "dividend",
+        "label": "最近现金分红",
+        "value": "盘江股份 分红公告：2025年度 每股 0.06 元/股",
+        "period": null,
+        "asOf": "2026-06-26",
+        "source": "公司公告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      }
+    ],
+    "fields": [
+      {
+        "fieldId": "revenue",
+        "label": "营业收入",
+        "value": "48.4533 亿元",
+        "period": "2026 H1",
+        "asOf": null,
+        "source": "公司定期报告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      },
+      {
+        "fieldId": "dividend",
+        "label": "最近现金分红",
+        "value": "盘江股份 分红公告：2025年度 每股 0.06 元/股",
+        "period": null,
+        "asOf": "2026-06-26",
+        "source": "公司公告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      }
+    ]
+  },
+  "supportingMaterials": [
+    {
+      "id": "filing",
+      "label": "公司原始披露",
+      "count": 7,
+      "moreCount": 4,
+      "items": [
+        {
+          "eventId": "em:AN202612181832878678",
+          "date": "12-19",
+          "title": "盘江股份2026年第三次临时股东会会议资料",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/600395/AN202612181832878678.html"
+        },
+        {
+          "eventId": "em:AN202612091832527036",
+          "date": "12-10",
+          "title": "董事会会议决议公告",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/600395/AN202612091832527036.html"
+        },
+        {
+          "eventId": "em:AN202612091832527037",
+          "date": "12-10",
+          "title": "盘江股份关于续聘会计师事务所",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/600395/AN202612091832527037.html"
+        }
+      ]
+    },
+    {
+      "id": "financial",
+      "label": "定期报告",
+      "count": 3,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "local:盘江股份_600395_2026年半年度报告.pdf",
+          "date": "11-02",
+          "title": "半年度报告披露",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225490204.PDF"
+        },
+        {
+          "eventId": "local:盘江股份_600395_2026年半年度报告_业绩预告.pdf",
+          "date": "09-21",
+          "title": "半年度报告披露",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-07-11/1225418466.PDF"
+        },
+        {
+          "eventId": "local:盘江股份_2025年报.pdf",
+          "date": "09-21",
+          "title": "年度报告披露",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-04-23/1225145233.PDF"
+        }
+      ]
+    },
+    {
+      "id": "report",
+      "label": "机构材料",
+      "count": 2,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "emreport:AP202612041832391524",
+          "date": "12-04",
+          "title": "公司深度报告：煤炭盈利修复叠加产能释放，西南龙头成长可期",
+          "sourceUrl": "https://data.eastmoney.com/report/info/AP202612041832391524.html"
+        },
+        {
+          "eventId": "emreport:AP202610291831145153",
+          "date": "10-29",
+          "title": "公司信息更新报告：煤价上涨驱动盈利修复，煤电新能源一体化稳步推进",
+          "sourceUrl": "https://data.eastmoney.com/report/info/AP202610291831145153.html"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "label": "相关报道",
+      "count": 8,
+      "moreCount": 5,
+      "items": [
+        {
+          "eventId": "emnews:202612223961306749",
+          "date": "12-23",
+          "title": "大有能源、安泰集团等净流出资金居前",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612223961306749.html"
+        },
+        {
+          "eventId": "emnews:202612093951337251",
+          "date": "12-10",
+          "title": "续聘会计师事务所",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612093951337251.html"
+        },
+        {
+          "eventId": "emnews:202612093951320744",
+          "date": "12-10",
+          "title": "董事会会议决议公告",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612093951320744.html"
+        }
+      ]
+    },
+    {
+      "id": "echo",
+      "label": "ABC 材料",
+      "count": 4,
+      "moreCount": 1,
+      "items": [
+        {
+          "eventId": "local:盘江股份_月报_2026年10月.pdf",
+          "date": "10-30",
+          "title": "盘江股份 2026年10月跟踪月报",
+          "sourceUrl": "盘江股份_月报_2026年10月.pdf"
+        },
+        {
+          "eventId": "local:盘江股份_月报_特刊_20261015.pdf",
+          "date": "10-15",
+          "title": "盘江股份 20261015 ICP深度版特刊",
+          "sourceUrl": "盘江股份_月报_特刊_20261015.pdf"
+        },
+        {
+          "eventId": "local:盘江股份_月报_2026年9月.pdf",
+          "date": "10-12",
+          "title": "盘江股份 2026年9月跟踪月报",
+          "sourceUrl": "盘江股份_月报_2026年9月.pdf"
+        }
+      ]
+    }
+  ],
+  "supportingTotal": 24,
+  "excludedMarketTrading": [
+    "emnews:202612233961711631",
+    "emnews:202612223960650296",
+    "emnews:202612193959601629",
+    "emnews:202612183958396575",
+    "emnews:202612173957440495",
+    "emnews:202612163956287873",
+    "emnews:202612153955140373",
+    "emnews:202612123953987032",
+    "emnews:202612113952857788",
+    "emnews:202612103951669667",
+    "emnews:202612093950519131",
+    "emnews:202612083949453794",
+    "emnews:202612053948225684",
+    "emnews:202612043947078425",
+    "emnews:202612033945914551",
+    "emnews:202612023944666464",
+    "emnews:202612013943416485",
+    "emnews:202611303942922788",
+    "emnews:202611283942192280",
+    "emnews:202611273941053526",
+    "emnews:202611263939986687",
+    "emnews:202611253938911850",
+    "emnews:202611243937833443",
+    "emnews:202611213936649577",
+    "emnews:202611203935506070",
+    "emnews:202611193934530222",
+    "emnews:202611183933425134",
+    "emnews:202611173932302482",
+    "emnews:202611143931115471",
+    "emnews:202611133930101433",
+    "emnews:202611123928927854",
+    "emnews:202611113927885473",
+    "emnews:202611103926777558"
+  ],
+  "dataUpdates": [
+    {
+      "metricId": "revenue",
+      "metricName": "营业收入",
+      "periodLabel": "2026 H1",
+      "valueText": "48.4533 亿元",
+      "comparisonText": "上年同期 51.5198 亿元 · 同比 -5.95%",
+      "publishedAt": "2026-11-02T10:33:55.500365+00:00",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225490204.PDF",
+      "sourceDocumentId": "local:盘江股份_600395_2026年半年度报告.pdf"
+    }
+  ],
+  "dataUpdatesHidden": 0,
+  "hotTopics": [
+    {
+      "id": "governance",
+      "name": "公司治理",
+      "eventCount": 6,
+      "sourceCount": 2,
+      "rangeStart": "2026-12-02",
+      "rangeEnd": "2026-12-19",
+      "status": null,
+      "detail": "6 事件 · 2 来源 · 12-02 ~ 12-19"
+    },
+    {
+      "id": "financial_results",
+      "name": "业绩披露",
+      "eventCount": 3,
+      "sourceCount": 2,
+      "rangeStart": "2026-09-21",
+      "rangeEnd": "2026-11-02",
+      "status": null,
+      "detail": "3 事件 · 2 来源 · 09-21 ~ 11-02"
+    },
+    {
+      "id": "capital_operations",
+      "name": "融资与资本运作",
+      "eventCount": 2,
+      "sourceCount": 2,
+      "rangeStart": "2026-12-02",
+      "rangeEnd": "2026-12-03",
+      "status": null,
+      "detail": "2 事件 · 2 来源 · 12-02 ~ 12-03"
+    }
+  ],
+  "sourceFilters": [
+    {
+      "id": "all",
+      "name": "全部",
+      "count": 23
+    },
+    {
+      "id": "filing",
+      "name": "公司公告",
+      "count": 6
+    },
+    {
+      "id": "financial",
+      "name": "财报",
+      "count": 3
+    },
+    {
+      "id": "report",
+      "name": "研报",
+      "count": 2
+    },
+    {
+      "id": "news",
+      "name": "新闻",
+      "count": 8
+    },
+    {
+      "id": "echo",
+      "name": "ABC",
+      "count": 4
+    }
+  ],
+  "timeline": [
+    {
+      "eventId": "emnews:202612223961306749",
+      "clusterId": "emnews:202612223961306749",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "大有能源、安泰集团等净流出资金居前",
+      "originalTitle": "煤炭行业资金流出榜：大有能源、安泰集团等净流出资金居前",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T16:59:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.840298+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.840298+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961306749.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612181832878678",
+      "clusterId": "em:AN202612181832878678",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "盘江股份2026年第三次临时股东会会议资料",
+      "originalTitle": "[股东大会资料] 盘江股份:盘江股份2026年第三次临时股东会会议资料",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-19",
+      "publishedAt": "2026-12-19T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.840896+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.840896+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600395/AN202612181832878678.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202612091832527036",
+      "clusterId": "em:AN202612091832527036",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "董事会会议决议公告",
+      "originalTitle": "[董事会决议公告] 盘江股份:盘江股份第七届董事会2026年第十二次临时会议决议公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-10",
+      "publishedAt": "2026-12-10T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.840907+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.840907+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600395/AN202612091832527036.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202612091832527037",
+      "clusterId": "em:AN202612091832527037",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "盘江股份关于续聘会计师事务所",
+      "originalTitle": "[审计机构变更] 盘江股份:盘江股份关于续聘会计师事务所的公告",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-10",
+      "publishedAt": "2026-12-10T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.840922+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.840922+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600395/AN202612091832527037.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612091832527038",
+      "clusterId": "em:AN202612091832527038",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "盘江股份关于召开2026年第三次临时股东会的",
+      "originalTitle": "[召开股东大会通知] 盘江股份:盘江股份关于召开2026年第三次临时股东会的通知",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-10",
+      "publishedAt": "2026-12-10T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.840938+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.840938+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600395/AN202612091832527038.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612093951337251",
+      "clusterId": "emnews:202612093951337251",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "续聘会计师事务所",
+      "originalTitle": "盘江股份：关于续聘会计师事务所的公告",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-10",
+      "publishedAt": "2026-12-09T19:56:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.840469+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.840469+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612093951337251.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612093951320744",
+      "clusterId": "emnews:202612093951320744",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "董事会会议决议公告",
+      "originalTitle": "盘江股份：第七届董事会2026年第十二次临时会议决议公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-10",
+      "publishedAt": "2026-12-09T19:36:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.840486+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.840486+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612093951320744.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612093951292262",
+      "clusterId": "emnews:202612093951292262",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "召开2026年第三次临时股东会的",
+      "originalTitle": "盘江股份：关于召开2026年第三次临时股东会的通知",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-10",
+      "publishedAt": "2026-12-09T19:03:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.840501+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.840501+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612093951292262.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emreport:AP202612041832391524",
+      "clusterId": "emreport:AP202612041832391524",
+      "isNew": false,
+      "sourceType": "report",
+      "sourceLabel": "研报",
+      "sourceName": "开源证券",
+      "title": "公司深度报告：煤炭盈利修复叠加产能释放，西南龙头成长可期",
+      "originalTitle": "公司深度报告：煤炭盈利修复叠加产能释放，西南龙头成长可期",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-04",
+      "publishedAt": "2026-12-04T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.840870+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.840870+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202612041832391524.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612021832299055",
+      "clusterId": "em:AN202612021832299055",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "盘江股份关于为控股子公司融资提供担保",
+      "originalTitle": "[提供/对外担保公告] 盘江股份:盘江股份关于为控股子公司融资提供担保的公告",
+      "summary": "公司披露融资或资本运作相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-03",
+      "publishedAt": "2026-12-03T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.840970+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.840970+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600395/AN202612021832299055.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "capital_operations"
+      ],
+      "topics": [
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202612021832299054",
+      "clusterId": "em:AN202612021832299054",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "董事会会议决议公告",
+      "originalTitle": "[董事会决议公告] 盘江股份:盘江股份第七届董事会2026年第十一次临时会议决议公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-03",
+      "publishedAt": "2026-12-03T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.840989+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.840989+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600395/AN202612021832299054.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612023945656037",
+      "clusterId": "emnews:202612023945656037",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "为控股子公司融资提供担保",
+      "originalTitle": "盘江股份：关于为控股子公司融资提供担保的公告",
+      "summary": "公司披露融资或资本运作相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-03",
+      "publishedAt": "2026-12-02T21:15:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.840588+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.840588+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202612023945656037.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "capital_operations"
+      ],
+      "topics": [
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612023945514140",
+      "clusterId": "emnews:202612023945514140",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "董事会会议决议公告",
+      "originalTitle": "盘江股份：第七届董事会2026年第十一次临时会议决议公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-03",
+      "publishedAt": "2026-12-02T18:51:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.840604+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.840604+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202612023945514140.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612023945403779",
+      "clusterId": "emnews:202612023945403779",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "兖矿能源等5股净流出资金超千万元",
+      "originalTitle": "煤炭行业资金流出榜:兖矿能源等5股净流出资金超千万元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-03",
+      "publishedAt": "2026-12-02T16:40:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.840620+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.840620+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202612023945403779.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611083925647751",
+      "clusterId": "emnews:202611083925647751",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "17家上市公司暴露环境风险 ST司特、新天绿能控股公司等领到罚单",
+      "originalTitle": "17家上市公司暴露环境风险 ST司特、新天绿能控股公司等领到罚单",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-09",
+      "publishedAt": "2026-11-08T19:19:08+00:00",
+      "availableAt": "2026-12-23T09:17:36.840858+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.840858+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611083925647751.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:盘江股份_600395_2026年半年度报告.pdf",
+      "clusterId": "cluster:盘江股份_600395_2026年半年度报告.pdf",
+      "isNew": false,
+      "sourceType": "financial",
+      "sourceLabel": "财报",
+      "sourceName": "定期报告（本地归档）",
+      "title": "半年度报告披露",
+      "originalTitle": "盘江股份 2026年半年度报告",
+      "summary": "2026 H1 财报已披露：营业收入 48.4533 亿元，上年同期 51.5198 亿元 · 同比 -5.95%。",
+      "summaryPeriod": "2026 H1",
+      "body": "",
+      "date": "11-02",
+      "publishedAt": "2026-11-02T10:33:55.500365+00:00",
+      "availableAt": "2026-11-02T10:33:55.500365+00:00",
+      "ingestedAt": "2026-11-02T10:33:55.500365+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225490204.PDF",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "financial_results"
+      ],
+      "topics": [
+        {
+          "id": "financial_results",
+          "name": "业绩披露"
+        }
+      ]
+    },
+    {
+      "eventId": "local:盘江股份_月报_2026年10月.pdf",
+      "clusterId": "cluster:盘江股份_月报_2026年10月.pdf",
+      "isNew": false,
+      "sourceType": "echo",
+      "sourceLabel": "ABC",
+      "sourceName": "ABC 月报",
+      "title": "盘江股份 2026年10月跟踪月报",
+      "originalTitle": "盘江股份 2026年10月跟踪月报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "10-30",
+      "publishedAt": "2026-10-30T10:47:27.400281+00:00",
+      "availableAt": "2026-10-30T10:47:27.400281+00:00",
+      "ingestedAt": "2026-10-30T10:47:27.400281+00:00",
+      "lateIngest": false,
+      "sourceUrl": "盘江股份_月报_2026年10月.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emreport:AP202610291831145153",
+      "clusterId": "emreport:AP202610291831145153",
+      "isNew": false,
+      "sourceType": "report",
+      "sourceLabel": "研报",
+      "sourceName": "开源证券",
+      "title": "公司信息更新报告：煤价上涨驱动盈利修复，煤电新能源一体化稳步推进",
+      "originalTitle": "公司信息更新报告：煤价上涨驱动盈利修复，煤电新能源一体化稳步推进",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "10-29",
+      "publishedAt": "2026-10-29T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.840882+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.840882+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202610291831145153.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:盘江股份_月报_特刊_20261015.pdf",
+      "clusterId": "cluster:盘江股份_月报_特刊_20261015.pdf",
+      "isNew": false,
+      "sourceType": "echo",
+      "sourceLabel": "ABC",
+      "sourceName": "ABC 月报",
+      "title": "盘江股份 20261015 ICP深度版特刊",
+      "originalTitle": "盘江股份 20261015 ICP深度版特刊",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "10-15",
+      "publishedAt": "2026-10-15T10:29:18.519142+00:00",
+      "availableAt": "2026-10-15T10:29:18.519142+00:00",
+      "ingestedAt": "2026-10-15T10:29:18.519142+00:00",
+      "lateIngest": false,
+      "sourceUrl": "盘江股份_月报_特刊_20261015.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:盘江股份_月报_2026年9月.pdf",
+      "clusterId": "cluster:盘江股份_月报_2026年9月.pdf",
+      "isNew": false,
+      "sourceType": "echo",
+      "sourceLabel": "ABC",
+      "sourceName": "ABC 月报",
+      "title": "盘江股份 2026年9月跟踪月报",
+      "originalTitle": "盘江股份 2026年9月跟踪月报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "10-12",
+      "publishedAt": "2026-10-11T22:53:09.767737+00:00",
+      "availableAt": "2026-10-11T22:53:09.767737+00:00",
+      "ingestedAt": "2026-10-11T22:53:09.767737+00:00",
+      "lateIngest": false,
+      "sourceUrl": "盘江股份_月报_2026年9月.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:盘江股份_月报_2026年8月.pdf",
+      "clusterId": "cluster:盘江股份_月报_2026年8月.pdf",
+      "isNew": false,
+      "sourceType": "echo",
+      "sourceLabel": "ABC",
+      "sourceName": "ABC 月报",
+      "title": "盘江股份 2026年8月跟踪月报",
+      "originalTitle": "盘江股份 2026年8月跟踪月报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "09-21",
+      "publishedAt": "2026-09-21T12:36:16.867459+00:00",
+      "availableAt": "2026-09-21T12:36:16.867459+00:00",
+      "ingestedAt": "2026-09-21T12:36:16.867459+00:00",
+      "lateIngest": false,
+      "sourceUrl": "盘江股份_月报_2026年8月.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:盘江股份_600395_2026年半年度报告_业绩预告.pdf",
+      "clusterId": "cluster:盘江股份_600395_2026年半年度报告_业绩预告.pdf",
+      "isNew": false,
+      "sourceType": "financial",
+      "sourceLabel": "财报",
+      "sourceName": "定期报告（本地归档）",
+      "title": "半年度报告披露",
+      "originalTitle": "盘江股份 2026年半年度报告",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "09-21",
+      "publishedAt": "2026-09-21T12:36:16.865459+00:00",
+      "availableAt": "2026-09-21T12:36:16.865459+00:00",
+      "ingestedAt": "2026-09-21T12:36:16.865459+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-07-11/1225418466.PDF",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "financial_results"
+      ],
+      "topics": [
+        {
+          "id": "financial_results",
+          "name": "业绩披露"
+        }
+      ]
+    },
+    {
+      "eventId": "local:盘江股份_2025年报.pdf",
+      "clusterId": "cluster:盘江股份_2025年报.pdf",
+      "isNew": false,
+      "sourceType": "financial",
+      "sourceLabel": "财报",
+      "sourceName": "年度报告（本地归档）",
+      "title": "年度报告披露",
+      "originalTitle": "盘江股份 2025年报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "09-21",
+      "publishedAt": "2026-09-21T12:36:16.864459+00:00",
+      "availableAt": "2026-09-21T12:36:16.864459+00:00",
+      "ingestedAt": "2026-09-21T12:36:16.864459+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-04-23/1225145233.PDF",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "financial_results"
+      ],
+      "topics": [
+        {
+          "id": "financial_results",
+          "name": "业绩披露"
+        }
+      ]
+    }
+  ],
+  "newBoundaryIndex": null,
+  "importantUpdates": [
+    {
+      "eventId": "local:盘江股份_600395_2026年半年度报告.pdf",
+      "title": "半年度报告披露",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225490204.PDF",
+      "sourceLabel": "财报",
+      "sourceName": "定期报告（本地归档）",
+      "date": "11-02"
+    },
+    {
+      "eventId": "local:盘江股份_600395_2026年半年度报告_业绩预告.pdf",
+      "title": "半年度报告披露",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-07-11/1225418466.PDF",
+      "sourceLabel": "财报",
+      "sourceName": "定期报告（本地归档）",
+      "date": "09-21"
+    },
+    {
+      "eventId": "local:盘江股份_2025年报.pdf",
+      "title": "年度报告披露",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-04-23/1225145233.PDF",
+      "sourceLabel": "财报",
+      "sourceName": "年度报告（本地归档）",
+      "date": "09-21"
+    }
+  ],
+  "recentReports": [
+    {
+      "title": "公司深度报告：煤炭盈利修复叠加产能释放，西南龙头成长可期",
+      "sourceName": "开源证券",
+      "date": "12-04",
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202612041832391524.html"
+    },
+    {
+      "title": "公司信息更新报告：煤价上涨驱动盈利修复，煤电新能源一体化稳步推进",
+      "sourceName": "开源证券",
+      "date": "10-29",
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202610291831145153.html"
+    }
+  ],
+  "topicNames": {
+    "financial_results": "业绩披露",
+    "buyback_dividend": "回购与分红",
+    "governance": "公司治理",
+    "equity_incentive": "股权激励与员工持股",
+    "capital_operations": "融资与资本运作",
+    "operations": "经营进展",
+    "regulation_litigation": "监管与诉讼",
+    "management_communication": "管理层沟通"
+  },
+  "sourceNames": {
+    "filing": "公司公告",
+    "financial": "财报",
+    "call": "业绩会",
+    "echo": "ABC",
+    "report": "研报",
+    "news": "新闻",
+    "repost": "转载"
+  },
+  "filters": {
+    "topic": null,
+    "source": null
+  },
+  "icp": {
+    "title": "公司 ICP",
+    "subtitle": "信息与事实画像",
+    "subtitleEn": "Company Information & Context Profile",
+    "sections": [
+      {
+        "id": "icp-overview",
+        "no": 1,
+        "kind": "overview",
+        "title": "公司与披露概览",
+        "facts": [
+          {
+            "k": "证券",
+            "v": "600395.SH 盘江股份"
+          },
+          {
+            "k": "市场",
+            "v": "A股"
+          },
+          {
+            "k": "最新报告期",
+            "v": "2026 前三季度"
+          },
+          {
+            "k": "本窗口",
+            "v": "23 个独立事件 · 1 项数据更新"
+          },
+          {
+            "k": "最近更新",
+            "v": "2026-12-23 17:17"
+          },
+          {
+            "k": "三季报核验日期",
+            "v": "2026-10-28"
+          }
+        ],
+        "boundary": [
+          "本页仅按公司公告与定期报告披露的事实进行组织，不含评级、目标价、买卖建议、收益预测、护城河判断、资本配置判断或“1 美元测试”结论。",
+          "未披露的字段仅显示「公司未单独披露」，不做推断。"
+        ]
+      },
+      {
+        "id": "icp-quarterly-finance",
+        "kind": "static_finance_capital",
+        "title": "2026 三季报核验 · 财务数据",
+        "periods": [
+          "2026 前三季度"
+        ],
+        "rows": [],
+        "table": [
+          {
+            "key": "revenue",
+            "label": "营业收入",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 76.1750685096,
+                "display": "76.18 亿元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225628619.PDF#page=2",
+                "source_label": "盘江股份:盘江股份2026年第三季度报告 · PDF 第 2 页",
+                "source_document_id": "1225628619",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "net_income_parent",
+            "label": "归母净利润",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 2.2943667690000003,
+                "display": "2.29 亿元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225628619.PDF#page=2",
+                "source_label": "盘江股份:盘江股份2026年第三季度报告 · PDF 第 2 页",
+                "source_document_id": "1225628619",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "ocf",
+            "label": "经营现金流净额",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 17.451418638499998,
+                "display": "17.45 亿元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225628619.PDF#page=2",
+                "source_label": "盘江股份:盘江股份2026年第三季度报告 · PDF 第 2 页",
+                "source_document_id": "1225628619",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "eps",
+            "label": "基本每股收益",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 0.107,
+                "display": "0.1070 元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225628619.PDF#page=2",
+                "source_label": "盘江股份:盘江股份2026年第三季度报告 · PDF 第 2 页",
+                "source_document_id": "1225628619",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "bps",
+            "label": "每股净资产",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": null,
+                "display": "待核验（本季报未单列或计算口径未确认）",
+                "is_missing": true,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225628619.PDF",
+                "source_label": "盘江股份:盘江股份2026年第三季度报告",
+                "source_document_id": "1225628619",
+                "verification_status": "not_verified",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "roe",
+            "label": "加权平均净资产收益率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 2.143,
+                "display": "2.14 %",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225628619.PDF#page=2",
+                "source_label": "盘江股份:盘江股份2026年第三季度报告 · PDF 第 2 页",
+                "source_document_id": "1225628619",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "gross_margin",
+            "label": "毛利率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 29.939383916045713,
+                "display": "29.94 %",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225628619.PDF#page=11",
+                "source_label": "盘江股份:盘江股份2026年第三季度报告 · PDF 第 11 页；计算：(营业收入−营业成本)÷营业收入×100%",
+                "source_document_id": "1225628619",
+                "verification_status": "verified_calculation",
+                "formula": "(营业收入−营业成本)÷营业收入×100%",
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "net_margin",
+            "label": "销售净利率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 3.913344503817964,
+                "display": "3.91 %",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225628619.PDF#page=12",
+                "source_label": "盘江股份:盘江股份2026年第三季度报告 · PDF 第 12 页；计算：合并净利润（含少数股东损益）÷营业收入×100%",
+                "source_document_id": "1225628619",
+                "verification_status": "verified_calculation",
+                "formula": "合并净利润（含少数股东损益）÷营业收入×100%",
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "debt_ratio",
+            "label": "资产负债率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 75.8862658828497,
+                "display": "75.89 %",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225628619.PDF#page=9",
+                "source_label": "盘江股份:盘江股份2026年第三季度报告 · PDF 第 9 页；计算：期末合并负债合计÷期末合并资产总计×100%",
+                "source_document_id": "1225628619",
+                "verification_status": "verified_calculation",
+                "formula": "期末合并负债合计÷期末合并资产总计×100%",
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "roic",
+            "label": "投入资本回报率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": null,
+                "display": "待核验（本季报未单列或计算口径未确认）",
+                "is_missing": true,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225628619.PDF",
+                "source_label": "盘江股份:盘江股份2026年第三季度报告",
+                "source_document_id": "1225628619",
+                "verification_status": "not_verified",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "ar_days",
+            "label": "应收账款周转天数",
+            "unit": "天",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": null,
+                "display": "待核验（本季报未单列或计算口径未确认）",
+                "is_missing": true,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225628619.PDF",
+                "source_label": "盘江股份:盘江股份2026年第三季度报告",
+                "source_document_id": "1225628619",
+                "verification_status": "not_verified",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          }
+        ],
+        "boundary": [
+          "人民币；中国企业会计准则；合并报表；收入、利润、现金流为1—9月累计，资产负债指标为9月末；未年化。",
+          "原文链接指向官方 PDF 对应页。缺失与待核验不等于零；历史表格保留原报告期。",
+          "毛利率按营业收入减营业成本计算；净利率为含少数股东损益的合并净利润/营业收入；资产负债率按期末合并报表计算。"
+        ],
+        "meta": {
+          "fetched_at": "2026-10-28",
+          "source": "盘江股份:盘江股份2026年第三季度报告",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225628619.PDF"
+        },
+        "no": 2
+      },
+      {
+        "id": "icp-business-objects",
+        "no": 3,
+        "kind": "business_objects",
+        "title": "关键业务对象",
+        "objects": [
+          {
+            "object_id": "MINE-LEVEL",
+            "label": "矿区分布（按煤种 × 客户分类）",
+            "source": "2025 年报 + 月度产销数据",
+            "fields": [
+              {
+                "field_id": "total_mines",
+                "label": "主要矿区数",
+                "value": 6,
+                "verification_status": "historical_not_recertified",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "mine_0_山脚树矿",
+                "label": "山脚树矿（无烟煤）",
+                "value": "240 万吨/年",
+                "client": "化工 + 高炉喷吹",
+                "cost": "400 元/吨",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "mine_1_月亮田矿",
+                "label": "月亮田矿（无烟煤）",
+                "value": "180 万吨/年",
+                "client": "化工",
+                "cost": "410 元/吨",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "mine_2_土城矿",
+                "label": "土城矿（无烟煤 + 焦煤）",
+                "value": "150 万吨/年",
+                "client": "贵州 + 云南",
+                "cost": "420 元/吨",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "mine_3_火烧铺矿",
+                "label": "火烧铺矿（焦煤）",
+                "value": "120 万吨/年",
+                "client": "贵州焦化厂",
+                "cost": "440 元/吨",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "mine_4_响水矿",
+                "label": "响水矿（焦煤）",
+                "value": "100 万吨/年",
+                "client": "水城钢铁",
+                "cost": "450 元/吨",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "mine_5_盘南公司",
+                "label": "盘南公司（焦煤）",
+                "value": "150 万吨/年",
+                "client": "攀钢 + 柳钢",
+                "cost": "430 元/吨",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "total_production_2025",
+                "label": "2025 总产量",
+                "value": "940 万吨/年",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "region",
+                "label": "地理位置",
+                "value": "贵州省 六盘水市·盘州市 · 六盘水煤田",
+                "type": "geo",
+                "province": "贵州省",
+                "lat": 25.7064,
+                "lng": 104.6492,
+                "mines_summary": "6 个在产矿区 + 马依西一井（二期在建）· 马依距自有新光电厂约16km、距盘县电厂约56km",
+                "local_industry": "西南最大无烟煤基地·黔电送粤",
+                "advantage": "西南煤价稳定·煤电一体化·黔电送粤通道",
+                "mines_geo": [
+                  {
+                    "name": "山脚树矿",
+                    "coal_type": "无烟煤",
+                    "lat": 25.7064,
+                    "lng": 104.6492,
+                    "capacity_yi_tons": 240,
+                    "client": "化工 + 高炉喷吹",
+                    "anchor_city": "盘州市",
+                    "note": "与 anchor 同城"
+                  },
+                  {
+                    "name": "月亮田矿",
+                    "coal_type": "无烟煤",
+                    "lat": 25.764,
+                    "lng": 104.692,
+                    "capacity_yi_tons": 180,
+                    "client": "化工",
+                    "anchor_city": "盘州市",
+                    "note": "jitter ~6km"
+                  },
+                  {
+                    "name": "土城矿",
+                    "coal_type": "无烟煤 + 焦煤",
+                    "lat": 25.649,
+                    "lng": 104.6011,
+                    "capacity_yi_tons": 150,
+                    "client": "贵州 + 云南",
+                    "anchor_city": "盘州市",
+                    "note": "jitter ~7km"
+                  },
+                  {
+                    "name": "火烧铺矿",
+                    "coal_type": "焦煤",
+                    "lat": 25.751,
+                    "lng": 104.607,
+                    "capacity_yi_tons": 120,
+                    "client": "贵州焦化厂",
+                    "anchor_city": "盘州市",
+                    "note": "jitter ~6km"
+                  },
+                  {
+                    "name": "响水矿",
+                    "coal_type": "焦煤",
+                    "lat": 25.6067,
+                    "lng": 104.6011,
+                    "capacity_yi_tons": 100,
+                    "client": "水城钢铁",
+                    "anchor_city": "响水",
+                    "note": "jitter ~5km"
+                  },
+                  {
+                    "name": "盘南公司",
+                    "coal_type": "焦煤",
+                    "lat": 25.684,
+                    "lng": 104.732,
+                    "capacity_yi_tons": 150,
+                    "client": "攀钢 + 柳钢",
+                    "anchor_city": "盘州市",
+                    "note": "jitter ~10km"
+                  },
+                  {
+                    "name": "马依西一井",
+                    "coal_type": "贫煤、贫瘦煤（二期在建）",
+                    "lat": 25.530431,
+                    "lng": 104.691777,
+                    "capacity_yi_tons": 120,
+                    "client": "动力煤 · 权益73.51%",
+                    "anchor_city": "盘州市",
+                    "note": "设计 240 万吨/年（已投产 120 + 在建 120）· 二期预计 2027 年试运转 · 距新光电厂约 16km"
+                  }
+                ],
+                "power_plants": [
+                  {
+                    "name": "盘江电投（已投运燃煤 264 万kW）",
+                    "lat": 25.76,
+                    "lng": 104.69,
+                    "capacity_mw": 2640,
+                    "type": "coal",
+                    "anchor_city": "盘州市",
+                    "note": "控股·6 个厂合并口径（含新光/盘县，单厂点勿叠加）"
+                  },
+                  {
+                    "name": "新光电厂",
+                    "lat": 25.39139,
+                    "lng": 104.6525,
+                    "capacity_mw": 1320,
+                    "type": "coal",
+                    "anchor_city": "盘州市大山镇新光村",
+                    "note": "盘江新光 2×660MW 超超临界二次再热 · 2024-06 双机投运 · 距马依西一井约 16km · 盘江系自有"
+                  },
+                  {
+                    "name": "盘县电厂",
+                    "lat": 26.010833,
+                    "lng": 104.516111,
+                    "capacity_mw": 1400,
+                    "type": "coal",
+                    "anchor_city": "盘州市柏果镇",
+                    "note": "贵州盘江电投 · Global Energy Monitor：≥1400MW（部分机组停运）· 距马依约 56km"
+                  },
+                  {
+                    "name": "在建燃煤发电（132 万kW）",
+                    "lat": 25.812,
+                    "lng": 104.681,
+                    "capacity_mw": 1320,
+                    "type": "coal",
+                    "anchor_city": "盘州市",
+                    "note": "在建·未投产"
+                  },
+                  {
+                    "name": "贵州盘江新能源（已并网 320 万kW）",
+                    "lat": 26.15,
+                    "lng": 104.95,
+                    "capacity_mw": 3200,
+                    "type": "mixed",
+                    "anchor_city": "六盘水市",
+                    "note": "风电 + 光伏·跨区多点"
+                  },
+                  {
+                    "name": "在建新能源（74 万kW）",
+                    "lat": 26.22,
+                    "lng": 105.04,
+                    "capacity_mw": 740,
+                    "type": "mixed",
+                    "anchor_city": "六盘水市",
+                    "note": "在建·未投产"
+                  }
+                ],
+                "source": "公开矿区地理信息·子洲方法",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "object_id": "COAL-SHARE",
+            "label": "煤种业务占比",
+            "source": "2025 年报 + 子洲方法",
+            "fields": [
+              {
+                "field_id": "share_0_无烟煤（主流_60%）",
+                "label": "无烟煤（主流 60%）",
+                "value": 60.6,
+                "unit": "%",
+                "tracked": true,
+                "note": "★主要跟踪",
+                "verification_status": "historical_not_recertified",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "share_1_焦煤（40%）",
+                "label": "焦煤（40%）",
+                "value": 39.4,
+                "unit": "%",
+                "tracked": true,
+                "note": "★主要跟踪",
+                "verification_status": "historical_not_recertified",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "tracking_mode",
+                "label": "跟踪模式",
+                "value": "均匀型（多煤种都≥20%）",
+                "tracked_count": 2,
+                "skipped_count": 0,
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "object_id": "COAL-TYPE-PRICE",
+            "label": "各煤种价格跟踪（子洲方法 · 月度）",
+            "source": "公司月度公告 + 巨潮资讯",
+            "fields": [
+              {
+                "field_id": "price_chart_24m",
+                "label": "各煤种价格月度走势（近 24 月）",
+                "type": "chart",
+                "chart_kind": "coal_price_curve",
+                "value": {
+                  "x_axis": "月份 (1-12)",
+                  "series": {
+                    "焦煤 JM 月均价": {
+                      "unit": "元/吨",
+                      "source": "大商所 JM0 主连·akshare",
+                      "boundary": "期货市场参考价·非公司单独披露",
+                      "by_year": {
+                        "2024": [
+                          null,
+                          null,
+                          null,
+                          null,
+                          null,
+                          null,
+                          null,
+                          null,
+                          1296.7,
+                          1400.1,
+                          1294.4,
+                          1166.7
+                        ],
+                        "2025": [
+                          1135.6,
+                          1108.4,
+                          1052.1,
+                          955,
+                          842,
+                          788,
+                          979.2,
+                          1193.4,
+                          1169.4,
+                          1213.6,
+                          1180,
+                          1093.4
+                        ],
+                        "2026": [
+                          1157.8,
+                          1133.6,
+                          1170.3,
+                          1182.2,
+                          1252.2,
+                          1334.9,
+                          1263.3,
+                          1463.1,
+                          1578.4,
+                          1456.8,
+                          1419.6,
+                          1455.8
+                        ]
+                      }
+                    }
+                  },
+                  "yoy_pct": 24.8,
+                  "latest_year": "2026",
+                  "tracked_types": [
+                    "无烟煤（主流 60%）",
+                    "焦煤（40%）"
+                  ],
+                  "sources": [
+                    {
+                      "label": "焦煤主力合约（大商所 JM0）",
+                      "url": "https://www.dce.com.cn/DCE/QuoteShow/JM.html",
+                      "page": "焦煤期货合约表 · 月度均价（akshare 拉取）",
+                      "fetched_at": "2026-12-23"
+                    },
+                    {
+                      "label": "动力煤 BSPI（CCTD 环渤海）",
+                      "url": "https://www.cctd.com.cn/index.php?m=content&c=index&a=show&catid=23&id=1",
+                      "page": "BSPI · 周度指数 · 月度聚合",
+                      "fetched_at": "2026-12-23"
+                    },
+                    {
+                      "label": "数据拉取脚本",
+                      "url": "projects/investment/research_feed/fetch_coal_price_history.py",
+                      "fetched_at": "2026-09-28"
+                    }
+                  ],
+                  "data_warning": "期货市场参考价·非公司单独披露"
+                },
+                "note": "焦煤=大商所 JM0 主连月均价 · 动力煤=CCTD BSPI 中长期合同机制·非公司单独披露",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "type_0_无烟煤（主流_60%）",
+                "label": "无烟煤（主流 60%） 价格（最近）",
+                "value": "旧值与所附公告未建立对应；待核验。已披露公司售价见本期经营字段。",
+                "unit": "",
+                "frequency": "月度更新",
+                "source_title": "盘江股份：盘江股份2026年第三次临时股东会会议资料",
+                "source_time": 1797609600000,
+                "yoy_pct": null,
+                "pre_q3_review_value": "见公司月度披露",
+                "verification_status": "unverified_source_association",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "type_1_焦煤（40%）",
+                "label": "焦煤（40%） 价格（最近）",
+                "value": "旧值与所附公告未建立对应；待核验。已披露公司售价见本期经营字段。",
+                "unit": "",
+                "frequency": "月度更新",
+                "source_title": "盘江股份：盘江股份2026年第三次临时股东会会议资料",
+                "source_time": 1797609600000,
+                "yoy_pct": null,
+                "pre_q3_review_value": 1509,
+                "verification_status": "unverified_source_association",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "update_frequency",
+                "label": "数据更新频率",
+                "value": "焦煤=大商所 JM 主连（日度·月度聚合）· 动力煤=CCTD BSPI（周度·月度聚合）",
+                "source": "源头数据定期拉取（akshare + CCTD）",
+                "note": "v1.5.24 重命名：不是跟踪子洲，而是拉源头价格数据定期更新",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "latest_disclosure",
+                "label": "最新公司公告",
+                "value": "盘江股份：盘江股份2026年第三次临时股东会会议资料",
+                "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=600395&announcementId=1225734355",
+                "time": 1797609600000,
+                "note": "v1.5.16 接入（巨潮资讯全文检索）",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "object_id": "LONG-TERM-CONTRACT",
+            "label": "长协 vs 现货（价格机制）",
+            "source": "2025 年报",
+            "fields": [
+              {
+                "field_id": "long_term_share",
+                "label": "长协合同占比",
+                "value": 80,
+                "unit": "%",
+                "note": "5500 大卡基准价 675 元/吨",
+                "verification_status": "historical_not_recertified",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "spot_share",
+                "label": "现货占比",
+                "value": 20,
+                "unit": "%",
+                "verification_status": "historical_not_recertified",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "long_term_price_2025",
+                "label": "2025 长协价（5500 大卡）",
+                "value": 675,
+                "unit": "元/吨",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "object_id": "DIVIDEND",
+            "label": "5 年分红率",
+            "source": "上市公司公告（akshare.stock_history_dividend_detail）",
+            "fields": [
+              {
+                "field_id": "payout_2021",
+                "label": "2021 派息率",
+                "value": 56.3,
+                "unit": "%",
+                "per_10_shares": "4.0 元",
+                "net_profit": "11.72 亿",
+                "source": "akshare.stock_history_dividend_detail + stock_financial_report_sina",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "payout_2022",
+                "label": "2022 派息率",
+                "value": 30.8,
+                "unit": "%",
+                "per_10_shares": "4.1 元",
+                "net_profit": "21.94 亿",
+                "source": "akshare.stock_history_dividend_detail + stock_financial_report_sina",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "payout_2023",
+                "label": "2023 派息率",
+                "value": 63.1,
+                "unit": "%",
+                "per_10_shares": "2.8 元",
+                "net_profit": "7.32 亿",
+                "source": "akshare.stock_history_dividend_detail + stock_financial_report_sina",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "payout_2024",
+                "label": "2024 派息率",
+                "value": 63.5,
+                "unit": "%",
+                "per_10_shares": "0.4 元",
+                "net_profit": "1.04 亿",
+                "source": "akshare.stock_history_dividend_detail + stock_financial_report_sina",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "payout_2025",
+                "label": "2025 派息率",
+                "value": 30.1,
+                "unit": "%",
+                "per_10_shares": "0.6 元",
+                "net_profit": "3.29 亿",
+                "source": "akshare.stock_history_dividend_detail + stock_financial_report_sina",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "avg_payout_5y",
+                "label": "5 年累计派息率",
+                "value": 43.3,
+                "unit": "%",
+                "total_dividend": "19.63 亿",
+                "total_net_profit": "45.31 亿",
+                "note": "累计现金分红 / 累计归母净利润",
+                "verification_status": "historical_not_recertified",
+                "q3_reviewed_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "object_id": "POWER-GENERATION",
+            "label": "燃煤发电（煤电一体化）",
+            "source": "盘江股份 2025 年年报摘要 · P3/P5",
+            "fields": [
+              {
+                "field_id": "biz_position",
+                "label": "业务定位",
+                "value": "煤炭 + 电力 + 新能源一体化综合能源企业",
+                "source": "2025 年报摘要 P3",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "thermal_capacity",
+                "label": "已投运燃煤装机",
+                "value": 264,
+                "unit": "万千瓦",
+                "source": "2025 年报摘要 P3",
+                "verification_status": "historical_not_recertified",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "thermal_capacity_under",
+                "label": "在建燃煤装机",
+                "value": 132,
+                "unit": "万千瓦",
+                "source": "2025 年报摘要 P3",
+                "verification_status": "historical_not_recertified",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "thermal_gen_2025",
+                "label": "2025 燃煤发电量",
+                "value": 92.14,
+                "unit": "亿千瓦时",
+                "note": "占公司总发电量 77.7%",
+                "source": "2025 年报摘要 P5",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "thermal_grid_2025",
+                "label": "2025 上网电量（燃煤）",
+                "value": "见全口径 111.04 亿千瓦时（其中燃煤发电 92.14）",
+                "source": "2025 年报摘要 P5",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "grid_price",
+                "label": "平均上网电价（不含税）",
+                "value": 0.3588,
+                "unit": "元/千瓦时",
+                "source": "2025 年报摘要 P5",
+                "verification_status": "historical_not_recertified",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "biz_scale_vs_coal",
+                "label": "电力 vs 煤炭",
+                "value": "燃煤装机 264 万 kW vs 煤炭产能 2070 万吨/年",
+                "note": "装机口径衡量",
+                "source": "2025 年报摘要 P3",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "object_id": "RENEWABLE-ENERGY",
+            "label": "新能源发电（风电 + 光伏）",
+            "source": "盘江股份 2025 年年报摘要 · P3/P5",
+            "fields": [
+              {
+                "field_id": "biz_position",
+                "label": "业务定位",
+                "value": "煤电新能源多能互补 · 综合能源基地",
+                "source": "2025 年报摘要 P3",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "renewable_grid_capacity",
+                "label": "已并网新能源装机",
+                "value": 320,
+                "unit": "万千瓦",
+                "source": "2025 年报摘要 P3",
+                "verification_status": "historical_not_recertified",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "renewable_under_capacity",
+                "label": "在建新能源装机",
+                "value": 74,
+                "unit": "万千瓦",
+                "source": "2025 年报摘要 P3",
+                "verification_status": "historical_not_recertified",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "renewable_gen_2025",
+                "label": "2025 新能源发电量",
+                "value": 18.89,
+                "unit": "亿千瓦时",
+                "note": "占公司总发电量 15.9% · 同比高速增长",
+                "source": "2025 年报摘要 P5",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "strategy_2026",
+                "label": "2026 战略",
+                "value": "智能化 + 绿色化 + 一体化 · 建设新型综合能源基地",
+                "source": "2025 年报摘要 P6 发展战略",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "invest_plan_2026",
+                "label": "2026 投资计划（电力板块）",
+                "value": "32.99 亿元",
+                "note": "全公司投资计划 65.18 亿 · 煤炭 32.19 亿 + 电力 32.99 亿",
+                "source": "2025 年报摘要 P6",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              }
+            ]
+          }
+        ],
+        "factory_source": "v1.5.11 ICPUpdater",
+        "_updated": "2026-10-30",
+        "boundary": [
+          "本节原有年度/历史字段保留原期；三季报未覆盖的字段未重新认证。当前已核实数据见“三季报原文与经营字段”。"
+        ]
+      },
+      {
+        "id": "icp-quarterly-operations",
+        "kind": "business_objects",
+        "title": "三季报原文与经营字段",
+        "objects": [
+          {
+            "object_id": "VERIFIED-Q3",
+            "label": "2026 前三季度 · 已核实披露",
+            "fields": [
+              {
+                "field_id": "q3_report",
+                "label": "三季报 PDF",
+                "value": "盘江股份:盘江股份2026年第三季度报告",
+                "period_or_as_of": "2026-09-30",
+                "status": "disclosed",
+                "source": {
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225628619.PDF",
+                  "doc_name": "公司/交易所原始披露",
+                  "doc_id": "1225628619"
+                }
+              },
+              {
+                "field_id": "q3_basis",
+                "label": "口径与核验说明",
+                "value": "人民币；中国企业会计准则；合并报表；收入、利润、现金流为1—9月累计，资产负债指标为9月末；未年化。；原文链接指向官方 PDF 对应页。缺失与待核验不等于零；历史表格保留原报告期。；毛利率按营业收入减营业成本计算；净利率为含少数股东损益的合并净利润/营业收入；资产负债率按期末合并报表计算。",
+                "status": "disclosed"
+              },
+              {
+                "field_id": "q3_coal_sales",
+                "label": "商品煤销量",
+                "value": 683.78,
+                "unit": "万吨",
+                "period": "2026 前三季度",
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225628619.PDF#page=6",
+                "source_label": "盘江股份:盘江股份2026年第三季度报告 第6页",
+                "status": "disclosed",
+                "evidence": "683.78",
+                "period_or_as_of": "2026 前三季度",
+                "source": {
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225628619.PDF#page=6",
+                  "doc_name": "盘江股份:盘江股份2026年第三季度报告 第6页",
+                  "doc_id": "1225628619"
+                }
+              },
+              {
+                "field_id": "q3_generation",
+                "label": "发电量",
+                "value": 93.75321,
+                "unit": "亿千瓦时",
+                "period": "2026 前三季度",
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225628619.PDF#page=6",
+                "source_label": "盘江股份:盘江股份2026年第三季度报告 第6页",
+                "status": "disclosed",
+                "evidence": "937,532.10",
+                "period_or_as_of": "2026 前三季度",
+                "source": {
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225628619.PDF#page=6",
+                  "doc_name": "盘江股份:盘江股份2026年第三季度报告 第6页",
+                  "doc_id": "1225628619"
+                }
+              },
+              {
+                "field_id": "q3_grid_volume",
+                "label": "上网电量",
+                "value": 87.759398,
+                "unit": "亿千瓦时",
+                "period": "2026 前三季度",
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225628619.PDF#page=6",
+                "source_label": "盘江股份:盘江股份2026年第三季度报告 第6页",
+                "status": "disclosed",
+                "evidence": "877,593.98",
+                "period_or_as_of": "2026 前三季度",
+                "source": {
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225628619.PDF#page=6",
+                  "doc_name": "盘江股份:盘江股份2026年第三季度报告 第6页",
+                  "doc_id": "1225628619"
+                }
+              },
+              {
+                "field_id": "q3_grid_price",
+                "label": "平均上网电价（不含税）",
+                "value": 0.3283,
+                "unit": "元/千瓦时",
+                "period": "2026 前三季度",
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225628619.PDF#page=6",
+                "source_label": "盘江股份:盘江股份2026年第三季度报告 第6页",
+                "status": "disclosed",
+                "evidence": "0.3283",
+                "period_or_as_of": "2026 前三季度",
+                "source": {
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225628619.PDF#page=6",
+                  "doc_name": "盘江股份:盘江股份2026年第三季度报告 第6页",
+                  "doc_id": "1225628619"
+                }
+              }
+            ]
+          },
+          {
+            "object_id": "Q3-HISTORY-NOTE",
+            "label": "历史字段核验范围",
+            "fields": [
+              {
+                "field_id": "historical_review_scope",
+                "label": "核验状态",
+                "value": "本节旧字段保留原期；三季报未覆盖的历史值尚未重新认证，不代表本期最新值。已核实的本期数据及PDF见本页三季报区。",
+                "status": "disclosed"
+              }
+            ]
+          }
+        ],
+        "no": 4
+      },
+      {
+        "id": "icp-resource-reserves",
+        "kind": "business_objects",
+        "title": "资源储备与接续投入",
+        "objects": [
+          {
+            "name": "盘江股份",
+            "object_id": "RESOURCE-RESERVES",
+            "label": "资源储备与接续投入",
+            "source": "2025 年报基线；潞安补充 2026 年中报。不是全部公司截至今日的最新储量。",
+            "fields": [
+              {
+                "field_id": "reserve_basis",
+                "label": "储量基线与口径",
+                "value": "年末资源量 80 亿吨、可采储量 41 亿吨；生产矿井产能 2,070 万吨/年、在建矿井产能 220 万吨/年。",
+                "status": "disclosed",
+                "period_or_as_of": "2025-12-31",
+                "source": {
+                  "doc_id": "盘江股份_2025年报",
+                  "doc_name": "盘江股份_2025年报 · PDF第3页",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-04-23/1225145233.PDF#page=3",
+                  "local_extract": "tmp\\a100\\盘江股份_2025年报.txt"
+                },
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "reserve_followup",
+                "label": "接续资源事实与待跟踪项",
+                "value": "在建矿井转产、老矿衰减及煤电新能源项目分开跟踪。产能不是实际产量，资源量与商品煤销量不能直接相除得出矿山寿命。",
+                "status": "tracking_scope",
+                "period_or_as_of": "2025年报；跟踪要求更新于2026-10-28",
+                "source": {
+                  "doc_id": "盘江股份_2025年报",
+                  "doc_name": "盘江股份_2025年报 · PDF第3页",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-04-23/1225145233.PDF#page=3",
+                  "local_extract": "tmp\\a100\\盘江股份_2025年报.txt"
+                },
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "reserve_life",
+                "label": "可用年限与消耗",
+                "value": "待补同范围年度开采量及逐矿服务年限。储采比仅用同口径可采储量÷年度开采量；不以资源量、贸易量或设计产能代替，不视作确定关矿日期。",
+                "status": "tracking_scope",
+                "period_or_as_of": "跟踪要求",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "reserve_full_cost",
+                "label": "补充资源的全成本",
+                "value": "逐项目记录矿权/股权对价、承担净债务、勘探、建设配套、资本化利息和复垦弃置；注明权益比例、已付款与未付承诺，排除重复计算。",
+                "status": "tracking_scope",
+                "period_or_as_of": "跟踪要求",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "reserve_cash",
+                "label": "资金占用与分红空间",
+                "value": "同时列经营现金流、维持性和接替性投入、扩张投入、购矿付款、债务融资及分红。矿权支出属于资源接续现金需求；利润与折旧不能代替实际现金流。",
+                "status": "tracking_scope",
+                "period_or_as_of": "跟踪要求",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "reserve_gaps",
+                "label": "待补证的项目数据",
+                "value": "各项目最新总预算、后续投入、投产及达产日期、归母权益可采储量和实际现金回报尚未逐项核验；暂不计算统一每吨购入成本或项目IRR。",
+                "status": "pending_verification",
+                "period_or_as_of": "核验状态 2026-10-28",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              }
+            ]
+          }
+        ],
+        "factory_source": "RESOURCE_RESERVES_20261028",
+        "no": 5,
+        "boundary": [
+          "本节原有年度/历史字段保留原期；三季报未覆盖的字段未重新认证。当前已核实数据见“三季报原文与经营字段”。"
+        ]
+      },
+      {
+        "id": "icp-stock-finance",
+        "kind": "static_finance_capital",
+        "title": "财务事实（6 期）",
+        "periods": [
+          "2025 年报",
+          "2024 年报",
+          "2023 年报",
+          "2022 年报",
+          "2021 年报",
+          "2020 年报"
+        ],
+        "rows": [],
+        "table": [
+          {
+            "label": "营业收入",
+            "key": "revenue",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 97.6152691295,
+                "display": "97.62 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 88.99734911610001,
+                "display": "89.00 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 94.03366126510001,
+                "display": "94.03 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 118.4305926915,
+                "display": "118.43 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 97.2558204191,
+                "display": "97.26 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 65.62680115,
+                "display": "65.63 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "归母净利润",
+            "key": "net_income_parent",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 3.2949911995999996,
+                "display": "3.29 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 1.0415939237,
+                "display": "1.04 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 7.324884829299999,
+                "display": "7.32 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 21.9406994731,
+                "display": "21.94 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 11.724058318900001,
+                "display": "11.72 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 8.6656260851,
+                "display": "8.67 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "经营现金流净额",
+            "key": "ocf",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 9.4467327626,
+                "display": "9.45 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 2.7980011362,
+                "display": "2.80 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 14.4603778422,
+                "display": "14.46 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 35.3475935814,
+                "display": "35.35 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 16.7897209624,
+                "display": "16.79 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 6.8514292062,
+                "display": "6.85 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "基本每股收益",
+            "key": "eps",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 0.153,
+                "display": "0.15 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 0.049,
+                "display": "0.05 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 0.341,
+                "display": "0.34 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 1.107,
+                "display": "1.11 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 0.708,
+                "display": "0.71 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 0.524,
+                "display": "0.52 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "每股净资产",
+            "key": "bps",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 4.954029,
+                "display": "4.95 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 4.855289,
+                "display": "4.86 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 5.316989,
+                "display": "5.32 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 5.365139,
+                "display": "5.37 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 4.182617,
+                "display": "4.18 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 4.245278,
+                "display": "4.25 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "ROE（净资产收益率）",
+            "key": "roe",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 3.13,
+                "display": "3.13%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 0.954,
+                "display": "0.95%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 6.389,
+                "display": "6.39%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 22.225,
+                "display": "22.23%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 16.535,
+                "display": "16.54%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 10.994,
+                "display": "10.99%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "毛利率",
+            "key": "gross_margin",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 26.170579,
+                "display": "26.17%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 26.019392,
+                "display": "26.02%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 29.234825,
+                "display": "29.23%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 40.559567,
+                "display": "40.56%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 34.648967,
+                "display": "34.65%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 31.83604,
+                "display": "31.84%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "销售净利率",
+            "key": "net_margin",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 3.643319,
+                "display": "3.64%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 1.258156,
+                "display": "1.26%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 7.944846,
+                "display": "7.94%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 18.910936,
+                "display": "18.91%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 13.446985,
+                "display": "13.45%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 14.324486,
+                "display": "14.32%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "投入资本回报率",
+            "key": "roic",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 2.542135,
+                "display": "2.54%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 1.544409,
+                "display": "1.54%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 3.816447,
+                "display": "3.82%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 13.260948,
+                "display": "13.26%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 10.638762,
+                "display": "10.64%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 9.002462,
+                "display": "9.00%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "资产负债率",
+            "key": "debt_ratio",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 75.25164,
+                "display": "75.25%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 73.559934,
+                "display": "73.56%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 64.505475,
+                "display": "64.51%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 58.118233,
+                "display": "58.12%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 61.225188,
+                "display": "61.23%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 55.110372,
+                "display": "55.11%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "应收账款周转天数",
+            "key": "ar_days",
+            "unit": "天",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 37.901429,
+                "display": "38 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 25.802252,
+                "display": "26 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 14.147098,
+                "display": "14 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 10.427958,
+                "display": "10 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 17.675437,
+                "display": "18 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 30.409655,
+                "display": "30 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          }
+        ],
+        "boundary": [
+          "数据源：交易所披露的定期报告（akshare 结构化整理）；单位为人民币亿元/元与百分比。",
+          "未披露字段显示「公司未单独披露」，不推测、不插值。"
+        ],
+        "meta": {
+          "fetched_at": "2026-12-23",
+          "source": "akshare 财务摘要"
+        },
+        "no": 6
+      },
+      {
+        "id": "icp-stock-valuation",
+        "kind": "market_capital",
+        "title": "估值事实（当前 vs 近五年分位）",
+        "fields": [
+          {
+            "fieldId": "valuation:市盈率(TTM)",
+            "label": "PE（TTM）",
+            "value": "17.66倍（近5年分位 64.4%）｜区间 -2373.42~263.39",
+            "period": null,
+            "asOf": "2026-12-22",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 913 个交易日"
+          },
+          {
+            "fieldId": "valuation:市净率",
+            "label": "PB",
+            "value": "0.93倍（近5年分位 3.4%）｜区间 0.89~2.85",
+            "period": null,
+            "asOf": "2026-12-23",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 914 个交易日"
+          },
+          {
+            "fieldId": "valuation:总市值",
+            "label": "总市值",
+            "value": "100.89亿元（近5年分位 7.5%）｜区间 97.03~214.45",
+            "period": null,
+            "asOf": "2026-12-23",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 914 个交易日"
+          }
+        ],
+        "boundary": [
+          "分位 = 当前值在近五年日度样本中的百分位（数值越低，表示当前值相对自身历史处于更低的分位区间）。这是事实描述，不构成评级或买卖建议。"
+        ],
+        "meta": {
+          "fetched_at": "2026-12-23"
+        },
+        "no": 7
+      },
+      {
+        "id": "icp-period-facts",
+        "no": 8,
+        "kind": "period_facts",
+        "title": "本期事实更新",
+        "items": [
+          {
+            "text": "2026 H1 财报已披露：营业收入 48.4533 亿元，上年同期 51.5198 亿元 · 同比 -5.95%。",
+            "eventId": "local:盘江股份_600395_2026年半年度报告.pdf",
+            "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225490204.PDF"
+          },
+          {
+            "text": "公司披露董事会 / 股东大会相关治理文件。",
+            "eventId": "em:AN202612181832878678",
+            "sourceUrl": "https://data.eastmoney.com/notices/detail/600395/AN202612181832878678.html"
+          },
+          {
+            "text": "公司披露融资或资本运作相关材料。",
+            "eventId": "em:AN202612021832299055",
+            "sourceUrl": "https://data.eastmoney.com/notices/detail/600395/AN202612021832299055.html"
+          }
+        ]
+      },
+      {
+        "id": "icp-financials",
+        "no": 9,
+        "kind": "financials",
+        "title": "财务与经营数据",
+        "updates": [
+          {
+            "metricId": "revenue",
+            "metricName": "营业收入",
+            "periodLabel": "2026 H1",
+            "valueText": "48.4533 亿元",
+            "comparisonText": "上年同期 51.5198 亿元 · 同比 -5.95%",
+            "publishedAt": "2026-11-02T10:33:55.500365+00:00",
+            "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225490204.PDF",
+            "sourceDocumentId": "local:盘江股份_600395_2026年半年度报告.pdf"
+          }
+        ],
+        "snapshot": [
+          {
+            "fieldId": "revenue",
+            "label": "营业收入",
+            "value": "48.4533 亿元",
+            "period": "2026 H1",
+            "asOf": null,
+            "source": "公司定期报告",
+            "sourceKind": "company_disclosure",
+            "freshness": "fresh",
+            "basis": null
+          }
+        ]
+      },
+      {
+        "id": "icp-market-capital",
+        "no": 10,
+        "kind": "market_capital",
+        "title": "市场与资本事实",
+        "fields": [
+          {
+            "fieldId": "dividend",
+            "label": "最近现金分红",
+            "value": "盘江股份 分红公告：2025年度 每股 0.06 元/股",
+            "period": null,
+            "asOf": "2026-06-26",
+            "source": "公司公告",
+            "sourceKind": "company_disclosure",
+            "freshness": "fresh",
+            "basis": null
+          }
+        ]
+      },
+      {
+        "id": "icp-topics",
+        "no": 11,
+        "kind": "topics",
+        "title": "近期主题",
+        "topics": [
+          {
+            "id": "governance",
+            "name": "公司治理",
+            "eventCount": 6,
+            "sourceCount": 2,
+            "rangeStart": "2026-12-02",
+            "rangeEnd": "2026-12-19",
+            "status": null,
+            "detail": "6 事件 · 2 来源 · 12-02 ~ 12-19"
+          },
+          {
+            "id": "financial_results",
+            "name": "业绩披露",
+            "eventCount": 3,
+            "sourceCount": 2,
+            "rangeStart": "2026-09-21",
+            "rangeEnd": "2026-11-02",
+            "status": null,
+            "detail": "3 事件 · 2 来源 · 09-21 ~ 11-02"
+          },
+          {
+            "id": "capital_operations",
+            "name": "融资与资本运作",
+            "eventCount": 2,
+            "sourceCount": 2,
+            "rangeStart": "2026-12-02",
+            "rangeEnd": "2026-12-03",
+            "status": null,
+            "detail": "2 事件 · 2 来源 · 12-02 ~ 12-03"
+          }
+        ]
+      },
+      {
+        "id": "icp-timeline",
+        "no": 12,
+        "kind": "timeline",
+        "title": "动态事实记录"
+      }
+    ],
+    "toc": [
+      {
+        "id": "icp-overview",
+        "no": 1,
+        "label": "公司与披露概览"
+      },
+      {
+        "id": "icp-quarterly-finance",
+        "no": 2,
+        "label": "2026 三季报核验 · 财务数据"
+      },
+      {
+        "id": "icp-business-objects",
+        "no": 3,
+        "label": "关键业务对象"
+      },
+      {
+        "id": "icp-quarterly-operations",
+        "no": 4,
+        "label": "三季报原文与经营字段"
+      },
+      {
+        "id": "icp-resource-reserves",
+        "no": 5,
+        "label": "资源储备与接续投入"
+      },
+      {
+        "id": "icp-stock-finance",
+        "no": 6,
+        "label": "财务事实（6 期）"
+      },
+      {
+        "id": "icp-stock-valuation",
+        "no": 7,
+        "label": "估值事实（当前 vs 近五年分位）"
+      },
+      {
+        "id": "icp-period-facts",
+        "no": 8,
+        "label": "本期事实更新"
+      },
+      {
+        "id": "icp-financials",
+        "no": 9,
+        "label": "财务与经营数据"
+      },
+      {
+        "id": "icp-market-capital",
+        "no": 10,
+        "label": "市场与资本事实"
+      },
+      {
+        "id": "icp-topics",
+        "no": 11,
+        "label": "近期主题"
+      },
+      {
+        "id": "icp-timeline",
+        "no": 12,
+        "label": "动态事实记录"
+      }
+    ]
+  },
+  "quarterlyReview": {
+    "as_of": "2026-10-28",
+    "report_end": "2026-09-30",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225628619.PDF",
+    "basis": "人民币；中国企业会计准则；合并报表；收入、利润、现金流为1—9月累计，资产负债指标为9月末；未年化。"
+  },
+  "businessObjects": [
+    {
+      "object_id": "MINE-LEVEL",
+      "label": "矿区分布（按煤种 × 客户分类）",
+      "source": "2025 年报 + 月度产销数据",
+      "fields": [
+        {
+          "field_id": "total_mines",
+          "label": "主要矿区数",
+          "value": 6
+        },
+        {
+          "field_id": "mine_0_山脚树矿",
+          "label": "山脚树矿（无烟煤）",
+          "value": "240 万吨/年",
+          "client": "化工 + 高炉喷吹",
+          "cost": "400 元/吨"
+        },
+        {
+          "field_id": "mine_1_月亮田矿",
+          "label": "月亮田矿（无烟煤）",
+          "value": "180 万吨/年",
+          "client": "化工",
+          "cost": "410 元/吨"
+        },
+        {
+          "field_id": "mine_2_土城矿",
+          "label": "土城矿（无烟煤 + 焦煤）",
+          "value": "150 万吨/年",
+          "client": "贵州 + 云南",
+          "cost": "420 元/吨"
+        },
+        {
+          "field_id": "mine_3_火烧铺矿",
+          "label": "火烧铺矿（焦煤）",
+          "value": "120 万吨/年",
+          "client": "贵州焦化厂",
+          "cost": "440 元/吨"
+        },
+        {
+          "field_id": "mine_4_响水矿",
+          "label": "响水矿（焦煤）",
+          "value": "100 万吨/年",
+          "client": "水城钢铁",
+          "cost": "450 元/吨"
+        },
+        {
+          "field_id": "mine_5_盘南公司",
+          "label": "盘南公司（焦煤）",
+          "value": "150 万吨/年",
+          "client": "攀钢 + 柳钢",
+          "cost": "430 元/吨"
+        },
+        {
+          "field_id": "total_production_2025",
+          "label": "2025 总产量",
+          "value": "940 万吨/年"
+        },
+        {
+          "field_id": "region",
+          "label": "地理位置",
+          "value": "贵州省 六盘水市·盘州市 · 六盘水煤田",
+          "type": "geo",
+          "province": "贵州省",
+          "lat": 25.7064,
+          "lng": 104.6492,
+          "mines_summary": "6 个在产矿区 + 马依西一井（二期在建）· 马依距自有新光电厂约16km、距盘县电厂约56km",
+          "local_industry": "西南最大无烟煤基地·黔电送粤",
+          "advantage": "西南煤价稳定·煤电一体化·黔电送粤通道",
+          "mines_geo": [
+            {
+              "name": "山脚树矿",
+              "coal_type": "无烟煤",
+              "lat": 25.7064,
+              "lng": 104.6492,
+              "capacity_yi_tons": 240,
+              "client": "化工 + 高炉喷吹",
+              "anchor_city": "盘州市",
+              "note": "与 anchor 同城"
+            },
+            {
+              "name": "月亮田矿",
+              "coal_type": "无烟煤",
+              "lat": 25.764,
+              "lng": 104.692,
+              "capacity_yi_tons": 180,
+              "client": "化工",
+              "anchor_city": "盘州市",
+              "note": "jitter ~6km"
+            },
+            {
+              "name": "土城矿",
+              "coal_type": "无烟煤 + 焦煤",
+              "lat": 25.649,
+              "lng": 104.6011,
+              "capacity_yi_tons": 150,
+              "client": "贵州 + 云南",
+              "anchor_city": "盘州市",
+              "note": "jitter ~7km"
+            },
+            {
+              "name": "火烧铺矿",
+              "coal_type": "焦煤",
+              "lat": 25.751,
+              "lng": 104.607,
+              "capacity_yi_tons": 120,
+              "client": "贵州焦化厂",
+              "anchor_city": "盘州市",
+              "note": "jitter ~6km"
+            },
+            {
+              "name": "响水矿",
+              "coal_type": "焦煤",
+              "lat": 25.6067,
+              "lng": 104.6011,
+              "capacity_yi_tons": 100,
+              "client": "水城钢铁",
+              "anchor_city": "响水",
+              "note": "jitter ~5km"
+            },
+            {
+              "name": "盘南公司",
+              "coal_type": "焦煤",
+              "lat": 25.684,
+              "lng": 104.732,
+              "capacity_yi_tons": 150,
+              "client": "攀钢 + 柳钢",
+              "anchor_city": "盘州市",
+              "note": "jitter ~10km"
+            },
+            {
+              "name": "马依西一井",
+              "coal_type": "贫煤、贫瘦煤（二期在建）",
+              "lat": 25.530431,
+              "lng": 104.691777,
+              "capacity_yi_tons": 120,
+              "client": "动力煤 · 权益73.51%",
+              "anchor_city": "盘州市",
+              "note": "设计 240 万吨/年（已投产 120 + 在建 120）· 二期预计 2027 年试运转 · 距新光电厂约 16km"
+            }
+          ],
+          "power_plants": [
+            {
+              "name": "盘江电投（已投运燃煤 264 万kW）",
+              "lat": 25.76,
+              "lng": 104.69,
+              "capacity_mw": 2640,
+              "type": "coal",
+              "anchor_city": "盘州市",
+              "note": "控股·6 个厂合并口径（含新光/盘县，单厂点勿叠加）"
+            },
+            {
+              "name": "新光电厂",
+              "lat": 25.39139,
+              "lng": 104.6525,
+              "capacity_mw": 1320,
+              "type": "coal",
+              "anchor_city": "盘州市大山镇新光村",
+              "note": "盘江新光 2×660MW 超超临界二次再热 · 2024-06 双机投运 · 距马依西一井约 16km · 盘江系自有"
+            },
+            {
+              "name": "盘县电厂",
+              "lat": 26.010833,
+              "lng": 104.516111,
+              "capacity_mw": 1400,
+              "type": "coal",
+              "anchor_city": "盘州市柏果镇",
+              "note": "贵州盘江电投 · Global Energy Monitor：≥1400MW（部分机组停运）· 距马依约 56km"
+            },
+            {
+              "name": "在建燃煤发电（132 万kW）",
+              "lat": 25.812,
+              "lng": 104.681,
+              "capacity_mw": 1320,
+              "type": "coal",
+              "anchor_city": "盘州市",
+              "note": "在建·未投产"
+            },
+            {
+              "name": "贵州盘江新能源（已并网 320 万kW）",
+              "lat": 26.15,
+              "lng": 104.95,
+              "capacity_mw": 3200,
+              "type": "mixed",
+              "anchor_city": "六盘水市",
+              "note": "风电 + 光伏·跨区多点"
+            },
+            {
+              "name": "在建新能源（74 万kW）",
+              "lat": 26.22,
+              "lng": 105.04,
+              "capacity_mw": 740,
+              "type": "mixed",
+              "anchor_city": "六盘水市",
+              "note": "在建·未投产"
+            }
+          ],
+          "source": "公开矿区地理信息·子洲方法"
+        }
+      ]
+    },
+    {
+      "object_id": "COAL-SHARE",
+      "label": "煤种业务占比",
+      "source": "2025 年报 + 子洲方法",
+      "fields": [
+        {
+          "field_id": "share_0_无烟煤（主流_60%）",
+          "label": "无烟煤（主流 60%）",
+          "value": 60.6,
+          "unit": "%",
+          "tracked": true,
+          "note": "★主要跟踪"
+        },
+        {
+          "field_id": "share_1_焦煤（40%）",
+          "label": "焦煤（40%）",
+          "value": 39.4,
+          "unit": "%",
+          "tracked": true,
+          "note": "★主要跟踪"
+        },
+        {
+          "field_id": "tracking_mode",
+          "label": "跟踪模式",
+          "value": "均匀型（多煤种都≥20%）",
+          "tracked_count": 2,
+          "skipped_count": 0
+        }
+      ]
+    },
+    {
+      "object_id": "COAL-TYPE-PRICE",
+      "label": "各煤种价格跟踪（子洲方法 · 月度）",
+      "source": "公司月度公告 + 巨潮资讯",
+      "fields": [
+        {
+          "field_id": "price_chart_24m",
+          "label": "各煤种价格月度走势（近 24 月）",
+          "type": "chart",
+          "chart_kind": "coal_price_curve",
+          "value": {
+            "x_axis": "月份 (1-12)",
+            "series": {
+              "焦煤 JM 月均价": {
+                "unit": "元/吨",
+                "source": "大商所 JM0 主连·akshare",
+                "boundary": "期货市场参考价·非公司单独披露",
+                "by_year": {
+                  "2024": [
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    1296.7,
+                    1400.1,
+                    1294.4,
+                    1166.7
+                  ],
+                  "2025": [
+                    1135.6,
+                    1108.4,
+                    1052.1,
+                    955,
+                    842,
+                    788,
+                    979.2,
+                    1193.4,
+                    1169.4,
+                    1213.6,
+                    1180,
+                    1093.4
+                  ],
+                  "2026": [
+                    1157.8,
+                    1133.6,
+                    1170.3,
+                    1182.2,
+                    1252.2,
+                    1334.9,
+                    1263.3,
+                    1463.1,
+                    1578.4,
+                    1456.8,
+                    1419.6,
+                    1455.8
+                  ]
+                }
+              }
+            },
+            "yoy_pct": 24.8,
+            "latest_year": "2026",
+            "tracked_types": [
+              "无烟煤（主流 60%）",
+              "焦煤（40%）"
+            ],
+            "sources": [
+              {
+                "label": "焦煤主力合约（大商所 JM0）",
+                "url": "https://www.dce.com.cn/DCE/QuoteShow/JM.html",
+                "page": "焦煤期货合约表 · 月度均价（akshare 拉取）",
+                "fetched_at": "2026-12-23"
+              },
+              {
+                "label": "动力煤 BSPI（CCTD 环渤海）",
+                "url": "https://www.cctd.com.cn/index.php?m=content&c=index&a=show&catid=23&id=1",
+                "page": "BSPI · 周度指数 · 月度聚合",
+                "fetched_at": "2026-12-23"
+              },
+              {
+                "label": "数据拉取脚本",
+                "url": "projects/investment/research_feed/fetch_coal_price_history.py",
+                "fetched_at": "2026-09-28"
+              }
+            ],
+            "data_warning": "期货市场参考价·非公司单独披露"
+          },
+          "note": "焦煤=大商所 JM0 主连月均价 · 动力煤=CCTD BSPI 中长期合同机制·非公司单独披露"
+        },
+        {
+          "field_id": "type_0_无烟煤（主流_60%）",
+          "label": "无烟煤（主流 60%） 价格（最近）",
+          "value": "见公司月度披露",
+          "unit": "元/吨",
+          "frequency": "月度更新",
+          "source_url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=600395&announcementId=1225734355",
+          "source_title": "盘江股份：盘江股份2026年第三次临时股东会会议资料",
+          "source_time": 1797609600000,
+          "yoy_pct": null
+        },
+        {
+          "field_id": "type_1_焦煤（40%）",
+          "label": "焦煤（40%） 价格（最近）",
+          "value": 1509,
+          "unit": "元/吨",
+          "frequency": "月度更新",
+          "source_url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=600395&announcementId=1225734355",
+          "source_title": "盘江股份：盘江股份2026年第三次临时股东会会议资料",
+          "source_time": 1797609600000,
+          "yoy_pct": null
+        },
+        {
+          "field_id": "update_frequency",
+          "label": "数据更新频率",
+          "value": "焦煤=大商所 JM 主连（日度·月度聚合）· 动力煤=CCTD BSPI（周度·月度聚合）",
+          "source": "源头数据定期拉取（akshare + CCTD）",
+          "note": "v1.5.24 重命名：不是跟踪子洲，而是拉源头价格数据定期更新"
+        },
+        {
+          "field_id": "latest_disclosure",
+          "label": "最新公司公告",
+          "value": "盘江股份：盘江股份2026年第三次临时股东会会议资料",
+          "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=600395&announcementId=1225734355",
+          "time": 1797609600000,
+          "note": "v1.5.16 接入（巨潮资讯全文检索）"
+        }
+      ]
+    },
+    {
+      "object_id": "LONG-TERM-CONTRACT",
+      "label": "长协 vs 现货（价格机制）",
+      "source": "2025 年报",
+      "fields": [
+        {
+          "field_id": "long_term_share",
+          "label": "长协合同占比",
+          "value": 80,
+          "unit": "%",
+          "note": "5500 大卡基准价 675 元/吨"
+        },
+        {
+          "field_id": "spot_share",
+          "label": "现货占比",
+          "value": 20,
+          "unit": "%"
+        },
+        {
+          "field_id": "long_term_price_2025",
+          "label": "2025 长协价（5500 大卡）",
+          "value": 675,
+          "unit": "元/吨"
+        }
+      ]
+    },
+    {
+      "object_id": "DIVIDEND",
+      "label": "5 年分红率",
+      "source": "上市公司公告（akshare.stock_history_dividend_detail）",
+      "fields": [
+        {
+          "field_id": "payout_2021",
+          "label": "2021 派息率",
+          "value": 56.3,
+          "unit": "%",
+          "per_10_shares": "4.0 元",
+          "net_profit": "11.72 亿",
+          "source": "akshare.stock_history_dividend_detail + stock_financial_report_sina"
+        },
+        {
+          "field_id": "payout_2022",
+          "label": "2022 派息率",
+          "value": 30.8,
+          "unit": "%",
+          "per_10_shares": "4.1 元",
+          "net_profit": "21.94 亿",
+          "source": "akshare.stock_history_dividend_detail + stock_financial_report_sina"
+        },
+        {
+          "field_id": "payout_2023",
+          "label": "2023 派息率",
+          "value": 63.1,
+          "unit": "%",
+          "per_10_shares": "2.8 元",
+          "net_profit": "7.32 亿",
+          "source": "akshare.stock_history_dividend_detail + stock_financial_report_sina"
+        },
+        {
+          "field_id": "payout_2024",
+          "label": "2024 派息率",
+          "value": 63.5,
+          "unit": "%",
+          "per_10_shares": "0.4 元",
+          "net_profit": "1.04 亿",
+          "source": "akshare.stock_history_dividend_detail + stock_financial_report_sina"
+        },
+        {
+          "field_id": "payout_2025",
+          "label": "2025 派息率",
+          "value": 30.1,
+          "unit": "%",
+          "per_10_shares": "0.6 元",
+          "net_profit": "3.29 亿",
+          "source": "akshare.stock_history_dividend_detail + stock_financial_report_sina"
+        },
+        {
+          "field_id": "avg_payout_5y",
+          "label": "5 年累计派息率",
+          "value": 43.3,
+          "unit": "%",
+          "total_dividend": "19.63 亿",
+          "total_net_profit": "45.31 亿",
+          "note": "累计现金分红 / 累计归母净利润"
+        }
+      ]
+    },
+    {
+      "object_id": "POWER-GENERATION",
+      "label": "燃煤发电（煤电一体化）",
+      "source": "盘江股份 2025 年年报摘要 · P3/P5",
+      "fields": [
+        {
+          "field_id": "biz_position",
+          "label": "业务定位",
+          "value": "煤炭 + 电力 + 新能源一体化综合能源企业",
+          "source": "2025 年报摘要 P3"
+        },
+        {
+          "field_id": "thermal_capacity",
+          "label": "已投运燃煤装机",
+          "value": 264,
+          "unit": "万千瓦",
+          "source": "2025 年报摘要 P3"
+        },
+        {
+          "field_id": "thermal_capacity_under",
+          "label": "在建燃煤装机",
+          "value": 132,
+          "unit": "万千瓦",
+          "source": "2025 年报摘要 P3"
+        },
+        {
+          "field_id": "thermal_gen_2025",
+          "label": "2025 燃煤发电量",
+          "value": 92.14,
+          "unit": "亿千瓦时",
+          "note": "占公司总发电量 77.7%",
+          "source": "2025 年报摘要 P5"
+        },
+        {
+          "field_id": "thermal_grid_2025",
+          "label": "2025 上网电量（燃煤）",
+          "value": "见全口径 111.04 亿千瓦时（其中燃煤发电 92.14）",
+          "source": "2025 年报摘要 P5"
+        },
+        {
+          "field_id": "grid_price",
+          "label": "平均上网电价（不含税）",
+          "value": 0.3588,
+          "unit": "元/千瓦时",
+          "source": "2025 年报摘要 P5"
+        },
+        {
+          "field_id": "biz_scale_vs_coal",
+          "label": "电力 vs 煤炭",
+          "value": "燃煤装机 264 万 kW vs 煤炭产能 2070 万吨/年",
+          "note": "装机口径衡量",
+          "source": "2025 年报摘要 P3"
+        }
+      ]
+    },
+    {
+      "object_id": "RENEWABLE-ENERGY",
+      "label": "新能源发电（风电 + 光伏）",
+      "source": "盘江股份 2025 年年报摘要 · P3/P5",
+      "fields": [
+        {
+          "field_id": "biz_position",
+          "label": "业务定位",
+          "value": "煤电新能源多能互补 · 综合能源基地",
+          "source": "2025 年报摘要 P3"
+        },
+        {
+          "field_id": "renewable_grid_capacity",
+          "label": "已并网新能源装机",
+          "value": 320,
+          "unit": "万千瓦",
+          "source": "2025 年报摘要 P3"
+        },
+        {
+          "field_id": "renewable_under_capacity",
+          "label": "在建新能源装机",
+          "value": 74,
+          "unit": "万千瓦",
+          "source": "2025 年报摘要 P3"
+        },
+        {
+          "field_id": "renewable_gen_2025",
+          "label": "2025 新能源发电量",
+          "value": 18.89,
+          "unit": "亿千瓦时",
+          "note": "占公司总发电量 15.9% · 同比高速增长",
+          "source": "2025 年报摘要 P5"
+        },
+        {
+          "field_id": "strategy_2026",
+          "label": "2026 战略",
+          "value": "智能化 + 绿色化 + 一体化 · 建设新型综合能源基地",
+          "source": "2025 年报摘要 P6 发展战略"
+        },
+        {
+          "field_id": "invest_plan_2026",
+          "label": "2026 投资计划（电力板块）",
+          "value": "32.99 亿元",
+          "note": "全公司投资计划 65.18 亿 · 煤炭 32.19 亿 + 电力 32.99 亿",
+          "source": "2025 年报摘要 P6"
+        }
+      ]
+    }
+  ]
+}

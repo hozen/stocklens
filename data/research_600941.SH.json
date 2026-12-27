@@ -1,0 +1,2056 @@
+{
+  "security": {
+    "id": "600941.SH",
+    "name": "中国移动",
+    "ticker": "600941.SH"
+  },
+  "demo": false,
+  "mode": "first_visit",
+  "window": {
+    "label": "近 30 天研究动态",
+    "currentStart": "2026-08-20T08:30:00+00:00",
+    "currentEnd": "2026-09-19T08:30:00+00:00",
+    "lastViewedAt": null
+  },
+  "summary": {
+    "primaryEventCount": 22,
+    "dataChangeCount": 1,
+    "latestUpdatedAt": "2026-12-23T09:17:36.922675+00:00"
+  },
+  "headerText": "近 30 天研究动态：22 个独立事件 · 1 项数据更新",
+  "latestUpdatedText": "2026-12-23 17:17",
+  "materialSummaries": [
+    {
+      "text": "公司披露投资者活动 / 业绩说明会材料（2026-12-05）。",
+      "eventId": "em:AN202612041832386492",
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600941/AN202612041832386492.html"
+    },
+    {
+      "text": "公司披露董事会 / 股东大会相关治理文件。",
+      "eventId": "em:AN202612211832952372",
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600941/AN202612211832952372.html"
+    },
+    {
+      "text": "公司披露融资或资本运作相关材料。",
+      "eventId": "emnews:202612213959953253",
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213959953253.html"
+    }
+  ],
+  "snapshot": {
+    "available": false,
+    "maxFields": 8,
+    "financial": [],
+    "market": [],
+    "actions": [],
+    "fields": []
+  },
+  "supportingMaterials": [
+    {
+      "id": "filing",
+      "label": "公司原始披露",
+      "count": 12,
+      "moreCount": 9,
+      "items": [
+        {
+          "eventId": "em:AN202612211832952372",
+          "date": "12-22",
+          "title": "港股公告:董事名单与其角色和职能",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/600941/AN202612211832952372.html"
+        },
+        {
+          "eventId": "em:AN202612211832952300",
+          "date": "12-22",
+          "title": "委任执行董事",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/600941/AN202612211832952300.html"
+        },
+        {
+          "eventId": "em:AN202612181832879640",
+          "date": "12-19",
+          "title": "中国移动通信集团财务有限公司签署《金融服务协议之补充协议》并调整关联交易预计金额上限",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/600941/AN202612181832879640.html"
+        }
+      ]
+    },
+    {
+      "id": "financial",
+      "label": "定期报告",
+      "count": 1,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "local:中国移动A_600941_2026年半年度报告.pdf",
+          "date": "09-21",
+          "title": "半年度报告披露",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225472195.PDF"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "label": "相关报道",
+      "count": 6,
+      "moreCount": 3,
+      "items": [
+        {
+          "eventId": "emnews:202612223961440662",
+          "date": "12-23",
+          "title": "毕向辉履新",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612223961440662.html"
+        },
+        {
+          "eventId": "emnews:202612213959953253",
+          "date": "12-21",
+          "title": "AI放大网络攻击威胁！金融行业警铃大作 网安股获融资客加仓(名单)",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612213959953253.html"
+        },
+        {
+          "eventId": "emnews:202612183958951634",
+          "date": "12-18",
+          "title": "围标串标，中国移动设计院被暂停参加全军采购",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612183958951634.html"
+        }
+      ]
+    }
+  ],
+  "supportingTotal": 19,
+  "excludedMarketTrading": [
+    "emnews:202612233961727729",
+    "emnews:202612223960785065",
+    "emnews:202612193959518396",
+    "emnews:202612183958389489",
+    "emnews:202612173957368488",
+    "emnews:202612163956290083",
+    "emnews:202612153955151945",
+    "emnews:202612123954032081",
+    "emnews:202612113952835856",
+    "emnews:202612103951726794"
+  ],
+  "dataUpdates": [
+    {
+      "metricId": "eps",
+      "metricName": "基本每股收益",
+      "periodLabel": "2026 H1",
+      "valueText": "3.64 元",
+      "comparisonText": "上年同期 3.9 元 · 同比 -6.7%",
+      "publishedAt": "2026-09-21T12:36:16.280457+00:00",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225472195.PDF",
+      "sourceDocumentId": "local:中国移动A_600941_2026年半年度报告.pdf"
+    }
+  ],
+  "dataUpdatesHidden": 0,
+  "hotTopics": [
+    {
+      "id": "governance",
+      "name": "公司治理",
+      "eventCount": 5,
+      "sourceCount": 1,
+      "rangeStart": "2026-11-21",
+      "rangeEnd": "2026-12-22",
+      "status": null,
+      "detail": "5 事件 · 1 来源 · 11-21 ~ 12-22"
+    },
+    {
+      "id": "financial_results",
+      "name": "业绩披露",
+      "eventCount": 2,
+      "sourceCount": 2,
+      "rangeStart": "2026-09-21",
+      "rangeEnd": "2026-12-05",
+      "status": null,
+      "detail": "2 事件 · 2 来源 · 09-21 ~ 12-05"
+    }
+  ],
+  "sourceFilters": [
+    {
+      "id": "all",
+      "name": "全部",
+      "count": 22
+    },
+    {
+      "id": "filing",
+      "name": "公司公告",
+      "count": 12
+    },
+    {
+      "id": "financial",
+      "name": "财报",
+      "count": 1
+    },
+    {
+      "id": "report",
+      "name": "研报",
+      "count": 2
+    },
+    {
+      "id": "news",
+      "name": "新闻",
+      "count": 7
+    }
+  ],
+  "timeline": [
+    {
+      "eventId": "emnews:202612223961440662",
+      "clusterId": "emnews:202612223961440662",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "毕向辉履新",
+      "originalTitle": "中组部决定：毕向辉履新",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T19:53:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.921963+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.921963+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961440662.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612211832952372",
+      "clusterId": "em:AN202612211832952372",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "港股公告:董事名单与其角色和职能",
+      "originalTitle": "[其他] 中国移动:港股公告:董事名单与其角色和职能",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-22T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.922487+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.922487+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600941/AN202612211832952372.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202612211832952300",
+      "clusterId": "em:AN202612211832952300",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "委任执行董事",
+      "originalTitle": "[高管人员任职变动] 中国移动:关于委任执行董事的公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-22T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.922502+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.922502+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600941/AN202612211832952300.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612213959953253",
+      "clusterId": "emnews:202612213959953253",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "AI放大网络攻击威胁！金融行业警铃大作 网安股获融资客加仓(名单)",
+      "originalTitle": "AI放大网络攻击威胁！金融行业警铃大作 网安股获融资客加仓(名单)",
+      "summary": "公司披露融资或资本运作相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-21",
+      "publishedAt": "2026-12-21T07:00:42+00:00",
+      "availableAt": "2026-12-23T09:17:36.922069+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.922069+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213959953253.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "capital_operations"
+      ],
+      "topics": [
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202612181832879640",
+      "clusterId": "em:AN202612181832879640",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "中国移动通信集团财务有限公司签署《金融服务协议之补充协议》并调整关联交易预计金额上限",
+      "originalTitle": "[签订协议] 中国移动:关于中国移动通信集团财务有限公司签署《金融服务协议之补充协议》并调整关联交易预计金额上限的公告",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-19",
+      "publishedAt": "2026-12-19T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.922530+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.922530+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600941/AN202612181832879640.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612181832879641",
+      "clusterId": "em:AN202612181832879641",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "独立非执行董事的独立意见",
+      "originalTitle": "[专项说明/独立意见] 中国移动:独立非执行董事的独立意见",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-19",
+      "publishedAt": "2026-12-19T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.922555+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.922555+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600941/AN202612181832879641.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612183958951634",
+      "clusterId": "emnews:202612183958951634",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "围标串标，中国移动设计院被暂停参加全军采购",
+      "originalTitle": "围标串标，中国移动设计院被暂停参加全军采购",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-18T14:10:51+00:00",
+      "availableAt": "2026-12-23T09:17:36.922135+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.922135+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612183958951634.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612183958935896",
+      "clusterId": "emnews:202612183958935896",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "首批支持民企参与的标志性重大应用场景项目发布",
+      "originalTitle": "首批支持民企参与的标志性重大应用场景项目发布",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-18T10:52:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.922155+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.922155+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612183958935896.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612143955033961",
+      "clusterId": "emnews:202612143955033961",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "这门生意，让中国城市集体“上头”",
+      "originalTitle": "这门生意，让中国城市集体“上头”",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-14T23:55:41+00:00",
+      "availableAt": "2026-12-23T09:17:36.922312+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.922312+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612143955033961.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612143954663933",
+      "clusterId": "emnews:202612143954663933",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "出货量破百万、升级独角兽后：雷鸟创新能否彻底跨过智能眼镜的“大众门槛”",
+      "originalTitle": "出货量破百万、升级独角兽后：雷鸟创新能否彻底跨过智能眼镜的“大众门槛”",
+      "summary": "公司披露经营进展相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-14",
+      "publishedAt": "2026-12-14T14:25:42+00:00",
+      "availableAt": "2026-12-23T09:17:36.922326+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.922326+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612143954663933.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "operations"
+      ],
+      "topics": [
+        {
+          "id": "operations",
+          "name": "经营进展"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612103952609672",
+      "clusterId": "emnews:202612103952609672",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "DeepSeek或以1.7万亿元估值冲刺A股IPO",
+      "originalTitle": "DeepSeek或以1.7万亿元估值冲刺A股IPO",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-11",
+      "publishedAt": "2026-12-10T21:11:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.922409+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.922409+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612103952609672.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612041832386498",
+      "clusterId": "em:AN202612041832386498",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "翌日披露报表",
+      "originalTitle": "[其他] 中国移动:翌日披露报表",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-05",
+      "publishedAt": "2026-12-05T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.922582+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.922582+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600941/AN202612041832386498.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612041832386499",
+      "clusterId": "em:AN202612041832386499",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "月报表",
+      "originalTitle": "[其他] 中国移动:月报表",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-05",
+      "publishedAt": "2026-12-05T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.922599+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.922599+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600941/AN202612041832386499.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612041832386492",
+      "clusterId": "em:AN202612041832386492",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "半年度业绩说明会活动记录",
+      "originalTitle": "[其他] 中国移动:关于召开2026年第三季度业绩说明会的公告",
+      "summary": "公司披露业绩说明会活动记录。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-05",
+      "publishedAt": "2026-12-05T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.922612+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.922612+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600941/AN202612041832386492.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "financial_results",
+        "management_communication"
+      ],
+      "topics": [
+        {
+          "id": "financial_results",
+          "name": "业绩披露"
+        },
+        {
+          "id": "management_communication",
+          "name": "管理层沟通"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202611201831902679",
+      "clusterId": "em:AN202611201831902679",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "中国移动有限公司会计估计变更事项的专项报告",
+      "originalTitle": "[专项说明/独立意见] 中国移动:关于中国移动有限公司会计估计变更事项的专项报告",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-21",
+      "publishedAt": "2026-11-21T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.922624+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.922624+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600941/AN202611201831902679.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202611201831902677",
+      "clusterId": "em:AN202611201831902677",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "董事会会议决议公告",
+      "originalTitle": "[董事会决议公告] 中国移动:2026年第七次董事会决议公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-21",
+      "publishedAt": "2026-11-21T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.922636+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.922636+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600941/AN202611201831902677.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202611201831902680",
+      "clusterId": "em:AN202611201831902680",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "调整日常关联交易预计金额上限并预计2027年度日常关联交易上限",
+      "originalTitle": "[关联交易] 中国移动:关于调整日常关联交易预计金额上限并预计2027年度日常关联交易上限的公告",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-21",
+      "publishedAt": "2026-11-21T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.922648+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.922648+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600941/AN202611201831902680.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202611201831902678",
+      "clusterId": "em:AN202611201831902678",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "独立非执行董事的独立意见",
+      "originalTitle": "[专项说明/独立意见] 中国移动:独立非执行董事的独立意见",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-21",
+      "publishedAt": "2026-11-21T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.922663+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.922663+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600941/AN202611201831902678.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202611201831902676",
+      "clusterId": "em:AN202611201831902676",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "会计估计变更",
+      "originalTitle": "[其他] 中国移动:关于会计估计变更的公告",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-21",
+      "publishedAt": "2026-11-21T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.922675+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.922675+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600941/AN202611201831902676.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emreport:AP202610221830805558",
+      "clusterId": "emreport:AP202610221830805558",
+      "isNew": false,
+      "sourceType": "report",
+      "sourceLabel": "研报",
+      "sourceName": "太平洋",
+      "title": "算力服务增势强劲，红利价值凸显",
+      "originalTitle": "算力服务增势强劲，红利价值凸显",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "10-22",
+      "publishedAt": "2026-10-22T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.922455+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.922455+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202610221830805558.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emreport:AP202610211830761662",
+      "clusterId": "emreport:AP202610211830761662",
+      "isNew": false,
+      "sourceType": "report",
+      "sourceLabel": "研报",
+      "sourceName": "国金证券",
+      "title": "经营业绩韧性强，加速科技转型",
+      "originalTitle": "经营业绩韧性强，加速科技转型",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "10-21",
+      "publishedAt": "2026-10-21T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.922472+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.922472+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202610211830761662.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:中国移动A_600941_2026年半年度报告.pdf",
+      "clusterId": "cluster:中国移动A_600941_2026年半年度报告.pdf",
+      "isNew": false,
+      "sourceType": "financial",
+      "sourceLabel": "财报",
+      "sourceName": "定期报告（本地归档）",
+      "title": "半年度报告披露",
+      "originalTitle": "中国移动 2026年半年度报告",
+      "summary": "2026 H1 财报已披露：基本每股收益 3.64 元，上年同期 3.9 元 · 同比 -6.7%。",
+      "summaryPeriod": "2026 H1",
+      "body": "",
+      "date": "09-21",
+      "publishedAt": "2026-09-21T12:36:16.280457+00:00",
+      "availableAt": "2026-09-21T12:36:16.280457+00:00",
+      "ingestedAt": "2026-09-21T12:36:16.280457+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225472195.PDF",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "financial_results"
+      ],
+      "topics": [
+        {
+          "id": "financial_results",
+          "name": "业绩披露"
+        }
+      ]
+    }
+  ],
+  "newBoundaryIndex": null,
+  "importantUpdates": [
+    {
+      "eventId": "em:AN202612041832386492",
+      "title": "半年度业绩说明会活动记录",
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600941/AN202612041832386492.html",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "date": "12-05"
+    },
+    {
+      "eventId": "local:中国移动A_600941_2026年半年度报告.pdf",
+      "title": "半年度报告披露",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225472195.PDF",
+      "sourceLabel": "财报",
+      "sourceName": "定期报告（本地归档）",
+      "date": "09-21"
+    }
+  ],
+  "recentReports": [
+    {
+      "title": "算力服务增势强劲，红利价值凸显",
+      "sourceName": "太平洋",
+      "date": "10-22",
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202610221830805558.html"
+    },
+    {
+      "title": "经营业绩韧性强，加速科技转型",
+      "sourceName": "国金证券",
+      "date": "10-21",
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202610211830761662.html"
+    }
+  ],
+  "topicNames": {
+    "financial_results": "业绩披露",
+    "buyback_dividend": "回购与分红",
+    "governance": "公司治理",
+    "equity_incentive": "股权激励与员工持股",
+    "capital_operations": "融资与资本运作",
+    "operations": "经营进展",
+    "regulation_litigation": "监管与诉讼",
+    "management_communication": "管理层沟通"
+  },
+  "sourceNames": {
+    "filing": "公司公告",
+    "financial": "财报",
+    "call": "业绩会",
+    "echo": "ABC",
+    "report": "研报",
+    "news": "新闻",
+    "repost": "转载"
+  },
+  "filters": {
+    "topic": null,
+    "source": null
+  },
+  "icp": {
+    "title": "公司 ICP",
+    "subtitle": "信息与事实画像",
+    "subtitleEn": "Company Information & Context Profile",
+    "sections": [
+      {
+        "id": "icp-overview",
+        "no": 1,
+        "kind": "overview",
+        "title": "公司与披露概览",
+        "facts": [
+          {
+            "k": "证券",
+            "v": "600941.SH 中国移动"
+          },
+          {
+            "k": "市场",
+            "v": "A股"
+          },
+          {
+            "k": "最新报告期",
+            "v": "2026 前三季度"
+          },
+          {
+            "k": "本窗口",
+            "v": "22 个独立事件 · 1 项数据更新"
+          },
+          {
+            "k": "最近更新",
+            "v": "2026-12-23 17:17"
+          },
+          {
+            "k": "三季报核验日期",
+            "v": "2026-10-28"
+          }
+        ],
+        "boundary": [
+          "本页仅按公司公告与定期报告披露的事实进行组织，不含评级、目标价、买卖建议、收益预测、护城河判断、资本配置判断或“1 美元测试”结论。",
+          "未披露的字段仅显示「公司未单独披露」，不做推断。"
+        ]
+      },
+      {
+        "id": "icp-quarterly-finance",
+        "kind": "static_finance_capital",
+        "title": "2026 三季报核验 · 财务数据",
+        "periods": [
+          "2026 前三季度"
+        ],
+        "rows": [],
+        "table": [
+          {
+            "key": "revenue",
+            "label": "营业收入",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 7802.95,
+                "display": "7,802.95 亿元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-21/1225613028.PDF#page=9",
+                "source_label": "中国移动:2026年第三季度报告 · PDF 第 9 页",
+                "source_document_id": "1225613028",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "net_income_parent",
+            "label": "归母净利润",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 1061.98,
+                "display": "1,061.98 亿元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-21/1225613028.PDF#page=9",
+                "source_label": "中国移动:2026年第三季度报告 · PDF 第 9 页",
+                "source_document_id": "1225613028",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "ocf",
+            "label": "经营现金流净额",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 1852.9,
+                "display": "1,852.90 亿元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-21/1225613028.PDF#page=11",
+                "source_label": "中国移动:2026年第三季度报告 · PDF 第 11 页",
+                "source_document_id": "1225613028",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "eps",
+            "label": "基本每股收益",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 4.9,
+                "display": "4.9000 元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-21/1225613028.PDF#page=3",
+                "source_label": "中国移动:2026年第三季度报告 · PDF 第 3 页",
+                "source_document_id": "1225613028",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "bps",
+            "label": "每股净资产",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": null,
+                "display": "待核验（本季报未单列或计算口径未确认）",
+                "is_missing": true,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-21/1225613028.PDF",
+                "source_label": "中国移动:2026年第三季度报告",
+                "source_document_id": "1225613028",
+                "verification_status": "not_verified",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "roe",
+            "label": "加权平均净资产收益率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 7.5,
+                "display": "7.50 %",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-21/1225613028.PDF#page=3",
+                "source_label": "中国移动:2026年第三季度报告 · PDF 第 3 页",
+                "source_document_id": "1225613028",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "gross_margin",
+            "label": "毛利率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": null,
+                "display": "待核验（本季报未单列或计算口径未确认）",
+                "is_missing": true,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-21/1225613028.PDF",
+                "source_label": "中国移动:2026年第三季度报告",
+                "source_document_id": "1225613028",
+                "verification_status": "not_verified",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "net_margin",
+            "label": "销售净利率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 13.626256736234375,
+                "display": "13.63 %",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-21/1225613028.PDF#page=9",
+                "source_label": "中国移动:2026年第三季度报告 · PDF 第 9 页；计算：合并净利润（含少数股东损益）÷营业收入×100%",
+                "source_document_id": "1225613028",
+                "verification_status": "verified_calculation",
+                "formula": "合并净利润（含少数股东损益）÷营业收入×100%",
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "debt_ratio",
+            "label": "资产负债率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 33.7472750806122,
+                "display": "33.75 %",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-21/1225613028.PDF#page=7",
+                "source_label": "中国移动:2026年第三季度报告 · PDF 第 7 页；计算：期末合并负债合计÷期末合并资产总计×100%",
+                "source_document_id": "1225613028",
+                "verification_status": "verified_calculation",
+                "formula": "期末合并负债合计÷期末合并资产总计×100%",
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "roic",
+            "label": "投入资本回报率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": null,
+                "display": "待核验（本季报未单列或计算口径未确认）",
+                "is_missing": true,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-21/1225613028.PDF",
+                "source_label": "中国移动:2026年第三季度报告",
+                "source_document_id": "1225613028",
+                "verification_status": "not_verified",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "ar_days",
+            "label": "应收账款周转天数",
+            "unit": "天",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": null,
+                "display": "待核验（本季报未单列或计算口径未确认）",
+                "is_missing": true,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-21/1225613028.PDF",
+                "source_label": "中国移动:2026年第三季度报告",
+                "source_document_id": "1225613028",
+                "verification_status": "not_verified",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          }
+        ],
+        "boundary": [
+          "人民币；中国企业会计准则；合并报表；收入、利润、现金流为1—9月累计，资产负债指标为9月末；未年化。",
+          "原文链接指向官方 PDF 对应页。缺失与待核验不等于零；历史表格保留原报告期。",
+          "毛利率按营业收入减营业成本计算；净利率为含少数股东损益的合并净利润/营业收入；资产负债率按期末合并报表计算。"
+        ],
+        "meta": {
+          "fetched_at": "2026-10-28",
+          "source": "中国移动:2026年第三季度报告",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-21/1225613028.PDF"
+        },
+        "no": 2
+      },
+      {
+        "id": "icp-stock-finance",
+        "kind": "static_finance_capital",
+        "title": "财务事实（6 期）",
+        "periods": [
+          "2025 年报",
+          "2024 年报",
+          "2023 年报",
+          "2022 年报",
+          "2021 年报",
+          "2020 年报"
+        ],
+        "rows": [],
+        "table": [
+          {
+            "label": "营业收入",
+            "key": "revenue",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 10501.87,
+                "display": "10,501.87 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 10407.59,
+                "display": "10,407.59 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 10093.09,
+                "display": "10,093.09 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 9372.59,
+                "display": "9,372.59 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 8482.58,
+                "display": "8,482.58 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 7680.7,
+                "display": "7,680.70 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "归母净利润",
+            "key": "net_income_parent",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 1370.95,
+                "display": "1,370.95 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 1383.73,
+                "display": "1,383.73 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 1317.66,
+                "display": "1,317.66 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 1254.59,
+                "display": "1,254.59 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 1159.37,
+                "display": "1,159.37 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 1078.37,
+                "display": "1,078.37 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "经营现金流净额",
+            "key": "ocf",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 2329.19,
+                "display": "2,329.19 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 3157.41,
+                "display": "3,157.41 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 3037.8,
+                "display": "3,037.80 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 2807.5,
+                "display": "2,807.50 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 3147.64,
+                "display": "3,147.64 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 3077.61,
+                "display": "3,077.61 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "基本每股收益",
+            "key": "eps",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 6.35,
+                "display": "6.35 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 6.45,
+                "display": "6.45 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 6.16,
+                "display": "6.16 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 5.88,
+                "display": "5.88 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 5.66,
+                "display": "5.66 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 5.27,
+                "display": "5.27 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "每股净资产",
+            "key": "bps",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 64.365919,
+                "display": "64.37 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 63.053027,
+                "display": "63.05 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 61.074251,
+                "display": "61.07 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 59.076826,
+                "display": "59.08 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": null,
+                "display": "公司未单独披露",
+                "is_missing": true,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": null,
+                "display": "公司未单独披露",
+                "is_missing": true,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "ROE（净资产收益率）",
+            "key": "roe",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 9.94,
+                "display": "9.94%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 10.36,
+                "display": "10.36%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 10.23,
+                "display": "10.23%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 10.1,
+                "display": "10.10%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 10.1,
+                "display": "10.10%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 9.83,
+                "display": "9.83%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "毛利率",
+            "key": "gross_margin",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 28.868287,
+                "display": "28.87%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 29.016035,
+                "display": "29.02%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 28.232285,
+                "display": "28.23%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 27.782715,
+                "display": "27.78%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 28.806448,
+                "display": "28.81%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 30.571432,
+                "display": "30.57%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "销售净利率",
+            "key": "net_margin",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 13.070434,
+                "display": "13.07%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 13.310093,
+                "display": "13.31%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 13.071814,
+                "display": "13.07%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 13.400138,
+                "display": "13.40%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 13.686284,
+                "display": "13.69%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 14.078664,
+                "display": "14.08%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "投入资本回报率",
+            "key": "roic",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 9.825258,
+                "display": "9.83%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 9.924261,
+                "display": "9.92%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 9.733649,
+                "display": "9.73%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 9.819578,
+                "display": "9.82%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 9.850681,
+                "display": "9.85%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 9.542127,
+                "display": "9.54%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "资产负债率",
+            "key": "debt_ratio",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 33.223612,
+                "display": "33.22%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 34.329348,
+                "display": "34.33%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 33.03802,
+                "display": "33.04%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 33.370293,
+                "display": "33.37%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 34.940507,
+                "display": "34.94%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 33.978265,
+                "display": "33.98%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "应收账款周转天数",
+            "key": "ar_days",
+            "unit": "天",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 30.080871,
+                "display": "30 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 22.591166,
+                "display": "23 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 17.412744,
+                "display": "17 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 15.35281,
+                "display": "15 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 16.312843,
+                "display": "16 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 17.279831,
+                "display": "17 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          }
+        ],
+        "boundary": [
+          "数据源：交易所披露的定期报告（akshare 结构化整理）；单位为人民币亿元/元与百分比。",
+          "未披露字段显示「公司未单独披露」，不推测、不插值。"
+        ],
+        "meta": {
+          "fetched_at": "2026-11-17",
+          "source": "akshare 财务摘要"
+        },
+        "no": 3
+      },
+      {
+        "id": "icp-stock-valuation",
+        "kind": "market_capital",
+        "title": "估值事实（当前 vs 近五年分位）",
+        "fields": [
+          {
+            "fieldId": "valuation:市盈率(TTM)",
+            "label": "PE（TTM）",
+            "value": "17.84倍（近5年分位 97.9%）｜区间 10.45~18.53",
+            "period": null,
+            "asOf": "2026-11-17",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 889 个交易日"
+          },
+          {
+            "fieldId": "valuation:市净率",
+            "label": "PB",
+            "value": "1.64倍（近5年分位 63.2%）｜区间 1.0~1.92",
+            "period": null,
+            "asOf": "2026-11-17",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 889 个交易日"
+          },
+          {
+            "fieldId": "valuation:总市值",
+            "label": "总市值",
+            "value": "22,830.77亿元（近5年分位 76.5%）｜区间 12276.74~25527.53",
+            "period": null,
+            "asOf": "2026-11-17",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 889 个交易日"
+          }
+        ],
+        "boundary": [
+          "分位 = 当前值在近五年日度样本中的百分位（数值越低，表示当前值相对自身历史处于更低的分位区间）。这是事实描述，不构成评级或买卖建议。"
+        ],
+        "meta": {
+          "fetched_at": "2026-11-17"
+        },
+        "no": 4
+      },
+      {
+        "id": "icp-period-facts",
+        "no": 5,
+        "kind": "period_facts",
+        "title": "本期事实更新",
+        "items": [
+          {
+            "text": "公司披露投资者活动 / 业绩说明会材料（2026-12-05）。",
+            "eventId": "em:AN202612041832386492",
+            "sourceUrl": "https://data.eastmoney.com/notices/detail/600941/AN202612041832386492.html"
+          },
+          {
+            "text": "公司披露董事会 / 股东大会相关治理文件。",
+            "eventId": "em:AN202612211832952372",
+            "sourceUrl": "https://data.eastmoney.com/notices/detail/600941/AN202612211832952372.html"
+          },
+          {
+            "text": "公司披露融资或资本运作相关材料。",
+            "eventId": "emnews:202612213959953253",
+            "sourceUrl": "https://finance.eastmoney.com/a/202612213959953253.html"
+          }
+        ]
+      },
+      {
+        "id": "icp-financials",
+        "no": 6,
+        "kind": "financials",
+        "title": "财务与经营数据",
+        "updates": [
+          {
+            "metricId": "eps",
+            "metricName": "基本每股收益",
+            "periodLabel": "2026 H1",
+            "valueText": "3.64 元",
+            "comparisonText": "上年同期 3.9 元 · 同比 -6.7%",
+            "publishedAt": "2026-09-21T12:36:16.280457+00:00",
+            "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225472195.PDF",
+            "sourceDocumentId": "local:中国移动A_600941_2026年半年度报告.pdf"
+          }
+        ],
+        "snapshot": []
+      },
+      {
+        "id": "icp-topics",
+        "no": 7,
+        "kind": "topics",
+        "title": "近期主题",
+        "topics": [
+          {
+            "id": "governance",
+            "name": "公司治理",
+            "eventCount": 5,
+            "sourceCount": 1,
+            "rangeStart": "2026-11-21",
+            "rangeEnd": "2026-12-22",
+            "status": null,
+            "detail": "5 事件 · 1 来源 · 11-21 ~ 12-22"
+          },
+          {
+            "id": "financial_results",
+            "name": "业绩披露",
+            "eventCount": 2,
+            "sourceCount": 2,
+            "rangeStart": "2026-09-21",
+            "rangeEnd": "2026-12-05",
+            "status": null,
+            "detail": "2 事件 · 2 来源 · 09-21 ~ 12-05"
+          }
+        ]
+      },
+      {
+        "id": "icp-timeline",
+        "no": 8,
+        "kind": "timeline",
+        "title": "动态事实记录"
+      },
+      {
+        "id": "icp-quarterly-operations",
+        "kind": "business_objects",
+        "title": "三季报原文与经营字段",
+        "objects": [
+          {
+            "object_id": "VERIFIED-Q3",
+            "label": "2026 前三季度 · 已核实披露",
+            "fields": [
+              {
+                "field_id": "q3_report",
+                "label": "三季报 PDF",
+                "value": "中国移动:2026年第三季度报告",
+                "period_or_as_of": "2026-09-30",
+                "status": "disclosed",
+                "source": {
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-21/1225613028.PDF",
+                  "doc_name": "公司/交易所原始披露",
+                  "doc_id": "1225613028"
+                }
+              },
+              {
+                "field_id": "q3_basis",
+                "label": "口径与核验说明",
+                "value": "人民币；中国企业会计准则；合并报表；收入、利润、现金流为1—9月累计，资产负债指标为9月末；未年化。；原文链接指向官方 PDF 对应页。缺失与待核验不等于零；历史表格保留原报告期。；毛利率按营业收入减营业成本计算；净利率为含少数股东损益的合并净利润/营业收入；资产负债率按期末合并报表计算。",
+                "status": "disclosed"
+              }
+            ]
+          },
+          {
+            "object_id": "Q3-HISTORY-NOTE",
+            "label": "历史字段核验范围",
+            "fields": [
+              {
+                "field_id": "historical_review_scope",
+                "label": "核验状态",
+                "value": "本节旧字段保留原期；三季报未覆盖的历史值尚未重新认证，不代表本期最新值。已核实的本期数据及PDF见本页三季报区。",
+                "status": "disclosed"
+              }
+            ]
+          }
+        ],
+        "no": 9
+      }
+    ],
+    "toc": [
+      {
+        "id": "icp-overview",
+        "no": 1,
+        "label": "公司与披露概览"
+      },
+      {
+        "id": "icp-quarterly-finance",
+        "no": 2,
+        "label": "2026 三季报核验 · 财务数据"
+      },
+      {
+        "id": "icp-stock-finance",
+        "no": 3,
+        "label": "财务事实（6 期）"
+      },
+      {
+        "id": "icp-stock-valuation",
+        "no": 4,
+        "label": "估值事实（当前 vs 近五年分位）"
+      },
+      {
+        "id": "icp-period-facts",
+        "no": 5,
+        "label": "本期事实更新"
+      },
+      {
+        "id": "icp-financials",
+        "no": 6,
+        "label": "财务与经营数据"
+      },
+      {
+        "id": "icp-topics",
+        "no": 7,
+        "label": "近期主题"
+      },
+      {
+        "id": "icp-timeline",
+        "no": 8,
+        "label": "动态事实记录"
+      },
+      {
+        "id": "icp-quarterly-operations",
+        "no": 9,
+        "label": "三季报原文与经营字段"
+      }
+    ]
+  },
+  "quarterlyReview": {
+    "as_of": "2026-10-28",
+    "report_end": "2026-09-30",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-21/1225613028.PDF",
+    "basis": "人民币；中国企业会计准则；合并报表；收入、利润、现金流为1—9月累计，资产负债指标为9月末；未年化。"
+  }
+}

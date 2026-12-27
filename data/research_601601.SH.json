@@ -1,0 +1,3381 @@
+{
+  "security": {
+    "id": "601601.SH",
+    "name": "中国太保",
+    "ticker": "601601.SH"
+  },
+  "demo": false,
+  "mode": "first_visit",
+  "window": {
+    "label": "近 30 天研究动态",
+    "currentStart": "2026-08-20T08:30:00+00:00",
+    "currentEnd": "2026-09-19T08:30:00+00:00",
+    "lastViewedAt": null
+  },
+  "summary": {
+    "primaryEventCount": 67,
+    "dataChangeCount": 0,
+    "latestUpdatedAt": "2026-12-23T09:17:36.878415+00:00"
+  },
+  "headerText": "近 30 天研究动态：67 个独立事件 · 0 项数据更新",
+  "latestUpdatedText": "2026-12-23 17:17",
+  "materialSummaries": [
+    {
+      "text": "公司披露投资者活动 / 业绩说明会材料（2026-12-14）。",
+      "eventId": "emnews:202612143954804870",
+      "sourceUrl": "https://stock.eastmoney.com/a/202612143954804870.html"
+    },
+    {
+      "text": "公司披露董事会 / 股东大会相关治理文件。",
+      "eventId": "emnews:202612173958055349",
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612173958055349.html"
+    }
+  ],
+  "snapshot": {
+    "available": true,
+    "maxFields": 8,
+    "financial": [],
+    "market": [],
+    "actions": [
+      {
+        "fieldId": "dividend",
+        "label": "最近现金分红",
+        "value": "中国太保 分红公告：2025年度 每股 1.15 元/股",
+        "period": null,
+        "asOf": "2026-06-25",
+        "source": "公司公告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      }
+    ],
+    "fields": [
+      {
+        "fieldId": "dividend",
+        "label": "最近现金分红",
+        "value": "中国太保 分红公告：2025年度 每股 1.15 元/股",
+        "period": null,
+        "asOf": "2026-06-25",
+        "source": "公司公告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      }
+    ]
+  },
+  "supportingMaterials": [
+    {
+      "id": "filing",
+      "label": "公司原始披露",
+      "count": 6,
+      "moreCount": 3,
+      "items": [
+        {
+          "eventId": "em:AN202612141832700043",
+          "date": "12-14",
+          "title": "(2026-006)中国太保投资者关系活动记录",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/601601/AN202612141832700043.html"
+        },
+        {
+          "eventId": "em:AN202612031832342243",
+          "date": "12-04",
+          "title": "中国太保H股",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/601601/AN202612031832342243.html"
+        },
+        {
+          "eventId": "em:AN202612021832304509",
+          "date": "12-03",
+          "title": "2026年资本市场开放日材料",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/601601/AN202612021832304509.html"
+        }
+      ]
+    },
+    {
+      "id": "financial",
+      "label": "定期报告",
+      "count": 1,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "local:中国太保_601601_2026年半年度报告.pdf",
+          "date": "09-21",
+          "title": "半年度报告披露",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225518250.PDF"
+        }
+      ]
+    },
+    {
+      "id": "report",
+      "label": "机构材料",
+      "count": 3,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "emreport:AP202611091831559925",
+          "date": "11-09",
+          "title": "中国太保2026年中报及三季报点评：代理人价值贡献提升，产险综合成本率降幅扩大",
+          "sourceUrl": "https://data.eastmoney.com/report/info/AP202611091831559925.html"
+        },
+        {
+          "eventId": "emreport:AP202610291831178823",
+          "date": "10-29",
+          "title": "三季报点评：承保质效提升，配置保持定力",
+          "sourceUrl": "https://data.eastmoney.com/report/info/AP202610291831178823.html"
+        },
+        {
+          "eventId": "emreport:AP202610291831135558",
+          "date": "10-29",
+          "title": "2026年三季报点评：投资承压不改营运利润增长本色，产险COR实现同比优化",
+          "sourceUrl": "https://data.eastmoney.com/report/info/AP202610291831135558.html"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "label": "相关报道",
+      "count": 51,
+      "moreCount": 48,
+      "items": [
+        {
+          "eventId": "emnews:202612223961151873",
+          "date": "12-22",
+          "title": "太保寿险武威中心支公司被罚40万元：保险代理人管理不到位等",
+          "sourceUrl": "https://insurance.eastmoney.com/a/202612223961151873.html"
+        },
+        {
+          "eventId": "emnews:202612223961151725",
+          "date": "12-22",
+          "title": "太平洋人寿武威中心支公司被罚40万元：保险代理人管理不到位、未有效防范非法集资风险、虚构保险中介业务",
+          "sourceUrl": "https://insurance.eastmoney.com/a/202612223961151725.html"
+        },
+        {
+          "eventId": "emnews:202612213960507115",
+          "date": "12-22",
+          "title": "以保险之力护航科技创新全周期",
+          "sourceUrl": "https://insurance.eastmoney.com/a/202612213960507115.html"
+        }
+      ]
+    },
+    {
+      "id": "echo",
+      "label": "ABC 材料",
+      "count": 3,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "local:中国太保_月报_2026年10月.pdf",
+          "date": "10-30",
+          "title": "中国太保 2026年10月跟踪月报",
+          "sourceUrl": "中国太保_月报_2026年10月.pdf"
+        },
+        {
+          "eventId": "local:中国太保_月报_2026年9月.pdf",
+          "date": "10-12",
+          "title": "中国太保 2026年9月跟踪月报",
+          "sourceUrl": "中国太保_月报_2026年9月.pdf"
+        },
+        {
+          "eventId": "local:中国太保_月报_2026年8月.pdf",
+          "date": "09-21",
+          "title": "中国太保 2026年8月跟踪月报",
+          "sourceUrl": "中国太保_月报_2026年8月.pdf"
+        }
+      ]
+    }
+  ],
+  "supportingTotal": 64,
+  "excludedMarketTrading": [
+    "emnews:202612233961784340",
+    "emnews:202612223960687688",
+    "emnews:202612193959650026",
+    "emnews:202612183958425733",
+    "emnews:202612173957358427",
+    "emnews:202612163956375561",
+    "emnews:202612153955252674",
+    "emnews:202612123954052460",
+    "emnews:202612113952957551",
+    "emnews:202612103951742142",
+    "emnews:202612093950561041",
+    "emnews:202612083949490322",
+    "emnews:202612053948205418",
+    "emnews:202612043947125872",
+    "emnews:202612033945944959",
+    "emnews:202612023944671240",
+    "emnews:202612013943563129"
+  ],
+  "dataUpdates": [],
+  "dataUpdatesHidden": 0,
+  "hotTopics": [
+    {
+      "id": "management_communication",
+      "name": "管理层沟通",
+      "eventCount": 5,
+      "sourceCount": 2,
+      "rangeStart": "2026-11-30",
+      "rangeEnd": "2026-12-14",
+      "status": null,
+      "detail": "5 事件 · 2 来源 · 11-30 ~ 12-14"
+    },
+    {
+      "id": "governance",
+      "name": "公司治理",
+      "eventCount": 3,
+      "sourceCount": 1,
+      "rangeStart": "2026-12-04",
+      "rangeEnd": "2026-12-17",
+      "status": null,
+      "detail": "3 事件 · 1 来源 · 12-04 ~ 12-17"
+    }
+  ],
+  "sourceFilters": [
+    {
+      "id": "all",
+      "name": "全部",
+      "count": 67
+    },
+    {
+      "id": "filing",
+      "name": "公司公告",
+      "count": 5
+    },
+    {
+      "id": "financial",
+      "name": "财报",
+      "count": 1
+    },
+    {
+      "id": "report",
+      "name": "研报",
+      "count": 5
+    },
+    {
+      "id": "news",
+      "name": "新闻",
+      "count": 53
+    },
+    {
+      "id": "echo",
+      "name": "ABC",
+      "count": 3
+    }
+  ],
+  "timeline": [
+    {
+      "eventId": "emnews:202612223961151873",
+      "clusterId": "emnews:202612223961151873",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "太保寿险武威中心支公司被罚40万元：保险代理人管理不到位等",
+      "originalTitle": "太保寿险武威中心支公司被罚40万元：保险代理人管理不到位等",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-22T11:33:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.877189+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.877189+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612223961151873.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961151725",
+      "clusterId": "emnews:202612223961151725",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "太平洋人寿武威中心支公司被罚40万元：保险代理人管理不到位、未有效防范非法集资风险、虚构保险中介业务",
+      "originalTitle": "太平洋人寿武威中心支公司被罚40万元：保险代理人管理不到位、未有效防范非法集资风险、虚构保险中介业务",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-22T11:27:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.877201+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.877201+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612223961151725.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213960507115",
+      "clusterId": "emnews:202612213960507115",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "以保险之力护航科技创新全周期",
+      "originalTitle": "中国太保产险广东分公司：以保险之力护航科技创新全周期",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T21:36:19+00:00",
+      "availableAt": "2026-12-23T09:17:36.877227+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.877227+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612213960507115.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213960434198",
+      "clusterId": "emnews:202612213960434198",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "太平洋财险昌吉中支被罚15万，涉财务业务数据不真实",
+      "originalTitle": "太平洋财险昌吉中支被罚15万，涉财务业务数据不真实",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T20:34:25+00:00",
+      "availableAt": "2026-12-23T09:17:36.877239+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.877239+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612213960434198.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213960367029",
+      "clusterId": "emnews:202612213960367029",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "太平洋人寿武威中支被罚40万，涉保险代理人管理不到位等",
+      "originalTitle": "太平洋人寿武威中支被罚40万，涉保险代理人管理不到位等",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T19:30:55+00:00",
+      "availableAt": "2026-12-23T09:17:36.877255+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.877255+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612213960367029.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213960328840",
+      "clusterId": "emnews:202612213960328840",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "太平洋人寿吉安中支被罚17.6万，涉利益输送等",
+      "originalTitle": "太平洋人寿吉安中支被罚17.6万，涉利益输送等",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T18:44:52+00:00",
+      "availableAt": "2026-12-23T09:17:36.877267+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.877267+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612213960328840.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612193959782762",
+      "clusterId": "emnews:202612193959782762",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "发挥服务优势，以开放合作共建行业生态",
+      "originalTitle": "中国太保赵永刚：发挥服务优势，以开放合作共建行业生态",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-20",
+      "publishedAt": "2026-12-19T21:26:42+00:00",
+      "availableAt": "2026-12-23T09:17:36.877292+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.877292+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612193959782762.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612183958984814",
+      "clusterId": "emnews:202612183958984814",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "上海百强企业研发投入占全市近七成，新兴产业占比首超三分之一",
+      "originalTitle": "上海百强企业研发投入占全市近七成，新兴产业占比首超三分之一",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-18T15:10:56+00:00",
+      "availableAt": "2026-12-23T09:17:36.877326+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.877326+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612183958984814.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612173958055349",
+      "clusterId": "emnews:202612173958055349",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中国太保董事长、总裁、副总12月密集增持公司股票，低估值下保险股修复预期升温",
+      "originalTitle": "中国太保董事长、总裁、副总12月密集增持公司股票，低估值下保险股修复预期升温",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-17T19:08:05+00:00",
+      "availableAt": "2026-12-23T09:17:36.877373+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.877373+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612173958055349.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612173957977978",
+      "clusterId": "emnews:202612173957977978",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "太平洋财险垫江支公司被罚28.5万，涉虚列业务及管理费等",
+      "originalTitle": "太平洋财险垫江支公司被罚28.5万，涉虚列业务及管理费等",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-17T17:14:28+00:00",
+      "availableAt": "2026-12-23T09:17:36.877386+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.877386+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612173957977978.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612173957253624",
+      "clusterId": "emnews:202612173957253624",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中央财政补助办法明确 长护险将走向全国建制、全面推行",
+      "originalTitle": "中央财政补助办法明确 长护险将走向全国建制、全面推行",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-17T05:35:03+00:00",
+      "availableAt": "2026-12-23T09:17:36.877416+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.877416+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612173957253624.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612163957168163",
+      "clusterId": "emnews:202612163957168163",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "董事长、总裁齐出手！中国太保高管今年多次购入自家公司股票",
+      "originalTitle": "董事长、总裁齐出手！中国太保高管今年多次购入自家公司股票",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-16T22:12:23+00:00",
+      "availableAt": "2026-12-23T09:17:36.877430+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.877430+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612163957168163.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612163956956053",
+      "clusterId": "emnews:202612163956956053",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "太平洋财险六安中支被罚39万，涉财务数据不真实等",
+      "originalTitle": "太平洋财险六安中支被罚39万，涉财务数据不真实等",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-16T17:42:56+00:00",
+      "availableAt": "2026-12-23T09:17:36.877442+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.877442+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612163956956053.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612163956956247",
+      "clusterId": "emnews:202612163956956247",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "太平洋人寿六安中支被罚20万，涉财务数据不真实等",
+      "originalTitle": "太平洋人寿六安中支被罚20万，涉财务数据不真实等",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-16T17:42:55+00:00",
+      "availableAt": "2026-12-23T09:17:36.877454+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.877454+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612163956956247.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612153956066239",
+      "clusterId": "emnews:202612153956066239",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "保险业多措并举驰援甘肃会宁地震灾区",
+      "originalTitle": "保险行业协会：保险业多措并举驰援甘肃会宁地震灾区",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-16",
+      "publishedAt": "2026-12-15T21:48:40+00:00",
+      "availableAt": "2026-12-23T09:17:36.877484+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.877484+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612153956066239.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612153956033128",
+      "clusterId": "emnews:202612153956033128",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中国太保12月15日大宗交易成交1565.00万元",
+      "originalTitle": "中国太保12月15日大宗交易成交1565.00万元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-16",
+      "publishedAt": "2026-12-15T21:22:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.877502+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.877502+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612153956033128.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612143954804870",
+      "clusterId": "emnews:202612143954804870",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中国太保接待瑞银证券等5家机构调研",
+      "originalTitle": "【调研快报】中国太保接待瑞银证券等5家机构调研",
+      "summary": "公司披露业绩说明会活动记录。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-14T18:21:38+00:00",
+      "availableAt": "2026-12-23T09:17:36.877538+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.877538+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://stock.eastmoney.com/a/202612143954804870.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "management_communication"
+      ],
+      "topics": [
+        {
+          "id": "management_communication",
+          "name": "管理层沟通"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612143954770159",
+      "clusterId": "emnews:202612143954770159",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "摩根大通在中国太保的H股好仓比例下降0.16%至9.98%",
+      "originalTitle": "摩根大通在中国太保的H股好仓比例下降0.16%至9.98%",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-14T17:22:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.877550+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.877550+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612143954770159.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612143954769428",
+      "clusterId": "emnews:202612143954769428",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "摩根大通在中国太保的H股好仓比例上升0.11%至10.09%",
+      "originalTitle": "摩根大通在中国太保的H股好仓比例上升0.11%至10.09%",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-14T17:22:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.877566+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.877566+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612143954769428.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612141832700043",
+      "clusterId": "em:AN202612141832700043",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "(2026-006)中国太保投资者关系活动记录",
+      "originalTitle": "[调研活动] 中国太保:(2026-006)中国太保投资者关系活动记录",
+      "summary": "公司披露业绩说明会活动记录。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-14",
+      "publishedAt": "2026-12-14T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.878351+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878351+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601601/AN202612141832700043.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "management_communication"
+      ],
+      "topics": [
+        {
+          "id": "management_communication",
+          "name": "管理层沟通"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612113953566411",
+      "clusterId": "emnews:202612113953566411",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "贝莱德在中国太保的H股好仓比例上升0.13%至7.01%",
+      "originalTitle": "贝莱德在中国太保的H股好仓比例上升0.13%至7.01%",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-12",
+      "publishedAt": "2026-12-11T17:21:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.877597+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.877597+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612113953566411.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612103952387473",
+      "clusterId": "emnews:202612103952387473",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "贝莱德在中国太保的H股好仓比例下降0.16%至6.88%",
+      "originalTitle": "贝莱德在中国太保的H股好仓比例下降0.16%至6.88%",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-11",
+      "publishedAt": "2026-12-10T17:19:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.877627+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.877627+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612103952387473.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612083950407827",
+      "clusterId": "emnews:202612083950407827",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "共绘金融服务实体经济新蓝图 第二十届 “金洽会” 闭幕大会举行",
+      "originalTitle": "共绘金融服务实体经济新蓝图 第二十届 “金洽会” 闭幕大会举行",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-09",
+      "publishedAt": "2026-12-08T20:14:49+00:00",
+      "availableAt": "2026-12-23T09:17:36.877676+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.877676+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612083950407827.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612083950264631",
+      "clusterId": "emnews:202612083950264631",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "2026年全球保险损失或达1480亿美元，保险业巨灾风控开始跑在灾害之前",
+      "originalTitle": "2026年全球保险损失或达1480亿美元，保险业巨灾风控开始跑在灾害之前",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-09",
+      "publishedAt": "2026-12-08T20:09:52+00:00",
+      "availableAt": "2026-12-23T09:17:36.877688+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.877688+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612083950264631.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612083950120049",
+      "clusterId": "emnews:202612083950120049",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "摩根大通在中国太保的H股好仓比例上升0.17%至10.15%",
+      "originalTitle": "摩根大通在中国太保的H股好仓比例上升0.17%至10.15%",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-09",
+      "publishedAt": "2026-12-08T17:18:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.877700+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.877700+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612083950120049.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612083950092870",
+      "clusterId": "emnews:202612083950092870",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中国太保2026年资本市场开放日聚焦巨灾风险管理体系与实践",
+      "originalTitle": "中国太保2026年资本市场开放日聚焦巨灾风险管理体系与实践",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-09",
+      "publishedAt": "2026-12-08T16:55:26+00:00",
+      "availableAt": "2026-12-23T09:17:36.877712+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.877712+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612083950092870.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612073948990763",
+      "clusterId": "emnews:202612073948990763",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "暴雪致北京车险报案激增，雪天出险怎么赔？理赔要点一文厘清",
+      "originalTitle": "暴雪致北京车险报案激增，雪天出险怎么赔？理赔要点一文厘清",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-08",
+      "publishedAt": "2026-12-07T17:38:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.877740+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.877740+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612073948990763.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612073948981560",
+      "clusterId": "emnews:202612073948981560",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "摩根大通在中国太保的H股好仓比例下降0.14%至9.98%",
+      "originalTitle": "摩根大通在中国太保的H股好仓比例下降0.14%至9.98%",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-08",
+      "publishedAt": "2026-12-07T17:21:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.877753+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.877753+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612073948981560.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612073948687911",
+      "clusterId": "emnews:202612073948687911",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "摩尔线程目标价涨幅超140%，博汇纸业等评级被调低丨券商评级观察",
+      "originalTitle": "摩尔线程目标价涨幅超140%，博汇纸业等评级被调低丨券商评级观察",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-07",
+      "publishedAt": "2026-12-07T08:49:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.877766+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.877766+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612073948687911.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612063948559398",
+      "clusterId": "emnews:202612063948559398",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "总保额近250亿筑牢安全防线！中国太保携长江养老守护上马五年之约",
+      "originalTitle": "总保额近250亿筑牢安全防线！中国太保携长江养老守护上马五年之约",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-07",
+      "publishedAt": "2026-12-06T19:11:19+00:00",
+      "availableAt": "2026-12-23T09:17:36.877783+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.877783+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612063948559398.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612053948413657",
+      "clusterId": "emnews:202612053948413657",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "一杯水、一处歇脚点，读懂城市对奋斗者的温柔",
+      "originalTitle": "一杯水、一处歇脚点，读懂城市对奋斗者的温柔",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-05",
+      "publishedAt": "2026-12-05T14:16:05+00:00",
+      "availableAt": "2026-12-23T09:17:36.877796+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.877796+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612053948413657.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612043948082769",
+      "clusterId": "emnews:202612043948082769",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "穿越气候周期，保险业直面2026年超强厄尔尼诺事件下的巨灾风险",
+      "originalTitle": "穿越气候周期，保险业直面2026年超强厄尔尼诺事件下的巨灾风险",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-05",
+      "publishedAt": "2026-12-04T22:44:17+00:00",
+      "availableAt": "2026-12-23T09:17:36.877830+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.877830+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612043948082769.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612043947779086",
+      "clusterId": "emnews:202612043947779086",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "金融应站在智能经济发展潮头",
+      "originalTitle": "中国太保董事长傅帆：金融应站在智能经济发展潮头",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-05",
+      "publishedAt": "2026-12-04T17:59:31+00:00",
+      "availableAt": "2026-12-23T09:17:36.877842+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.877842+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://insurance.eastmoney.com/a/202612043947779086.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612043947601568",
+      "clusterId": "emnews:202612043947601568",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "拥抱智能经济 重塑保险价值",
+      "originalTitle": "傅帆：拥抱智能经济 重塑保险价值",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-04",
+      "publishedAt": "2026-12-04T14:16:41+00:00",
+      "availableAt": "2026-12-23T09:17:36.877854+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.877854+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://insurance.eastmoney.com/a/202612043947601568.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612043947548312",
+      "clusterId": "emnews:202612043947548312",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中国太保产险副总经理刘增波：承保盈利能力显著提升",
+      "originalTitle": "中国太保产险副总经理刘增波：承保盈利能力显著提升",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-04",
+      "publishedAt": "2026-12-04T12:44:27+00:00",
+      "availableAt": "2026-12-23T09:17:36.877876+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.877876+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://insurance.eastmoney.com/a/202612043947548312.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612043947509187",
+      "clusterId": "emnews:202612043947509187",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "“两司两员”专属险等提速 险企如何破解“风险难计量”痛点？",
+      "originalTitle": "普惠保险客群细化：“两司两员”专属险等提速 险企如何破解“风险难计量”痛点？",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-04",
+      "publishedAt": "2026-12-04T10:49:10+00:00",
+      "availableAt": "2026-12-23T09:17:36.877888+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.877888+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://insurance.eastmoney.com/a/202612043947509187.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612043947184944",
+      "clusterId": "emnews:202612043947184944",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "潮涌博鳌 向新作答——从2026企业家博鳌论坛看智能经济的“必答题”",
+      "originalTitle": "潮涌博鳌 向新作答——从2026企业家博鳌论坛看智能经济的“必答题”",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-04",
+      "publishedAt": "2026-12-04T08:02:35+00:00",
+      "availableAt": "2026-12-23T09:17:36.877900+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.877900+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202612043947184944.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612043946982757",
+      "clusterId": "emnews:202612043946982757",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "科技保险撑起创新风险防护伞",
+      "originalTitle": "科技保险撑起创新风险防护伞",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-04",
+      "publishedAt": "2026-12-04T05:55:18+00:00",
+      "availableAt": "2026-12-23T09:17:36.877926+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.877926+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://insurance.eastmoney.com/a/202612043946982757.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612043946968328",
+      "clusterId": "emnews:202612043946968328",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "潮涌博鳌 向新作答 ——从2026企业家博鳌论坛看智能经济的“必答题”",
+      "originalTitle": "潮涌博鳌 向新作答 ——从2026企业家博鳌论坛看智能经济的“必答题”",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-04",
+      "publishedAt": "2026-12-04T04:29:35+00:00",
+      "availableAt": "2026-12-23T09:17:36.877943+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.877943+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202612043946968328.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612031832342243",
+      "clusterId": "em:AN202612031832342243",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "中国太保H股",
+      "originalTitle": "[其他] 中国太保:中国太保H股公告",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-04",
+      "publishedAt": "2026-12-04T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.878365+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878365+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601601/AN202612031832342243.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612033946870437",
+      "clusterId": "emnews:202612033946870437",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "产险公司现金流稳定 权益配置可以更多考虑股息价值策略",
+      "originalTitle": "太保产险刘增波：产险公司现金流稳定 权益配置可以更多考虑股息价值策略",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-04",
+      "publishedAt": "2026-12-03T22:16:39+00:00",
+      "availableAt": "2026-12-23T09:17:36.877971+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.877971+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://insurance.eastmoney.com/a/202612033946870437.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612033946588767",
+      "clusterId": "emnews:202612033946588767",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中国太保发布“药物管线研发终止投入保障保险”",
+      "originalTitle": "中国太保发布“药物管线研发终止投入保障保险”",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-04",
+      "publishedAt": "2026-12-03T16:19:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.877985+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.877985+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://insurance.eastmoney.com/a/202612033946588767.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612033946934951",
+      "clusterId": "emnews:202612033946934951",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "打通卡点堵点 加速健全“长钱长投”政策环境",
+      "originalTitle": "打通卡点堵点 加速健全“长钱长投”政策环境",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-03",
+      "publishedAt": "2026-12-03T14:47:29+00:00",
+      "availableAt": "2026-12-23T09:17:36.877997+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.877997+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://insurance.eastmoney.com/a/202612033946934951.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612033946031533",
+      "clusterId": "emnews:202612033946031533",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "券商12月金股增配电子、非银行业，药明康德、美的集团、茅台最热",
+      "originalTitle": "券商12月金股增配电子、非银行业，药明康德、美的集团、茅台最热",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-03",
+      "publishedAt": "2026-12-03T07:50:04+00:00",
+      "availableAt": "2026-12-23T09:17:36.878011+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878011+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202612033946031533.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612033945815530",
+      "clusterId": "emnews:202612033945815530",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "券商已推荐240只“收官月”金股",
+      "originalTitle": "券商已推荐240只“收官月”金股",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-03",
+      "publishedAt": "2026-12-03T07:15:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.878063+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878063+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202612033945815530.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612033945845086",
+      "clusterId": "emnews:202612033945845086",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "打通卡点堵点、循序渐进扩容——加速健全“长钱长投”政策环境",
+      "originalTitle": "打通卡点堵点、循序渐进扩容——加速健全“长钱长投”政策环境",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-03",
+      "publishedAt": "2026-12-03T06:02:13+00:00",
+      "availableAt": "2026-12-23T09:17:36.878076+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878076+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://forex.eastmoney.com/a/202612033945845086.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612021832304509",
+      "clusterId": "em:AN202612021832304509",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "2026年资本市场开放日材料",
+      "originalTitle": "[其他] 中国太保:2026年资本市场开放日材料",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-03",
+      "publishedAt": "2026-12-03T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.878379+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878379+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601601/AN202612021832304509.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612021832304508",
+      "clusterId": "em:AN202612021832304508",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "中国太保关于披露2026年资本市场开放日相关报告",
+      "originalTitle": "[其他] 中国太保:中国太保关于披露2026年资本市场开放日相关报告的公告",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-03",
+      "publishedAt": "2026-12-03T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.878400+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878400+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601601/AN202612021832304508.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612023945535715",
+      "clusterId": "emnews:202612023945535715",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "12月金股暗藏跨年主线 非银“平替”银行 电子重回C位",
+      "originalTitle": "12月金股暗藏跨年主线 非银“平替”银行 电子重回C位",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-03",
+      "publishedAt": "2026-12-02T19:26:20+00:00",
+      "availableAt": "2026-12-23T09:17:36.878089+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878089+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202612023945535715.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612023945519274",
+      "clusterId": "emnews:202612023945519274",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "2026年前三季度产险净利润69.18亿元",
+      "originalTitle": "中国太保：2026年前三季度产险净利润69.18亿元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-03",
+      "publishedAt": "2026-12-02T19:08:01+00:00",
+      "availableAt": "2026-12-23T09:17:36.878101+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878101+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://insurance.eastmoney.com/a/202612023945519274.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612023945115686",
+      "clusterId": "emnews:202612023945115686",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "220家公司获机构调研（附名单）",
+      "originalTitle": "220家公司获机构调研（附名单）",
+      "summary": "公司披露业绩说明会活动记录。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-02",
+      "publishedAt": "2026-12-02T09:25:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.878118+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878118+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202612023945115686.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "management_communication"
+      ],
+      "topics": [
+        {
+          "id": "management_communication",
+          "name": "管理层沟通"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612023944606390",
+      "clusterId": "emnews:202612023944606390",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "“链”上新质生产力，为何需要这一“保”？",
+      "originalTitle": "“链”上新质生产力，为何需要这一“保”？",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-02",
+      "publishedAt": "2026-12-02T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.878144+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878144+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://insurance.eastmoney.com/a/202612023944606390.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612013944089923",
+      "clusterId": "emnews:202612013944089923",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "一批首创科技保险落地！“工具箱”加速丰富",
+      "originalTitle": "一批首创科技保险落地！“工具箱”加速丰富",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-02",
+      "publishedAt": "2026-12-01T16:50:21+00:00",
+      "availableAt": "2026-12-23T09:17:36.878164+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878164+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://insurance.eastmoney.com/a/202612013944089923.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612013943984472",
+      "clusterId": "emnews:202612013943984472",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "跨年行情蓄势！券商12月“金股”名单揭晓",
+      "originalTitle": "跨年行情蓄势！券商12月“金股”名单揭晓",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-01",
+      "publishedAt": "2026-12-01T14:32:51+00:00",
+      "availableAt": "2026-12-23T09:17:36.878176+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878176+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202612013943984472.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611303943075373",
+      "clusterId": "emnews:202611303943075373",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中国太保接待国泰海通等7家机构调研",
+      "originalTitle": "【调研快报】中国太保接待国泰海通等7家机构调研",
+      "summary": "公司披露业绩说明会活动记录。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-01",
+      "publishedAt": "2026-11-30T20:15:27+00:00",
+      "availableAt": "2026-12-23T09:17:36.878214+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878214+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://stock.eastmoney.com/a/202611303943075373.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "management_communication"
+      ],
+      "topics": [
+        {
+          "id": "management_communication",
+          "name": "管理层沟通"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202611303943349918",
+      "clusterId": "emnews:202611303943349918",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "成长风格领跑！主动ETF加仓这些股票",
+      "originalTitle": "成长风格领跑！主动ETF加仓这些股票",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-01",
+      "publishedAt": "2026-11-30T19:45:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.878229+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878229+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611303943349918.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611303942734827",
+      "clusterId": "emnews:202611303942734827",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "保险板块持续走强，中国太保涨超5%",
+      "originalTitle": "保险板块持续走强，中国太保涨超5%",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-30",
+      "publishedAt": "2026-11-30T13:14:33+00:00",
+      "availableAt": "2026-12-23T09:17:36.878252+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878252+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611303942734827.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202611301832218055",
+      "clusterId": "em:AN202611301832218055",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "(2026-005)中国太保投资者关系活动记录",
+      "originalTitle": "[调研活动] 中国太保:(2026-005)中国太保投资者关系活动记录",
+      "summary": "公司披露业绩说明会活动记录。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-30",
+      "publishedAt": "2026-11-30T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.878415+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878415+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601601/AN202611301832218055.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "management_communication"
+      ],
+      "topics": [
+        {
+          "id": "management_communication",
+          "name": "管理层沟通"
+        }
+      ]
+    },
+    {
+      "eventId": "emreport:AP202611091831559925",
+      "clusterId": "emreport:AP202611091831559925",
+      "isNew": false,
+      "sourceType": "report",
+      "sourceLabel": "研报",
+      "sourceName": "太平洋",
+      "title": "中国太保2026年中报及三季报点评：代理人价值贡献提升，产险综合成本率降幅扩大",
+      "originalTitle": "中国太保2026年中报及三季报点评：代理人价值贡献提升，产险综合成本率降幅扩大",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-09",
+      "publishedAt": "2026-11-09T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.878271+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878271+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202611091831559925.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emreport:AP202611011831287559",
+      "clusterId": "emreport:AP202611011831287559",
+      "isNew": false,
+      "sourceType": "report",
+      "sourceLabel": "研报",
+      "sourceName": "开源证券",
+      "title": "中国太保2026年3季报点评：财险COR改善超预期，净资产环比提升体现韧性",
+      "originalTitle": "中国太保2026年3季报点评：财险COR改善超预期，净资产环比提升体现韧性",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-01",
+      "publishedAt": "2026-11-01T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.878286+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878286+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202611011831287559.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:中国太保_月报_2026年10月.pdf",
+      "clusterId": "cluster:中国太保_月报_2026年10月.pdf",
+      "isNew": false,
+      "sourceType": "echo",
+      "sourceLabel": "ABC",
+      "sourceName": "ABC 月报",
+      "title": "中国太保 2026年10月跟踪月报",
+      "originalTitle": "中国太保 2026年10月跟踪月报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "10-30",
+      "publishedAt": "2026-10-30T10:48:32.143489+00:00",
+      "availableAt": "2026-10-30T10:48:32.143489+00:00",
+      "ingestedAt": "2026-10-30T10:48:32.143489+00:00",
+      "lateIngest": false,
+      "sourceUrl": "中国太保_月报_2026年10月.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emreport:AP202610291831178823",
+      "clusterId": "emreport:AP202610291831178823",
+      "isNew": false,
+      "sourceType": "report",
+      "sourceLabel": "研报",
+      "sourceName": "国信证券",
+      "title": "三季报点评：承保质效提升，配置保持定力",
+      "originalTitle": "三季报点评：承保质效提升，配置保持定力",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "10-29",
+      "publishedAt": "2026-10-29T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.878299+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878299+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202610291831178823.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emreport:AP202610291831165442",
+      "clusterId": "emreport:AP202610291831165442",
+      "isNew": false,
+      "sourceType": "report",
+      "sourceLabel": "研报",
+      "sourceName": "国金证券",
+      "title": "营运利润稳健增长，高股息凸显配置价值",
+      "originalTitle": "营运利润稳健增长，高股息凸显配置价值",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "10-29",
+      "publishedAt": "2026-10-29T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.878312+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878312+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202610291831165442.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emreport:AP202610291831135558",
+      "clusterId": "emreport:AP202610291831135558",
+      "isNew": false,
+      "sourceType": "report",
+      "sourceLabel": "研报",
+      "sourceName": "东吴证券",
+      "title": "2026年三季报点评：投资承压不改营运利润增长本色，产险COR实现同比优化",
+      "originalTitle": "2026年三季报点评：投资承压不改营运利润增长本色，产险COR实现同比优化",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "10-29",
+      "publishedAt": "2026-10-29T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.878325+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878325+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202610291831135558.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:中国太保_月报_2026年9月.pdf",
+      "clusterId": "cluster:中国太保_月报_2026年9月.pdf",
+      "isNew": false,
+      "sourceType": "echo",
+      "sourceLabel": "ABC",
+      "sourceName": "ABC 月报",
+      "title": "中国太保 2026年9月跟踪月报",
+      "originalTitle": "中国太保 2026年9月跟踪月报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "10-12",
+      "publishedAt": "2026-10-11T22:53:14.825747+00:00",
+      "availableAt": "2026-10-11T22:53:14.825747+00:00",
+      "ingestedAt": "2026-10-11T22:53:14.825747+00:00",
+      "lateIngest": false,
+      "sourceUrl": "中国太保_月报_2026年9月.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:中国太保_月报_2026年8月.pdf",
+      "clusterId": "cluster:中国太保_月报_2026年8月.pdf",
+      "isNew": false,
+      "sourceType": "echo",
+      "sourceLabel": "ABC",
+      "sourceName": "ABC 月报",
+      "title": "中国太保 2026年8月跟踪月报",
+      "originalTitle": "中国太保 2026年8月跟踪月报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "09-21",
+      "publishedAt": "2026-09-21T12:36:15.881456+00:00",
+      "availableAt": "2026-09-21T12:36:15.881456+00:00",
+      "ingestedAt": "2026-09-21T12:36:15.881456+00:00",
+      "lateIngest": false,
+      "sourceUrl": "中国太保_月报_2026年8月.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:中国太保_601601_2026年半年度报告.pdf",
+      "clusterId": "cluster:中国太保_601601_2026年半年度报告.pdf",
+      "isNew": false,
+      "sourceType": "financial",
+      "sourceLabel": "财报",
+      "sourceName": "定期报告（本地归档）",
+      "title": "半年度报告披露",
+      "originalTitle": "中国太保 2026年半年度报告",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "09-21",
+      "publishedAt": "2026-09-21T12:36:15.879456+00:00",
+      "availableAt": "2026-09-21T12:36:15.879456+00:00",
+      "ingestedAt": "2026-09-21T12:36:15.879456+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225518250.PDF",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "financial_results"
+      ],
+      "topics": [
+        {
+          "id": "financial_results",
+          "name": "业绩披露"
+        }
+      ]
+    }
+  ],
+  "newBoundaryIndex": null,
+  "importantUpdates": [
+    {
+      "eventId": "local:中国太保_601601_2026年半年度报告.pdf",
+      "title": "半年度报告披露",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225518250.PDF",
+      "sourceLabel": "财报",
+      "sourceName": "定期报告（本地归档）",
+      "date": "09-21"
+    }
+  ],
+  "recentReports": [
+    {
+      "title": "中国太保2026年中报及三季报点评：代理人价值贡献提升，产险综合成本率降幅扩大",
+      "sourceName": "太平洋",
+      "date": "11-09",
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202611091831559925.html"
+    },
+    {
+      "title": "中国太保2026年3季报点评：财险COR改善超预期，净资产环比提升体现韧性",
+      "sourceName": "开源证券",
+      "date": "11-01",
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202611011831287559.html"
+    },
+    {
+      "title": "三季报点评：承保质效提升，配置保持定力",
+      "sourceName": "国信证券",
+      "date": "10-29",
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202610291831178823.html"
+    }
+  ],
+  "topicNames": {
+    "financial_results": "业绩披露",
+    "buyback_dividend": "回购与分红",
+    "governance": "公司治理",
+    "equity_incentive": "股权激励与员工持股",
+    "capital_operations": "融资与资本运作",
+    "operations": "经营进展",
+    "regulation_litigation": "监管与诉讼",
+    "management_communication": "管理层沟通"
+  },
+  "sourceNames": {
+    "filing": "公司公告",
+    "financial": "财报",
+    "call": "业绩会",
+    "echo": "ABC",
+    "report": "研报",
+    "news": "新闻",
+    "repost": "转载"
+  },
+  "filters": {
+    "topic": null,
+    "source": null
+  },
+  "icp": {
+    "title": "公司 ICP",
+    "subtitle": "信息与事实画像",
+    "subtitleEn": "Company Information & Context Profile",
+    "sections": [
+      {
+        "id": "icp-business-objects",
+        "no": 1,
+        "kind": "business_objects",
+        "title": "关键业务对象",
+        "objects": [
+          {
+            "object_id": "CPIC-CORE",
+            "label": "中国太保 · 核心业务追踪",
+            "source": "2025 年报 + 2026 H1 业绩说明会",
+            "fields": [
+              {
+                "field_id": "life_premium_2025",
+                "label": "2025 寿险新业务价值",
+                "value": 180,
+                "unit": "亿元",
+                "yoy_pct": 20,
+                "note": "",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "payout_2025",
+                "label": "2025 分红率",
+                "value": 50,
+                "unit": "%",
+                "yoy_pct": null,
+                "note": "",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "ev_growth",
+                "label": "内含价值增速",
+                "value": 7,
+                "unit": "%",
+                "yoy_pct": null,
+                "note": "",
+                "verification_status": "historical_not_recertified",
+                "q3_reviewed_at": "2026-10-28"
+              }
+            ]
+          }
+        ],
+        "factory_source": "v1.5.11 ICPUpdater",
+        "boundary": [
+          "本节原有年度/历史字段保留原期；三季报未覆盖的字段未重新认证。当前已核实数据见“三季报原文与经营字段”。"
+        ]
+      },
+      {
+        "id": "icp-quarterly-operations",
+        "kind": "business_objects",
+        "title": "三季报原文与经营字段",
+        "objects": [
+          {
+            "object_id": "VERIFIED-Q3",
+            "label": "2026 前三季度 · 已核实披露",
+            "fields": [
+              {
+                "field_id": "q3_report",
+                "label": "三季报 PDF",
+                "value": "中国太保2026年第三季度报告",
+                "period_or_as_of": "2026-09-30",
+                "status": "disclosed",
+                "source": {
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225634088.PDF",
+                  "doc_name": "公司/交易所原始披露",
+                  "doc_id": "1225634088"
+                }
+              },
+              {
+                "field_id": "q3_basis",
+                "label": "口径与核验说明",
+                "value": "人民币；中国企业会计准则；合并报表；收入、利润、现金流为1—9月累计，资产负债指标为9月末；未年化。；净投资收益率和总投资收益率均为前三季度未年化口径；基本EPS与稀释EPS不可互换。；原文链接指向官方 PDF 对应页。缺失与待核验不等于零；历史表格保留原报告期。；毛利率按营业收入减营业成本计算；净利率为含少数股东损益的合并净利润/营业收入；资产负债率按期末合并报表计算。",
+                "status": "disclosed"
+              },
+              {
+                "field_id": "q3_life_premium",
+                "label": "寿险规模保费",
+                "value": 2676.51,
+                "unit": "亿元",
+                "period": "2026 前三季度",
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225634088.PDF#page=5",
+                "source_label": "中国太保2026年第三季度报告 第5页",
+                "status": "disclosed",
+                "evidence": "2,676.51",
+                "period_or_as_of": "2026 前三季度",
+                "source": {
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225634088.PDF#page=5",
+                  "doc_name": "中国太保2026年第三季度报告 第5页",
+                  "doc_id": "1225634088"
+                }
+              },
+              {
+                "field_id": "q3_nbv",
+                "label": "新业务价值",
+                "value": 143.51,
+                "unit": "亿元",
+                "period": "2026 前三季度",
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225634088.PDF#page=5",
+                "source_label": "中国太保2026年第三季度报告 第5页",
+                "status": "disclosed",
+                "evidence": "143.51",
+                "period_or_as_of": "2026 前三季度",
+                "source": {
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225634088.PDF#page=5",
+                  "doc_name": "中国太保2026年第三季度报告 第5页",
+                  "doc_id": "1225634088"
+                }
+              },
+              {
+                "field_id": "q3_combined_ratio",
+                "label": "产险承保综合成本率",
+                "value": 96.2,
+                "unit": "%",
+                "period": "2026 前三季度",
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225634088.PDF#page=6",
+                "source_label": "中国太保2026年第三季度报告 第6页",
+                "status": "disclosed",
+                "evidence": "96.2%",
+                "period_or_as_of": "2026 前三季度",
+                "source": {
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225634088.PDF#page=6",
+                  "doc_name": "中国太保2026年第三季度报告 第6页",
+                  "doc_id": "1225634088"
+                }
+              },
+              {
+                "field_id": "q3_net_investment_yield",
+                "label": "净投资收益率（未年化）",
+                "value": 2.4,
+                "unit": "%",
+                "period": "2026 前三季度",
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225634088.PDF#page=7",
+                "source_label": "中国太保2026年第三季度报告 第7页",
+                "status": "disclosed",
+                "evidence": "净投资收益率(%)",
+                "period_or_as_of": "2026 前三季度",
+                "source": {
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225634088.PDF#page=7",
+                  "doc_name": "中国太保2026年第三季度报告 第7页",
+                  "doc_id": "1225634088"
+                }
+              },
+              {
+                "field_id": "q3_total_investment_yield",
+                "label": "总投资收益率（未年化）",
+                "value": 2.5,
+                "unit": "%",
+                "period": "2026 前三季度",
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225634088.PDF#page=7",
+                "source_label": "中国太保2026年第三季度报告 第7页",
+                "status": "disclosed",
+                "evidence": "总投资收益率(%)",
+                "period_or_as_of": "2026 前三季度",
+                "source": {
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225634088.PDF#page=7",
+                  "doc_name": "中国太保2026年第三季度报告 第7页",
+                  "doc_id": "1225634088"
+                }
+              }
+            ]
+          },
+          {
+            "object_id": "Q3-HISTORY-NOTE",
+            "label": "历史字段核验范围",
+            "fields": [
+              {
+                "field_id": "historical_review_scope",
+                "label": "核验状态",
+                "value": "本节旧字段保留原期；三季报未覆盖的历史值尚未重新认证，不代表本期最新值。已核实的本期数据及PDF见本页三季报区。",
+                "status": "disclosed"
+              }
+            ]
+          }
+        ],
+        "no": 2
+      },
+      {
+        "id": "icp-overview",
+        "no": 3,
+        "kind": "overview",
+        "title": "公司与披露概览",
+        "facts": [
+          {
+            "k": "证券",
+            "v": "601601.SH 中国太保"
+          },
+          {
+            "k": "市场",
+            "v": "A股"
+          },
+          {
+            "k": "本窗口",
+            "v": "67 个独立事件 · 0 项数据更新"
+          },
+          {
+            "k": "最近更新",
+            "v": "2026-12-23 17:17"
+          },
+          {
+            "k": "最新报告期",
+            "v": "2026 前三季度"
+          },
+          {
+            "k": "三季报核验日期",
+            "v": "2026-10-28"
+          }
+        ],
+        "boundary": [
+          "本页仅按公司公告与定期报告披露的事实进行组织，不含评级、目标价、买卖建议、收益预测、护城河判断、资本配置判断或“1 美元测试”结论。",
+          "未披露的字段仅显示「公司未单独披露」，不做推断。"
+        ]
+      },
+      {
+        "id": "icp-quarterly-finance",
+        "kind": "static_finance_capital",
+        "title": "2026 三季报核验 · 财务数据",
+        "periods": [
+          "2026 前三季度"
+        ],
+        "rows": [],
+        "table": [
+          {
+            "key": "revenue",
+            "label": "营业收入",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 2915.64,
+                "display": "2,915.64 亿元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225634088.PDF#page=3",
+                "source_label": "中国太保2026年第三季度报告 · PDF 第 3 页",
+                "source_document_id": "1225634088",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "net_income_parent",
+            "label": "归母净利润",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 364.03,
+                "display": "364.03 亿元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225634088.PDF#page=3",
+                "source_label": "中国太保2026年第三季度报告 · PDF 第 3 页",
+                "source_document_id": "1225634088",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "ocf",
+            "label": "经营现金流净额",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 1663.93,
+                "display": "1,663.93 亿元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225634088.PDF#page=3",
+                "source_label": "中国太保2026年第三季度报告 · PDF 第 3 页",
+                "source_document_id": "1225634088",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "eps",
+            "label": "基本每股收益",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 3.78,
+                "display": "3.7800 元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225634088.PDF#page=3",
+                "source_label": "中国太保2026年第三季度报告 · PDF 第 3 页",
+                "source_document_id": "1225634088",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "bps",
+            "label": "每股净资产",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": null,
+                "display": "待核验（本季报未单列或计算口径未确认）",
+                "is_missing": true,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225634088.PDF",
+                "source_label": "中国太保2026年第三季度报告",
+                "source_document_id": "1225634088",
+                "verification_status": "not_verified",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "roe",
+            "label": "加权平均净资产收益率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 11.4,
+                "display": "11.40 %",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225634088.PDF#page=3",
+                "source_label": "中国太保2026年第三季度报告 · PDF 第 3 页",
+                "source_document_id": "1225634088",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "gross_margin",
+            "label": "毛利率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": null,
+                "display": "不适用",
+                "is_missing": true,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225634088.PDF",
+                "source_label": "中国太保2026年第三季度报告",
+                "source_document_id": "1225634088",
+                "verification_status": "not_applicable",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "net_margin",
+            "label": "销售净利率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 12.874703324141526,
+                "display": "12.87 %",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225634088.PDF#page=11",
+                "source_label": "中国太保2026年第三季度报告 · PDF 第 11 页；计算：合并净利润（含少数股东损益）÷营业收入×100%",
+                "source_document_id": "1225634088",
+                "verification_status": "verified_calculation",
+                "formula": "合并净利润（含少数股东损益）÷营业收入×100%",
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "debt_ratio",
+            "label": "资产负债率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 89.17215429440195,
+                "display": "89.17 %",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225634088.PDF#page=9",
+                "source_label": "中国太保2026年第三季度报告 · PDF 第 9 页；计算：期末合并负债合计÷期末合并资产总计×100%",
+                "source_document_id": "1225634088",
+                "verification_status": "verified_calculation",
+                "formula": "期末合并负债合计÷期末合并资产总计×100%",
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "roic",
+            "label": "投入资本回报率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": null,
+                "display": "待核验（本季报未单列或计算口径未确认）",
+                "is_missing": true,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225634088.PDF",
+                "source_label": "中国太保2026年第三季度报告",
+                "source_document_id": "1225634088",
+                "verification_status": "not_verified",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "ar_days",
+            "label": "应收账款周转天数",
+            "unit": "天",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": null,
+                "display": "待核验（本季报未单列或计算口径未确认）",
+                "is_missing": true,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225634088.PDF",
+                "source_label": "中国太保2026年第三季度报告",
+                "source_document_id": "1225634088",
+                "verification_status": "not_verified",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          }
+        ],
+        "boundary": [
+          "人民币；中国企业会计准则；合并报表；收入、利润、现金流为1—9月累计，资产负债指标为9月末；未年化。",
+          "净投资收益率和总投资收益率均为前三季度未年化口径；基本EPS与稀释EPS不可互换。",
+          "原文链接指向官方 PDF 对应页。缺失与待核验不等于零；历史表格保留原报告期。",
+          "毛利率按营业收入减营业成本计算；净利率为含少数股东损益的合并净利润/营业收入；资产负债率按期末合并报表计算。"
+        ],
+        "meta": {
+          "fetched_at": "2026-10-28",
+          "source": "中国太保2026年第三季度报告",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225634088.PDF"
+        },
+        "no": 4
+      },
+      {
+        "id": "icp-stock-finance",
+        "kind": "static_finance_capital",
+        "title": "财务事实（6 期）",
+        "periods": [
+          "2025 年报",
+          "2024 年报",
+          "2023 年报",
+          "2022 年报",
+          "2021 年报",
+          "2020 年报"
+        ],
+        "rows": [],
+        "table": [
+          {
+            "label": "营业收入",
+            "key": "revenue",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 4351.56,
+                "display": "4,351.56 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 4040.89,
+                "display": "4,040.89 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 3239.45,
+                "display": "3,239.45 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 3321.4,
+                "display": "3,321.40 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 4406.43,
+                "display": "4,406.43 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 4221.82,
+                "display": "4,221.82 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "归母净利润",
+            "key": "net_income_parent",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 535.05,
+                "display": "535.05 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 449.6,
+                "display": "449.60 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 272.57,
+                "display": "272.57 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 373.81,
+                "display": "373.81 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 268.34,
+                "display": "268.34 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 245.84,
+                "display": "245.84 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "经营现金流净额",
+            "key": "ocf",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 1955.23,
+                "display": "1,955.23 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 1544.04,
+                "display": "1,544.04 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 1378.63,
+                "display": "1,378.63 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 1486.64,
+                "display": "1,486.64 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 1084.07,
+                "display": "1,084.07 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 1080.63,
+                "display": "1,080.63 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "基本每股收益",
+            "key": "eps",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 5.56,
+                "display": "5.56 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 4.67,
+                "display": "4.67 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 2.83,
+                "display": "2.83 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 3.89,
+                "display": "3.89 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 2.79,
+                "display": "2.79 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 2.63,
+                "display": "2.63 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "每股净资产",
+            "key": "bps",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 31.407796,
+                "display": "31.41 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 30.292827,
+                "display": "30.29 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 25.94449,
+                "display": "25.94 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 23.746985,
+                "display": "23.75 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 23.56975,
+                "display": "23.57 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 22.372557,
+                "display": "22.37 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "ROE（净资产收益率）",
+            "key": "roe",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 18,
+                "display": "18.00%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 16.6,
+                "display": "16.60%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 11.4,
+                "display": "11.40%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 19.2,
+                "display": "19.20%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 12.2,
+                "display": "12.20%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 12.6,
+                "display": "12.60%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "毛利率",
+            "key": "gross_margin",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 15.20696,
+                "display": "15.21%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 13.786814,
+                "display": "13.79%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 9.896741,
+                "display": "9.90%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 5.541183,
+                "display": "5.54%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 6.988423,
+                "display": "6.99%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 6.958373,
+                "display": "6.96%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "销售净利率",
+            "key": "net_margin",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 12.730836,
+                "display": "12.73%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 11.492765,
+                "display": "11.49%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 8.615968,
+                "display": "8.62%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 5.542721,
+                "display": "5.54%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 6.267658,
+                "display": "6.27%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 6.004993,
+                "display": "6.00%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "投入资本回报率",
+            "key": "roic",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": null,
+                "display": "公司未单独披露",
+                "is_missing": true,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": null,
+                "display": "公司未单独披露",
+                "is_missing": true,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": null,
+                "display": "公司未单独披露",
+                "is_missing": true,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": null,
+                "display": "公司未单独披露",
+                "is_missing": true,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": null,
+                "display": "公司未单独披露",
+                "is_missing": true,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": null,
+                "display": "公司未单独披露",
+                "is_missing": true,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "资产负债率",
+            "key": "debt_ratio",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 89.372058,
+                "display": "89.37%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 88.765733,
+                "display": "88.77%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 88.578995,
+                "display": "88.58%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 89.241919,
+                "display": "89.24%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 88.058303,
+                "display": "88.06%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 87.530519,
+                "display": "87.53%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "应收账款周转天数",
+            "key": "ar_days",
+            "unit": "天",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": null,
+                "display": "公司未单独披露",
+                "is_missing": true,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": null,
+                "display": "公司未单独披露",
+                "is_missing": true,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": null,
+                "display": "公司未单独披露",
+                "is_missing": true,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": null,
+                "display": "公司未单独披露",
+                "is_missing": true,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": null,
+                "display": "公司未单独披露",
+                "is_missing": true,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": null,
+                "display": "公司未单独披露",
+                "is_missing": true,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          }
+        ],
+        "boundary": [
+          "数据源：交易所披露的定期报告（akshare 结构化整理）；单位为人民币亿元/元与百分比。",
+          "未披露字段显示「公司未单独披露」，不推测、不插值。"
+        ],
+        "meta": {
+          "fetched_at": "2026-12-23",
+          "source": "akshare 财务摘要"
+        },
+        "no": 5
+      },
+      {
+        "id": "icp-stock-valuation",
+        "kind": "market_capital",
+        "title": "估值事实（当前 vs 近五年分位）",
+        "fields": [
+          {
+            "fieldId": "valuation:市盈率(TTM)",
+            "label": "PE（TTM）",
+            "value": "6.77倍（近5年分位 14.9%）｜区间 4.92~12.04",
+            "period": null,
+            "asOf": "2026-12-22",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 913 个交易日"
+          },
+          {
+            "fieldId": "valuation:市净率",
+            "label": "PB",
+            "value": "0.91倍（近5年分位 13.7%）｜区间 0.76~1.6",
+            "period": null,
+            "asOf": "2026-12-22",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 913 个交易日"
+          },
+          {
+            "fieldId": "valuation:总市值",
+            "label": "总市值",
+            "value": "2,993.85亿元（近5年分位 61.2%）｜区间 1732.62~4555.23",
+            "period": null,
+            "asOf": "2026-12-22",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 913 个交易日"
+          }
+        ],
+        "boundary": [
+          "分位 = 当前值在近五年日度样本中的百分位（数值越低，表示当前值相对自身历史处于更低的分位区间）。这是事实描述，不构成评级或买卖建议。"
+        ],
+        "meta": {
+          "fetched_at": "2026-12-23"
+        },
+        "no": 6
+      },
+      {
+        "id": "icp-period-facts",
+        "no": 7,
+        "kind": "period_facts",
+        "title": "本期事实更新",
+        "items": [
+          {
+            "text": "公司披露投资者活动 / 业绩说明会材料（2026-12-14）。",
+            "eventId": "emnews:202612143954804870",
+            "sourceUrl": "https://stock.eastmoney.com/a/202612143954804870.html"
+          },
+          {
+            "text": "公司披露董事会 / 股东大会相关治理文件。",
+            "eventId": "emnews:202612173958055349",
+            "sourceUrl": "https://insurance.eastmoney.com/a/202612173958055349.html"
+          }
+        ]
+      },
+      {
+        "id": "icp-market-capital",
+        "no": 8,
+        "kind": "market_capital",
+        "title": "市场与资本事实",
+        "fields": [
+          {
+            "fieldId": "dividend",
+            "label": "最近现金分红",
+            "value": "中国太保 分红公告：2025年度 每股 1.15 元/股",
+            "period": null,
+            "asOf": "2026-06-25",
+            "source": "公司公告",
+            "sourceKind": "company_disclosure",
+            "freshness": "fresh",
+            "basis": null
+          }
+        ]
+      },
+      {
+        "id": "icp-topics",
+        "no": 9,
+        "kind": "topics",
+        "title": "近期主题",
+        "topics": [
+          {
+            "id": "management_communication",
+            "name": "管理层沟通",
+            "eventCount": 5,
+            "sourceCount": 2,
+            "rangeStart": "2026-11-30",
+            "rangeEnd": "2026-12-14",
+            "status": null,
+            "detail": "5 事件 · 2 来源 · 11-30 ~ 12-14"
+          },
+          {
+            "id": "governance",
+            "name": "公司治理",
+            "eventCount": 3,
+            "sourceCount": 1,
+            "rangeStart": "2026-12-04",
+            "rangeEnd": "2026-12-17",
+            "status": null,
+            "detail": "3 事件 · 1 来源 · 12-04 ~ 12-17"
+          }
+        ]
+      },
+      {
+        "id": "icp-timeline",
+        "no": 10,
+        "kind": "timeline",
+        "title": "动态事实记录"
+      }
+    ],
+    "toc": [
+      {
+        "id": "icp-business-objects",
+        "no": 1,
+        "label": "关键业务对象"
+      },
+      {
+        "id": "icp-quarterly-operations",
+        "no": 2,
+        "label": "三季报原文与经营字段"
+      },
+      {
+        "id": "icp-overview",
+        "no": 3,
+        "label": "公司与披露概览"
+      },
+      {
+        "id": "icp-quarterly-finance",
+        "no": 4,
+        "label": "2026 三季报核验 · 财务数据"
+      },
+      {
+        "id": "icp-stock-finance",
+        "no": 5,
+        "label": "财务事实（6 期）"
+      },
+      {
+        "id": "icp-stock-valuation",
+        "no": 6,
+        "label": "估值事实（当前 vs 近五年分位）"
+      },
+      {
+        "id": "icp-period-facts",
+        "no": 7,
+        "label": "本期事实更新"
+      },
+      {
+        "id": "icp-market-capital",
+        "no": 8,
+        "label": "市场与资本事实"
+      },
+      {
+        "id": "icp-topics",
+        "no": 9,
+        "label": "近期主题"
+      },
+      {
+        "id": "icp-timeline",
+        "no": 10,
+        "label": "动态事实记录"
+      }
+    ]
+  },
+  "quarterlyReview": {
+    "as_of": "2026-10-28",
+    "report_end": "2026-09-30",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225634088.PDF",
+    "basis": "人民币；中国企业会计准则；合并报表；收入、利润、现金流为1—9月累计，资产负债指标为9月末；未年化。"
+  }
+}

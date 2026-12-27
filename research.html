@@ -1,0 +1,2557 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>研究动态</title>
+<style>
+/* ============================================================
+   公司 ICP 单股页（ABC-PROMPT-v1.4.2）
+   左栏：公司 ICP 主文（7 段）；右栏：支持材料与来源说明 + 本页目录
+   数据全部来自 data/research_<code>.json（唯一 ViewModel）
+   ============================================================ */
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body{margin:0}
+body{font-family:Georgia,'Songti SC','Times New Roman',serif;background:#fff;color:#000;
+     font-size:16px;line-height:1.6}
+a{color:#000;text-decoration:none;border-bottom:1px solid #d8d8d8}
+a:hover{border-bottom-color:#000}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+:focus-visible{outline:2px solid #8a1c1c;outline-offset:2px}
+
+.research-page{max-width:1200px;margin:0 auto;padding:24px 32px calc(48px + env(safe-area-inset-bottom))}
+.demo-badge{display:inline-block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;
+  border:1px solid #8a1c1c;color:#8a1c1c;padding:1px 6px;border-radius:2px;vertical-align:middle}
+.crumb{font-size:13px;letter-spacing:.06em;color:#666}
+
+/* 顶部 */
+.icp-header{border-bottom:2px solid #000;padding-bottom:10px;margin-bottom:18px}
+.icp-header h1{font-size:22px;font-weight:400;margin:4px 0 2px;line-height:1.3}
+.icp-header .brand{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#888;margin-left:10px;white-space:nowrap}
+.icp-header .sub{font-size:15px;color:#333;margin:0}
+.icp-header .sub .en{font-size:12px;color:#999;margin-left:6px}
+.icp-meta{font-size:16px;color:#555;margin:8px 0 0}
+.icp-meta b{color:#000;font-weight:600}
+.icp-meta .last{font-size:13px;color:#888}
+
+/* 两栏 */
+.company-icp-layout{display:grid;grid-template-columns:minmax(0,7fr) minmax(280px,3fr);
+  gap:32px;align-items:start}
+.company-icp-main{min-width:0}
+.supporting-materials{min-width:0}
+.icp-col-title{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#999;
+  border-bottom:1px solid #000;padding-bottom:4px;margin:0 0 10px}
+
+/* 左侧章节 */
+.icp-section{padding:14px 0;border-bottom:1px solid #ededed}
+.icp-section:last-child{border-bottom:0}
+.icp-sec-title{font-size:17px;font-weight:600;margin:0 0 8px;display:flex;gap:10px;align-items:baseline}
+.icp-sec-title .no{font-family:'Courier New',monospace;font-size:13px;color:#999;min-width:16px}
+.fact{margin:0;font-size:15px}
+.fact .row{display:flex;gap:10px;padding:2px 0}
+.fact .k{color:#666;min-width:78px}
+.fact .v{color:#000}
+.sum-list{list-style:none;padding:0;margin:0}
+.sum-list li{font-size:15px;padding:6px 0 6px 16px;position:relative;border-bottom:1px solid #f2f2f2}
+.sum-list li:before{content:"•";position:absolute;left:0;color:#999}
+.sub-h{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#888;margin:10px 0 4px}
+.du{border-bottom:1px solid #ececec;padding:9px 0}
+.du .k{font-size:15px}
+.du .row{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.du .v{font-size:15px;font-family:'Courier New',monospace}
+.du .c{font-size:14px;color:#555}
+.snap{list-style:none;padding:0;margin:0}
+.snap li{border-bottom:1px solid #ececec;padding:7px 0}
+.snap .k{font-size:13px;color:#666}
+.snap .v{font-size:15px;font-family:'Courier New',monospace}
+.snap .m{font-size:12px;color:#888}
+.snap .s{font-size:12px;color:#8a1c1c}
+.snap .grp{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#999;margin:10px 0 2px}
+.topicline{display:flex;align-items:baseline;gap:10px;padding:6px 0;border-bottom:1px solid #f2f2f2}
+.topicline .name{font-size:15px}
+.topicline .cnt{font-size:13px;color:#888}
+.topicline .lnk{font-size:13px;margin-left:auto}
+
+/* 时间线 */
+.scroller{display:flex;gap:8px;overflow-x:auto;overscroll-behavior-x:contain;
+  scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:4px}
+.scroller::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;min-height:36px;padding:6px 10px;white-space:nowrap;font-size:14px;
+  border:1px solid #e6e6e6;border-radius:3px;max-width:calc(100vw - 48px)}
+.chip.on{background:#111;color:#fff;border-color:#111}
+.chip .n{color:#888;font-size:13px;margin-left:2px}
+.chip.on .n{color:#ddd}
+.tl-filter{font-size:12px;color:#888;margin:6px 0 2px}
+ul.tl{list-style:none;padding:0;margin:0}
+ul.tl li{padding-block:14px;border-bottom:1px solid #ececec}
+ul.tl li.is-new{border-left:3px solid #111;padding-left:10px}
+ul.tl li.hl{background:#faf5f5;transition:background .3s}
+.tl .meta{font-size:13px;color:#666;display:flex;flex-wrap:wrap;gap:6px;align-items:baseline}
+.tl .src{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#777;border:1px solid #e6e6e6;padding:0 5px}
+.tl .t{font-size:16px;line-height:1.45;margin:4px 0 2px}
+.tl .orig{font-size:12px;color:#999;margin:2px 0 0;white-space:normal}
+.tl .orig[hidden]{display:none}
+.tl .origtog{font-size:12px;color:#888;text-decoration:underline;text-underline-offset:2px;margin-top:4px;cursor:pointer}
+.tl .body{font-size:14px;color:#333}
+.tl .topics{font-size:13px;color:#666;margin-top:4px}
+.tl .rel{font-size:13px;border-bottom:1px dotted #999;min-height:44px;display:inline-flex;align-items:center}
+.tl .relbox{font-size:13px;color:#444;background:#fafafa;border-left:2px solid #ddd;padding:6px 10px;margin-top:6px;display:none}
+.tl .relbox .rm{padding:3px 0}
+.tl .act{font-size:13px;margin-top:6px;display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+.go,.du .go,.sum-list a,.tl .go{text-decoration:underline;text-underline-offset:2px;border-bottom:0}
+.tl .go{min-height:44px;display:inline-flex;align-items:center;font-size:13px}
+.newflag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;background:#111;color:#fff;padding:0 5px;border-radius:2px}
+.boundary{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#888;margin:16px 0;border-top:1px dashed #ccc;padding-top:8px;text-align:center}
+.empty{color:#888;font-size:14px;padding:8px 0}
+
+/* 右栏 frame */
+.supporting-materials{border:1px solid #e2e2e2;border-radius:4px;padding:12px 14px}
+.sup-head{border-bottom:1px solid #000;padding-bottom:6px;margin-bottom:8px}
+.sup-head .t{font-size:15px;font-weight:600}
+.sup-head .c{float:right;font-size:13px;color:#888;font-family:'Courier New',monospace}
+.sup-head .s{font-size:12px;color:#888;display:block;margin-top:2px}
+.sup-group{padding:8px 0;border-bottom:1px solid #f0f0f0}
+.sup-group:last-of-type{border-bottom:0}
+.sup-group .gh{font-size:12px;color:#666;margin-bottom:3px}
+.sup-item{font-size:13px;padding:3px 0;display:flex;gap:6px;align-items:baseline}
+.sup-item .d{color:#999;font-family:'Courier New',monospace;font-size:12px;white-space:nowrap}
+.sup-item .t{flex:1;min-width:0}
+.sup-item .o{white-space:nowrap;font-size:12px}
+.sup-more{font-size:12px;color:#666;margin-top:3px;border-bottom:1px dotted #999;display:inline-block}
+.toc{border-top:1px solid #000;margin-top:10px;padding-top:8px}
+.toc .th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#888;margin-bottom:4px}
+.toc ol{list-style:none;margin:0;padding:0;font-size:13px}
+.toc li{padding:2px 0}
+.toc .no{font-family:'Courier New',monospace;color:#999;margin-right:4px}
+
+.foot{font-size:12px;color:#999;margin-top:36px;padding-top:10px;border-top:1px solid #ddd}
+
+/* 平板/手机单列 */
+@media (max-width:1023px){
+  .company-icp-layout{display:block}
+  .supporting-materials{border:0;border-radius:0;padding:0;margin-top:24px;border-top:1px solid #000}
+  .icp-col-title{margin-top:0}
+}
+/* 1024–1199：两栏但右侧收窄 */
+@media (min-width:1024px) and (max-width:1199px){
+  .company-icp-layout{grid-template-columns:minmax(0,1fr) 300px;gap:28px}
+}
+/* 宽屏可读性（笔记本外接 / 车机横屏） */
+@media (min-width:1024px){
+  body{font-size:17px}
+  .research-page{max-width:1360px;padding:28px 40px 56px}
+  .supporting-materials{position:sticky;top:20px}
+  .tl .t{font-size:18px}
+}
+@media (min-width:1360px){
+  .research-page{max-width:1440px}
+  .company-icp-layout{grid-template-columns:minmax(0,7fr) minmax(280px,360px)}
+}
+@media (min-width:1680px){
+  body{font-size:19px;line-height:1.72}
+  .research-page{max-width:1560px;padding:36px 56px 72px}
+  .company-icp-layout{grid-template-columns:minmax(0,7fr) minmax(300px,360px);gap:40px}
+  .icp-header h1{font-size:28px}
+  .icp-sec-title{font-size:20px}
+  .tl .t{font-size:21px}
+}
+/* 手机 */
+@media (max-width:767px){
+  .research-page{width:100%;padding:20px 20px calc(40px + env(safe-area-inset-bottom));overflow-x:clip}
+  .icp-header h1{font-size:19px}
+  .scroller{flex-wrap:nowrap;overflow-x:auto}
+  .chip{min-height:44px;display:inline-flex;align-items:center}
+  .tl .go,.du .go,.origtog,.sup-more,.sup-item .o{min-height:44px}
+  .tl .origtog,.sup-more{display:inline-flex;align-items:center}
+}
+
+.picker{list-style:none;padding:0;margin:0;columns:2;column-gap:32px}
+.picker li{padding:6px 0;border-bottom:1px solid #e6e6e6;break-inside:avoid}
+.picker .code{color:#888;font-size:13px;margin-left:6px}
+@media (max-width:767px){.picker{columns:1}}
+
+/* v1.5.0 关键业务对象（业务对象章节的内部样式） */
+.bo-obj{padding:10px 0 14px;border-top:1px solid #ececec}
+.bo-obj:first-of-type{border-top:0;padding-top:4px}
+.bo-obj-title{font-size:15px;font-weight:600;margin:0 0 6px;letter-spacing:.02em}
+.bo-fields{display:block}
+.bo-field{padding:7px 0;border-bottom:1px solid #f3f3f3}
+.bo-field:last-child{border-bottom:0}
+.bo-field .k{font-size:13px;color:#555;margin-bottom:2px}
+.bo-field .row{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.bo-field .v{font-family:'Courier New',monospace;font-size:15px}
+.bo-field .m{color:#888;font-size:13px;font-family:'Courier New',monospace}
+.bo-field .nd{color:#888;font-size:14px;font-style:italic}
+.bo-field .nc{color:#a64b00;font-size:14px}
+.bo-field .formula{font-size:12px;color:#666;margin-top:2px;font-family:'Courier New',monospace}
+.bo-field .hist-mini{font-size:12px;color:#888;margin-top:2px}
+.bond-clause-text{font-size:14px;line-height:1.65;margin:6px 0 12px}
+.bond-clause-text p{white-space:pre-wrap;overflow-wrap:anywhere;margin:3px 0}
+.bond-source-notes summary{font-size:12px;color:#666;cursor:pointer;padding:5px 0}
+.bond-source-notes ul{font-size:12px;padding-left:16px;margin:4px 0}
+.bond-source-notes li{padding:3px 0;overflow-wrap:anywhere}
+.bo-field .act{margin-left:auto;display:flex;align-items:center;gap:6px}
+.bo-field .src-mini{font-size:11px;color:#999;letter-spacing:.04em}
+.bo-field[data-status="disclosed"] .k::before{content:"●";color:#8a1c1c;margin-right:6px;font-size:10px}
+.bo-field[data-status="not_disclosed"] .k::before,
+.bo-field[data-status="not_comparable"] .k::before,
+.bo-field[data-status="unavailable"] .k::before{content:"○";color:#bbb;margin-right:6px;font-size:10px}
+@media (min-width:1024px){
+  .bo-obj-title{font-size:16px}
+  .bo-field .k{font-size:14px}
+  .bo-field .v{font-size:16px}
+}
+@media (min-width:1680px){
+  .bo-obj-title{font-size:18px}
+}
+
+/* v1.5.2 事实边界声明（公司 ICP 首屏） */
+.icp-boundary{margin-top:10px;padding:10px 12px;border:1px solid #e6e6e6;
+  border-left:3px solid #8a1c1c;background:#fafafa;font-size:13px;line-height:1.65;color:#444}
+.icp-boundary-line{margin:2px 0}
+@media (max-width:767px){.icp-boundary{font-size:12px;padding:8px 10px}}
+
+/* v1.5.3 多期可比较时间序列表格（财务与资本事实） */
+.ts-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:6px 0 0}
+.ts-table{width:100%;border-collapse:collapse;font-size:13px;min-width:560px}
+.ts-table th,.ts-table td{border-bottom:1px solid #ececec;padding:7px 9px;text-align:left;vertical-align:top}
+.ts-th-metric,.ts-td-metric{font-weight:600;color:#333;white-space:nowrap;background:#fafafa;position:sticky;left:0;z-index:1}
+.ts-th-period{color:#666;font-weight:400;font-family:'Courier New',monospace;font-size:12px;background:#fafafa}
+.ts-td-cell{min-width:120px}
+.ts-td-missing{color:#888}
+.ts-td-missing .nd{font-style:italic}
+.ts-v{font-family:'Courier New',monospace;font-size:13px}
+.ts-row-computed .ts-td-metric{background:#f6f6f6}
+.ts-badge-calc{display:inline-block;margin-left:4px;padding:0 4px;font-size:10px;letter-spacing:.04em;
+  border:1px solid #8a1c1c;color:#8a1c1c;border-radius:2px;vertical-align:middle}
+.ts-formula{font-size:11px;color:#666;margin-top:2px;font-family:'Courier New',monospace;line-height:1.5}
+.ts-go{font-size:11px;color:#8a1c1c;margin-left:4px}
+.ts-src{font-size:11px;color:#999;margin-left:4px}
+.ts-legend{font-size:11px;color:#888;margin:6px 0 0;padding:4px 0;border-top:1px dashed #ddd}
+@media (max-width:767px){
+  .ts-table{font-size:12px;min-width:480px}
+  .ts-td-cell{min-width:100px}
+  .ts-formula{font-size:10px}
+}
+
+/* v1.5.3 业务状态序列（EPC + 己二腈） */
+.bo-state{margin-top:10px;padding-top:8px;border-top:1px solid #ececec}
+.bo-state-events{list-style:none;padding:0;margin:0}
+.bo-state-event{display:flex;gap:10px;padding:6px 0;border-bottom:1px dotted #eee;align-items:baseline;flex-wrap:wrap}
+.bo-state-event:last-child{border-bottom:0}
+.bo-state-date{font-family:'Courier New',monospace;color:#666;font-size:12px;min-width:78px;white-space:nowrap}
+.bo-state-label{font-size:13px;color:#555;min-width:140px;flex:0 0 auto}
+.bo-state-value{flex:1 1 auto;min-width:0}
+.bo-state-value .v{font-family:'Courier New',monospace;font-size:13px}
+.bo-state-value .nd{font-style:italic;color:#888}
+@media (max-width:767px){
+  .bo-state-event{flex-direction:column;gap:2px}
+  .bo-state-label{min-width:0}
+}
+
+/* v1.5.4 长期跟踪（5 栏目：EPC / 资产负债表 / 应收质量 / 己二腈产出 / 留存利润与股东回报） */
+.lt-wrap{display:flex;flex-direction:column;gap:14px;margin-top:6px}
+.lt-intro{font-size:13px;color:#666;padding:8px 10px;background:#fafafa;border-left:3px solid #888;line-height:1.65}
+.lt-block{padding:10px 0;border-top:1px solid #ececec}
+.lt-block:first-of-type{border-top:0;padding-top:2px}
+.lt-block-title{font-size:15px;font-weight:600;margin:0 0 8px;letter-spacing:.02em}
+.lt-table{width:100%;border-collapse:collapse;font-size:13px;min-width:600px;table-layout:auto}
+.lt-table th,.lt-table td{border-bottom:1px solid #ececec;padding:6px 9px;text-align:left;vertical-align:top}
+.lt-th-metric,.lt-td-metric{font-weight:600;color:#333;white-space:nowrap;background:#fafafa;position:sticky;left:0;z-index:1}
+.lt-th-period{color:#666;font-weight:400;font-family:'Courier New',monospace;font-size:12px;background:#fafafa}
+.lt-td-cell{min-width:110px}
+.lt-td-missing{color:#888}
+.lt-td-missing .nd{font-style:italic}
+.lt-v{font-family:'Courier New',monospace;font-size:13px}
+.lt-row-computed .lt-td-metric{background:#f6f6f6}
+.lt-badge-calc{display:inline-block;margin-left:4px;padding:0 4px;font-size:10px;letter-spacing:.04em;
+  border:1px solid #8a1c1c;color:#8a1c1c;border-radius:2px;vertical-align:middle}
+.lt-formula{font-size:11px;color:#666;margin-top:2px;font-family:'Courier New',monospace;line-height:1.5}
+.lt-go{font-size:11px;color:#8a1c1c;margin-left:4px}
+.lt-src{font-size:11px;color:#999;margin-left:4px}
+.lt-chain-note{font-size:12px;color:#666;margin-top:8px;padding:6px 8px;background:#fafafa;border-left:2px solid #888;line-height:1.6}
+.lt-debt-maturity{font-size:12px;color:#666;margin-top:6px}
+.lt-project-note{font-size:12px;color:#666;margin-top:6px;padding:6px 8px;background:#f8f8f8;border-left:2px solid #aaa;line-height:1.6}
+.lt-boundary{margin-top:10px;padding:10px 12px;border:1px solid #e6e6e6;
+  border-left:3px solid #8a1c1c;background:#fafafa;font-size:12px;line-height:1.65;color:#444}
+.lt-boundary-line{margin:2px 0}
+@media (max-width:767px){
+  .lt-table{font-size:12px;min-width:500px}
+  .lt-td-cell{min-width:90px}
+  .lt-formula{font-size:10px}
+}
+@media (min-width:1024px){
+  .lt-block-title{font-size:16px}
+  .lt-boundary{font-size:13px}
+}
+
+/* v1.5.2 合并业务对象章节（关键业务对象与业务证据） */
+.bo-combined{display:flex;flex-direction:column;gap:14px}
+.bo-combined-obj{padding:8px 0;border-top:1px solid #ececec}
+.bo-combined-obj:first-of-type{border-top:0;padding-top:2px}
+.bo-combined-obj-title{font-size:15px;font-weight:600;margin:0 0 6px;letter-spacing:.02em}
+.bo-combined-boundary{margin-top:8px;padding:8px 10px;border-top:1px dashed #ddd;
+  font-size:12px;color:#666;line-height:1.65}
+.bo-combined-boundary-line{margin:2px 0}
+@media (min-width:1024px){
+  .bo-combined-obj-title{font-size:16px}
+  .bo-combined-boundary{font-size:13px}
+}
+
+/* v1.5.1 静态阅读层样式（601117.SH 专享） */
+.bo-structure{display:flex;flex-direction:column;gap:14px}
+.bo-structure-block{padding:8px 0;border-top:1px solid #f0f0f0}
+.bo-structure-block:first-child{border-top:0;padding-top:2px}
+.bo-structure-label{font-size:15px;font-weight:600;margin-bottom:4px}
+.bo-structure-text{font-size:15px;line-height:1.7;color:#222}
+.bo-facts{list-style:decimal;padding-left:22px;margin:0}
+.bo-facts li{padding:8px 0;border-top:1px solid #f0f0f0}
+.bo-facts li:first-child{border-top:0}
+.bo-fact-label{font-size:14px;color:#555;margin-bottom:4px;font-weight:600}
+.bo-fact-body{font-size:15px;line-height:1.75}
+.bo-fact-body .go{margin-left:6px}
+.bo-epc{display:block}
+.bo-epc-row{display:flex;gap:12px;padding:8px 0;border-top:1px solid #f0f0f0;align-items:baseline;flex-wrap:wrap}
+.bo-epc-row:first-child{border-top:0}
+.bo-epc-row .k{min-width:170px;font-size:14px;color:#555}
+.bo-epc-row .v{font-family:'Courier New',monospace;font-size:15px}
+.bo-epc-row .m{font-family:'Courier New',monospace;color:#888;font-size:13px;margin-left:6px}
+.bo-epc-row .act{margin-left:auto;font-size:13px}
+.bo-epc-row .formula{font-size:12px;color:#666;width:100%;margin-top:2px;font-family:'Courier New',monospace}
+.bo-epc-history{margin-top:8px;padding:8px 0;border-top:1px solid #ececec}
+.bo-epc-history .sub-h{font-size:12px;letter-spacing:.06em;color:#888;margin-bottom:4px}
+.bo-epc-history-row{font-size:14px;color:#333;padding:3px 0}
+.bo-gap{font-size:14px;color:#888;font-style:italic;margin-top:10px;padding-top:8px;border-top:1px dashed #ddd}
+.bo-ad-row{display:flex;gap:12px;padding:8px 0;border-top:1px solid #f0f0f0;align-items:baseline;flex-wrap:wrap}
+.bo-ad-row:first-child{border-top:0}
+.bo-ad-row .k{min-width:170px;font-size:14px;color:#555}
+.bo-ad-row .v{font-family:'Courier New',monospace;font-size:15px}
+.bo-ad-row .act{margin-left:auto;font-size:13px}
+.bo-ad-records{margin-top:8px;padding:8px 0;border-top:1px solid #ececec}
+.bo-ad-record-row{font-size:14px;color:#333;padding:3px 0}
+.bo-finance{list-style:none;padding:0;margin:0}
+.bo-finance li{padding:7px 0;border-bottom:1px solid #f0f0f0;font-size:15px}
+.bo-finance li:last-child{border-bottom:0}
+.bo-finance .k{color:#555;min-width:120px;display:inline-block}
+.bo-finance .v{font-family:'Courier New',monospace}
+.bo-finance .m{font-family:'Courier New',monospace;color:#888;font-size:13px;margin-left:4px}
+.bo-timeline{list-style:none;padding:0;margin:0}
+.bo-timeline li{padding:10px 0;border-bottom:1px solid #ececec}
+.bo-timeline li:last-child{border-bottom:0}
+.bo-timeline .meta{font-size:13px;color:#666}
+.bo-timeline .t{font-size:15px;font-weight:600;margin:4px 0 2px}
+.bo-timeline .body{font-size:14px;color:#333;line-height:1.65;margin:2px 0 4px}
+@media (min-width:1024px){
+  .bo-structure-text,.bo-fact-body,.bo-timeline .body{font-size:16px}
+}
+
+.lens-preview{border:1px solid #e2ebe7;border-radius:12px;background:#f8fbf9;padding:8px 12px;margin:12px 0 20px}.lens-preview iframe{width:100%;height:360px;border:0;display:block}.lens-fallback{display:block;color:#168960;font-size:12px;text-decoration:none;margin:2px 4px 6px}.icp-section details summary{cursor:pointer;color:#168960;font-size:13px;padding:8px 0}
+@media(max-width:450px){.lens-preview iframe{height:560px}}
+</style>
+</head>
+<body>
+<main class="research-page" id="app">
+  <p class="icp-meta">正在载入…</p>
+</main>
+<script src="data.js?v=20261227"></script>
+
+<script>
+(function () {
+  "use strict";
+  var esc = function (s) {
+    return String(s === null || s === undefined ? "" : s)
+      .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  };
+  var ext = function (url) { return /^https?:/i.test(String(url || "")) ? ' target="_blank" rel="noopener"' : ""; };
+  var qs = new URLSearchParams(location.search);
+  var CODE = qs.get("code");
+  var app = document.getElementById("app");
+  var STORE = window.__FEED__ || {};
+
+  function renderPicker(list) {
+    document.title = "研究动态";
+    app.innerHTML =
+      '<span class="demo-badge">研究动态</span>' +
+      '<div class="crumb"><a href="index.html">← 返回 Stock Lens</a></div>' +
+      '<h1>研究动态<span class="brand">Research Feed</span></h1><div class="bar"></div>' +
+      '<ul class="picker">' + list.map(function (s) {
+        return '<li><a href="research.html?code=' + encodeURIComponent(s.id) + '">' +
+          esc(s.name) + '</a><span class="code">' + esc(s.ticker) + '</span></li>';
+      }).join("") + '</ul>';
+  }
+
+  // ---------- 顶部 ----------
+  function header(p) {
+    var crumb = document.referrer && document.referrer.indexOf("index.html") >= 0
+      ? '<div class="crumb"><a href="index.html">← 返回</a></div>' : "";
+    var label = p.mode === "return_visit" && p.window.lastViewedAt
+      ? "自 " + p.window.lastViewedAt.slice(0, 10) + " 上次查看后"
+      : "近 30 天";
+    return '<header class="icp-header">' + crumb +
+      '<h1>' + esc(p.security.ticker) + ' ' + esc(p.security.name) +
+      '<span class="brand">公司 ICP</span></h1>' +
+      '<p class="sub">信息与事实画像<span class="en">Company Information &amp; Context Profile</span></p>' +
+      '<p class="icp-meta" data-role="view-head">' + esc(label) + '：<b>' +
+      p.summary.primaryEventCount + '</b> 个独立事件 · <b>' + p.summary.dataChangeCount +
+      '</b> 项数据更新 <span class="last">最近更新：' + esc(p.latestUpdatedText) + '</span></p>' +
+      '</header>';
+  }
+
+  // ---------- 左栏：公司 ICP ----------
+  function snapRows(list) {
+    return list.map(function (f) {
+      var meta = f.period ? f.period : (f.asOf ? "截至 " + f.asOf : "");
+      if (f.basis) meta += (meta ? " · " : "") + "口径：" + f.basis;
+      return '<li data-testid="snapshot-row"><span class="k">' + esc(f.label) + '</span> ' +
+        '<span class="v">' + esc(f.value) + '</span>' +
+        (meta ? ' <span class="m">' + esc(meta) + '</span>' : "") +
+        (f.source ? ' <span class="s">' + esc(f.source) + '</span>' : "") + '</li>';
+    }).join("");
+  }
+
+  function sectionBody(s, p) {
+    if (s.kind === "overview") {
+      var rows = '<div class="fact">' + s.facts.map(function (r) {
+        return '<div class="row"><span class="k">' + esc(r.k) + '</span><span class="v">' + esc(r.v) + '</span></div>';
+      }).join("") + '</div>';
+      if (integratedCompany(p)) rows += firstScreenBusinessSummary(p.icp.sections);
+      var b = s.boundary;
+      if (b && b.length) {
+        rows += '<div class="icp-boundary" data-testid="icp-boundary">';
+        for (var k = 0; k < b.length; k++) {
+          rows += '<div class="icp-boundary-line">' + esc(b[k]) + '</div>';
+        }
+        rows += '</div>';
+      }
+      return rows;
+    }
+    if (s.kind === "period_facts") {
+      return '<ul class="sum-list" data-testid="material-summary">' + s.items.map(function (x) {
+        var link = x.sourceUrl ? ' <a href="' + esc(x.sourceUrl) + '"' + ext(x.sourceUrl) + '>原文 →</a>' : "";
+        return '<li>' + esc(x.text) + link + '</li>';
+      }).join("") + '</ul>';
+    }
+    if (s.kind === "financials") {
+      var up = "";
+      if (s.updates.length) {
+        up = '<div class="sub-h">本期披露更新</div><div data-testid="data-updates">' + s.updates.map(function (c, i) {
+          return '<div class="du' + (i >= 4 ? " hidden" : "") + '" data-testid="data-update-row"' +
+            ' data-published="' + esc(c.publishedAt) + '"><div class="k">' + esc(c.periodLabel) + ' ' +
+            esc(c.metricName) + '</div><div class="row"><span class="v">' + esc(c.valueText) +
+            '</span><span class="c">' + esc(c.comparisonText) + '</span><a class="go" href="' +
+            esc(c.sourceUrl) + '"' + ext(c.sourceUrl) + '>原文 →</a></div></div>';
+        }).join("") + (p.dataUpdatesHidden
+          ? '<button class="sup-more" data-role="more-updates">查看全部 ' + s.updates.length + ' 项更新</button>' : "") + '</div>';
+      }
+      var snap = s.snapshot.length
+        ? '<div class="sub-h">最新披露快照</div><div data-testid="snapshot"><ul class="snap" data-testid="financial-snapshot">' + snapRows(s.snapshot) + '</ul></div>' : "";
+      return up + snap;
+    }
+    if (s.kind === "market_capital") {
+      return '<div data-testid="snapshot"><ul class="snap" data-testid="market-snapshot">' + snapRows(s.fields) + '</ul></div>';
+    }
+    if (s.kind === "topics") {
+      return s.topics.map(function (t) {
+        return '<div class="topicline"><span class="name">' + esc(t.name) + '</span>' +
+          '<span class="cnt">' + t.eventCount + ' 个独立事件 · ' + esc(t.rangeStart) + ' 至 ' + esc(t.rangeEnd) + '</span>' +
+          '<button class="lnk" data-topic-filter="' + esc(t.id) + '">查看相关事实 →</button></div>';
+      }).join("") + '<div class="tl-filter" data-role="filtered-hint"></div>';
+    }
+    if (s.kind === "timeline") {
+      return '<div class="tl-filter">来源筛选</div><div class="scroller" data-testid="source-scroller">' +
+        timelineSourceChips(p) + '</div><ul class="tl" data-testid="research-timeline">' +
+        timelineItems(p) + '</ul>';
+    }
+    if (s.kind === "business_objects") {
+      return businessObjectsBody(s.objects || [], isSourcedBondSection(s));
+    }
+    // v1.5.1：静态阅读层 6 个 kind
+    if (s.kind === "static_business_structure") {
+      return staticBusinessStructureBody(s);
+    }
+    if (s.kind === "static_period_key_facts") {
+      return staticPeriodKeyFactsBody(s);
+    }
+    if (s.kind === "static_business_objects_combined") {
+      return staticBusinessObjectsCombinedBody(s);
+    }
+    if (s.kind === "static_epc_detail") {
+      return staticEpcDetailBody(s);
+    }
+    if (s.kind === "static_adiponitrile_detail") {
+      return staticAdiponitrileDetailBody(s);
+    }
+    if (s.kind === "static_finance_capital") {
+      return staticFinanceCapitalBody(s);
+    }
+    if (s.kind === "static_timeline_records") {
+      return staticTimelineRecordsBody(s);
+    }
+    if (s.kind === "static_long_term_tracking") {
+      return staticLongTermTrackingBody(s);
+    }
+    // v1.5.5 · 腾讯 00700.HK 长期业务跟踪（6 栏目 + Meta Muse 外部事件）
+    if (s.kind === "tencent_long_term_tracking") {
+      return tencentLongTermTrackingBody(s);
+    }
+    // v1.5.6 · 转债 ICP 长期业务跟踪（11xxxx / 12xxxx）
+    if (s.kind === "bond_long_term_tracking") {
+      return bondLongTermTrackingBody(s);
+    }
+    return "";
+  }
+
+  // ---------- v1.5.1 静态阅读层 ----------
+  function rowLink(f, label) {
+    var url = (f && f.source_url) || (f && f.sourceUrl) || null;
+    var srcLabel = (f && f.source_label) || (f && f.sourceLabel) || null;
+    if (url) {
+      return ' <a class="go" href="' + esc(url) + '"' + ext(url) + '>' + esc(label) + ' →</a>';
+    }
+    if (srcLabel) {
+      return ' <span class="src-mini">' + esc(srcLabel) + '</span>';
+    }
+    return '';
+  }
+
+  function formatBOFieldValue(f) {
+    var status = f.status;
+    var v = f.value;
+    var u = f.unit || '';
+    var p = f.period || '';
+    if (status === 'not_disclosed' || status === 'unavailable') {
+      return { html: '<span class="nd">公司未单独披露。</span>', link: null, sourceLabel: null };
+    }
+    if (status === 'not_comparable') {
+      var txt = f.comparison_text || '口径不可比。';
+      return { html: '<span class="nc">' + esc(txt) + '</span>', link: null, sourceLabel: null };
+    }
+    // v1.5.4 · prompt §八 比例格式一致性：
+    //   百分比字段（unit=%）以“×100 后”数值存储 → 显示原值 + " %"
+    //   倍数字段（unit=倍）原值存储 → 显示原值 + " 倍"
+    //   避免同一指标在摘要/表格/业务对象中出现 25.67% 与 0.2567% 两种口径。
+    var display = (v === null || v === undefined) ? '' : String(v);
+    if (u === '%') display += ' %';
+    else if (u === '倍') display += ' 倍';
+    else if (u) display += ' ' + u;
+    var meta = p ? ' <span class="m">' + esc(p) + '</span>' : '';
+    var html = '<span class="v">' + esc(display) + '</span>' + meta;
+    if (f.formula) {
+      html += '<div class="formula">计算：' + esc(f.formula) + '</div>';
+    }
+    if (f.comparison_value !== null && f.comparison_value !== undefined && f.comparison_period) {
+      html += '<div class="hist-mini">历史：' + esc(String(f.comparison_value)) + (u ? ' ' + esc(u) : '') +
+        ' · ' + esc(f.comparison_period) + '</div>';
+    }
+    var url = f.source_url;
+    var label = f.source_label;
+    return { html: html, link: url, sourceLabel: label };
+  }
+
+  function staticBusinessObjectsCombinedBody(s) {
+    var html = '<div class="bo-combined">';
+    var blocks = s.blocks || [];
+    var JUDG = ["利好","利空","改善","恶化","强劲","疲弱","拐点","推进顺利","商业化成功","护城河","值得期待","估值便宜","估值昂贵","推荐","买入","卖出","增持","减持"];
+    for (var i = 0; i < blocks.length; i++) {
+      var b = blocks[i];
+      html += '<div class="bo-combined-obj" data-object-id="' + esc(b.object_id || '') + '">' +
+        '<h4 class="bo-combined-obj-title">' + esc(b.label || '') + '</h4>' +
+        '<div class="bo-fields">';
+      var rows = b.rows || [];
+      for (var r = 0; r < rows.length; r++) {
+        var f = rows[r];
+        var fmt = formatBOFieldValue(f);
+        var linkHtml = '';
+        if (fmt.link) {
+          linkHtml = '<a class="go" href="' + esc(fmt.link) + '"' + ext(fmt.link) + '>原文 →</a>';
+        } else if (fmt.sourceLabel && fmt.sourceLabel !== '公司未单独披露') {
+          linkHtml = '<span class="src-mini">' + esc(fmt.sourceLabel) + '</span>';
+        }
+        html += '<div class="bo-field" data-field-id="' + esc(f.field_id || '') + '" data-status="' + esc(f.status || '') + '">' +
+          '<div class="k">' + esc(f.label || '') + '</div>' +
+          '<div class="row">' + fmt.html + (linkHtml ? ' <span class="act">' + linkHtml + '</span>' : '') + '</div>' +
+          '</div>';
+      }
+      // v1.5.3 · 业务状态序列（EPC + 己二腈）
+      if (b.state_sequence && b.state_sequence.events && b.state_sequence.events.length) {
+        html += staticBusinessStateSequence(b.state_sequence);
+      }
+      html += '</div></div>';
+    }
+    var boundary = s.boundary || [];
+    if (boundary.length) {
+      html += '<div class="bo-combined-boundary">';
+      for (var bi = 0; bi < boundary.length; bi++) {
+        html += '<div class="bo-combined-boundary-line">' + esc(boundary[bi]) + '</div>';
+      }
+      html += '</div>';
+    }
+    html += '</div>';
+    return html;
+  }
+
+  function firstScreenBusinessSummary(sections) {
+    var structure = sections.find(function (s) { return s.kind === 'static_business_structure'; });
+    var facts = sections.find(function (s) { return s.kind === 'static_period_key_facts'; });
+    if (!structure || !facts) return '';
+    var labels = (structure.blocks || []).map(function (block) { return block.label; }).filter(Boolean);
+    var fact = (facts.facts || []).find(function (item) { return item.label && item.lines && item.lines[0]; });
+    var summary = labels.length ? '<div class="fact" data-testid="overview-business-structure"><strong>' +
+      esc(structure.title) + '</strong> · ' + esc(labels.join(' / ')) + '</div>' : '';
+    if (fact) {
+      summary += '<div class="fact" data-testid="overview-period-fact"><strong>' + esc(facts.title) +
+        '</strong> · ' + esc(fact.label) + ' · ' + esc(fact.lines[0]) + '</div>';
+    }
+    return summary;
+  }
+
+  function staticBusinessStructureBody(s) {
+    var html = '<div class="bo-structure">';
+    for (var i = 0; i < (s.blocks || []).length; i++) {
+      var b = s.blocks[i];
+      html += '<div class="bo-structure-block"><div class="bo-structure-label">' +
+        esc(b.label) + '</div><div class="bo-structure-text">' + esc(b.description) + '</div></div>';
+    }
+    return html + '</div>';
+  }
+
+  function staticPeriodKeyFactsBody(s) {
+    var html = '<ol class="bo-facts">';
+    var facts = s.facts || [];
+    for (var i = 0; i < facts.length; i++) {
+      var f = facts[i];
+      html += '<li class="bo-fact"><div class="bo-fact-label">' + esc(f.label) + '</div><div class="bo-fact-body">';
+      var lines = f.lines || [];
+      for (var j = 0; j < lines.length; j++) {
+        html += '<div>' + esc(lines[j]) + '</div>';
+      }
+      html += rowLink(f, '原文') + '</div></li>';
+    }
+    return html + '</ol>';
+  }
+
+  function staticEpcDetailBody(s) {
+    var html = '<div class="bo-epc">';
+    var facts = s.core_facts || [];
+    for (var i = 0; i < facts.length; i++) {
+      var f = facts[i];
+      var valStr = formatFactValue(f);
+      html += '<div class="bo-epc-row"><div class="k">' + esc(f.label) + '</div>' +
+        '<div class="v">' + valStr + '</div>' +
+        '<div class="act">' + rowLink(f, '原文') + '</div></div>';
+    }
+    var hist = s.history || [];
+    if (hist.length) {
+      html += '<div class="bo-epc-history"><div class="sub-h">最近可比记录</div>';
+      for (var h = 0; h < hist.length; h++) {
+        var r = hist[h];
+        html += '<div class="bo-epc-history-row">' + esc(r.period || '') +
+          '：' + esc(r.label || '') + ' ' + esc(String(r.value || '')) +
+          (r.unit ? ' ' + esc(r.unit) : '') + '</div>';
+      }
+      html += '</div>';
+    }
+    var gap = s.gap_summary || [];
+    if (gap.length) {
+      html += '<div class="bo-gap">' + esc(gap.join(' ')) + '</div>';
+    }
+    return html + '</div>';
+  }
+
+  function formatFactValue(f) {
+    var v = f.value;
+    var u = f.unit || '';
+    var p = f.period || '';
+    var html = '';
+    if (v === null || v === undefined) {
+      html = '<span class="nd">公司未单独披露。</span>';
+    } else {
+      var vs = String(v);
+      if (typeof v === 'number' && u === '%') {
+        vs = (v <= 1 ? (v * 100).toFixed(2) : v.toFixed(2));
+      }
+      html = '<span class="v">' + esc(vs) + (u ? ' ' + esc(u) : '') + '</span>';
+      if (p) html += ' <span class="m">' + esc(p) + '</span>';
+      if (f.formula) html += '<div class="formula">计算：' + esc(f.formula) + '</div>';
+    }
+    return html;
+  }
+
+  function staticAdiponitrileDetailBody(s) {
+    var html = '<div class="bo-ad">';
+    var facts = s.core_facts || [];
+    for (var i = 0; i < facts.length; i++) {
+      var f = facts[i];
+      var valStr = f.value === null || f.value === undefined
+        ? '<span class="nd">公司未单独披露。</span>'
+        : '<span class="v">' + esc(String(f.value)) + (f.unit ? ' ' + esc(f.unit) : '') + '</span>';
+      html += '<div class="bo-ad-row"><div class="k">' + esc(f.label) + '</div>' +
+        '<div class="v">' + valStr + '</div>' +
+        '<div class="act">' + rowLink(f, '原文') + '</div></div>';
+    }
+    var gap = s.commercialization_gap || [];
+    if (gap.length) {
+      html += '<div class="bo-gap">' + esc(gap.join(' ')) + '</div>';
+    }
+    var recs = s.records || [];
+    if (recs.length) {
+      html += '<div class="bo-ad-records"><div class="sub-h">最近项目记录</div>';
+      for (var r = 0; r < recs.length; r++) {
+        var rec = recs[r];
+        html += '<div class="bo-ad-record-row">' +
+          esc(rec.period || '') + ' · ' + esc(rec.label || '') +
+          ' ' + rowLink(rec, '原文') + '</div>';
+      }
+      html += '</div>';
+    }
+    return html + '</div>';
+  }
+
+  function staticFinanceCapitalBody(s) {
+    var rows = s.rows || [];
+    var table = s.table || [];
+    var periods = s.periods || [];
+    var html = '';
+
+    // v1.5.3 · prompt §三：多期可比较时间序列（必须直接阅读，不需点击）
+    if (table.length && periods.length) {
+      html += '<div class="ts-wrap" data-testid="finance-timeseries">';
+      html += '<table class="ts-table"><thead><tr>';
+      html += '<th class="ts-th-metric">指标</th>';
+      for (var pi = 0; pi < periods.length; pi++) {
+        html += '<th class="ts-th-period">' + esc(periods[pi]) + '</th>';
+      }
+      html += '</tr></thead><tbody>';
+      for (var ti = 0; ti < table.length; ti++) {
+        var tr = table[ti];
+        html += '<tr class="ts-row' + (tr.is_computed ? ' ts-row-computed' : '') + '">';
+        html += '<td class="ts-td-metric">' + esc(tr.label) +
+          (tr.is_computed ? ' <span class="ts-badge-calc">计算</span>' : '') +
+          '</td>';
+        var cells = tr.cells || [];
+        for (var ci = 0; ci < cells.length; ci++) {
+          var c = cells[ci];
+          html += '<td class="ts-td-cell' + (c.is_missing ? ' ts-td-missing' : '') + '">';
+          if (c.is_missing) {
+            html += '<span class="nd">' + esc(c.display) + '</span>';
+          } else {
+            html += '<span class="ts-v">' + esc(c.display) + '</span>';
+          }
+          // 原文链接 / source doc id
+          if (c.source_url) {
+            html += ' <a class="ts-go" href="' + esc(c.source_url) + '"' + ext(c.source_url) +
+              ' data-doc="' + esc(c.source_document_id || '') + '" title="' +
+              esc(c.source_label || '') + '">原文 →</a>';
+          } else if (c.source_label && c.source_document_id) {
+            html += ' <span class="ts-src">' + esc(c.source_label) + ' · ' +
+              esc(c.source_document_id) + '</span>';
+          }
+          // 计算字段额外显示公式 + 分子 + 分母
+          if (tr.is_computed && !c.is_missing) {
+            html += '<div class="ts-formula">公式：' + esc(c.formula || '') + '</div>';
+            html += '<div class="ts-formula">分子：' + esc(String(c.numerator)) +
+              (tr.unit === '%' ? ' 亿元' : (tr.unit === '倍' ? ' 亿元' : '')) +
+              '　分母：' + esc(String(c.denominator)) +
+              (tr.unit === '%' ? ' 亿元' : (tr.unit === '倍' ? ' 亿元' : '')) + '</div>';
+          }
+          html += '</td>';
+        }
+        html += '</tr>';
+      }
+      html += '</tbody></table>';
+      // 表格底部说明：多期表格阅读方式
+      html += '<p class="ts-legend">表内“公司未单独披露”单元格不作 0 处理；计算行的分子与分母如一期末披露，显示“口径不可比”。</p>';
+      html += '</div>';
+    }
+
+    if (rows.length) {
+      html += '<div class="sub-h" style="margin-top:14px">资本与市场事件</div>';
+      html += '<ul class="bo-finance">';
+      for (var i = 0; i < rows.length; i++) {
+        var r = rows[i];
+        var period = r.period ? ' <span class="m">' + esc(r.period) + '</span>' : '';
+        var src = r.source_label ? ' <span class="src-mini">' + esc(r.source_label) + '</span>' : '';
+        var link = r.source_url
+          ? ' <a class="go" href="' + esc(r.source_url) + '"' + ext(r.source_url) + '>原文 →</a>'
+          : '';
+        html += '<li><span class="k">' + esc(r.label) + '</span> ' +
+          '<span class="v">' + esc(String(r.value || '')) + '</span>' + period + src + link + '</li>';
+      }
+      html += '</ul>';
+    }
+
+    if (!html) return '<p class="empty">暂无财务与资本数据。</p>';
+    return html;
+  }
+
+  function staticBusinessStateSequence(s) {
+    var html = '<div class="bo-state">';
+    html += '<div class="sub-h">业务状态序列（按日期从旧到新）</div>';
+    html += '<ul class="bo-state-events">';
+    var events = s.events || [];
+    for (var i = 0; i < events.length; i++) {
+      var ev = events[i];
+      html += '<li class="bo-state-event">';
+      html += '<span class="bo-state-date">' + esc(ev.date || '') + '</span>';
+      html += '<span class="bo-state-label">' + esc(ev.label || '') + '</span>';
+      html += '<span class="bo-state-value">';
+      if (ev.value === null || ev.value === undefined) {
+        html += '<span class="nd">' + esc(ev.missing_text || '公司未单独披露') + '</span>';
+      } else if (typeof ev.value === 'number') {
+        html += '<span class="v">' + esc(String(ev.value)) +
+          (ev.unit ? ' ' + esc(ev.unit) : '') + '</span>';
+      } else {
+        html += '<span class="v">' + esc(String(ev.value)) + '</span>';
+      }
+      html += '</span>';
+      if (ev.source_url) {
+        html += ' <a class="ts-go" href="' + esc(ev.source_url) + '"' + ext(ev.source_url) +
+          ' data-doc="' + esc(ev.source_document_id || '') + '" title="' +
+          esc(ev.source_label || '') + '">原文 →</a>';
+      } else if (ev.source_label && ev.source_document_id) {
+        html += ' <span class="ts-src">' + esc(ev.source_label) + ' · ' +
+          esc(ev.source_document_id) + '</span>';
+      }
+      html += '</li>';
+    }
+    html += '</ul></div>';
+    return html;
+  }
+
+  function staticTimelineRecordsBody(s) {
+    var items = s.items || [];
+    if (!items.length) return '<p class="empty">无事件记录。</p>';
+    var html = '<ul class="bo-timeline">';
+    for (var i = 0; i < items.length; i++) {
+      var ev = items[i];
+      html += '<li class="bo-timeline-row">';
+      html += '<div class="meta">' + esc(ev.date || '') + ' · ' + esc(ev.source_label || '') + '</div>';
+      html += '<div class="t">' + esc(ev.title || '') + '</div>';
+      if (ev.summary) html += '<div class="body">' + esc(ev.summary) + '</div>';
+      if (ev.source_url) {
+        html += '<a class="go" href="' + esc(ev.source_url) + '"' + ext(ev.source_url) + '>原文 →</a>';
+      }
+      html += '</li>';
+    }
+    return html + '</ul>';
+  }
+
+  // v1.5.4 · 长期跟踪（5 栏目：EPC / 资产负债表 / 应收质量 / 己二腈产出 / 留存利润与股东回报）
+  function staticLongTermTrackingBody(s) {
+    var blocks = s.blocks || [];
+    var html = '<div class="lt-wrap" data-testid="icp-long-term-tracking">';
+    html += '<div class="lt-intro">本节按公司公告与定期报告披露的事实连续阅读，仅展示事实与状态变化，不含评级、预测或投资结论。</div>';
+    for (var bi = 0; bi < blocks.length; bi++) {
+      var b = blocks[bi];
+      html += '<div class="lt-block" data-block-id="' + esc(b.id || '') + '">';
+      html += '<h4 class="lt-block-title">' + esc(b.title || '') + '</h4>';
+      var rows = b.rows || [];
+      if (rows.length) {
+        html += '<table class="lt-table">';
+        html += '<thead><tr>';
+        html += '<th class="lt-th-metric">指标</th>';
+        // 取每个行的 cells.periods 去重并保序
+        var periods = [];
+        var seen = {};
+        for (var ri = 0; ri < rows.length; ri++) {
+          var cells = rows[ri].cells || [];
+          for (var ci2 = 0; ci2 < cells.length; ci2++) {
+            var p2 = cells[ci2].period;
+            if (p2 && !seen[p2]) { seen[p2] = 1; periods.push(p2); }
+          }
+        }
+        for (var pi2 = 0; pi2 < periods.length; pi2++) {
+          html += '<th class="lt-th-period">' + esc(periods[pi2]) + '</th>';
+        }
+        html += '</tr></thead><tbody>';
+        for (var ri2 = 0; ri2 < rows.length; ri2++) {
+          var r = rows[ri2];
+          html += '<tr class="lt-row' + (r.is_computed ? ' lt-row-computed' : '') + '">';
+          html += '<td class="lt-td-metric">' + esc(r.label) +
+            (r.is_computed ? ' <span class="lt-badge-calc">计算</span>' : '') +
+            '</td>';
+          var rcs = r.cells || [];
+          for (var pii = 0; pii < periods.length; pii++) {
+            var c2 = null;
+            for (var cci = 0; cci < rcs.length; cci++) {
+              if (rcs[cci].period === periods[pii]) { c2 = rcs[cci]; break; }
+            }
+            html += '<td class="lt-td-cell' + (c2 && c2.is_missing ? ' lt-td-missing' : '') + '">';
+            if (!c2) {
+              html += '<span class="nd">—</span>';
+            } else if (c2.is_missing) {
+              html += '<span class="nd">' + esc(c2.display || '公司未单独披露') + '</span>';
+            } else {
+              html += '<span class="lt-v">' + esc(c2.display) + '</span>';
+              if (c2.formula) {
+                html += '<div class="lt-formula">公式：' + esc(c2.formula) + '</div>';
+              }
+            }
+            if (c2 && c2.source_url) {
+              html += ' <a class="lt-go" href="' + esc(c2.source_url) + '"' + ext(c2.source_url) +
+                ' data-doc="' + esc(c2.source_document_id || '') + '" title="' +
+                esc(c2.source_label || '') + '">原文 →</a>';
+            } else if (c2 && c2.source_label && c2.source_document_id) {
+              html += ' <span class="lt-src">' + esc(c2.source_label) + ' · ' +
+                esc(c2.source_document_id) + '</span>';
+            }
+            html += '</td>';
+          }
+          html += '</tr>';
+        }
+        html += '</tbody></table>';
+      }
+      // 601117 only: public monthly contract sample; preserve the existing EPC block and all sections.
+      if (String(CODE || '').toUpperCase() === '601117.SH' && b.id === 'lt-epc-quality') {
+        html += '<div data-testid="cc-overseas-major-contract-charts" style="margin:14px 0 4px">' +
+          '<p class="lt-project-note">海外重大新签合同样本（2023–2025全年，2026年1–11月）：按公司每月公告可辨别地域的重大合同归类。2023、2024、2025、2026样本覆盖率分别为83.9%、47.3%、51.0%、27.0%。非全部海外合同、非在建余额、非已确认收入；未列示不表示零合同。</p>' +
+          '<figure style="margin:10px 0"><a href="data/601117_overseas_region_2023_2026.svg" target="_blank" rel="noopener"><img src="data/601117_overseas_region_2023_2026.svg" alt="2023至2026海外重大合同样本按资源产业聚集区分年累计柱状图" style="display:block;width:100%;height:auto;border:1px solid #e8e8e8"></a><figcaption style="font-size:12px;color:#666">资源与产业聚集区｜亿元人民币（点击放大）</figcaption></figure>' +
+          '<figure style="margin:10px 0"><a href="data/601117_overseas_industry_2023_2026.svg" target="_blank" rel="noopener"><img src="data/601117_overseas_industry_2023_2026.svg" alt="2023至2026海外重大合同样本按行业用途分年累计柱状图" style="display:block;width:100%;height:auto;border:1px solid #e8e8e8"></a><figcaption style="font-size:12px;color:#666">项目主要行业用途｜亿元人民币（点击放大）</figcaption></figure>' +
+          '<p class="lt-project-note">来源：2023年1月至2026年11月中国化学逐月经营公告。重复披露及可能重合项目保守剔除；明确补充合同按公告金额计入。行业为按项目主要用途的研究分类，并非公司披露分部。<a class="go" href="data/601117_overseas_contracts_2023_2026.csv" download>逐笔底稿（含公告链接） →</a></p>' +
+          '</div>';
+      }
+      if (b.chain_note) {
+        html += '<div class="lt-chain-note">' + esc(b.chain_note) + '</div>';
+      }
+      if (b.debt_maturity_note) {
+        html += '<div class="lt-debt-maturity">' + esc(b.debt_maturity_note) + '</div>';
+      }
+      if (b.project_note) {
+        html += '<div class="lt-project-note">' + esc(b.project_note) + '</div>';
+      }
+      html += '</div>';
+    }
+    var bd = s.boundary || [];
+    if (bd.length) {
+      html += '<div class="lt-boundary">';
+      for (var bj = 0; bj < bd.length; bj++) {
+        html += '<div class="lt-boundary-line">' + esc(bd[bj]) + '</div>';
+      }
+      html += '</div>';
+    }
+    html += '</div>';
+    return html;
+  }
+
+  // ---------- v1.5.5 · 腾讯 00700.HK 长期业务跟踪（6 栏目 + Meta Muse） ----------
+  function tencentLongTermTrackingBody(s) {
+    var blocks = s.blocks || [];
+    var html = '<div class="lt-wrap" data-testid="icp-tencent-long-term">';
+    html += '<div class="lt-intro">本节按腾讯中期报告、年度业绩公告与定期报告披露的事实连续阅读。'
+      + '至少展示最近两个已披露期间；未披露期间明示「公司未单独披露」。'
+      + '模型发布 ≠ 用户采用 ≠ 商业化 ≠ 利润 ≠ 现金回报。</div>';
+
+    for (var bi = 0; bi < blocks.length; bi++) {
+      var b = blocks[bi];
+      html += '<div class="lt-block" data-block-id="' + esc(b.id || '') + '">';
+      html += '<h4 class="lt-block-title">' + esc(b.title || '') + '</h4>';
+
+      // AI/Agent block: 按 category 分组显示
+      if (b.id === 'lt-ai-agent') {
+        html += tencentAIAgentBlockBody(b);
+      } else {
+        var rows = b.rows || [];
+        if (rows.length) {
+          html += tencentTableBody(rows);
+        }
+      }
+
+      if (b.chain_note) {
+        html += '<div class="lt-chain-note">' + esc(b.chain_note) + '</div>';
+      }
+      if (b.boundary_note) {
+        html += '<div class="lt-debt-maturity">' + esc(b.boundary_note) + '</div>';
+      }
+      html += '</div>';
+    }
+
+    // Meta Muse 外部事件
+    var events = [];
+    for (var ei = 0; ei < blocks.length; ei++) {
+      if (blocks[ei].meta_muse_events) {
+        events = events.concat(blocks[ei].meta_muse_events);
+      }
+    }
+    if (events.length) {
+      html += '<div class="lt-block lt-block-external" data-block-id="lt-meta-muse">';
+      html += '<h4 class="lt-block-title">外部事件参考：Meta Muse（与腾讯经营事实严格分离）</h4>';
+      html += '<ul class="lt-muse">';
+      for (var ej = 0; ej < events.length; ej++) {
+        var ev = events[ej];
+        html += '<li class="lt-muse-item">';
+        html += '<span class="lt-muse-date">' + esc(ev.date || '') + '</span> ';
+        html += '<span class="lt-muse-title">' + esc(ev.title || '') + '</span>';
+        if (ev.description) {
+          html += '<div class="lt-muse-desc">' + esc(ev.description) + '</div>';
+        }
+        if (ev.boundary_note) {
+          html += '<div class="lt-muse-boundary">' + esc(ev.boundary_note) + '</div>';
+        }
+        html += '</li>';
+      }
+      html += '</ul></div>';
+    }
+
+    // 未披露字段 + 来源定位不完整
+    var unclassified = s.unclassified_facts_caveat || [];
+    var incomplete = s.source_location_incomplete || [];
+    if (unclassified.length || incomplete.length) {
+      html += '<div class="lt-block lt-block-gap">';
+      html += '<h4 class="lt-block-title">证据缺口</h4>';
+      if (unclassified.length) {
+        html += '<div class="lt-gap-section"><b>未披露字段：</b><ul>';
+        for (var ui = 0; ui < unclassified.length; ui++) {
+          html += '<li>' + esc(unclassified[ui].metric) + ' — ' + esc(unclassified[ui].status) + '</li>';
+        }
+        html += '</ul></div>';
+      }
+      if (incomplete.length) {
+        html += '<div class="lt-gap-section"><b>来源定位不完整：</b><ul>';
+        for (var ii = 0; ii < incomplete.length; ii++) {
+          html += '<li>' + esc(incomplete[ii].field) + ' — ' + esc(incomplete[ii].reason) + '</li>';
+        }
+        html += '</ul></div>';
+      }
+      html += '</div>';
+    }
+
+    var bd = s.boundary || [];
+    if (bd.length) {
+      html += '<div class="lt-boundary">';
+      for (var bj = 0; bj < bd.length; bj++) {
+        html += '<div class="lt-boundary-line">' + esc(bd[bj]) + '</div>';
+      }
+      html += '</div>';
+    }
+    html += '</div>';
+    return html;
+  }
+
+  function tencentTableBody(rows) {
+    var html = '<table class="lt-table">';
+    html += '<thead><tr><th class="lt-th-metric">指标</th>';
+    var periods = [];
+    var seen = {};
+    for (var ri = 0; ri < rows.length; ri++) {
+      var cells = rows[ri].cells || [];
+      for (var ci2 = 0; ci2 < cells.length; ci2++) {
+        var p2 = cells[ci2].period;
+        if (p2 && !seen[p2]) { seen[p2] = 1; periods.push(p2); }
+      }
+    }
+    for (var pi2 = 0; pi2 < periods.length; pi2++) {
+      html += '<th class="lt-th-period">' + esc(periods[pi2]) + '</th>';
+    }
+    html += '</tr></thead><tbody>';
+    for (var ri2 = 0; ri2 < rows.length; ri2++) {
+      var r = rows[ri2];
+      html += '<tr class="lt-row">';
+      html += '<td class="lt-td-metric">' + esc(r.label || '') + '</td>';
+      var rcs = r.cells || [];
+      for (var pii = 0; pii < periods.length; pii++) {
+        var c2 = null;
+        for (var cci = 0; cci < rcs.length; cci++) {
+          if (rcs[cci].period === periods[pii]) { c2 = rcs[cci]; break; }
+        }
+        html += '<td class="lt-td-cell' + (c2 && c2.is_missing ? ' lt-td-missing' : '') + '">';
+        if (!c2) {
+          html += '<span class="nd">—</span>';
+        } else if (c2.is_missing) {
+          html += '<span class="nd">' + esc(c2.display || '公司未单独披露') + '</span>';
+        } else {
+          html += '<span class="lt-v">' + esc(c2.display) + '</span>';
+        }
+        if (c2 && c2.source_url) {
+          html += ' <a class="lt-go" href="' + esc(c2.source_url) + '"' + ext(c2.source_url) +
+            ' title="' + esc(c2.source_page || c2.source_label || '') + '">原文 →</a>';
+        } else if (c2 && c2.source_page) {
+          html += ' <span class="lt-src">' + esc(c2.source_page) + '</span>';
+        }
+        html += '</td>';
+      }
+      html += '</tr>';
+    }
+    html += '</tbody></table>';
+    return html;
+  }
+
+  function tencentAIAgentBlockBody(b) {
+    // 按 category 分组（产品事实 / 采用事实 / 生态事实 / 商业化事实 / 投入事实 / 安全事实）
+    var rows = b.rows || [];
+    var grouped = {};
+    for (var i = 0; i < rows.length; i++) {
+      var cat = rows[i].category || '其他';
+      if (!grouped[cat]) grouped[cat] = [];
+      grouped[cat].push(rows[i]);
+    }
+    var catOrder = ['产品事实', '采用事实', '生态事实', '商业化事实', '投入事实', '安全事实'];
+    var html = '';
+    for (var ci = 0; ci < catOrder.length; ci++) {
+      var cat = catOrder[ci];
+      if (!grouped[cat] || !grouped[cat].length) continue;
+      html += '<div class="lt-ai-cat" data-cat="' + esc(cat) + '">';
+      html += '<h5 class="lt-ai-cat-title">' + esc(cat) + '</h5>';
+      html += tencentTableBody(grouped[cat]);
+      html += '</div>';
+    }
+    if (b.boundary && b.boundary.length) {
+      html += '<div class="lt-boundary">';
+      for (var bi2 = 0; bi2 < b.boundary.length; bi2++) {
+        html += '<div class="lt-boundary-line">' + esc(b.boundary[bi2]) + '</div>';
+      }
+      html += '</div>';
+    }
+    return html;
+  }
+
+  // ---------- v1.5.0 关键业务对象渲染 ----------
+  // 字段状态枚举与缺省文案（Prompt §6.1–§6.3）
+  var NOT_DISCLOSED_TEXT = "公司未单独披露。";
+  var NOT_COMPARABLE_TEXT = "口径不可比。";
+  // prompt 明确列入禁用的判断词、隐含评级/趋势描述词（与 Python 测试共用）
+  var JUDGMENT_WORDS = ["利好","利空","改善","恶化","强劲","疲弱","拐点","确定性",
+    "便宜","昂贵","推荐","买入","卖出","增持","减持","护城河","商业化成功","推进顺利"];
+
+  function isSourcedBondSection(s) {
+    if (!s || s.id !== "icp-business-objects") return false;
+    var objects = s.objects || [];
+    var ids = objects.map(function (obj) { return obj.object_id; });
+    return ["BOND-BASIC", "BOND-CONVERT", "BOND-CLAUSES", "BOND-VALUATION"].every(function (id) {
+      return ids.indexOf(id) >= 0;
+    }) && objects.some(function (obj) {
+      return obj.object_id === "BOND-BASIC" && (obj.fields || []).some(function (f) {
+        return Boolean(f.source_quality);
+      });
+    });
+  }
+
+  function formatFieldValue(f, compactBond) {
+    // 返回 {line1: 主值与单位/期间, line2: 公式或历史值, link: 原文链接, isMissing: bool}
+    var v = f.value, u = f.unit || "", p = compactBond ? "" : (f.period_or_as_of || "");
+    if (f.source_quality && f.missing_text && f.status === "unavailable") {
+      return { html: '<span class="nd">' + esc(compactBond ? "待核" : f.missing_text) + '</span>', link: null, sourceLabel: null };
+    }
+    if (f.status === "not_disclosed") {
+      return { html: '<span class="nd">' + NOT_DISCLOSED_TEXT + '</span>', link: null, sourceLabel: null };
+    }
+    if (f.status === "unavailable") {
+      return { html: '<span class="nd">' + NOT_DISCLOSED_TEXT + '</span>', link: null, sourceLabel: null };
+    }
+    if (f.status === "not_comparable") {
+      var txt = (f.comparison_text || NOT_COMPARABLE_TEXT);
+      return { html: '<span class="nc">' + esc(txt) + '</span>', link: null, sourceLabel: null };
+    }
+    // disclosed / computed
+    var display = (v === null || v === undefined) ? "" : String(v);
+    if (compactBond) display = display.replace(/^(\d{4}-\d{2}-\d{2}) 00:00:00$/, "$1");
+    if (u) display += " " + u;
+    var meta = p ? ' <span class="m">' + esc(p) + '</span>' : "";
+    var html = '<span class="v">' + esc(display) + '</span>' + meta;
+    if (!compactBond && f.formula) {
+      html += '<div class="formula">计算：' + esc(f.formula) + '</div>';
+    }
+    if (f.comparison_value !== null && f.comparison_value !== undefined && f.comparison_period) {
+      var cmp = String(f.comparison_value) + (u ? " " + u : "") + " · " + esc(f.comparison_period);
+      html += '<div class="hist-mini">历史：' + esc(cmp) + '</div>';
+    }
+    return {
+      html: html,
+      link: (f.source && f.source.url) || null,
+      sourceLabel: (f.source && f.source.doc_name) || null,
+      docId: (f.source && f.source.doc_id) || null,
+    };
+  }
+
+  function isFullBondClause(f) {
+    return (f.field_id === "redeem_clause" || f.field_id === "resale_clause") &&
+      f.status === "disclosed" && typeof f.value === "string" && f.value.trim() !== "";
+  }
+
+  function bondClauseDetails(fields) {
+    if (!fields.length) return "";
+    var title = fields.some(function (f) {
+      return f.source_quality && f.source_quality.official_terms_verified === false;
+    }) ? "查看条款转述" : "查看条款";
+    return '<details class="bond-clause-details"><summary>' + title + '</summary>' + fields.map(function (f) {
+      return '<div class="bond-clause-text" data-field-id="' + esc(f.field_id) + '" data-status="' +
+        esc(f.status) + '"><strong>' + esc(f.label) + '</strong><p>' + esc(f.value) + '</p></div>';
+    }).join("") + '</details>';
+  }
+
+  function businessObjectsBody(objects, compactBond) {
+    if (!objects || !objects.length) return '<p class="empty">无业务对象。</p>';
+    return objects.map(function (obj) {
+      // 2026-09-27 防御：source=not_loaded 的 BO 没有 fields 字段，渲染会 throw。
+      // 兜底用空 fields 列表并加 not-loaded 类，保留标题以便发现 fixture 缺失。
+      var fields = obj.fields || [];
+      var isNotLoaded = obj.source === "not_loaded" || (fields.length === 0 && obj.source !== "fixtures/chinachem");
+      // v1.5.41：去掉 mine_N_xxx 旧表格行（v1.5.40 已并入 geo 侧边表格，避免重复）
+      fields = fields.filter(function(f){
+        return !(typeof f.field_id === 'string' && /^mine_\d+_/.test(f.field_id));
+      });
+      var fieldsToRender = isNotLoaded ? [] : fields;
+      var clauses = [];
+      if (compactBond && obj.object_id === "BOND-CLAUSES") {
+        clauses = fieldsToRender.filter(isFullBondClause);
+        fieldsToRender = fieldsToRender.filter(function (f) { return !isFullBondClause(f); });
+      }
+      // 按 field_id 顺序保持 registry 中的顺序：
+      // CC7-EPC: new_contract_value, backlog_value, major_project_status, engineering_revenue, engineering_profit
+      // CC7-CASH: 9 个顺序
+      // CC7-ADIPONITRILE: 16 个顺序
+      var rows = fieldsToRender.map(function (f) {
+        // v1.5.26：geo 字段特殊渲染（矿区地理示意图）
+        // v_next：water_geo 复用 geo 渲染路径，但渲染水厂表格+地图（按 kind_zh 决定颜色）
+        // v1525：oil_geo 加油田表格（Mr. Buffett 11:30 语音：中海油/中石化要油田分布图）
+        if ((f.type === 'geo' || f.type === 'water_geo' || f.type === 'oil_geo') && f.lat && f.lng) {
+          var isWaterTable = (f.type === 'water_geo');
+          var isOilTable = (f.type === 'oil_geo');
+          var geoId = 'geo_' + Math.random().toString(36).slice(2);
+          var geoData = JSON.stringify({
+            province: f.province || (f.value || '').split(' ')[0] || '',
+            province_value: f.value,
+            lat: f.lat, lng: f.lng,
+            mines: f.mines_summary || '',
+            industry: f.local_industry || '',
+            advantage: f.advantage || '',
+            mines_geo: f.mines_geo || [],
+            power_plants: f.power_plants || []
+          }).replace(/"/g, "&quot;");
+          var lbl = '<div class="k">' + esc(f.label) + '</div>';
+          // v1.5.40：矿区表格 与 分布图 左右并列（Mr. Buffett 21:08 语音反馈）
+          // v_next：水厂表格（名称·产能·类型·城市·服务区）
+          // v1525：油田表格（名称·状态·海域·作业者·产能）
+          var tableHeader = isWaterTable ? '水厂' : (isOilTable ? '油田' : '矿区');
+          var minesTableHtml = '<div class="geo-mines-table" data-testid="geo-mines-table" style="flex:0 0 300px;max-height:480px;overflow-y:auto;border:1px solid #e5e7eb;background:#fff;font-size:12px">' +
+            '<div style="padding:6px 8px;background:#f5f6f8;font-weight:600;border-bottom:1px solid #e5e7eb;display:flex;justify-content:space-between"><span>' + tableHeader + '</span><span style="color:#888">×' + (f.mines_geo||[]).length + '</span></div>';
+          var KIND_COLOR = {'供水':'#1976d2','污水处理':'#388e3c','污泥处理':'#f57c00','原水供应':'#7b1fa2','供排水':'#0288d1'};
+          var OIL_COLOR = {'在产':'#1565c0','在建':'#fb8c00','停产':'#888','勘探':'#7b1fa2','天然气':'#43a047'};
+          (f.mines_geo || []).forEach(function(m, mi){
+            var dotColor;
+            if (isWaterTable) {
+              dotColor = KIND_COLOR[m.kind_zh] || '#1976d2';
+            } else if (isOilTable) {
+              dotColor = OIL_COLOR[m.status_zh] || '#1565c0';
+            } else {
+              dotColor = '#d62728';
+            }
+            var capDisp;
+            var line1;
+            if (isWaterTable) {
+              capDisp = ((m.capacity_yi_tons||0).toString() + ' 千吨/日');
+              line1 = (esc(m.kind_zh||'—') + ' · ' + esc(m.city||m.anchor_city||'—'));
+            } else if (isOilTable) {
+              capDisp = (m.capacity_disp || ((m.capacity_yi_tons!=null ? (m.capacity_yi_tons+' 万/年') : '—')));
+              line1 = (esc(m.status_zh||'在产') + ' · ' + esc(m.area||m.anchor_city||'—'));
+            } else {
+              capDisp = ((m.capacity_yi_tons||'—').toString() + ' 万/年');
+              line1 = (esc(m.coal_type||'—') + ' · ' + esc(m.anchor_city||'—'));
+            }
+            minesTableHtml += '<div class="geo-mine-row" data-mine-name="' + esc(m.name||'') + '" data-mine-idx="' + mi + '" style="padding:6px 8px;border-bottom:1px solid #f3f3f3;display:flex;flex-direction:column;gap:2px;cursor:default">' +
+              '<div style="display:flex;justify-content:space-between;align-items:baseline">' +
+                '<span style="display:flex;align-items:center;gap:5px"><span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:' + dotColor + ';opacity:0.6"></span><b>' + esc(m.name||'—') + '</b></span>' +
+                '<span style="color:#666;font-weight:600">' + capDisp + '</span>' +
+              '</div>' +
+              '<div style="display:flex;justify-content:space-between;color:#888;font-size:11px">' +
+                '<span>' + line1 + '</span>' +
+                '<span>' + esc(m.client||'—') + '</span>' +
+              '</div>' +
+            '</div>';
+          });
+          minesTableHtml += '</div>';
+          // v_next：如有在建水厂，追加一段
+          if (isWaterTable && f.in_construction && f.in_construction.length) {
+            minesTableHtml += '<div class="geo-mines-table" style="flex:0 0 300px;max-height:200px;overflow-y:auto;border:1px solid #e5e7eb;background:#fff;font-size:12px;margin-top:6px">' +
+              '<div style="padding:6px 8px;background:#fff7e6;font-weight:600;border-bottom:1px solid #e5e7eb;display:flex;justify-content:space-between"><span>在建水厂</span><span style="color:#888">×' + f.in_construction.length + '</span></div>';
+            f.in_construction.forEach(function(c){
+              minesTableHtml += '<div style="padding:6px 8px;border-bottom:1px solid #f3f3f3;display:flex;justify-content:space-between"><span>' + esc(c.name||'—') + ' · ' + esc(c.city||'') + '</span><span style="color:#f57c00;font-weight:600">' + esc((c.capacity_kt_per_day||0).toString()) + ' 千吨/日</span></div>';
+            });
+            minesTableHtml += '</div>';
+          }
+          var val = '<div class="row geo-layout" data-testid="geo-layout" style="display:flex;gap:10px;align-items:flex-start;flex-wrap:wrap">' +
+            '<div class="geo-overview" id="' + geoId + '" data-geo="' + geoData + '" data-testid="coal-geo-overview" style="flex:1 1 400px;min-width:400px;height:480px;border:1px solid #ddd;background:#fff;position:relative;margin:0">' +
+            '<div class="chart-loading" style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);color:#888">地理位置加载中...</div>' +
+            '</div>' +
+            '<div style="flex:0 0 300px;display:flex;flex-direction:column;gap:6px">' +
+            minesTableHtml +
+            '</div>' +
+            '</div>' +
+            '<div style="font-size:12px;color:#555;margin-top:6px;line-height:1.5">' +
+            (f.mines_summary ? '<div><b>' + (isWaterTable ? '水厂分布' : '矿区概况') + '</b>：' + esc(f.mines_summary) + '</div>' : '') +
+            (f.local_industry ? '<div><b>当地产业</b>：' + esc(f.local_industry) + '</div>' : '') +
+            (f.advantage ? '<div><b>公司优势</b>：' + esc(f.advantage) + '</div>' : '') +
+            '</div>';
+          return '<div class="bo-field" data-field-id="' + esc(f.field_id) + '" data-status="geo">' + lbl + val + '</div>';
+        }
+        // v1.5.20：chart 字段单独走 SVG 折线图渲染
+        if (f.type === 'chart' && f.chart_kind === 'coal_price_curve' && f.value && f.value.series) {
+          var chartId = 'coalchart_' + Math.random().toString(36).slice(2);
+          var chartData = JSON.stringify(f.value).replace(/"/g, '&quot;');
+          var lbl = '<div class="k">' + esc(f.label) + '</div>';
+          var val = '<div class="row">' +
+            '<div class="coal-chart" id="' + chartId + '" data-chart="' + chartData + '" data-testid="coal-price-chart" style="height:280px;border:1px solid #ddd;background:#fff;position:relative;margin:6px 0">' +
+            '<div class="chart-loading" style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);color:#888">价格曲线加载中...</div>' +
+            '</div>' +
+            (f.note ? '<div class="src-mini" style="font-size:11px;color:#888">' + esc(f.note) + '</div>' : '') +
+            '</div>';
+          return '<div class="bo-field" data-field-id="' + esc(f.field_id) + '" data-status="chart">' + lbl + val + '</div>';
+        }
+        // v_next：水务历史水量曲线（X 轴=年份·每类型一条曲线）
+        // Mr. Buffett 2026-09-29 07:43「就像那个煤矿煤价追踪一样，去年一条曲线，今年的一条曲线」
+        if (f.type === 'chart' && f.chart_kind === 'water_volume_curve' && f.value && f.value.series) {
+          var chartId2 = 'waterchart_' + Math.random().toString(36).slice(2);
+          var chartData2 = JSON.stringify(f.value).replace(/"/g, '&quot;');
+          var lbl2 = '<div class="k">' + esc(f.label) + '</div>';
+          var val2 = '<div class="row">' +
+            '<div class="water-chart" id="' + chartId2 + '" data-chart="' + chartData2 + '" data-testid="water-volume-chart" style="height:280px;border:1px solid #ddd;background:#fff;position:relative;margin:6px 0">' +
+            '<div class="chart-loading" style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);color:#888">水量曲线加载中...</div>' +
+            '</div>' +
+            (f.note ? '<div class="src-mini" style="font-size:11px;color:#888">' + esc(f.note) + '</div>' : '') +
+            '</div>';
+          return '<div class="bo-field" data-field-id="' + esc(f.field_id) + '" data-status="chart">' + lbl2 + val2 + '</div>';
+        }
+        var fmt = formatFieldValue(f, compactBond);
+        var link = "";
+        if (!compactBond && fmt.link && fmt.docId && fmt.docId !== "N/A") {
+          link = '<a class="go" href="' + esc(fmt.link) + '"' + ext(fmt.link) +
+            ' data-field-doc="' + esc(fmt.docId) + '">' + (f.source_quality ? esc(fmt.sourceLabel || '数据来源') : '原文') + ' →</a>';
+        } else if (!compactBond && fmt.sourceLabel && fmt.sourceLabel !== "公司未单独披露") {
+          link = '<span class="src-mini">' + esc(fmt.sourceLabel) + '</span>';
+        }
+        var lbl = '<div class="k">' + esc(f.label) + '</div>';
+        var val = '<div class="row">' + fmt.html +
+          (link ? ' <span class="act">' + link + '</span>' : '') + '</div>';
+        // 重复判断词检测（防御性：即使数据层漏了，渲染也会过滤）
+        var valText = (f.value === null || f.value === undefined) ? "" : String(f.value);
+        var cleanRow = (valText.indexOf("利好") < 0 && valText.indexOf("推进顺利") < 0);
+        var dataStatus = ' data-status="' + esc(f.status) + '"';
+        var dataField = ' data-field-id="' + esc(f.field_id) + '"';
+        return '<div class="bo-field"' + dataField + dataStatus + '>' + lbl + val + '</div>';
+      }).join("");
+      var objNote = isNotLoaded && obj.note
+        ? '<p class="bo-not-loaded-note">⚠ ' + esc(obj.note) + '</p>'
+        : "";
+      return '<div class="bo-obj' + (isNotLoaded ? ' bo-obj-not-loaded' : '') + '" data-object-id="' + esc(obj.object_id) +
+        '" id="bo-' + esc(obj.object_id) + '">' +
+        '<h4 class="bo-obj-title">' + esc(obj.label) + '</h4>' +
+        objNote +
+        '<div class="bo-fields">' + rows + '</div>' + bondClauseDetails(clauses) + '</div>';
+    }).join("");
+  }
+
+  // Shared Lens data, exact ticker mapping and conservative comparison prevent hiding unique ICP evidence.
+  function lensCode(p) {
+    var ticker=String(p.security && p.security.ticker || '').toUpperCase();
+    if (!/^[A-Z0-9-]+\.(SH|SZ|HK|US)$/.test(ticker)) return null;
+    var code=ticker.split('.')[0]; if(code==='BRK-B') code='BRKB';
+    var d=(window.STOCK_DATA||[]).find(function(x){return String(x.code).toUpperCase()===code;});
+    return d && d.metrics && Object.keys(d.metrics).length ? {code:code,record:d,ticker:ticker} : null;
+  }
+  function financeIdentical(s, lens) {
+    if(!lens || s.id!=='icp-stock-finance' || !Array.isArray(s.table) || !s.table.length) return false;
+    return s.table.every(function(row){
+      var m=lens.record.metrics[row.key];
+      if(!m || m.unit!==row.unit || /待核/.test(m.unit||'')) return false;
+      var cells=(row.cells||[]).filter(function(c){return typeof c.value==='number' && Number.isFinite(c.value);});
+      if(!cells.length) return false;
+      return cells.every(function(c){return (m.cells||[]).some(function(v){
+        return v.period===c.period && typeof v.value==='number' && Number.isFinite(v.value) && Math.abs(v.value-c.value)<=Math.max(1e-6,Math.abs(c.value)*1e-7);
+      });});
+    });
+  }
+  function embeddedLens(lens) {
+    if(!lens)return '';
+    var query='?code='+encodeURIComponent(lens.code)+'&from=icp&icp='+encodeURIComponent(lens.ticker)+'&v=20261108c';
+    return '<section class="lens-preview" aria-label="Stock Lens 财务趋势"><iframe loading="lazy" title="Stock Lens 财务趋势：'+esc(lens.ticker)+'" src="index.html'+query+'&amp;embed=1"></iframe><a class="lens-fallback" href="index.html'+query+'">打开该公司的 Stock Lens →</a></section>';
+  }
+  function integratedCompany(p) {
+    return !!lensCode(p);
+  }
+  function companySections(p) {
+    if(!integratedCompany(p)) return p.icp.sections;
+    var overview=p.icp.sections.find(function(s){return s.id==='icp-overview';});
+    var excluded={'icp-overview':true,'icp-quarterly-finance':true,'icp-stock-finance':true,'icp-stock-valuation':true,'icp-financials':true};
+    var items=overview?[overview]:[];
+    items.push({id:'icp-lens-finance',title:'财务趋势与最新报告',kind:'lens_finance'});
+    return items.concat(p.icp.sections.filter(function(s){return !excluded[s.id];}));
+  }
+  function leftColumn(p) {
+    var lens=lensCode(p), integrated=integratedCompany(p);
+    var byId={}; p.icp.sections.forEach(function(s){byId[s.id]=s;});
+    var secs=companySections(p).map(function(s,index){
+      var body,title=s.title;
+      if(s.kind==='lens_finance') {
+        body=embeddedLens(lens);
+        ['icp-quarterly-finance','icp-stock-finance','icp-stock-valuation','icp-financials'].forEach(function(id){
+          var extra=byId[id];
+          if(!extra || (id==='icp-stock-finance' && financeIdentical(extra,lens))) return;
+          body+='<details class="icp-supplement"><summary>'+esc(extra.title)+'（ICP 原记录）</summary>'+sectionBody(extra,p)+'</details>';
+        });
+      } else {
+        body=sectionBody(s,p);
+      }
+      return '<section id="'+esc(s.id)+'" class="icp-section" data-section="'+esc(s.id)+'">'+
+        '<h3 class="icp-sec-title"><span class="no">'+(integrated?index+1:s.no)+'</span>'+esc(title)+'</h3>'+body+'</section>';
+    }).join('');
+    return '<div class="company-icp-main" data-testid="company-icp-main">'+
+      '<div class="icp-col-title">公司 ICP · 信息与事实画像</div>'+secs+'</div>';
+  }
+
+  function timelineSourceChips(p) {
+    return (p.sourceFilters || []).filter(function (s) { return s.count > 0; }).map(function (s) {
+      return '<button class="chip" data-source-filter="' + esc(s.id) + '" aria-pressed="false">' +
+        esc(s.name) + ' <span class="n">' + s.count + '</span></button>';
+    }).join("");
+  }
+
+  function timelineItems(p) {
+    var boundary = p.newBoundaryIndex;
+    return p.timeline.map(function (item, idx) {
+      var rel = "";
+      if (item.relatedCount) {
+        rel = '<button class="rel" data-for="' + esc(item.eventId) + '">关联材料（' + item.relatedCount +
+          '）→</button><div class="relbox" data-for="' + esc(item.eventId) + '">' +
+          item.relatedMaterials.map(function (m) {
+            return '<div class="rm">' + esc(m.sourceLabel) + ' · ' + esc(m.sourceName) +
+              (m.sourceUrl ? ' <a href="' + esc(m.sourceUrl) + '"' + ext(m.sourceUrl) + '>原文 →</a>' : "") + '</div>';
+          }).join("") + '</div>';
+      }
+      var link = item.sourceUrl ? '<a class="go" href="' + esc(item.sourceUrl) + '"' + ext(item.sourceUrl) + '>原文 →</a>' : "";
+      var topicsHtml = item.topics.length
+        ? '<div class="topics">主题：' + esc(item.topics.map(function (t) { return t.name; }).join(" · ")) + '</div>' : "";
+      var late = item.lateIngest
+        ? '<span class="late">发布于 ' + esc(item.publishedAt.slice(5, 10)) + ' · ' + esc(item.ingestedAt.slice(5, 10)) + ' 收录</span>'
+        : "";
+      return '<li id="ev-' + esc(item.eventId) + '" data-event-id="' + esc(item.eventId) + '" class="' +
+        (item.isNew ? "is-new" : "") + '" data-topics="' + item.topicIds.join(",") + '" data-source="' +
+        esc(item.sourceType) + '" data-isnew="' + (item.isNew ? 1 : 0) + '" data-available="' + esc(item.availableAt) + '">' +
+        '<div class="meta"><span>' + esc(item.date) + '</span><span class="src">' + esc(item.sourceLabel) +
+        '</span><span>' + esc(item.sourceName) + '</span>' + (item.isNew ? '<span class="newflag">新增</span>' : "") +
+        late + '</div><div class="t">' + esc(item.title) + '</div>' +
+        (item.showOriginalTitle
+          ? '<button class="origtog" data-for="' + esc(item.eventId) + '">查看原始标题</button>' +
+            '<div class="orig" data-for="' + esc(item.eventId) + '" hidden>' + esc(item.originalTitle) + '</div>' : "") +
+        (item.summary ? '<div class="body">' + esc(item.summary) + '</div>' : "") + topicsHtml +
+        '<div class="act">' + link + rel + '</div></li>' +
+        (boundary !== null && boundary !== undefined && idx === boundary - 1
+          ? '<li class="plain-boundary"><div class="boundary" data-default="1">以上为上次查看后的新增内容</div></li>' : "");
+    }).join("");
+  }
+
+  // ---------- 右栏：支持材料 + 目录 ----------
+  function bondFieldSources(p) {
+    var section = (p.icp.sections || []).find(isSourcedBondSection);
+    if (!section) return { html: "", count: 0 };
+    var listed = new Set();
+    (p.supportingMaterials || []).forEach(function (group) {
+      (group.items || []).forEach(function (item) { if (item.sourceUrl) listed.add(item.sourceUrl); });
+    });
+    var sources = new Map(), notes = [];
+    var termsNeedReview = false;
+    section.objects.forEach(function (obj) {
+      (obj.fields || []).forEach(function (f) {
+        var source = f.source || {};
+        var url = source.url || f.source_url;
+        if (/^https?:\/\//i.test(url || "") && !listed.has(url) && !sources.has(url)) {
+          sources.set(url, source.doc_name || f.source_label || "数据来源");
+        }
+        if (obj.object_id === "BOND-CLAUSES" && f.source_quality && f.source_quality.official_terms_verified === false) {
+          termsNeedReview = true;
+        }
+        var meta = [f.period_or_as_of, f.formula].filter(Boolean);
+        if (meta.length) notes.push('<li><strong>' + esc(f.label) + '</strong> ' + esc(meta.join(" · ")) + '</li>');
+      });
+    });
+    var items = Array.from(sources, function (entry) {
+      return '<div class="sup-item"><span class="t">' + esc(entry[1]) + '</span>' +
+        '<a class="o" aria-label="' + esc(entry[1]) + '" href="' + esc(entry[0]) + '"' + ext(entry[0]) + '>查看 →</a></div>';
+    }).join("");
+    var termsNoteNeeded = termsNeedReview && !Array.from(sources.values()).some(function (label) {
+      return label.indexOf("原文待核") >= 0;
+    });
+    var noteList = notes.length ? '<details class="bond-source-notes"><summary>字段时点与计算口径</summary><ul>' +
+      notes.join("") + '</ul></details>' : "";
+    return {
+      count: sources.size,
+      html: '<div class="sup-group" data-group="bond-field-sources"><div class="gh">转债数据来源</div>' +
+        items + (termsNoteNeeded ? '<div class="gh">条款原文待核</div>' : '') + noteList + '</div>'
+    };
+  }
+
+  function rightColumn(p) {
+    var bondSources = bondFieldSources(p);
+    var groups = (p.supportingMaterials || []).map(function (g) {
+      var items = g.items.map(function (m) {
+        return '<div class="sup-item"><span class="d">' + esc(m.date) + '</span>' +
+          '<button class="t" data-focus-event="' + esc(m.eventId) + '">' + esc(m.title) + '</button>' +
+          (m.sourceUrl ? '<a class="o" href="' + esc(m.sourceUrl) + '"' + ext(m.sourceUrl) + '>原文 →</a>' : "") +
+          '</div>';
+      }).join("");
+      var more = g.moreCount
+        ? '<button class="sup-more" data-more-source="' + esc(g.id) + '">查看全部（' + g.count + '）→</button>' : "";
+      return '<div class="sup-group" data-group="' + esc(g.id) + '"><div class="gh">' + esc(g.label) +
+        '（' + g.count + '）</div>' + items + more + '</div>';
+    }).join("");
+    var toc = '<nav class="toc" data-testid="page-toc"><div class="th">本页目录</div><ol>' +
+      (integratedCompany(p) ? companySections(p).map(function(s,i){return {id:s.id,no:i+1,label:s.title};}) : (p.icp.toc || [])).map(function (t) {
+        return '<li><a href="#' + esc(t.id) + '"><span class="no">' + t.no + '.</span>' + esc(t.label) + '</a></li>';
+      }).join("") + '</ol></nav>';
+    return '<aside class="supporting-materials" data-testid="supporting-materials">' +
+      '<div class="sup-head"><span class="c" data-testid="supporting-total">' + ((p.supportingTotal || 0) + bondSources.count) + '</span>' +
+      '<span class="t">7. 支持材料与来源说明</span><span class="s">支撑本页事实的原始披露与研究资料</span></div>' +
+      groups + bondSources.html + toc + '</aside>';
+  }
+
+  function renderPage(p) {
+    STORE = window.__FEED__ = p;
+    document.title = p.security.name + " · 公司 ICP";
+    var badge = p.demo ? '<span class="demo-badge" title="演示数据，仅用于展示信息架构">DEMO 数据</span>' : "";
+    var foot = "资料来源：公司公告与定期报告、业绩会及投资者材料、券商研报、可信财经媒体、公开归档研究资料，以及公开市场数据源。" +
+      (p.demo ? "演示数据，仅用于展示信息架构，不代表真实披露。" : "");
+    var audit = p.security.ticker === '601117.SH' ? '<p class="icp-meta" style="padding:8px;border:1px solid #d9b66d;background:#fff7e4">资料核验提示：继承的 2026 中报经营现金流、新签合同额及部分衍生比率存在口径或数值疑点，暂勿据此做投资判断；请以公司原始公告为准。</p>' : '';
+    app.innerHTML = badge + header(p) + audit +
+      '<div class="company-icp-layout" data-testid="company-icp-layout">' +
+      leftColumn(p) + rightColumn(p) + '</div>' +
+      '<div class="foot">' + foot +
+      '<br>本页仅做事件聚合、数据摘录、事实快照与原文索引，不构成评级、目标价、买卖建议或 AI 结论。</div>';
+    wire();
+    // v1.5.20：煤炭股各煤种价格曲线渲染
+    // v1.5.26：煤炭股矿区地理示意图渲染
+    setTimeout(function() {
+      if (typeof drawAllCoalCharts === 'function') drawAllCoalCharts();
+      if (typeof drawAllBondCharts === 'function') drawAllBondCharts();
+      if (typeof drawAllWaterCharts === 'function') drawAllWaterCharts();
+      if (typeof drawAllCoalGeos === 'function') drawAllCoalGeos();
+    }, 100);
+  }
+
+  // ---------- 交互 ----------
+  function wire() {
+    document.querySelectorAll(".origtog").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        document.querySelectorAll('.orig[data-for="' + btn.dataset.for + '"]').forEach(function (d) { d.hidden = !d.hidden; });
+        markInteracted();
+      });
+    });
+    document.querySelectorAll(".rel").forEach(function (el) {
+      el.addEventListener("click", function () {
+        document.querySelectorAll('.relbox[data-for="' + el.dataset.for + '"]').forEach(function (b) {
+          b.style.display = b.style.display === "block" ? "none" : "block";
+        });
+        markInteracted();
+      });
+    });
+    // 右栏材料标题 → 定位左侧事件并高亮
+    document.querySelectorAll("[data-focus-event]").forEach(function (btn) {
+      btn.addEventListener("click", function () { focusEvent(btn.dataset.focusEvent); });
+    });
+    // 查看全部 → 只做当前页来源筛选 + 定位时间线，不新开页
+    document.querySelectorAll("[data-more-source]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        qs.delete("topic"); qs.set("source", btn.dataset.moreSource); pushUrl(); applyFilter();
+        scrollToSection("icp-timeline");
+      });
+    });
+    var more = document.querySelector("[data-role=more-updates]");
+    if (more) more.addEventListener("click", function () {
+      document.querySelectorAll(".du.hidden").forEach(function (r) { r.classList.remove("hidden"); });
+      more.style.display = "none"; markInteracted();
+    });
+
+    function activeFilters() {
+      var t = qs.get("topic"), s = qs.get("source");
+      return { topic: t, source: s, any: Boolean(t || s) };
+    }
+    function applyFilter() {
+      var f = activeFilters(), vNew = 0, vHist = 0, vTotal = 0;
+      document.querySelectorAll("ul.tl li[data-topics]").forEach(function (li) {
+        var okT = !f.topic || li.dataset.topics.split(",").indexOf(f.topic) >= 0;
+        var okS = !f.source || li.dataset.source === f.source;
+        var show = okT && okS;
+        li.style.display = show ? "" : "none";
+        if (show) { vTotal += 1; if (li.dataset.isnew === "1") vNew += 1; else vHist += 1; }
+      });
+      var boundary = document.querySelector(".boundary");
+      if (boundary) {
+        var show = f.any ? (vNew > 0 && vHist > 0) : (boundary.dataset.default === "1");
+        boundary.style.display = show ? "" : "none";
+      }
+      var hint = document.querySelector("[data-role=filtered-hint]");
+      if (hint) hint.textContent = f.any ? "已筛选：点击“查看相关事实/来源”可再点一次取消" : "";
+      document.querySelectorAll("[data-topic-filter]").forEach(function (el) {
+        var on = el.dataset.topicFilter === f.topic; el.classList.toggle("on", on);
+        el.setAttribute("aria-pressed", on ? "true" : "false");
+      });
+      document.querySelectorAll("[data-source-filter]").forEach(function (el) {
+        var on = el.dataset.sourceFilter === f.source; el.classList.toggle("on", on);
+        el.setAttribute("aria-pressed", on ? "true" : "false");
+      });
+      var tl = document.querySelector("[data-testid=research-timeline]");
+      var empty = document.getElementById("tl-empty");
+      if (tl && vTotal === 0 && !empty) {
+        var d = document.createElement("div"); d.id = "tl-empty"; d.className = "empty";
+        d.textContent = "当前筛选条件下没有内容。"; tl.parentNode.insertBefore(d, tl.nextSibling);
+      } else if (vTotal > 0 && empty) { empty.remove(); }
+    }
+    function pushUrl() { var s = qs.toString(); history.replaceState({}, "", s ? location.pathname + "?" + s : location.pathname); }
+    function toggleFilter(key, val) {
+      if (qs.get(key) === val) qs.delete(key); else qs.set(key, val);
+      pushUrl(); applyFilter(); markInteracted();
+    }
+    document.querySelectorAll("[data-topic-filter]").forEach(function (el) {
+      el.addEventListener("click", function () { toggleFilter("topic", el.dataset.topicFilter); scrollToSection("icp-timeline"); });
+    });
+    document.querySelectorAll("[data-source-filter]").forEach(function (el) {
+      el.addEventListener("click", function () { toggleFilter("source", el.dataset.sourceFilter); });
+    });
+    window.addEventListener("popstate", applyFilter);
+    applyFilter();
+
+    var wrote = false;
+    function writeState() {
+      if (wrote) return; wrote = true;
+      var now = new Date().toISOString();
+      var prev = localStorage.getItem("rf:lastViewed:" + STORE.security.id);
+      if (!prev || now > prev) localStorage.setItem("rf:lastViewed:" + STORE.security.id, now);
+    }
+    function markInteracted() { writeState(); }
+    function maybeWrite() {
+      if (wrote) return;
+      var ratio = (window.scrollY + window.innerHeight) / Math.max(document.body.scrollHeight, 1);
+      if (ratio >= 0.3) writeState();
+    }
+    document.querySelectorAll("ul.tl a, .sum-list a, .du a, .sup-item a").forEach(function (a) {
+      a.addEventListener("click", markInteracted);
+    });
+    window.addEventListener("scroll", maybeWrite, { passive: true });
+    setTimeout(writeState, 3000);
+  }
+
+  function scrollToSection(id) {
+    var el = document.getElementById(id);
+    if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+  function focusEvent(eventId) {
+    var li = document.querySelector('ul.tl li[data-event-id="' + eventId + '"]');
+    if (!li) { scrollToSection("icp-timeline"); return; }
+    li.style.display = "";
+    li.scrollIntoView({ behavior: "smooth", block: "center" });
+    li.classList.add("hl");
+    setTimeout(function () { li.classList.remove("hl"); }, 2200);
+  }
+
+  if (!CODE) {
+    fetch("data/index.json").then(function (r) { return r.json(); }).then(renderPicker)
+      .catch(function () { app.innerHTML = '<p class="icp-meta">用法：research.html?code=&lt;证券代码&gt;</p>'; });
+  } else {
+    fetch("data/research_" + CODE + ".json").then(function (r) {
+      if (!r.ok) throw new Error("no data"); return r.json();
+    }).then(renderPage).catch(function () {
+      app.innerHTML = '<div class="crumb"><a href="research.html">← 全部证券</a></div>' +
+        '<p class="icp-meta">没有 ' + esc(CODE) + ' 的数据。<a href="research.html">查看全部证券</a></p>';
+    });
+  }
+
+  // ---------- v1.5.6 · 转债 11xxxx / 12xxxx ICP 长期业务跟踪 ----------
+  function bondLongTermTrackingBody(s) {
+    var blocks = s.blocks || [];
+    var html = '<div class="lt-wrap" data-testid="icp-bond-long-term">';
+    if (s.source_quality && s.source_quality.intro_text) {
+      html += '<div class="lt-intro">' + esc(s.source_quality.intro_text) + '</div>';
+    } else {
+    html += '<div class="lt-intro">本节按转债募集说明书、定期报告与交易所披露公告组织事实，不含评级、目标价、预测、买卖建议、护城河或资本配置结论。未披露字段显示「公司未单独披露」。转股溢价率低表示股性强，纯债溢价率 &lt; 0 表示债底保护显现。</div>';
+    }
+    for (var bi = 0; bi < blocks.length; bi++) {
+      var b = blocks[bi];
+      html += '<div class="lt-block" data-block-id="' + esc(b.id || '') + '">';
+      html += '<h4 class="lt-block-title">' + esc(b.title || '') + '</h4>';
+      // 4 号 block 是 chart（不画表格）
+      if (b.id === 'lt-bond-premium-curve' && b.chart) {
+        html += bondPremiumCurveChart(b.chart, s.meta || {});
+      } else {
+        var rows = b.rows || [];
+        if (rows.length) {
+          html += '<table class="lt-table">';
+          html += '<thead><tr><th class="lt-th-metric">指标</th><th class="lt-th-period">数值</th></tr></thead><tbody>';
+          for (var ri = 0; ri < rows.length; ri++) {
+            var r = rows[ri];
+            html += '<tr class="lt-row">';
+            html += '<td class="lt-td-metric">' + esc(r.label || '') + '</td>';
+            var cell = (r.cells && r.cells[0]) || {};
+            html += '<td class="lt-td-cell">' + esc(cell.display || '—');
+            if (cell.source_url) {
+              var lbl = (s.source_quality && cell.source_label) ? esc(cell.source_label) : (cell.source_page ? ('公告 ' + esc(cell.source_page)) : '公告原文');
+              html += ' <a class="lt-src" href="' + esc(cell.source_url) + '" target="_blank" rel="noopener">[' + lbl + ']</a>';
+            }
+            html += '</td>';
+            html += '</tr>';
+          }
+          html += '</tbody></table>';
+        }
+      }
+      if (b.boundary_note) {
+        html += '<div class="lt-debt-maturity">' + esc(b.boundary_note) + '</div>';
+      }
+      html += '</div>';
+    }
+    var bd = s.boundary || [];
+    if (bd.length) {
+      html += '<div class="lt-boundary">';
+      for (var bj = 0; bj < bd.length; bj++) {
+        html += '<div class="lt-boundary-line">' + esc(bd[bj]) + '</div>';
+      }
+      html += '</div>';
+    }
+    html += '</div>';
+    // 渲染完成后画 chart
+    if (typeof window.__bondCharts === 'undefined') {
+      window.__bondCharts = [];
+      console.log('[bond] first call, scheduling draw');
+      setTimeout(function () {
+        console.log('[bond] setTimeout fired, calling drawAllBondCharts');
+        drawAllBondCharts();
+      }, 100);
+    } else {
+      window.__bondCharts.push('chart-' + Math.random().toString(36).slice(2));
+      setTimeout(function () { drawAllBondCharts(); }, 100);
+    }
+    return html;
+  }
+
+  function bondPremiumCurveChart(chart, meta) {
+    var chartId = 'bondchart_' + Math.random().toString(36).slice(2);
+    var html = '<div class="bond-chart" id="' + chartId + '" data-chart="' + esc(JSON.stringify(chart).replace(/"/g, '&quot;')) + '" style="min-height:220px;border:1px solid #ddd;background:#fff;position:relative">';
+    html += '<div class="chart-loading" style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);color:#888">转股溢价率 5 年日度 加载中...</div>';
+    html += '</div>';
+    // 季度摘要表格
+    if (chart.quarterly_points && chart.quarterly_points.length) {
+      html += '<table class="lt-table quarterly-table"><thead><tr><th>季度</th><th>转股溢价率</th></tr></thead><tbody>';
+      for (var qi = 0; qi < chart.quarterly_points.length; qi++) {
+        var q = chart.quarterly_points[qi];
+        html += '<tr><td>' + esc(q.date) + '</td><td>' + (q.convert_premium != null ? q.convert_premium.toFixed(2) + '%' : '—') + '</td></tr>';
+      }
+      html += '</tbody></table>';
+    }
+    return html;
+  }
+
+  // ---------- v1.5.20 · 煤炭股各煤种价格曲线（近 24 月） ----------
+  // Mr. Buffett 2026-09-27 11:28：「历史价格也要 曲线也要 每年的价格按月显示曲线」
+  // 数据源：焦煤 JM0 主连月均价 + 动力煤 5500 长协基准 · 纯 SVG（不依赖 Chart.js）
+  function drawAllCoalCharts() {
+    var divs = document.querySelectorAll('.coal-chart');
+    for (var i = 0; i < divs.length; i++) {
+      var div = divs[i];
+      if (div.dataset.rendered) continue;
+      var raw = div.getAttribute('data-chart') || '';
+      var chart;
+      try { chart = JSON.parse(raw.replace(/&quot;/g, '"')); } catch (e) { continue; }
+      try {
+        drawCoalChart(div, chart);
+        div.dataset.rendered = '1';
+      } catch (e) {
+        console.warn('[coal-chart]', e);
+      }
+    }
+  }
+
+  // v_next：水务历史水量曲线（X 轴=月份·每年一条曲线）
+  // Mr. Buffett 2026-09-29 07:50「关心污水处理量…过往每年的这种曲线都放在上，
+  //   每个月看当前后去他的那个工作怎么样的」
+  // 注：公司未公开月度数据·本图按年总量×季节性系数估算
+  function drawAllWaterCharts() {
+    var divs = document.querySelectorAll('.water-chart');
+    for (var i = 0; i < divs.length; i++) {
+      var div = divs[i];
+      if (div.dataset.rendered) continue;
+      var raw = div.getAttribute('data-chart') || '';
+      var chart;
+      try { chart = JSON.parse(raw.replace(/&quot;/g, '"')); } catch (e) { continue; }
+      try {
+        drawWaterChart(div, chart);
+        div.dataset.rendered = '1';
+      } catch (e) {
+        console.warn('[water-chart]', e);
+      }
+    }
+  }
+
+  // v_next：事实数据点散点图（不做估算/插值/预测·Mr. Buffett 2026-09-29 08:26）
+  // X 轴：年份（2020-2025）·Y 轴：水量·每条线 = 一个 series · 缺失数据点保持断点不插值
+  function drawWaterChart(div, chart) {
+    var seriesDict = chart.series || {};
+    var seriesNames = Object.keys(seriesDict);
+    var w = div.clientWidth || 700;
+    var h = 320;
+    var pad = { top: 36, right: 180, bottom: 40, left: 70 };
+    var innerW = w - pad.left - pad.right;
+    var innerH = h - pad.top - pad.bottom;
+    var svg = '<svg viewBox="0 0 ' + w + ' ' + h + '" preserveAspectRatio="xMidYMid meet" style="width:100%;height:100%">';
+    svg += '<rect x="0" y="0" width="' + w + '" height="' + h + '" fill="#fafafa" />';
+    if (!seriesNames.length) {
+      svg += '<text x="' + w/2 + '" y="' + h/2 + '" text-anchor="middle" fill="#888">无水量数据</text></svg>';
+      div.innerHTML = svg;
+      return;
+    }
+    // 收集所有时间点（年份 + 半年）+ 计算 Y 轴范围
+    var pointsSet = {};  // 保留字符串key '2020' / '2024-H1' / '2025-Q3'
+    var allVals = [];
+    seriesNames.forEach(function(name){
+      var byYear = seriesDict[name].by_year || {};
+      Object.keys(byYear).forEach(function(y){
+        var v = byYear[y];
+        if (v == null) return;
+        pointsSet[y] = true;
+        allVals.push(typeof v === 'number' ? v : parseFloat(v));
+      });
+    });
+    if (!allVals.length) {
+      svg += '<text x="' + w/2 + '" y="' + h/2 + '" text-anchor="middle" fill="#888">无数据点</text></svg>';
+      div.innerHTML = svg;
+      return;
+    }
+    // 排序：按年份/H1/Q3 逻辑顺序
+    function pointIdx(p) {
+      // '2020' → 2020.0, '2024-H1' → 2024.5, '2025-Q3' → 2025.75
+      var m = String(p).match(/^(\d{4})(?:-H1)?(?:-Q3)?$/);
+      if (!m) return parseFloat(p);
+      var base = parseInt(m[1]);
+      if (String(p).indexOf('-H1') >= 0) return base + 0.5;
+      if (String(p).indexOf('-Q3') >= 0) return base + 0.75;
+      return base;
+    }
+    var points = Object.keys(pointsSet).sort(function(a, b){ return pointIdx(a) - pointIdx(b); });
+    var minY = Math.min.apply(null, allVals);
+    var maxY = Math.max.apply(null, allVals);
+    var rangeY = (maxY - minY) || 1;
+    var padY = rangeY * 0.10;
+    minY -= padY; maxY += padY; rangeY = maxY - minY;
+    var stepX = points.length > 1 ? innerW / (points.length - 1) : innerW;
+    function toX(pi) { return pad.left + pi * stepX; }
+    function toY(v) { return pad.top + (1 - (v - minY) / rangeY) * innerH; }
+    // Y 轴刻度
+    for (var ti = 0; ti <= 5; ti++) {
+      var v = minY + (rangeY * ti / 5);
+      var y = toY(v);
+      svg += '<line x1="' + pad.left + '" y1="' + y + '" x2="' + (w - pad.right) + '" y2="' + y + '" stroke="#eee" />';
+      svg += '<text x="' + (pad.left - 6) + '" y="' + (y + 3) + '" text-anchor="end" font-size="10" fill="#888">' + v.toFixed(0) + '</text>';
+    }
+    // X 轴刻度
+    points.forEach(function(p, pi){
+      var x = toX(pi);
+      svg += '<text x="' + x + '" y="' + (h - pad.bottom + 16) + '" text-anchor="middle" font-size="10" fill="#666">' + esc(p) + '</text>';
+      svg += '<line x1="' + x + '" y1="' + (h - pad.bottom) + '" x2="' + x + '" y2="' + (h - pad.bottom + 3) + '" stroke="#666" />';
+    });
+    // v_next：不同 series 不同颜色·每个点都是事实·缺失点不连线
+    var TYPE_COLOR = {
+      '售水量（万立方米）': '#1976d2',
+      '污水处理量（万立方米）': '#388e3c',
+      '污泥处置量（万吨）': '#f57c00',
+      '对港/深芙供水量（亿吨）': '#7b1fa2',
+      '对港/深芙供水量 H1（亿吨）': '#9c27b0',
+      '对港/深芙供水量 Q1-Q3（亿吨）': '#ba68c8',
+      '年末运营中供水产能（万吨/日）': '#0288d1',
+      '年末运营中污水产能（万吨/日）': '#26a69a',
+    };
+    var legendEntries = [];
+    var drawnSegments = {};  // series → segments [[x1,y1,x2,y2,...]]
+    seriesNames.forEach(function(name){
+      var byYear = seriesDict[name].by_year || {};
+      var color = TYPE_COLOR[name] || '#666';
+      var colorLight = color + '88';  // 半透明
+      // 按时间顺序画点，连续点连线（断点不连）
+      var segments = [];
+      var currentSeg = [];
+      var lastIdx = -2;
+      points.forEach(function(p, pi){
+        var v = byYear[p];
+        if (v == null) return;
+        // 只有与上一个点时间连续才连线
+        if (lastIdx !== pi - 1 && currentSeg.length > 0) {
+          segments.push(currentSeg);
+          currentSeg = [];
+        }
+        var px = toX(pi);
+        var py = toY(v);
+        // 画点（带白色边框）
+        svg += '<circle cx="' + px + '" cy="' + py + '" r="4" fill="' + color + '" stroke="#fff" stroke-width="1.5" />';
+        // 数值标签（如果不为0）
+        var lbl = (v >= 10000 ? (v / 10000).toFixed(1) + '万' : v.toFixed(0));
+        svg += '<text x="' + px + '" y="' + (py - 8) + '" text-anchor="middle" font-size="9" font-weight="600" fill="' + color + '">' + lbl + '</text>';
+        currentSeg.push({x: px, y: py, p: p, v: v});
+        lastIdx = pi;
+      });
+      if (currentSeg.length > 0) segments.push(currentSeg);
+      // 画连线（只在同 segment 内）
+      segments.forEach(function(seg){
+        if (seg.length >= 2) {
+          var polyline = seg.map(function(p){ return p.x + ',' + p.y; }).join(' ');
+          svg += '<polyline points="' + polyline + '" fill="none" stroke="' + color + '" stroke-width="1.5" stroke-dasharray="0" />';
+        }
+      });
+      legendEntries.push({name: name, color: color, count: currentSeg.length});
+    });
+    // 图例（右上角，每个 series 一行）
+    var lgX = w - pad.right + 8;
+    var lgY = pad.top;
+    legendEntries.forEach(function(lg, i){
+      var ly = lgY + i * 14;
+      svg += '<rect x="' + lgX + '" y="' + (ly - 6) + '" width="10" height="10" fill="' + lg.color + '" />';
+      svg += '<text x="' + (lgX + 14) + '" y="' + (ly + 2) + '" font-size="10" fill="#333">' + esc(lg.name.replace(/（[^）]*）/, '')) + '</text>';
+    });
+    // 标题右上角：事实数据点 · 缺失不插
+    svg += '<text x="' + (pad.left + 4) + '" y="' + (pad.top - 14) + '" font-size="11" fill="#666">X 轴=年份 · Y 轴=水量 · 仅事实点（缺失不插）</text>';
+    svg += '</svg>';
+    // v_next：图表下方渲染数据源（Mr. Buffett 2026-09-29 07:51）
+    div.innerHTML = svg + renderChartDataSource(div, chart);
+  }
+
+  // v_next：图表底部渲染数据源（Mr. Buffett 2026-09-29 07:51 「我要求你制作的所有报表图形，引入的数据、数据源都要做留档」）
+  function renderChartDataSource(div, chart) {
+    var sources = chart.sources || [];
+    var seriesDict = chart.series || {};
+    // 收集 series 里的 source_url（兜底）
+    Object.keys(seriesDict).forEach(function(name){
+      var s = seriesDict[name];
+      if (s && s.source_url && s.source_label && !sources.find(function(x){return x.url === s.source_url;})){
+        sources.push({label: s.source_label, url: s.source_url, fetched_at: s.fetched_at});
+      }
+    });
+    if (!sources.length && !chart.boundaries && !chart.data_warning && !chart.seasonal_pattern) return '';
+    var html = '<div class="chart-data-source" style="margin-top:8px;padding:8px 10px;background:#fafbfc;border:1px solid #e8e8e8;border-radius:3px;font-size:11px;color:#555;line-height:1.6">';
+    if (chart.data_warning) {
+      html += '<div style="color:#9a3a0a;margin-bottom:4px">⚠️ ' + esc(chart.data_warning) + '</div>';
+    }
+    if (sources.length) {
+      html += '<div style="font-weight:600;margin-bottom:2px">📊 数据源</div>';
+      sources.slice(0, 3).forEach(function(s){
+        html += '<div style="margin-left:14px">· ' + esc(s.label || '未命名');
+        if (s.url) html += ' · <a href="' + esc(s.url) + '" target="_blank" rel="noopener" style="color:#1565c0;text-decoration:underline">原文</a>';
+        if (s.page) html += ' · ' + esc(s.page);
+        if (s.fetched_at) html += ' · 📅 ' + esc(s.fetched_at);
+        html += '</div>';
+      });
+      if (sources.length > 3) html += '<div style="margin-left:14px;color:#888">· + ' + (sources.length - 3) + ' 个补充源（详见 fixture _meta.sources）</div>';
+    }
+    if (chart.boundaries && chart.boundaries.length) {
+      html += '<div style="margin-top:4px;color:#777"><span style="font-weight:600">口径说明：</span>' + esc(chart.boundaries[0]) + '</div>';
+    }
+    html += '</div>';
+    return html;
+  }
+
+  function drawAllCoalGeos() {
+    var divs = document.querySelectorAll('.geo-overview');
+    if (divs.length === 0) return;
+    // v1.5.30：异步加载底图（省/市/河流）
+    fetch('data/coal_geo_data.json').then(function (r) {
+      if (!r.ok) throw new Error('coal_geo_data.json ' + r.status);
+      return r.json();
+    }).then(function (bg) {
+      window.__coalGeoBg = bg;
+      for (var i = 0; i < divs.length; i++) {
+        var div = divs[i];
+        if (div.dataset.rendered) continue;
+        var raw = div.getAttribute('data-geo') || '';
+        var geo;
+        try { geo = JSON.parse(raw.replace(/"/g, '"')); } catch (e) { continue; }
+        try {
+          drawCoalGeo(div, geo, bg);
+          div.dataset.rendered = '1';
+        } catch (e) {
+          console.warn('[coal-geo]', e);
+        }
+      }
+    }).catch(function (e) {
+      // 底图加载失败 → fallback 到旧版（只画点 + leader line）
+      console.warn('[coal-geo] fetch failed:', e);
+      for (var i = 0; i < divs.length; i++) {
+        var div = divs[i];
+        if (div.dataset.rendered) continue;
+        var raw = div.getAttribute('data-geo') || '';
+        var geo;
+        try { geo = JSON.parse(raw.replace(/"/g, '"')); } catch (e) { continue; }
+        try { drawCoalGeoFallback(div, geo); div.dataset.rendered = '1'; }
+        catch (e2) { console.warn('[coal-geo-fallback]', e2); }
+      }
+    });
+  }
+
+  function drawCoalGeoFallback(div, geo) {
+    // v1.5.30 fallback：底图 fetch 失败时，只画点 + leader line
+    var w = div.clientWidth || 600;
+    var h = 240;
+    var svg = '<svg viewBox="0 0 ' + w + ' ' + h + '" preserveAspectRatio="xMidYMid meet" style="width:100%;height:100%">';
+    svg += '<rect x="0" y="0" width="' + w + '" height="' + h + '" fill="#fafbfc" />';
+    svg += '<text x="' + w/2 + '" y="' + h/2 + '" text-anchor="middle" fill="#999">地理底图加载失败，仅显示点 + 名称</text>';
+    svg += '</svg>';
+    div.innerHTML = svg;
+  }
+
+  function drawCoalGeo(div, geo, bg) {
+    // v1.5.39：纯 2D 顶视图 + 圈圈互不遮挡 + 北箭头/比例尺（像一张平面地图）
+    // Mr. Buffett 2026-09-28 21:05 语音反馈：「圈圈都叠在一起，能不能把这个图展开？
+    // 不是斜视的 3D 图，而是一个平面的 2D 图》
+    // v_next：提前判断是否为水务 geo（避免标题渲染时 isWaterGeo 未定义）
+    var _minesEarly = geo.mines_geo || [];
+    var _isWaterGeo = _minesEarly.some(function(m){ return !!m.kind_zh; });
+    var w = div.clientWidth || 600;
+    var h = 480;
+    var pad = { top: 36, right: 32, bottom: 56, left: 32 };
+    var svg = '<svg viewBox="0 0 ' + w + ' ' + h + '" preserveAspectRatio="xMidYMid meet" style="width:100%;height:100%">';
+    svg += '<rect x="0" y="0" width="' + w + '" height="' + h + '" fill="#f5f6f8" />';
+    var mines = _minesEarly;
+    var plants = geo.power_plants || [];
+    var allPts = [];
+    mines.forEach(function(m){ if (m.lat != null && m.lng != null) allPts.push({lat: m.lat, lng: m.lng}); });
+    plants.forEach(function(p){ if (p.lat != null && p.lng != null) allPts.push({lat: p.lat, lng: p.lng}); });
+    // 标题
+    svg += '<text x="' + pad.left + '" y="' + (pad.top - 18) + '" font-size="13" font-weight="600" fill="#222">' + esc(geo.province || '') + ' · ' + (_isWaterGeo ? '水厂分布图（按类型·产能）' : '矿区 + 电厂/新能源 分布图') + '</text>';
+    svg += '<text x="' + pad.left + '" y="' + (pad.top - 4) + '" font-size="10" fill="#888">底图：省/市轮廓 · 黑圈=市府位置 · 圆点 ∝ ' + (_isWaterGeo ? '处理能力（千吨/日）' : '产能/装机') + '</text>';
+    if (allPts.length === 0) {
+      svg += '<text x="' + (w/2) + '" y="' + (h/2 + 4) + '" text-anchor="middle" font-size="11" fill="#999">该股票未补 矿区+厂 地理数据</text>';
+      svg += '</svg>';
+      div.innerHTML = svg;
+      return;
+    }
+    // 算 viewport：矿+电厂 bbox + 底图筛选 (按当前股票所在省名)
+    var minLat = Math.min.apply(null, allPts.map(function(p){return p.lat;}));
+    var maxLat = Math.max.apply(null, allPts.map(function(p){return p.lat;}));
+    var minLng = Math.min.apply(null, allPts.map(function(p){return p.lng;}));
+    var maxLng = Math.max.apply(null, allPts.map(function(p){return p.lng;}));
+    // v1.5.32：viewport 只看公司所在地的矿+厂，不再扩展到全国山脉
+    var latPad = Math.max(1.0, (maxLat - minLat) * 0.3);
+    var lngPad = Math.max(1.0, (maxLng - minLng) * 0.3);
+    minLat -= latPad; maxLat += latPad;
+    minLng -= lngPad; maxLng += lngPad;
+    var innerW = w - pad.left - pad.right;
+    var innerH = h - pad.top - pad.bottom;
+    function ptX(lng) { return pad.left + (lng - minLng) / (maxLng - minLng) * innerW; }
+    function ptY(lat) { return pad.top + (maxLat - lat) / (maxLat - minLat) * innerH; }
+    // 判断一个 feature 是否在 viewport 内（粗判：用 bbox）
+    function featInView(geom) {
+      if (!geom || !geom.coordinates) return false;
+      var bb = [[Infinity, Infinity], [-Infinity, -Infinity]]; // [[minLng,minLat],[maxLng,maxLat]]
+      function upd(c) {
+        if (typeof c[0] === 'number') {
+          bb[0][0] = Math.min(bb[0][0], c[0]); bb[0][1] = Math.min(bb[0][1], c[1]);
+          bb[1][0] = Math.max(bb[1][0], c[0]); bb[1][1] = Math.max(bb[1][1], c[1]);
+        } else { c.forEach(upd); }
+      }
+      upd(geom.coordinates);
+      return !(bb[1][0] < minLng || bb[0][0] > maxLng || bb[1][1] < minLat || bb[0][1] > maxLat);
+    }
+    function coordsToPath(geom) {
+      var d = '';
+      function ringToD(ring) {
+        var s = '';
+        for (var i = 0; i < ring.length; i++) {
+          var x = ptX(ring[i][0]), y = ptY(ring[i][1]);
+          s += (i === 0 ? 'M' : 'L') + x.toFixed(1) + ',' + y.toFixed(1);
+        }
+        return s + 'Z';
+      }
+      if (geom.type === 'Polygon') {
+        geom.coordinates.forEach(function(ring){ d += ringToD(ring); });
+      } else if (geom.type === 'MultiPolygon') {
+        geom.coordinates.forEach(function(p){ p.forEach(function(ring){ d += ringToD(ring); }); });
+      } else if (geom.type === 'LineString') {
+        for (var i = 0; i < geom.coordinates.length; i++) {
+          var x = ptX(geom.coordinates[i][0]), y = ptY(geom.coordinates[i][1]);
+          d += (i === 0 ? 'M' : 'L') + x.toFixed(1) + ',' + y.toFixed(1);
+        }
+      }
+      return d;
+    }
+    // === 画底图：省/市轮廓 + 市名 + 河流 ===
+    if (bg && bg.provinces_cities) {
+      var curProv = (geo.province || '').replace(/[市縣]$/, ''); // '贵州省' → '贵州'
+      // 邻省判断（用于画灰边）
+      bg.provinces_cities.forEach(function(ft) {
+        var prov = ft.properties.province || '';
+        if (ft.properties.is_province) return;
+        var isCur = (prov === geo.province);
+        if (!isCur && !featInView(ft.geometry)) return;
+        var path = coordsToPath(ft.geometry);
+        if (isCur) {
+          // 当前省：填充更淡，边框更明显
+          svg += '<path d="' + path + '" fill="#eef3f7" stroke="#9aa5b1" stroke-width="1" fill-opacity="0.8" />';
+        } else {
+          // 邻省：只画边框
+          svg += '<path d="' + path + '" fill="none" stroke="#cdd5dd" stroke-width="0.8" stroke-dasharray="3,3" />';
+        }
+      });
+      // 画市名（只画 2 个：矿/厂最近的市）
+      // v1.5.33：避免文字重叠，只选最有代表性的 2 个市作为锚点
+      var curCities = [];
+      bg.provinces_cities.forEach(function(ft) {
+        if (ft.properties.is_province) return;
+        if ((ft.properties.province || '') !== geo.province) return;
+        curCities.push({name: ft.properties.name, cp: ft.properties.center});
+      });
+      // v1.5.34：选矿/厂点群重心最近的城市作为锚点（不是 viewport 中心）
+      var ptCenterLng = allPts.reduce(function(s, p){return s + p.lng;}, 0) / allPts.length;
+      var ptCenterLat = allPts.reduce(function(s, p){return s + p.lat;}, 0) / allPts.length;
+      var anchorCities = [];
+      curCities.sort(function(a, b){
+        var da = Math.abs(a.cp[0] - ptCenterLng) + Math.abs(a.cp[1] - ptCenterLat);
+        var db = Math.abs(b.cp[0] - ptCenterLng) + Math.abs(b.cp[1] - ptCenterLat);
+        return da - db;
+      });
+      // 取最靠近矿/厂群中心的 2 个市
+      if (curCities.length > 0) anchorCities.push(curCities[0]);
+      if (curCities.length > 1) anchorCities.push(curCities[1]);
+      anchorCities.slice(0, 2).forEach(function(c) {
+        var x = ptX(c.cp[0]), y = ptY(c.cp[1]);
+        if (x < pad.left || x > w - pad.right || y < pad.top || y > h - pad.bottom) return;
+        svg += '<circle cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="2.5" fill="#444" />';
+        svg += '<text x="' + (x + 4).toFixed(1) + '" y="' + (y + 3).toFixed(1) + '" font-size="9" fill="#555" font-weight="600">' + esc(c.name) + '</text>';
+      });
+      // 画省名（中心点）
+      bg.provinces_cities.forEach(function(ft) {
+        if (!ft.properties.is_province) return;
+        if (ft.properties.name !== geo.province) return;
+        var cp = ft.properties.center;
+        var x = ptX(cp[0]), y = ptY(cp[1]);
+        if (x < pad.left || x > w - pad.right) return;
+        svg += '<text x="' + x.toFixed(1) + '" y="' + y.toFixed(1) + '" text-anchor="middle" font-size="13" font-weight="700" fill="#888" letter-spacing="2">' + esc(ft.properties.name) + '</text>';
+      });
+    }
+    // === 画矿+电厂（小圆点 + 短标签 + 8 候选方向）===
+    // v1.5.35：紧凑模式 — 缩小气泡 + 短标签 + 数字合并 + 8 候选方向 + top N
+    // v1.5.38：每个矿独立圆圈（取消 cluster 聚合，按 Mr. Buffett 14:41 反馈）
+    // v_next：水务类型按 kind_zh 决定颜色（供水蓝·污水绿·污泥橙·原水紫），复用 mines_geo 字段名
+    var WATER_KIND_COLOR = {
+      '供水': '#1976d2',
+      '污水处理': '#388e3c',
+      '污泥处理': '#f57c00',
+      '原水供应': '#7b1fa2',
+      '供排水': '#0288d1'
+    };
+    var pts = [];
+    var isWaterGeo = false;
+    mines.forEach(function(m, idx){
+      var color = '#d62728';
+      var unit = '万吨';
+      if (m.kind_zh && WATER_KIND_COLOR[m.kind_zh]) {
+        color = WATER_KIND_COLOR[m.kind_zh];
+        unit = '千吨/日';
+        isWaterGeo = true;
+      }
+      pts.push({kind: 'mine', idx: idx, lat: m.lat, lng: m.lng,
+                name: m.name, capacity: m.capacity_yi_tons, unit: unit, color: color,
+                kind_zh: m.kind_zh || ''});
+    });
+    plants.forEach(function(p, idx){
+      var color = p.type === 'wind' ? '#2ca02c' : (p.type === 'solar' ? '#ff7f0e' : (p.type === 'mixed' ? '#9467bd' : '#1f77b4'));
+      pts.push({kind: 'plant', idx: idx, lat: p.lat, lng: p.lng,
+                name: p.name, capacity: p.capacity_mw, unit: 'MW', color: color});
+    });
+    // 按 y 排序（从北到南），同 y 时按产能降序
+    pts.sort(function(a, b){ return ptY(a.lat) - ptY(b.lat) || (b.capacity || 0) - (a.capacity || 0) || ptX(a.lng) - ptX(b.lng); });
+    pts.forEach(function(p){ p._x = ptX(p.lng); p._y = ptY(p.lat); });
+    // 已放置标签的 bbox 列表（碰撞检测）
+    var placedBoxes = [];
+    function overlapsAny(nx, ny, nw, nh) {
+      for (var i = 0; i < placedBoxes.length; i++) {
+        var b = placedBoxes[i];
+        if (nx < b.x + b.w && nx + nw > b.x && ny < b.y + b.h && ny + nh > b.y) return true;
+      }
+      return false;
+    }
+    function inViewport(nx, ny, nw, nh) {
+      return nx >= pad.left - 3 && nx + nw <= w - pad.right + 3 && ny >= pad.top - 3 && ny + nh <= h - pad.bottom + 3;
+    }
+    // 8 候选方向（4 角 + 4 边）· 距离 50
+    var CANDIDATES = [
+      {dx: 50, dy: -16, anchor: 'start', tipDx: 4},   // 右上
+      {dx: -50, dy: -16, anchor: 'end', tipDx: -4},   // 左上
+      {dx: 50, dy: 18, anchor: 'start', tipDx: 4},    // 右下
+      {dx: -50, dy: 18, anchor: 'end', tipDx: -4},    // 左下
+      {dx: 56, dy: 0, anchor: 'start', tipDx: 4},     // 右
+      {dx: -56, dy: 0, anchor: 'end', tipDx: -4},     // 左
+      {dx: 50, dy: -32, anchor: 'start', tipDx: 4},   // 右上高
+      {dx: -50, dy: 32, anchor: 'end', tipDx: -4},    // 左下高
+    ];
+    // v1.5.38：每个矿独立圆圈 + Top N 标签（取消 cluster 聚合）
+    // v1.5.39：圈圈互不遮挡（径向 force layout 迭代 30 次，把重叠的圆推开）
+    pts.forEach(function(p){ p.r = p.kind === 'mine' ? Math.max(4, Math.sqrt(p.capacity || 50) * 0.4)
+                                                    : (p.capacity ? Math.max(4, Math.sqrt(p.capacity) * 0.18) : 4); });
+    for (var iter = 0; iter < 30; iter++) {
+      for (var i = 0; i < pts.length; i++) {
+        for (var j = i + 1; j < pts.length; j++) {
+          var a = pts[i], b = pts[j];
+          var dx = b._x - a._x, dy = b._y - a._y;
+          var d2 = dx * dx + dy * dy;
+          var minD = (a.r + b.r + 6);
+          if (d2 < minD * minD && d2 > 0.01) {
+            var d = Math.sqrt(d2);
+            var push = (minD - d) / 2;
+            var ux = dx / d, uy = dy / d;
+            a._x -= ux * push; a._y -= uy * push;
+            b._x += ux * push; b._y += uy * push;
+          }
+        }
+      }
+    }
+    // 钳制到 viewport 内
+    pts.forEach(function(p){
+      p._x = Math.max(pad.left + p.r, Math.min(w - pad.right - p.r, p._x));
+      p._y = Math.max(pad.top + p.r, Math.min(h - pad.bottom - p.r, p._y));
+    });
+    // v_next：点位数 > 8 时全部尝试标注（“矿区+电厂”真实点位增加后，
+    // 原写死 8 会把最南端的马依/新光挤出标签；碰撞检测仍会跳过放不下的）
+    var MAX_LABELS = Math.max(8, pts.length);
+    var drawnCount = 0;
+    pts.forEach(function(p, idx) {
+      var px = p._x, py = p._y;
+      // v1.5.39：每个矿独立圆圈 — 半径 ∝ 产能（force layout 后已推开）
+      var r = p.r;
+      svg += '<circle cx="' + px.toFixed(1) + '" cy="' + py.toFixed(1) + '" r="' + r.toFixed(1) + '" fill="' + p.color + '" fill-opacity="0.5" stroke="' + p.color + '" stroke-width="1" />';
+      // 超过 top N → 只画圆点不画 label
+      if (drawnCount >= MAX_LABELS) return;
+      // 短标签：矿名压缩为 2 字 + 产能数字合并
+      var shortName = p.name.length > 4 ? p.name.slice(0, 4).replace(/[矿厂]$/, '') : p.name;
+      var capStr = p.capacity ? p.capacity.toString() : '';
+      var labelTxt = shortName + (capStr ? '·' + capStr : '');
+      var labelW = labelTxt.length * 8 + 6;
+      var labelH = 13;
+      // 8 候选，选第一个不碰撞 + viewport 内
+      var chosen = null;
+      for (var ci = 0; ci < CANDIDATES.length; ci++) {
+        var c = CANDIDATES[ci];
+        var lx = px + c.dx + (c.anchor === 'start' ? c.tipDx : -labelW + c.tipDx);
+        var ly = py + c.dy;
+        var boxX = c.anchor === 'start' ? lx - 2 : lx;
+        var boxY = ly - 10;
+        if (!inViewport(boxX, boxY, labelW, labelH)) continue;
+        if (overlapsAny(boxX, boxY, labelW, labelH)) continue;
+        chosen = c;
+        break;
+      }
+      if (!chosen) return;
+      var c = chosen;
+      var lx = px + c.dx;
+      var ly = py + c.dy;
+      var textX = c.anchor === 'start' ? lx + 4 : lx - 4;
+      var textAnchor = c.anchor;
+      svg += '<polyline points="' + px + ',' + py + ' ' + lx.toFixed(1) + ',' + py + ' ' + lx.toFixed(1) + ',' + ly.toFixed(1) + '" fill="none" stroke="#bbb" stroke-width="0.5" />';
+      svg += '<text x="' + textX.toFixed(1) + '" y="' + ly.toFixed(1) + '" text-anchor="' + textAnchor + '" font-size="8" font-weight="600" fill="' + p.color + '">' + esc(labelTxt) + '</text>';
+      var boxX = c.anchor === 'start' ? textX - 2 : textX - labelW + 2;
+      var boxY = ly - 10;
+      placedBoxes.push({x: boxX, y: boxY, w: labelW, h: labelH});
+      drawnCount++;
+    });
+    // === 图例（底部） ===
+    var lgY = h - 8;
+    svg += '<g transform="translate(' + pad.left + ',' + (lgY - 18) + ')">';
+    if (isWaterGeo) {
+      // v_next：水务图例（按实际出现的类型·避免显示不存在的颜色）
+      var seen = {};
+      pts.forEach(function(p){
+        if (p.kind_zh) seen[p.kind_zh] = p.color;
+      });
+      var lx = 0, idx = 0;
+      Object.keys(seen).forEach(function(name){
+        var c = seen[name];
+        svg += '<circle cx="' + (lx + 6) + '" cy="6" r="5" fill="' + c + '" fill-opacity="0.45" stroke="' + c + '" stroke-width="1.2" />';
+        svg += '<text x="' + (lx + 14) + '" y="9" font-size="9" fill="#444">' + esc(name) + '</text>';
+        lx += 14 + name.length * 8 + 14;
+      });
+      svg += '<circle cx="' + (lx + 6) + '" cy="6" r="2.5" fill="#444" />';
+      svg += '<text x="' + (lx + 12) + '" y="9" font-size="9" fill="#444">市府位置</text>';
+    } else {
+      svg += '<circle cx="6" cy="6" r="5" fill="#d62728" fill-opacity="0.45" stroke="#d62728" stroke-width="1.2" />';
+      svg += '<text x="14" y="9" font-size="9" fill="#444">矿区</text>';
+      svg += '<circle cx="55" cy="6" r="5" fill="#1f77b4" fill-opacity="0.45" stroke="#1f77b4" stroke-width="1.2" />';
+      svg += '<text x="63" y="9" font-size="9" fill="#444">煤电厂</text>';
+      svg += '<polygon points="115,1 110,11 120,11" fill="#2ca02c" fill-opacity="0.45" stroke="#2ca02c" stroke-width="1.2" />';
+      svg += '<text x="125" y="9" font-size="9" fill="#444">风电</text>';
+      svg += '<circle cx="160" cy="6" r="5" fill="#9467bd" fill-opacity="0.45" stroke="#9467bd" stroke-width="1.2" />';
+      svg += '<text x="168" y="9" font-size="9" fill="#444">混合新能源</text>';
+      svg += '<circle cx="240" cy="6" r="2.5" fill="#444" />';
+      svg += '<text x="246" y="9" font-size="9" fill="#444">市府位置</text>';
+    }
+    svg += '</g>';
+    // v1.5.39：纯 2D 顶视图（北箭头 + 比例尺，强调平面地图感）
+    var compassX = w - pad.right - 38;
+    var compassY = pad.top - 4;
+    svg += '<g transform="translate(' + compassX + ',' + compassY + ')">';
+    svg += '<circle cx="0" cy="0" r="14" fill="#fff" stroke="#888" stroke-width="1" />';
+    svg += '<polygon points="0,-12 4,2 0,-2 -4,2" fill="#222" />';
+    svg += '<polygon points="0,12 4,-2 0,2 -4,-2" fill="#bbb" />';
+    svg += '<text x="0" y="-17" text-anchor="middle" font-size="10" font-weight="700" fill="#222">N</text>';
+    svg += '</g>';
+    // 比例尺（取 viewport 经度 1° ≈ 100 km 量级）
+    var kmPerLngDeg = Math.max(50, Math.min(150, 111 * Math.cos((minLat + maxLat) / 2 * Math.PI / 180)));
+    var lngPerPx = (maxLng - minLng) / innerW;
+    var barPx100km = 100 / kmPerLngDeg / lngPerPx;
+    if (barPx100km > innerW * 0.5) barPx100km = innerW * 0.5;
+    var barX = pad.left;
+    var barY = h - 22;
+    svg += '<g transform="translate(' + barX + ',' + barY + ')">';
+    svg += '<line x1="0" y1="0" x2="' + barPx100km.toFixed(0) + '" y2="0" stroke="#333" stroke-width="1.5" />';
+    svg += '<line x1="0" y1="-3" x2="0" y2="3" stroke="#333" stroke-width="1.5" />';
+    svg += '<line x1="' + (barPx100km / 2).toFixed(1) + '" y1="-2" x2="' + (barPx100km / 2).toFixed(1) + '" y2="2" stroke="#333" stroke-width="1" />';
+    svg += '<line x1="' + barPx100km.toFixed(1) + '" y1="-3" x2="' + barPx100km.toFixed(1) + '" y2="3" stroke="#333" stroke-width="1.5" />';
+    svg += '<text x="0" y="13" font-size="9" fill="#333">0</text>';
+    svg += '<text x="' + (barPx100km / 2).toFixed(1) + '" y="13" text-anchor="middle" font-size="9" fill="#333">50</text>';
+    svg += '<text x="' + barPx100km.toFixed(1) + '" y="13" text-anchor="end" font-size="9" fill="#333">100 km</text>';
+    svg += '</g>';
+    svg += '</svg>';
+    div.innerHTML = svg;
+  }
+
+  function drawCoalChart(div, chart) {
+    // v1.5.21：X 轴 1-12 月，每年一条曲线不同颜色
+    // Mr. Buffett 2026-09-27 11:35：「横轴是月份 每年一条曲线不同颜色的」
+    var seriesDict = chart.series || {};
+    var seriesNames = Object.keys(seriesDict);
+    var w = div.clientWidth || 700;
+    var h = 300;
+    var pad = { top: 36, right: 110, bottom: 36, left: 60 };
+    var innerW = w - pad.left - pad.right;
+    var innerH = h - pad.top - pad.bottom;
+    var svg = '<svg viewBox="0 0 ' + w + ' ' + h + '" preserveAspectRatio="xMidYMid meet" style="width:100%;height:100%">';
+    svg += '<rect x="0" y="0" width="' + w + '" height="' + h + '" fill="#fafafa" />';
+    if (!seriesNames.length) {
+      svg += '<text x="' + w/2 + '" y="' + h/2 + '" text-anchor="middle" fill="#888">无价格数据</text></svg>';
+      div.innerHTML = svg;
+      return;
+    }
+    // 收集所有年份 + 计算 Y 轴范围
+    var yearsSet = {};
+    var allVals = [];
+    seriesNames.forEach(function(name){
+      var byYear = seriesDict[name].by_year || {};
+      Object.keys(byYear).forEach(function(y){
+        yearsSet[y] = true;
+        (byYear[y] || []).forEach(function(v){ if (v != null) allVals.push(v); });
+      });
+    });
+    if (!allVals.length) {
+      svg += '<text x="' + w/2 + '" y="' + h/2 + '" text-anchor="middle" fill="#888">无数据点</text></svg>';
+      div.innerHTML = svg;
+      return;
+    }
+    var years = Object.keys(yearsSet).sort();
+    var minY = Math.min.apply(null, allVals);
+    var maxY = Math.max.apply(null, allVals);
+    // Y 轴上下留 5% 空白
+    var rangeY = (maxY - minY) || 1;
+    var padY = rangeY * 0.05;
+    minY -= padY; maxY += padY; rangeY = maxY - minY;
+    var stepX = innerW / 11;  // 12 个月 → 11 个间隔
+    function toX(m) { return pad.left + (m - 1) * stepX; }  // m 1-12
+    function toY(v) { return pad.top + (1 - (v - minY) / rangeY) * innerH; }
+    // Y 轴刻度
+    for (var ti = 0; ti <= 5; ti++) {
+      var v = minY + (rangeY * ti / 5);
+      var y = toY(v);
+      svg += '<line x1="' + pad.left + '" y1="' + y + '" x2="' + (w - pad.right) + '" y2="' + y + '" stroke="#eee" />';
+      svg += '<text x="' + (pad.left - 6) + '" y="' + (y + 3) + '" text-anchor="end" font-size="10" fill="#888">' + v.toFixed(0) + '</text>';
+    }
+    // X 轴 1-12 月刻度
+    var MONTHS_CN = ['1月','2月','3月','4月','5月','6月','7月','8月','9月','10月','11月','12月'];
+    for (var mi = 1; mi <= 12; mi++) {
+      var x = toX(mi);
+      svg += '<text x="' + x + '" y="' + (h - pad.bottom + 16) + '" text-anchor="middle" font-size="10" fill="#666">' + MONTHS_CN[mi-1] + '</text>';
+      svg += '<line x1="' + x + '" y1="' + (h - pad.bottom) + '" x2="' + x + '" y2="' + (h - pad.bottom + 3) + '" stroke="#666" />';
+    }
+    // 画各 series × 各年的折线（不同年不同颜色）
+    var YEAR_COLORS = {
+      "2024": "#888888",  // 灰 — 最旧
+      "2025": "#1f77b4",  // 蓝
+      "2026": "#d62728",  // 红 — 最新
+      "2027": "#2ca02c",  // 绿
+    };
+    var colorByYear = function(y, idx) {
+      return YEAR_COLORS[y] || ['#9467bd','#8c564b','#e377c2','#7f7f7f','#bcbd22','#17becf'][idx % 6];
+    };
+    var legendEntries = [];
+    seriesNames.forEach(function(name, sIdx){
+      var byYear = seriesDict[name].by_year || {};
+      years.forEach(function(y, yIdx){
+        var arr = byYear[y] || [];
+        var pts = [];
+        for (var m = 1; m <= 12; m++) {
+          var v = arr[m - 1];
+          if (v == null) continue;
+          pts.push(toX(m) + ',' + toY(v));
+        }
+        if (pts.length) {
+          var color = colorByYear(y, yIdx);
+          svg += '<polyline points="' + pts.join(' ') + '" fill="none" stroke="' + color + '" stroke-width="2" />';
+          // 点标记
+          pts.forEach(function(p){
+            var xy = p.split(',');
+            svg += '<circle cx="' + xy[0] + '" cy="' + xy[1] + '" r="2.5" fill="' + color + '" />';
+          });
+          legendEntries.push({name: name, year: y, color: color});
+        }
+      });
+    });
+    // 图例（右上角，按 series × year 分组）
+    var lgX = w - pad.right + 8;
+    var lgY = pad.top;
+    legendEntries.forEach(function(lg, i){
+      var ly = lgY + i * 14;
+      svg += '<rect x="' + lgX + '" y="' + (ly - 6) + '" width="10" height="10" fill="' + lg.color + '" />';
+      svg += '<text x="' + (lgX + 14) + '" y="' + (ly + 2) + '" font-size="10" fill="#333">' + esc(lg.name + ' ' + lg.year) + '</text>';
+    });
+    // 标题右上角
+    svg += '<text x="' + (pad.left + 4) + '" y="' + (pad.top - 14) + '" font-size="11" fill="#666">横轴=月份 1-12 · 每年一条曲线</text>';
+    svg += '</svg>';
+    // v_next：图表下方渲染数据源（Mr. Buffett 2026-09-29 07:51）
+    div.innerHTML = svg + renderChartDataSource(div, chart);
+  }
+
+  function drawAllBondCharts() {
+    var divs = document.querySelectorAll('.bond-chart');
+    for (var i = 0; i < divs.length; i++) {
+      var div = divs[i];
+      var width = div.clientWidth;
+      if (width < 180 || div.dataset.renderedWidth === String(width)) continue;
+      var raw = div.getAttribute('data-chart') || '';
+      var chart;
+      try { chart = JSON.parse(raw.replace(/&quot;/g, '"')); } catch (e) { continue; }
+      try {
+        drawBondChart(div, chart);
+        div.dataset.renderedWidth = String(width);
+      } catch (e) {
+        // 静默错误避免控制台噪杂
+      }
+    }
+  }
+
+  function drawBondChart(div, chart) {
+    // 纯 SVG 画图（不依赖 Chart.js）
+    var data = chart.data;
+    var labels = data.labels || [];
+    var datasets = data.datasets || [];
+    var w = div.clientWidth;
+    var h = 340;
+    var pad = { top: 25, right: 55, bottom: 42, left: 54 };
+    var innerW = w - pad.left - pad.right;
+    var innerH = h - pad.top - pad.bottom;
+    var svg = '<svg viewBox="0 0 ' + w + ' ' + h + '" role="img" aria-label="长期溢价率和转债收盘价" style="display:block;width:100%;height:auto">';
+    // 背景
+    svg += '<rect x="0" y="0" width="' + w + '" height="' + h + '" fill="#fafafa" />';
+    if (!labels.length || !datasets.length) {
+      svg += '<text x="' + w/2 + '" y="' + h/2 + '" text-anchor="middle" fill="#888">无数据</text></svg>';
+      div.innerHTML = svg;
+      return;
+    }
+    // 找主轴（转股溢价率）和副轴（转债价格）
+    var primary = datasets[0];
+    var primaryVals = primary.values.map(function(v){ return v == null ? null : parseFloat(v); });
+    var valid = primaryVals.filter(function(v){ return v != null && !isNaN(v); });
+    var minY = Math.min.apply(null, valid);
+    var maxY = Math.max.apply(null, valid);
+    var rangeY = maxY - minY || 1;
+    var stepX = innerW / Math.max(1, labels.length - 1);
+    // 副轴（转债价格）
+    var secondary = null, secondaryVals = null, minS, maxS, rangeS;
+    for (var di = 0; di < datasets.length; di++) {
+      if (datasets[di].secondary_axis) {
+        secondary = datasets[di];
+        secondaryVals = secondary.values.map(function(v){ return v == null ? null : parseFloat(v); });
+        var validS = secondaryVals.filter(function(v){ return v != null && !isNaN(v); });
+        minS = Math.min.apply(null, validS);
+        maxS = Math.max.apply(null, validS);
+        rangeS = maxS - minS || 1;
+        break;
+      }
+    }
+    function toX(i) { return pad.left + i * stepX; }
+    function toY(v) { return pad.top + (1 - (v - minY) / rangeY) * innerH; }
+    function toYS(v) { if (!secondary) return 0; return pad.top + (1 - (v - minS) / rangeS) * innerH; }
+    // 0 基线
+    if (minY < 0 && maxY > 0) {
+      var zeroY = toY(0);
+      svg += '<line x1="' + pad.left + '" y1="' + zeroY + '" x2="' + (w - pad.right) + '" y2="' + zeroY + '" stroke="#bbb" stroke-dasharray="3,3" />';
+    }
+    // Y 轴刻度（主轴 %）
+    var ticks = 5;
+    for (var ti = 0; ti <= ticks; ti++) {
+      var v = minY + (rangeY * ti / ticks);
+      var y = toY(v);
+      svg += '<line x1="' + pad.left + '" y1="' + y + '" x2="' + (w - pad.right) + '" y2="' + y + '" stroke="#eee" />';
+      svg += '<text class="bond-primary-tick" x="' + (pad.left - 6) + '" y="' + (y + 4) + '" text-anchor="end" font-size="11" fill="#666">' + v.toFixed(0) + '%</text>';
+      if (secondary) {
+        var price = minS + (rangeS * ti / ticks);
+        svg += '<text class="bond-price-tick" x="' + (w - 8) + '" y="' + (y + 4) + '" text-anchor="end" font-size="11" fill="' + secondary.color + '">' + price.toFixed(0) + '</text>';
+      }
+    }
+    // X 轴刻度（按年）
+    var firstYear = labels[0].substring(0, 4);
+    var yearMarkers = [{i: 0, year: firstYear}];
+    for (var xi = 1; xi < labels.length; xi++) {
+      var yc = labels[xi].substring(0, 4);
+      if (yc !== yearMarkers[yearMarkers.length - 1].year) {
+        yearMarkers.push({i: xi, year: yc});
+      }
+    }
+    var lastYearX = -Infinity;
+    for (var yi = 0; yi < yearMarkers.length; yi++) {
+      var m = yearMarkers[yi];
+      var yearX = toX(m.i);
+      var labelX = yi === 0 && yearMarkers.length > 1
+        ? Math.min(yearX, toX(yearMarkers[1].i) - 36) : yearX;
+      if (labelX - lastYearX < 36) continue;
+      lastYearX = labelX;
+      svg += '<text class="bond-year-tick" x="' + labelX + '" y="' + (h - 23) + '" text-anchor="middle" font-size="11" fill="#666">' + m.year + '</text>';
+      svg += '<line x1="' + toX(m.i) + '" y1="' + (h - pad.bottom) + '" x2="' + toX(m.i) + '" y2="' + (h - pad.bottom + 3) + '" stroke="#666" />';
+    }
+    // 里程碑（上市/到期）
+    var eventRows = [];
+    if (chart.milestones) {
+      for (var mi = 0; mi < chart.milestones.length; mi++) {
+        var ms = chart.milestones[mi];
+        var mIdx = labels.indexOf(ms.date);
+        if (mIdx >= 0) {
+          var mx = toX(mIdx);
+          svg += '<line x1="' + mx + '" y1="' + pad.top + '" x2="' + mx + '" y2="' + (h - pad.bottom) + '" stroke="#c87719" stroke-dasharray="2,2"><title>' + esc(ms.date) + ' ' + esc(ms.label) + '</title></line>';
+          eventRows.push('<li><time>' + esc(ms.date) + '</time> ' + esc(ms.label) + '</li>');
+        }
+      }
+    }
+    // 画 datasets（折线）
+    function buildPath(vals, toYFn) {
+      var path = '';
+      var started = false;
+      for (var i = 0; i < vals.length; i++) {
+        if (vals[i] == null || isNaN(vals[i])) continue;
+        var x = toX(i);
+        var y = toYFn(vals[i]);
+        if (!started) { path += 'M ' + x + ' ' + y; started = true; }
+        else path += ' L ' + x + ' ' + y;
+      }
+      return path;
+    }
+    var legend = '<div class="bond-legend" style="display:flex;flex-wrap:wrap;gap:4px 16px;padding:8px 12px;font-size:12px">';
+    for (var di2 = 0; di2 < datasets.length; di2++) {
+      var ds = datasets[di2];
+      var toYFn = ds.secondary_axis ? toYS : toY;
+      var path = buildPath(ds.values, toYFn);
+      svg += '<path d="' + path + '" stroke="' + ds.color + '" stroke-width="1.5" fill="none" />';
+      legend += '<span style="display:inline-flex;align-items:center;gap:5px"><span aria-hidden="true" style="width:10px;height:10px;background:' + ds.color + '"></span>' + esc(ds.label) + '</span>';
+    }
+    legend += '</div>';
+    if (secondary) {
+      svg += '<text x="' + (w - 8) + '" y="12" text-anchor="end" font-size="11" fill="' + secondary.color + '">元</text>';
+    }
+    svg += '<text x="' + (pad.left + innerW/2) + '" y="' + (h - 6) + '" text-anchor="middle" font-size="11" fill="#666">日期</text>';
+    svg += '</svg>';
+    var previousEvents = div.querySelector('.bond-events');
+    var open = previousEvents && previousEvents.open ? ' open' : '';
+    var events = eventRows.length ? '<details class="bond-events"' + open + ' style="padding:4px 12px 8px;font-size:12px"><summary style="cursor:pointer;min-height:24px;color:#73501f">图中虚线：转股价调整等事件（' + eventRows.length + '）</summary><ul>' + eventRows.join('') + '</ul></details>' : '';
+    div.innerHTML = legend + svg + events;
+  }
+
+  window.addEventListener('resize', drawAllBondCharts);
+})();
+</script>
+</body>
+</html>

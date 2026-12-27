@@ -1,0 +1,370 @@
+{
+  "security": {
+    "id": "BRK-B.US",
+    "name": "伯克希尔B",
+    "ticker": "BRK-B.US"
+  },
+  "demo": false,
+  "mode": "first_visit",
+  "window": {
+    "label": "近 30 天研究动态",
+    "currentStart": "2026-08-20T08:30:00+00:00",
+    "currentEnd": "2026-09-19T08:30:00+00:00",
+    "lastViewedAt": null
+  },
+  "summary": {
+    "primaryEventCount": 6,
+    "dataChangeCount": 0,
+    "latestUpdatedAt": "2026-12-23T09:17:36.880579+00:00"
+  },
+  "headerText": "近 30 天研究动态：6 个独立事件 · 0 项数据更新",
+  "latestUpdatedText": "2026-12-23 17:17",
+  "materialSummaries": [],
+  "snapshot": {
+    "available": false,
+    "maxFields": 8,
+    "financial": [],
+    "market": [],
+    "actions": [],
+    "fields": []
+  },
+  "supportingMaterials": [
+    {
+      "id": "filing",
+      "label": "公司原始披露",
+      "count": 3,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "sec:0001193125-26-468549",
+          "date": "11-19",
+          "title": "重大事项披露",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526468549/d197844d8k.htm"
+        },
+        {
+          "eventId": "sec:0001193125-26-452530",
+          "date": "11-09",
+          "title": "重大事项披露",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452530/brka-20261107.htm"
+        },
+        {
+          "eventId": "sec:0001193125-26-452412",
+          "date": "11-09",
+          "title": "季报",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm"
+        }
+      ]
+    },
+    {
+      "id": "echo",
+      "label": "ABC 材料",
+      "count": 3,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "local:伯克希尔B_月报_2026年10月.pdf",
+          "date": "11-02",
+          "title": "伯克希尔B 2026年10月跟踪月报",
+          "sourceUrl": "伯克希尔B_月报_2026年10月.pdf"
+        },
+        {
+          "eventId": "local:伯克希尔B_月报_2026年9月.pdf",
+          "date": "10-12",
+          "title": "伯克希尔B 2026年9月跟踪月报",
+          "sourceUrl": "伯克希尔B_月报_2026年9月.pdf"
+        },
+        {
+          "eventId": "local:伯克希尔B_月报_2026年7月.pdf",
+          "date": "09-21",
+          "title": "伯克希尔B 2026年7月跟踪月报",
+          "sourceUrl": "伯克希尔B_月报_2026年7月.pdf"
+        }
+      ]
+    }
+  ],
+  "supportingTotal": 6,
+  "excludedMarketTrading": [],
+  "dataUpdates": [],
+  "dataUpdatesHidden": 0,
+  "hotTopics": [],
+  "sourceFilters": [
+    {
+      "id": "all",
+      "name": "全部",
+      "count": 6
+    },
+    {
+      "id": "filing",
+      "name": "公司公告",
+      "count": 3
+    },
+    {
+      "id": "echo",
+      "name": "ABC",
+      "count": 3
+    }
+  ],
+  "timeline": [
+    {
+      "eventId": "sec:0001193125-26-468549",
+      "clusterId": "sec:0001193125-26-468549",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "SEC EDGAR·公告",
+      "title": "重大事项披露",
+      "originalTitle": "[SEC 8-K] 重大事项披露",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-19",
+      "publishedAt": "2026-11-19T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.880542+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.880542+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526468549/d197844d8k.htm",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "sec:0001193125-26-452530",
+      "clusterId": "sec:0001193125-26-452530",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "SEC EDGAR·公告",
+      "title": "重大事项披露",
+      "originalTitle": "[SEC 8-K] 重大事项披露",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-09",
+      "publishedAt": "2026-11-09T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.880566+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.880566+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452530/brka-20261107.htm",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "sec:0001193125-26-452412",
+      "clusterId": "sec:0001193125-26-452412",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "SEC EDGAR·公告",
+      "title": "季报",
+      "originalTitle": "[SEC 10-Q] 季报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-09",
+      "publishedAt": "2026-11-09T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.880579+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.880579+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "financial_results"
+      ],
+      "topics": [
+        {
+          "id": "financial_results",
+          "name": "业绩披露"
+        }
+      ]
+    },
+    {
+      "eventId": "local:伯克希尔B_月报_2026年10月.pdf",
+      "clusterId": "cluster:伯克希尔B_月报_2026年10月.pdf",
+      "isNew": false,
+      "sourceType": "echo",
+      "sourceLabel": "ABC",
+      "sourceName": "ABC 月报",
+      "title": "伯克希尔B 2026年10月跟踪月报",
+      "originalTitle": "伯克希尔B 2026年10月跟踪月报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-02",
+      "publishedAt": "2026-11-02T10:33:34.334292+00:00",
+      "availableAt": "2026-11-02T10:33:34.334292+00:00",
+      "ingestedAt": "2026-11-02T10:33:34.334292+00:00",
+      "lateIngest": false,
+      "sourceUrl": "伯克希尔B_月报_2026年10月.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:伯克希尔B_月报_2026年9月.pdf",
+      "clusterId": "cluster:伯克希尔B_月报_2026年9月.pdf",
+      "isNew": false,
+      "sourceType": "echo",
+      "sourceLabel": "ABC",
+      "sourceName": "ABC 月报",
+      "title": "伯克希尔B 2026年9月跟踪月报",
+      "originalTitle": "伯克希尔B 2026年9月跟踪月报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "10-12",
+      "publishedAt": "2026-10-11T22:53:16.837751+00:00",
+      "availableAt": "2026-10-11T22:53:16.837751+00:00",
+      "ingestedAt": "2026-10-11T22:53:16.837751+00:00",
+      "lateIngest": false,
+      "sourceUrl": "伯克希尔B_月报_2026年9月.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:伯克希尔B_月报_2026年7月.pdf",
+      "clusterId": "cluster:伯克希尔B_月报_2026年7月.pdf",
+      "isNew": false,
+      "sourceType": "echo",
+      "sourceLabel": "ABC",
+      "sourceName": "ABC 月报",
+      "title": "伯克希尔B 2026年7月跟踪月报",
+      "originalTitle": "伯克希尔B 2026年7月跟踪月报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "09-21",
+      "publishedAt": "2026-09-21T12:36:16.360457+00:00",
+      "availableAt": "2026-09-21T12:36:16.360457+00:00",
+      "ingestedAt": "2026-09-21T12:36:16.360457+00:00",
+      "lateIngest": false,
+      "sourceUrl": "伯克希尔B_月报_2026年7月.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    }
+  ],
+  "newBoundaryIndex": null,
+  "importantUpdates": [
+    {
+      "eventId": "sec:0001193125-26-468549",
+      "title": "重大事项披露",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526468549/d197844d8k.htm",
+      "sourceLabel": "公司公告",
+      "sourceName": "SEC EDGAR·公告",
+      "date": "11-19"
+    },
+    {
+      "eventId": "sec:0001193125-26-452530",
+      "title": "重大事项披露",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452530/brka-20261107.htm",
+      "sourceLabel": "公司公告",
+      "sourceName": "SEC EDGAR·公告",
+      "date": "11-09"
+    },
+    {
+      "eventId": "sec:0001193125-26-452412",
+      "title": "季报",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm",
+      "sourceLabel": "公司公告",
+      "sourceName": "SEC EDGAR·公告",
+      "date": "11-09"
+    }
+  ],
+  "recentReports": [],
+  "topicNames": {
+    "financial_results": "业绩披露",
+    "buyback_dividend": "回购与分红",
+    "governance": "公司治理",
+    "equity_incentive": "股权激励与员工持股",
+    "capital_operations": "融资与资本运作",
+    "operations": "经营进展",
+    "regulation_litigation": "监管与诉讼",
+    "management_communication": "管理层沟通"
+  },
+  "sourceNames": {
+    "filing": "公司公告",
+    "financial": "财报",
+    "call": "业绩会",
+    "echo": "ABC",
+    "report": "研报",
+    "news": "新闻",
+    "repost": "转载"
+  },
+  "filters": {
+    "topic": null,
+    "source": null
+  },
+  "icp": {
+    "title": "公司 ICP",
+    "subtitle": "信息与事实画像",
+    "subtitleEn": "Company Information & Context Profile",
+    "sections": [
+      {
+        "id": "icp-overview",
+        "no": 1,
+        "kind": "overview",
+        "title": "公司与披露概览",
+        "facts": [
+          {
+            "k": "证券",
+            "v": "BRK-B.US 伯克希尔B"
+          },
+          {
+            "k": "市场",
+            "v": "美股"
+          },
+          {
+            "k": "本窗口",
+            "v": "6 个独立事件 · 0 项数据更新"
+          },
+          {
+            "k": "最近更新",
+            "v": "2026-12-23 17:17"
+          }
+        ],
+        "boundary": [
+          "本页仅按公司公告与定期报告披露的事实进行组织，不含评级、目标价、买卖建议、收益预测、护城河判断、资本配置判断或“1 美元测试”结论。",
+          "未披露的字段仅显示「公司未单独披露」，不做推断。"
+        ]
+      },
+      {
+        "id": "icp-timeline",
+        "no": 2,
+        "kind": "timeline",
+        "title": "动态事实记录"
+      }
+    ],
+    "toc": [
+      {
+        "id": "icp-overview",
+        "no": 1,
+        "label": "公司与披露概览"
+      },
+      {
+        "id": "icp-timeline",
+        "no": 2,
+        "label": "动态事实记录"
+      }
+    ]
+  }
+}

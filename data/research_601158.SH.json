@@ -1,0 +1,3723 @@
+{
+  "security": {
+    "id": "601158.SH",
+    "name": "重庆水务",
+    "ticker": "601158.SH"
+  },
+  "demo": false,
+  "mode": "first_visit",
+  "window": {
+    "label": "近 30 天研究动态",
+    "currentStart": "2026-08-20T08:30:00+00:00",
+    "currentEnd": "2026-09-19T08:30:00+00:00",
+    "lastViewedAt": null
+  },
+  "summary": {
+    "primaryEventCount": 34,
+    "dataChangeCount": 2,
+    "latestUpdatedAt": "2026-12-23T09:17:36.844322+00:00"
+  },
+  "headerText": "近 30 天研究动态：34 个独立事件 · 2 项数据更新",
+  "latestUpdatedText": "2026-12-23 17:17",
+  "materialSummaries": [
+    {
+      "text": "2026 H1 财报已披露：营业收入 36.312 亿元，上年同期 35.7618 亿元 · 同比 +3%；基本每股收益 0.10 元，上年同期 0.1 元 · 同比 +0.1%。",
+      "eventId": "local:重庆水务_601158_2026年半年度报告.pdf",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-31/1225534788.PDF"
+    },
+    {
+      "text": "公司披露投资者活动 / 业绩说明会材料（2026-12-01）。",
+      "eventId": "em:AN202612011832255533",
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601158/AN202612011832255533.html"
+    },
+    {
+      "text": "公司披露董事会 / 股东大会相关治理文件。",
+      "eventId": "em:AN202612141832696435",
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601158/AN202612141832696435.html"
+    }
+  ],
+  "snapshot": {
+    "available": true,
+    "maxFields": 8,
+    "financial": [
+      {
+        "fieldId": "revenue",
+        "label": "营业收入",
+        "value": "36.312 亿元",
+        "period": "2026 H1",
+        "asOf": null,
+        "source": "公司定期报告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      }
+    ],
+    "market": [],
+    "actions": [
+      {
+        "fieldId": "dividend",
+        "label": "最近现金分红",
+        "value": "重庆水务 分红公告：2025年度 每股 0.101 元/股",
+        "period": null,
+        "asOf": "2026-06-11",
+        "source": "公司公告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      }
+    ],
+    "fields": [
+      {
+        "fieldId": "revenue",
+        "label": "营业收入",
+        "value": "36.312 亿元",
+        "period": "2026 H1",
+        "asOf": null,
+        "source": "公司定期报告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      },
+      {
+        "fieldId": "dividend",
+        "label": "最近现金分红",
+        "value": "重庆水务 分红公告：2025年度 每股 0.101 元/股",
+        "period": null,
+        "asOf": "2026-06-11",
+        "source": "公司公告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      }
+    ]
+  },
+  "supportingMaterials": [
+    {
+      "id": "filing",
+      "label": "公司原始披露",
+      "count": 15,
+      "moreCount": 12,
+      "items": [
+        {
+          "eventId": "em:AN202612141832696057",
+          "date": "12-15",
+          "title": "董事会会议决议公告",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/601158/AN202612141832696057.html"
+        },
+        {
+          "eventId": "em:AN202612141832696435",
+          "date": "12-15",
+          "title": "重庆水务2026年第六次临时股东会会议资料",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/601158/AN202612141832696435.html"
+        },
+        {
+          "eventId": "em:AN202612141832696056",
+          "date": "12-15",
+          "title": "重庆水务关于收购污水处理项目暨关联交易",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/601158/AN202612141832696056.html"
+        }
+      ]
+    },
+    {
+      "id": "financial",
+      "label": "定期报告",
+      "count": 1,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "local:重庆水务_601158_2026年半年度报告.pdf",
+          "date": "09-21",
+          "title": "半年度报告披露",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-31/1225534788.PDF"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "label": "相关报道",
+      "count": 15,
+      "moreCount": 12,
+      "items": [
+        {
+          "eventId": "emnews:202612143955000980",
+          "date": "12-15",
+          "title": "12月14日中证投资资讯",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612143955000980.html"
+        },
+        {
+          "eventId": "emnews:202612143954952587",
+          "date": "12-15",
+          "title": "公司所属公司拟以562827994.95元收购重庆水务环境控股集团有限公司污水处理项目资产及债权债务",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612143954952587.html"
+        },
+        {
+          "eventId": "emnews:202612143954919898",
+          "date": "12-15",
+          "title": "重庆水务力争2030年全面进入全国水务行业第一梯队",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612143954919898.html"
+        }
+      ]
+    },
+    {
+      "id": "echo",
+      "label": "ABC 材料",
+      "count": 4,
+      "moreCount": 1,
+      "items": [
+        {
+          "eventId": "local:重庆水务_月报_专题_重庆水务的管网，谁来买单？.html",
+          "date": "11-05",
+          "title": "管网投资的资本承担与股东回报",
+          "sourceUrl": "重庆水务_月报_专题_重庆水务的管网，谁来买单？.html"
+        },
+        {
+          "eventId": "local:重庆水务_月报_2026年10月.pdf",
+          "date": "10-30",
+          "title": "重庆水务 2026年10月跟踪月报",
+          "sourceUrl": "重庆水务_月报_2026年10月.pdf"
+        },
+        {
+          "eventId": "local:重庆水务_月报_2026年9月.pdf",
+          "date": "10-12",
+          "title": "重庆水务 2026年9月跟踪月报",
+          "sourceUrl": "重庆水务_月报_2026年9月.pdf"
+        }
+      ]
+    }
+  ],
+  "supportingTotal": 35,
+  "excludedMarketTrading": [
+    "emnews:202612233961711486",
+    "emnews:202612223960663598",
+    "emnews:202612193959546186",
+    "emnews:202612183958424462",
+    "emnews:202612173957383864",
+    "emnews:202612163956249838",
+    "emnews:202612153955214355",
+    "emnews:202612123954096482",
+    "emnews:202612113952818041",
+    "emnews:202612103951710336",
+    "emnews:202612093950591492",
+    "emnews:202612083949411654",
+    "emnews:202612053948229210",
+    "emnews:202612043947045745",
+    "emnews:202612033945885269",
+    "emnews:202612023944805916",
+    "emnews:202612013943568135",
+    "emnews:202611283942186981",
+    "emnews:202611273941141878",
+    "emnews:202611263940150858",
+    "emnews:202611253939026559",
+    "emnews:202611243937883040",
+    "emnews:202611213936707623",
+    "emnews:202611203935490370",
+    "emnews:202611193934540577",
+    "emnews:202611183933365770",
+    "emnews:202611173932282145",
+    "emnews:202611143931278971",
+    "emnews:202611133930198567",
+    "emnews:202611123928887183",
+    "emnews:202611113927899842",
+    "emnews:202611103926819630"
+  ],
+  "dataUpdates": [
+    {
+      "metricId": "revenue",
+      "metricName": "营业收入",
+      "periodLabel": "2026 H1",
+      "valueText": "36.312 亿元",
+      "comparisonText": "上年同期 35.7618 亿元 · 同比 +3%",
+      "publishedAt": "2026-09-21T12:36:17.086459+00:00",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-31/1225534788.PDF",
+      "sourceDocumentId": "local:重庆水务_601158_2026年半年度报告.pdf"
+    },
+    {
+      "metricId": "eps",
+      "metricName": "基本每股收益",
+      "periodLabel": "2026 H1",
+      "valueText": "0.10 元",
+      "comparisonText": "上年同期 0.1 元 · 同比 +0.1%",
+      "publishedAt": "2026-09-21T12:36:17.086459+00:00",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-31/1225534788.PDF",
+      "sourceDocumentId": "local:重庆水务_601158_2026年半年度报告.pdf"
+    }
+  ],
+  "dataUpdatesHidden": 0,
+  "hotTopics": [
+    {
+      "id": "capital_operations",
+      "name": "融资与资本运作",
+      "eventCount": 9,
+      "sourceCount": 2,
+      "rangeStart": "2026-11-23",
+      "rangeEnd": "2026-12-15",
+      "status": null,
+      "detail": "9 事件 · 2 来源 · 11-23 ~ 12-15"
+    },
+    {
+      "id": "governance",
+      "name": "公司治理",
+      "eventCount": 8,
+      "sourceCount": 2,
+      "rangeStart": "2026-11-15",
+      "rangeEnd": "2026-12-15",
+      "status": null,
+      "detail": "8 事件 · 2 来源 · 11-15 ~ 12-15"
+    }
+  ],
+  "sourceFilters": [
+    {
+      "id": "all",
+      "name": "全部",
+      "count": 34
+    },
+    {
+      "id": "filing",
+      "name": "公司公告",
+      "count": 14
+    },
+    {
+      "id": "financial",
+      "name": "财报",
+      "count": 1
+    },
+    {
+      "id": "news",
+      "name": "新闻",
+      "count": 15
+    },
+    {
+      "id": "echo",
+      "name": "ABC",
+      "count": 4
+    }
+  ],
+  "timeline": [
+    {
+      "eventId": "em:AN202612141832696435",
+      "clusterId": "em:AN202612141832696435",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "重庆水务2026年第六次临时股东会会议资料",
+      "originalTitle": "[股东大会资料] 重庆水务:重庆水务2026年第六次临时股东会会议资料",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-15T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.844130+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.844130+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601158/AN202612141832696435.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202612141832696057",
+      "clusterId": "em:AN202612141832696057",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "董事会会议决议公告",
+      "originalTitle": "[董事会决议公告] 重庆水务:重庆水务第六届董事会第三十五次会议决议公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-15T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.844162+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.844162+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601158/AN202612141832696057.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202612141832696056",
+      "clusterId": "em:AN202612141832696056",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "重庆水务关于收购污水处理项目暨关联交易",
+      "originalTitle": "[收购出售资产/股权] 重庆水务:重庆水务关于收购污水处理项目暨关联交易的公告",
+      "summary": "公司披露融资或资本运作相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-15T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.844176+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.844176+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601158/AN202612141832696056.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "capital_operations"
+      ],
+      "topics": [
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202612141832696052",
+      "clusterId": "em:AN202612141832696052",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "重庆水务关于召开2026年第六次临时股东会的",
+      "originalTitle": "[召开股东大会通知] 重庆水务:重庆水务关于召开2026年第六次临时股东会的通知",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-15T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.844188+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.844188+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601158/AN202612141832696052.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202612141832696051",
+      "clusterId": "em:AN202612141832696051",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "长寿污水处理厂三期扩建工程项目所涉及的相关资产和负债市场价值评估项目资产评估报告(重庆汇丰评报字(2026)第55251号)",
+      "originalTitle": "[其他] 重庆水务:长寿污水处理厂三期扩建工程项目所涉及的相关资产和负债市场价值评估项目资产评估报告(重庆汇丰评报字(2026)第55251号)",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-15T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.844200+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.844200+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601158/AN202612141832696051.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612141832696054",
+      "clusterId": "em:AN202612141832696054",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "重庆水务集团股份有限公司“十五五”战略发展规划(纲要)",
+      "originalTitle": "[其他] 重庆水务:重庆水务集团股份有限公司“十五五”战略发展规划(纲要)",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-15T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.844213+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.844213+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601158/AN202612141832696054.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612141832696055",
+      "clusterId": "em:AN202612141832696055",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "西永污水处理厂三期扩建工程项目所涉及的相关资产和负债市场价值评估项目资产评估报告(重坤元评【2026】160号)",
+      "originalTitle": "[其他] 重庆水务:西永污水处理厂三期扩建工程项目所涉及的相关资产和负债市场价值评估项目资产评估报告(重坤元评【2026】160号)",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-15T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.844225+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.844225+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601158/AN202612141832696055.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612141832696053",
+      "clusterId": "em:AN202612141832696053",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "酉阳污水处理厂二期扩建工程涉及的全部资产和负债市场价值评估项目资产评估报告(鹏翔评报字【2026】第4002号)",
+      "originalTitle": "[其他] 重庆水务:酉阳污水处理厂二期扩建工程涉及的全部资产和负债市场价值评估项目资产评估报告(鹏翔评报字【2026】第4002号)",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-15T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.844240+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.844240+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601158/AN202612141832696053.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612141832696050",
+      "clusterId": "em:AN202612141832696050",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "李家沱污水处理厂三期扩建工程涉及的全部资产和负债的市场价值评估项目资产评估报告(鹏翔评报字【2026】第4001号)",
+      "originalTitle": "[其他] 重庆水务:李家沱污水处理厂三期扩建工程涉及的全部资产和负债的市场价值评估项目资产评估报告(鹏翔评报字【2026】第4001号)",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-15T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.844252+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.844252+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601158/AN202612141832696050.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612143955000980",
+      "clusterId": "emnews:202612143955000980",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "12月14日中证投资资讯",
+      "originalTitle": "【中证快报】12月14日中证投资资讯",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-14T22:38:03+00:00",
+      "availableAt": "2026-12-23T09:17:36.843507+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.843507+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612143955000980.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612143954952587",
+      "clusterId": "emnews:202612143954952587",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "公司所属公司拟以562827994.95元收购重庆水务环境控股集团有限公司污水处理项目资产及债权债务",
+      "originalTitle": "重庆水务：公司所属公司拟以562827994.95元收购重庆水务环境控股集团有限公司污水处理项目资产及债权债务",
+      "summary": "公司披露融资或资本运作相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-14T21:15:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.843519+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.843519+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612143954952587.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "capital_operations"
+      ],
+      "topics": [
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612143954919898",
+      "clusterId": "emnews:202612143954919898",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "重庆水务力争2030年全面进入全国水务行业第一梯队",
+      "originalTitle": "重庆水务力争2030年全面进入全国水务行业第一梯队",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-14T20:47:46+00:00",
+      "availableAt": "2026-12-23T09:17:36.843531+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.843531+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612143954919898.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612143954920598",
+      "clusterId": "emnews:202612143954920598",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "璞泰来拟合计105.8亿元投建多个锂电材料项目丨公告精选",
+      "originalTitle": "璞泰来拟合计105.8亿元投建多个锂电材料项目丨公告精选",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-14T20:47:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.843544+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.843544+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612143954920598.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612143954887229",
+      "clusterId": "emnews:202612143954887229",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "巩固区域市场优势 重庆水务拟5.6亿元收购四个污水处理项目",
+      "originalTitle": "巩固区域市场优势 重庆水务拟5.6亿元收购四个污水处理项目",
+      "summary": "公司披露融资或资本运作相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-14T20:06:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.843555+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.843555+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612143954887229.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "capital_operations"
+      ],
+      "topics": [
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612143954860224",
+      "clusterId": "emnews:202612143954860224",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "重庆水务所属公司拟以5.63亿元收购四个污水处理项目，公司称交易整体风险可控",
+      "originalTitle": "重庆水务所属公司拟以5.63亿元收购四个污水处理项目，公司称交易整体风险可控",
+      "summary": "公司披露融资或资本运作相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-14T19:20:46+00:00",
+      "availableAt": "2026-12-23T09:17:36.843571+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.843571+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612143954860224.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "capital_operations"
+      ],
+      "topics": [
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612143954837580",
+      "clusterId": "emnews:202612143954837580",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "晚间公告丨12月14日这些公告有看头",
+      "originalTitle": "晚间公告丨12月14日这些公告有看头",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-14T18:51:09+00:00",
+      "availableAt": "2026-12-23T09:17:36.843583+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.843583+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612143954837580.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612143954759353",
+      "clusterId": "emnews:202612143954759353",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "拟5.63亿元收购污水处理项目",
+      "originalTitle": "重庆水务：拟5.63亿元收购污水处理项目",
+      "summary": "公司披露融资或资本运作相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-14T17:17:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.843594+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.843594+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612143954759353.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "capital_operations"
+      ],
+      "topics": [
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612143954728371",
+      "clusterId": "emnews:202612143954728371",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "拟5.63亿元收购四个污水处理项目资产",
+      "originalTitle": "重庆水务：拟5.63亿元收购四个污水处理项目资产",
+      "summary": "公司披露融资或资本运作相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-14T16:49:15+00:00",
+      "availableAt": "2026-12-23T09:17:36.843606+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.843606+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612143954728371.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "capital_operations"
+      ],
+      "topics": [
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612143954734937",
+      "clusterId": "emnews:202612143954734937",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "拟收购污水处理项目",
+      "originalTitle": "重庆水务：拟收购污水处理项目",
+      "summary": "公司披露融资或资本运作相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-14T16:48:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.843619+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.843619+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612143954734937.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "capital_operations"
+      ],
+      "topics": [
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202612011832255533",
+      "clusterId": "em:AN202612011832255533",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "2026年11月投资者调研报告",
+      "originalTitle": "[调研活动] 重庆水务:2026年11月投资者调研报告",
+      "summary": "公司披露业绩说明会活动记录。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-01",
+      "publishedAt": "2026-12-01T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.844265+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.844265+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601158/AN202612011832255533.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "management_communication"
+      ],
+      "topics": [
+        {
+          "id": "management_communication",
+          "name": "管理层沟通"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202611301832210522",
+      "clusterId": "em:AN202611301832210522",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "董事会会议决议公告",
+      "originalTitle": "[董事会决议公告] 重庆水务:重庆水务第六届董事会第三十四次会议决议公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-01",
+      "publishedAt": "2026-12-01T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.844277+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.844277+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601158/AN202611301832210522.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202611303943042921",
+      "clusterId": "emnews:202611303943042921",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "董事会会议决议公告",
+      "originalTitle": "重庆水务：第六届董事会第三十四次会议决议公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-01",
+      "publishedAt": "2026-11-30T19:19:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.843766+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.843766+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611303943042921.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202611231831960687",
+      "clusterId": "em:AN202611231831960687",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "重庆水务关于使用闲置募集资金进行现金管理到期赎回",
+      "originalTitle": "[投资理财] 重庆水务:重庆水务关于使用闲置募集资金进行现金管理到期赎回的公告",
+      "summary": "公司披露融资或资本运作相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-24",
+      "publishedAt": "2026-11-24T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.844296+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.844296+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601158/AN202611231831960687.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "capital_operations"
+      ],
+      "topics": [
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202611233937472912",
+      "clusterId": "emnews:202611233937472912",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "使用闲置募集资金进行现金管理到期赎回",
+      "originalTitle": "重庆水务：关于使用闲置募集资金进行现金管理到期赎回的公告",
+      "summary": "公司披露融资或资本运作相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-24",
+      "publishedAt": "2026-11-23T19:18:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.843852+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.843852+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611233937472912.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "capital_operations"
+      ],
+      "topics": [
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202611161831756347",
+      "clusterId": "em:AN202611161831756347",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "董事会会议决议公告",
+      "originalTitle": "[股东大会决议公告] 重庆水务:重庆水务2026年第五次临时股东会决议公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-17",
+      "publishedAt": "2026-11-17T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.844309+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.844309+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601158/AN202611161831756347.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202611161831756345",
+      "clusterId": "em:AN202611161831756345",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "重庆水务2026年第五次临时股东会法律意见书",
+      "originalTitle": "[法律意见书] 重庆水务:重庆水务2026年第五次临时股东会法律意见书",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-17",
+      "publishedAt": "2026-11-17T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.844322+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.844322+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601158/AN202611161831756345.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611163932009883",
+      "clusterId": "emnews:202611163932009883",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "董事会会议决议公告",
+      "originalTitle": "重庆水务：2026年第五次临时股东会决议公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-17",
+      "publishedAt": "2026-11-16T19:59:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.843925+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.843925+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611163932009883.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202611153931439676",
+      "clusterId": "emnews:202611153931439676",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "临时股东大会通知",
+      "originalTitle": "重庆水务：将于2026年11月16日召开2026年第五次临时股东大会",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-16",
+      "publishedAt": "2026-11-15T16:02:24+00:00",
+      "availableAt": "2026-12-23T09:17:36.843939+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.843939+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://stock.eastmoney.com/a/202611153931439676.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202611113927718233",
+      "clusterId": "emnews:202611113927718233",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "怎么修建，资金在哪，谁来养护",
+      "originalTitle": "5万亿元地下管网更新：怎么修建，资金在哪，谁来养护",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-11",
+      "publishedAt": "2026-11-11T07:08:20+00:00",
+      "availableAt": "2026-12-23T09:17:36.844101+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.844101+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611113927718233.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:重庆水务_月报_专题_重庆水务的管网，谁来买单？.html",
+      "clusterId": "cluster:重庆水务_月报_专题_重庆水务的管网，谁来买单？.html",
+      "isNew": false,
+      "sourceType": "echo",
+      "sourceLabel": "ABC",
+      "sourceName": "ABC 月报",
+      "title": "管网投资的资本承担与股东回报",
+      "originalTitle": "调查专题 · 重庆水务：管网投资的资本承担与股东回报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-05",
+      "publishedAt": "2026-11-05T04:22:13.285043+00:00",
+      "availableAt": "2026-11-05T04:22:13.285043+00:00",
+      "ingestedAt": "2026-11-05T04:22:13.285043+00:00",
+      "lateIngest": false,
+      "sourceUrl": "重庆水务_月报_专题_重庆水务的管网，谁来买单？.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:重庆水务_月报_2026年10月.pdf",
+      "clusterId": "cluster:重庆水务_月报_2026年10月.pdf",
+      "isNew": false,
+      "sourceType": "echo",
+      "sourceLabel": "ABC",
+      "sourceName": "ABC 月报",
+      "title": "重庆水务 2026年10月跟踪月报",
+      "originalTitle": "重庆水务 2026年10月跟踪月报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "10-30",
+      "publishedAt": "2026-10-30T10:42:04.426254+00:00",
+      "availableAt": "2026-10-30T10:42:04.426254+00:00",
+      "ingestedAt": "2026-10-30T10:42:04.426254+00:00",
+      "lateIngest": false,
+      "sourceUrl": "重庆水务_月报_2026年10月.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:重庆水务_月报_2026年9月.pdf",
+      "clusterId": "cluster:重庆水务_月报_2026年9月.pdf",
+      "isNew": false,
+      "sourceType": "echo",
+      "sourceLabel": "ABC",
+      "sourceName": "ABC 月报",
+      "title": "重庆水务 2026年9月跟踪月报",
+      "originalTitle": "重庆水务 2026年9月跟踪月报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "10-12",
+      "publishedAt": "2026-10-11T22:53:13.154744+00:00",
+      "availableAt": "2026-10-11T22:53:13.154744+00:00",
+      "ingestedAt": "2026-10-11T22:53:13.154744+00:00",
+      "lateIngest": false,
+      "sourceUrl": "重庆水务_月报_2026年9月.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:重庆水务_月报_2026年8月.pdf",
+      "clusterId": "cluster:重庆水务_月报_2026年8月.pdf",
+      "isNew": false,
+      "sourceType": "echo",
+      "sourceLabel": "ABC",
+      "sourceName": "ABC 月报",
+      "title": "重庆水务 2026年8月跟踪月报",
+      "originalTitle": "重庆水务 2026年8月跟踪月报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "09-21",
+      "publishedAt": "2026-09-21T12:36:17.087460+00:00",
+      "availableAt": "2026-09-21T12:36:17.087460+00:00",
+      "ingestedAt": "2026-09-21T12:36:17.087460+00:00",
+      "lateIngest": false,
+      "sourceUrl": "重庆水务_月报_2026年8月.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:重庆水务_601158_2026年半年度报告.pdf",
+      "clusterId": "cluster:重庆水务_601158_2026年半年度报告.pdf",
+      "isNew": false,
+      "sourceType": "financial",
+      "sourceLabel": "财报",
+      "sourceName": "定期报告（本地归档）",
+      "title": "半年度报告披露",
+      "originalTitle": "重庆水务 2026年半年度报告",
+      "summary": "2026 H1 财报已披露：营业收入 36.312 亿元，上年同期 35.7618 亿元 · 同比 +3%；基本每股收益 0.10 元，上年同期 0.1 元 · 同比 +0.1%。",
+      "summaryPeriod": "2026 H1",
+      "body": "",
+      "date": "09-21",
+      "publishedAt": "2026-09-21T12:36:17.086459+00:00",
+      "availableAt": "2026-09-21T12:36:17.086459+00:00",
+      "ingestedAt": "2026-09-21T12:36:17.086459+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-31/1225534788.PDF",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "financial_results"
+      ],
+      "topics": [
+        {
+          "id": "financial_results",
+          "name": "业绩披露"
+        }
+      ]
+    }
+  ],
+  "newBoundaryIndex": null,
+  "importantUpdates": [
+    {
+      "eventId": "em:AN202612141832696056",
+      "title": "重庆水务关于收购污水处理项目暨关联交易",
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601158/AN202612141832696056.html",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "date": "12-15"
+    },
+    {
+      "eventId": "local:重庆水务_601158_2026年半年度报告.pdf",
+      "title": "半年度报告披露",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-31/1225534788.PDF",
+      "sourceLabel": "财报",
+      "sourceName": "定期报告（本地归档）",
+      "date": "09-21"
+    }
+  ],
+  "recentReports": [],
+  "topicNames": {
+    "financial_results": "业绩披露",
+    "buyback_dividend": "回购与分红",
+    "governance": "公司治理",
+    "equity_incentive": "股权激励与员工持股",
+    "capital_operations": "融资与资本运作",
+    "operations": "经营进展",
+    "regulation_litigation": "监管与诉讼",
+    "management_communication": "管理层沟通"
+  },
+  "sourceNames": {
+    "filing": "公司公告",
+    "financial": "财报",
+    "call": "业绩会",
+    "echo": "ABC",
+    "report": "研报",
+    "news": "新闻",
+    "repost": "转载"
+  },
+  "filters": {
+    "topic": null,
+    "source": null
+  },
+  "icp": {
+    "title": "公司 ICP",
+    "subtitle": "信息与事实画像",
+    "subtitleEn": "Company Information & Context Profile",
+    "sections": [
+      {
+        "id": "icp-overview",
+        "no": 1,
+        "kind": "overview",
+        "title": "公司与披露概览",
+        "facts": [
+          {
+            "k": "证券",
+            "v": "601158.SH 重庆水务"
+          },
+          {
+            "k": "市场",
+            "v": "A股"
+          },
+          {
+            "k": "最新报告期",
+            "v": "2026 H1"
+          },
+          {
+            "k": "本窗口",
+            "v": "34 个独立事件 · 2 项数据更新"
+          },
+          {
+            "k": "最近更新",
+            "v": "2026-12-23 17:17"
+          }
+        ],
+        "boundary": [
+          "本页仅按公司公告与定期报告披露的事实进行组织，不含评级、目标价、买卖建议、收益预测、护城河判断、资本配置判断或“1 美元测试”结论。",
+          "未披露的字段仅显示「公司未单独披露」，不做推断。"
+        ]
+      },
+      {
+        "id": "icp-business-objects",
+        "no": 2,
+        "kind": "business_objects",
+        "title": "关键业务对象",
+        "objects": [
+          {
+            "object_id": "PLANT-LEVEL",
+            "label": "水厂分布（按类型 × 服务区）",
+            "source": "重庆水务 · 年报业务回顾章节",
+            "fields": [
+              {
+                "field_id": "total_plants",
+                "label": "水厂总数",
+                "value": 23,
+                "unit": "座"
+              },
+              {
+                "field_id": "plant_0_重庆渝水环保科技_污泥_",
+                "label": "重庆渝水环保科技（污泥）（污泥处理）",
+                "value": "1500 千吨/日",
+                "client": "重庆中心城区",
+                "source_type": "污泥处置",
+                "city": "重庆 · 主城",
+                "kind": "污泥处理"
+              },
+              {
+                "field_id": "plant_1_主城其他污水处理集群",
+                "label": "主城其他污水处理集群（污水处理）",
+                "value": "1200 千吨/日",
+                "client": "主城 9 区",
+                "source_type": "市政污水",
+                "city": "主城 9 区",
+                "kind": "污水处理"
+              },
+              {
+                "field_id": "plant_2_鸡冠石污水处理厂",
+                "label": "鸡冠石污水处理厂（污水处理）",
+                "value": "800 千吨/日",
+                "client": "主城 9 区",
+                "source_type": "市政污水",
+                "city": "南岸",
+                "kind": "污水处理"
+              },
+              {
+                "field_id": "plant_3_中法唐家沱污水处理厂_合营_",
+                "label": "中法唐家沱污水处理厂（合营）（污水处理）",
+                "value": "600 千吨/日",
+                "client": "主城 9 区",
+                "source_type": "市政污水",
+                "city": "江北",
+                "kind": "污水处理"
+              },
+              {
+                "field_id": "plant_4_重庆珞渝环保科技_污泥_",
+                "label": "重庆珞渝环保科技（污泥）（污泥处理）",
+                "value": "600 千吨/日",
+                "client": "重庆 + 四川",
+                "source_type": "污泥处置",
+                "city": "重庆",
+                "kind": "污泥处理"
+              },
+              {
+                "field_id": "plant_5_丰收坝水厂",
+                "label": "丰收坝水厂（供水）",
+                "value": "500 千吨/日",
+                "client": "江北区 · 北碚区",
+                "source_type": "嘉陵江原水",
+                "city": "江北",
+                "kind": "供水"
+              },
+              {
+                "field_id": "plant_6_昆明渝润水务",
+                "label": "昆明渝润水务（污水处理）",
+                "value": "465 千吨/日",
+                "client": "滇池流域",
+                "source_type": "市政污水",
+                "city": "昆明",
+                "kind": "污水处理"
+              },
+              {
+                "field_id": "plant_7_红工水厂",
+                "label": "红工水厂（供水）",
+                "value": "400 千吨/日",
+                "client": "沙坪坝区 · 九龙坡区",
+                "source_type": "嘉陵江原水",
+                "city": "沙坪坝",
+                "kind": "供水"
+              },
+              {
+                "field_id": "plant_8_和尚山水厂",
+                "label": "和尚山水厂（供水）",
+                "value": "350 千吨/日",
+                "client": "九龙坡区",
+                "source_type": "长江原水",
+                "city": "九龙坡",
+                "kind": "供水"
+              },
+              {
+                "field_id": "plant_9_重庆市三峡水务",
+                "label": "重庆市三峡水务（污水处理）",
+                "value": "350 千吨/日",
+                "client": "万州区",
+                "source_type": "长江流域污水",
+                "city": "万州",
+                "kind": "污水处理"
+              },
+              {
+                "field_id": "plant_10_梁沱水厂",
+                "label": "梁沱水厂（供水）",
+                "value": "300 千吨/日",
+                "client": "江北区",
+                "source_type": "嘉陵江原水",
+                "city": "江北",
+                "kind": "供水"
+              },
+              {
+                "field_id": "plant_11_重庆市渝西水务",
+                "label": "重庆市渝西水务（污水处理）",
+                "value": "280 千吨/日",
+                "client": "渝西 6 区",
+                "source_type": "市政污水",
+                "city": "永川 · 璧山",
+                "kind": "污水处理"
+              },
+              {
+                "field_id": "total_capacity",
+                "label": "总处理能力",
+                "value": "8685 千吨/日",
+                "note": "供水：1740 千吨/日（20.0%） · 污水处理：4475 千吨/日（51.5%） · 污泥处理：2100 千吨/日（24.2%） · 供排水：370 千吨/日（4.3%）"
+              },
+              {
+                "field_id": "region",
+                "label": "地理分布",
+                "value": "重庆（核心）+ 全国多省 · 重庆 · 江北区",
+                "type": "water_geo",
+                "province": "重庆（核心）+ 全国多省",
+                "lat": 29.56,
+                "lng": 106.55,
+                "plants_summary": "48 座自来水厂（日供水 493.91 万吨）+ 133 座污水厂（日处理 619.985 万吨）+ 7 座污泥厂（日处理 2,362 吨）",
+                "local_industry": "重庆主城供水 88% + 污水处理 87% 市占率·川渝双城经济圈水务龙头",
+                "advantage": "区域特许经营（30 年）·重庆 GDP/人口持续增长·水价政府担保· 政信合作高分红",
+                "mines_geo": [
+                  {
+                    "name": "重庆市自来水公司 · 丰收坝水厂",
+                    "kind": "供水",
+                    "capacity_kt_per_day": 500,
+                    "city": "江北",
+                    "province": "重庆",
+                    "lat": 29.61,
+                    "lng": 106.58,
+                    "client": "江北区",
+                    "source_type": "嘉陵江原水",
+                    "note": "三期 2024 完成",
+                    "kind_zh": "供水",
+                    "capacity_yi_tons": 500
+                  },
+                  {
+                    "name": "重庆市自来水公司 · 红工水厂",
+                    "kind": "供水",
+                    "capacity_kt_per_day": 400,
+                    "city": "沙坪坝",
+                    "province": "重庆",
+                    "lat": 29.55,
+                    "lng": 106.46,
+                    "client": "沙坪坝区",
+                    "source_type": "嘉陵江原水",
+                    "note": "三期扩建中",
+                    "kind_zh": "供水",
+                    "capacity_yi_tons": 400
+                  },
+                  {
+                    "name": "重庆市自来水公司 · 和尚山水厂",
+                    "kind": "供水",
+                    "capacity_kt_per_day": 350,
+                    "city": "九龙坡",
+                    "province": "重庆",
+                    "lat": 29.5,
+                    "lng": 106.5,
+                    "client": "九龙坡区",
+                    "source_type": "长江原水",
+                    "note": "",
+                    "kind_zh": "供水",
+                    "capacity_yi_tons": 350
+                  },
+                  {
+                    "name": "重庆市自来水公司 · 梁沱水厂",
+                    "kind": "供水",
+                    "capacity_kt_per_day": 300,
+                    "city": "江北",
+                    "province": "重庆",
+                    "lat": 29.62,
+                    "lng": 106.62,
+                    "client": "江北区",
+                    "source_type": "嘉陵江原水",
+                    "note": "",
+                    "kind_zh": "供水",
+                    "capacity_yi_tons": 300
+                  },
+                  {
+                    "name": "重庆市排水公司 · 鸡冠石污水处理厂",
+                    "kind": "污水处理",
+                    "capacity_kt_per_day": 800,
+                    "city": "南岸",
+                    "province": "重庆",
+                    "lat": 29.51,
+                    "lng": 106.62,
+                    "client": "重庆市政",
+                    "source_type": "市政污水",
+                    "note": "中国西南最大污水厂之一",
+                    "kind_zh": "污水处理",
+                    "capacity_yi_tons": 800
+                  },
+                  {
+                    "name": "中法唐家沱污水处理厂（合营）",
+                    "kind": "污水处理",
+                    "capacity_kt_per_day": 600,
+                    "city": "江北",
+                    "province": "重庆",
+                    "lat": 29.61,
+                    "lng": 106.65,
+                    "client": "重庆市政",
+                    "source_type": "市政污水",
+                    "note": "中法合营 · 重庆主城核心",
+                    "kind_zh": "污水处理",
+                    "capacity_yi_tons": 600
+                  },
+                  {
+                    "name": "重庆市排水公司 · 主城集群（其他）",
+                    "kind": "污水处理",
+                    "capacity_kt_per_day": 1200,
+                    "city": "主城 9 区",
+                    "province": "重庆",
+                    "lat": 29.55,
+                    "lng": 106.55,
+                    "client": "主城 9 区",
+                    "source_type": "市政污水",
+                    "note": "含 6 座主城污水厂·一级 A 标",
+                    "kind_zh": "污水处理",
+                    "capacity_yi_tons": 1200
+                  },
+                  {
+                    "name": "重庆市三峡水务",
+                    "kind": "污水处理",
+                    "capacity_kt_per_day": 350,
+                    "city": "万州",
+                    "province": "重庆",
+                    "lat": 30.81,
+                    "lng": 108.4,
+                    "client": "万州区",
+                    "source_type": "长江流域污水",
+                    "note": "三峡库区水生态保护",
+                    "kind_zh": "污水处理",
+                    "capacity_yi_tons": 350
+                  },
+                  {
+                    "name": "重庆市渝西水务",
+                    "kind": "污水处理",
+                    "capacity_kt_per_day": 280,
+                    "city": "永川 · 璧山",
+                    "province": "重庆",
+                    "lat": 29.36,
+                    "lng": 105.93,
+                    "client": "渝西 6 区",
+                    "source_type": "市政污水",
+                    "note": "覆盖永川/璧山/大足等",
+                    "kind_zh": "污水处理",
+                    "capacity_yi_tons": 280
+                  },
+                  {
+                    "name": "重庆市渝东水务",
+                    "kind": "污水处理",
+                    "capacity_kt_per_day": 220,
+                    "city": "涪陵",
+                    "province": "重庆",
+                    "lat": 29.72,
+                    "lng": 107.39,
+                    "client": "涪陵区",
+                    "source_type": "长江流域污水",
+                    "note": "",
+                    "kind_zh": "污水处理",
+                    "capacity_yi_tons": 220
+                  },
+                  {
+                    "name": "重庆市豪洋水务",
+                    "kind": "污水处理",
+                    "capacity_kt_per_day": 200,
+                    "city": "黔江 · 酉阳",
+                    "province": "重庆",
+                    "lat": 29.53,
+                    "lng": 108.77,
+                    "client": "渝东南",
+                    "source_type": "市政污水",
+                    "note": "渝东南区域",
+                    "kind_zh": "污水处理",
+                    "capacity_yi_tons": 200
+                  },
+                  {
+                    "name": "重庆水务集团 · 合川供排水",
+                    "kind": "供排水",
+                    "capacity_kt_per_day": 150,
+                    "city": "合川",
+                    "province": "重庆",
+                    "lat": 30.02,
+                    "lng": 106.28,
+                    "client": "合川区",
+                    "source_type": "嘉陵江流域",
+                    "note": "供排一体化",
+                    "kind_zh": "供排水",
+                    "capacity_yi_tons": 150
+                  },
+                  {
+                    "name": "重庆水务集团 · 江津供排水",
+                    "kind": "供排水",
+                    "capacity_kt_per_day": 130,
+                    "city": "江津",
+                    "province": "重庆",
+                    "lat": 29.29,
+                    "lng": 106.25,
+                    "client": "江津区",
+                    "source_type": "长江原水",
+                    "note": "",
+                    "kind_zh": "供排水",
+                    "capacity_yi_tons": 130
+                  },
+                  {
+                    "name": "重庆水务集团 · 万盛供排水",
+                    "kind": "供排水",
+                    "capacity_kt_per_day": 60,
+                    "city": "万盛",
+                    "province": "重庆",
+                    "lat": 28.96,
+                    "lng": 106.93,
+                    "client": "万盛经开区",
+                    "source_type": "市政供排水",
+                    "note": "",
+                    "kind_zh": "供排水",
+                    "capacity_yi_tons": 60
+                  },
+                  {
+                    "name": "重庆市渝南自来水",
+                    "kind": "供水",
+                    "capacity_kt_per_day": 90,
+                    "city": "綦江",
+                    "province": "重庆",
+                    "lat": 29.03,
+                    "lng": 106.65,
+                    "client": "綦江区",
+                    "source_type": "綦江原水",
+                    "note": "",
+                    "kind_zh": "供水",
+                    "capacity_yi_tons": 90
+                  },
+                  {
+                    "name": "重庆市大足区清溪水务",
+                    "kind": "污水处理",
+                    "capacity_kt_per_day": 80,
+                    "city": "大足",
+                    "province": "重庆",
+                    "lat": 29.7,
+                    "lng": 105.72,
+                    "client": "大足区",
+                    "source_type": "濑溪河",
+                    "note": "",
+                    "kind_zh": "污水处理",
+                    "capacity_yi_tons": 80
+                  },
+                  {
+                    "name": "昆明渝润水务",
+                    "kind": "污水处理",
+                    "capacity_kt_per_day": 465,
+                    "city": "昆明",
+                    "province": "云南",
+                    "lat": 25.04,
+                    "lng": 102.71,
+                    "client": "滇池流域",
+                    "source_type": "市政污水",
+                    "note": "7 座水质净化厂·滇池治理",
+                    "kind_zh": "污水处理",
+                    "capacity_yi_tons": 465
+                  },
+                  {
+                    "name": "成都汇凯水处理",
+                    "kind": "污水处理",
+                    "capacity_kt_per_day": 200,
+                    "city": "成都",
+                    "province": "四川",
+                    "lat": 30.65,
+                    "lng": 104.07,
+                    "client": "成都市政",
+                    "source_type": "市政污水",
+                    "note": "川渝合作",
+                    "kind_zh": "污水处理",
+                    "capacity_yi_tons": 200
+                  },
+                  {
+                    "name": "川渝高竹水务",
+                    "kind": "供排水",
+                    "capacity_kt_per_day": 30,
+                    "city": "高竹新区",
+                    "province": "四川/重庆",
+                    "lat": 30.3,
+                    "lng": 106.97,
+                    "client": "高竹新区",
+                    "source_type": "市政供排水",
+                    "note": "2024 新落地 · 川渝双城经济圈",
+                    "kind_zh": "供排水",
+                    "capacity_yi_tons": 30
+                  },
+                  {
+                    "name": "安宁市渝宁水务",
+                    "kind": "供水",
+                    "capacity_kt_per_day": 100,
+                    "city": "安宁",
+                    "province": "云南",
+                    "lat": 24.92,
+                    "lng": 102.48,
+                    "client": "安宁市",
+                    "source_type": "螳螂川原水",
+                    "note": "",
+                    "kind_zh": "供水",
+                    "capacity_yi_tons": 100
+                  },
+                  {
+                    "name": "安陆市涢洁环保",
+                    "kind": "污水处理",
+                    "capacity_kt_per_day": 80,
+                    "city": "安陆",
+                    "province": "湖北",
+                    "lat": 31.26,
+                    "lng": 113.69,
+                    "client": "安陆市",
+                    "source_type": "府河流域",
+                    "note": "湖北异地项目",
+                    "kind_zh": "污水处理",
+                    "capacity_yi_tons": 80
+                  },
+                  {
+                    "name": "重庆渝水环保科技（污泥）",
+                    "kind": "污泥处理",
+                    "capacity_kt_per_day": 1500,
+                    "city": "重庆 · 主城",
+                    "province": "重庆",
+                    "lat": 29.55,
+                    "lng": 106.55,
+                    "client": "重庆中心城区",
+                    "source_type": "污泥处置",
+                    "note": "好氧发酵制营养土",
+                    "kind_zh": "污泥处理",
+                    "capacity_yi_tons": 1500
+                  },
+                  {
+                    "name": "重庆珞渝环保科技（污泥）",
+                    "kind": "污泥处理",
+                    "capacity_kt_per_day": 600,
+                    "city": "重庆",
+                    "province": "重庆",
+                    "lat": 29.57,
+                    "lng": 106.59,
+                    "client": "重庆 + 四川",
+                    "source_type": "污泥处置",
+                    "note": "陶粒/热干化",
+                    "kind_zh": "污泥处理",
+                    "capacity_yi_tons": 600
+                  }
+                ],
+                "in_construction": [
+                  {
+                    "name": "荣昌污水处理厂三期",
+                    "capacity_kt_per_day": 50,
+                    "city": "荣昌",
+                    "province": "重庆",
+                    "lat": 29.4,
+                    "lng": 105.59,
+                    "expected_year": "2025"
+                  },
+                  {
+                    "name": "永川污水处理厂四期",
+                    "capacity_kt_per_day": 80,
+                    "city": "永川",
+                    "province": "重庆",
+                    "lat": 29.36,
+                    "lng": 105.89,
+                    "expected_year": "2025"
+                  },
+                  {
+                    "name": "白含污水处理厂三期",
+                    "capacity_kt_per_day": 60,
+                    "city": "北碚",
+                    "province": "重庆",
+                    "lat": 29.83,
+                    "lng": 106.44,
+                    "expected_year": "2025"
+                  },
+                  {
+                    "name": "蔡家污水处理厂二期",
+                    "capacity_kt_per_day": 70,
+                    "city": "北碚",
+                    "province": "重庆",
+                    "lat": 29.78,
+                    "lng": 106.49,
+                    "expected_year": "2025"
+                  }
+                ],
+                "source": "重庆水务 · 年报业务回顾"
+              }
+            ]
+          },
+          {
+            "object_id": "WATER-KIND-SHARE",
+            "label": "水务类型产能占比",
+            "source": "重庆水务 · 年报披露规模",
+            "fields": [
+              {
+                "field_id": "share_0_污水处理",
+                "label": "污水处理",
+                "value": 51.5,
+                "unit": "%",
+                "tracked": true,
+                "note": "主要跟踪"
+              },
+              {
+                "field_id": "share_1_污泥处理",
+                "label": "污泥处理",
+                "value": 24.2,
+                "unit": "%",
+                "tracked": true,
+                "note": "主要跟踪"
+              },
+              {
+                "field_id": "share_2_供水",
+                "label": "供水",
+                "value": 20,
+                "unit": "%",
+                "tracked": true,
+                "note": "主要跟踪"
+              },
+              {
+                "field_id": "share_3_供排水",
+                "label": "供排水",
+                "value": 4.3,
+                "unit": "%",
+                "tracked": false,
+                "note": "占比<15%·不单独跟踪"
+              },
+              {
+                "field_id": "tracking_mode",
+                "label": "跟踪模式",
+                "value": "均匀多类型",
+                "tracked_count": 3
+              }
+            ]
+          },
+          {
+            "object_id": "TREATMENT-CAPACITY",
+            "label": "总处理能力 · 服务人口",
+            "source": "重庆水务 · 年报 + ESG",
+            "fields": [
+              {
+                "field_id": "capacity_供水",
+                "label": "供水总规模",
+                "value": "1740 千吨/日",
+                "note": "6 座水厂"
+              },
+              {
+                "field_id": "capacity_污水处理",
+                "label": "污水处理总规模",
+                "value": "4475 千吨/日",
+                "note": "11 座水厂"
+              },
+              {
+                "field_id": "capacity_污泥处理",
+                "label": "污泥处理总规模",
+                "value": "2100 千吨/日",
+                "note": "2 座水厂"
+              },
+              {
+                "field_id": "capacity_供排水",
+                "label": "供排水总规模",
+                "value": "370 千吨/日",
+                "note": "4 座水厂"
+              },
+              {
+                "field_id": "facts_only_chart",
+                "label": "水量事实数据点（年度 + 半年·不含估算）",
+                "type": "chart",
+                "chart_kind": "water_volume_curve",
+                "value": {
+                  "series": {
+                    "售水量（万立方米）": {
+                      "unit": "万 m³",
+                      "source": "公司年报 + 中诚信跟踪评级报告",
+                      "source_url": "https://static.cninfo.com.cn/finalpage/2025-04-02/1222982862.PDF",
+                      "source_label": "重庆水务 2024 年报 / 2025 年报",
+                      "boundary": "公司直接披露数据·无估算",
+                      "by_year": {
+                        "2020": 56949.56,
+                        "2021": 62075.41,
+                        "2022": 64320.99,
+                        "2023": 62306.88,
+                        "2024": 63774.77,
+                        "2025": 68160.79
+                      }
+                    },
+                    "污水处理量（万立方米）": {
+                      "unit": "万 m³",
+                      "source": "公司年报披露的污水处理结算水量",
+                      "source_url": "https://stockn.xueqiu.com/SH601158/20230331605137.pdf",
+                      "source_label": "重庆水务 2022/2023/2024/2025 年报",
+                      "boundary": "公司直接披露数据·无估算·2020-2021 年未公开（不在图中显示）",
+                      "by_year": {
+                        "2022": 147899.86,
+                        "2023": 166514.21,
+                        "2024": 173207.65,
+                        "2025": 182800
+                      }
+                    },
+                    "污泥处置量（万吨）": {
+                      "unit": "万吨",
+                      "source": "公司年报披露的污泥处置结算量",
+                      "source_url": "http://static.cninfo.com.cn/finalpage/2024-04-03/1219504089.PDF",
+                      "source_label": "重庆水务 2023/2024/2025 年报",
+                      "boundary": "公司直接披露数据·无估算·2020-2021 年未公开（不在图中显示）",
+                      "by_year": {
+                        "2022": 46.97,
+                        "2023": 58.65,
+                        "2024": 62.32,
+                        "2025": 63.73
+                      }
+                    }
+                  },
+                  "sources": [
+                    {
+                      "label": "重庆水务 2025 年年度报告摘要",
+                      "url": "http://static.cninfo.com.cn/finalpage/2026-04-02/1225073482.PDF",
+                      "page": "主要业务分析",
+                      "fetched_at": "2026-09-29"
+                    },
+                    {
+                      "label": "重庆水务 2024 年年度报告摘要",
+                      "url": "https://static.cninfo.com.cn/finalpage/2025-04-02/1222982862.PDF",
+                      "page": "主要会计数据 · 主营业务分析",
+                      "fetched_at": "2026-09-29"
+                    },
+                    {
+                      "label": "重庆水务 2024 年度股东大会会议资料",
+                      "url": "http://static.cninfo.com.cn/finalpage/2025-04-02/1222983060.PDF",
+                      "page": "附件 2024 年度预算执行报告",
+                      "fetched_at": "2026-09-29"
+                    },
+                    {
+                      "label": "重庆水务 2024 年度 ESG 报告",
+                      "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=601158&id=10840056",
+                      "page": "数说 2024",
+                      "fetched_at": "2026-09-29"
+                    },
+                    {
+                      "label": "重庆水务 2023 年年度报告",
+                      "url": "http://static.cninfo.com.cn/finalpage/2024-04-03/1219504089.PDF",
+                      "page": "主营业务分行业 · 产销量分析",
+                      "fetched_at": "2026-09-29"
+                    },
+                    {
+                      "label": "重庆水务 2022 年年度报告全文",
+                      "url": "https://stockn.xueqiu.com/SH601158/20230331605137.pdf",
+                      "page": "经营情况讨论与分析",
+                      "fetched_at": "2026-09-29"
+                    },
+                    {
+                      "label": "中诚信 2023 跟踪评级报告",
+                      "url": "http://static.sse.com.cn/disclosure/bond/announcement/company/c/new/2023-05-29/163228_20230529_VCCQ.pdf",
+                      "page": "表 6 供水业务运营情况 · 表 13 收入",
+                      "fetched_at": "2026-09-29"
+                    },
+                    {
+                      "label": "中诚信 2022 跟踪评级报告",
+                      "url": "http://static.sse.com.cn/disclosure/bond/announcement/company/c/new/2022-05-18/163228_20220518_1_LBu8M3vF.pdf",
+                      "page": "表 8-9 污水处理能力历史",
+                      "fetched_at": "2026-09-29"
+                    },
+                    {
+                      "label": "重庆水务 2021 年年度报告",
+                      "url": "https://qxb-pdf-osscache.qixin.com/AnBaseinfo/b53560f9f17e74057a6aa72f5ddc02de.pdf",
+                      "page": "经营情况分析",
+                      "fetched_at": "2026-09-29"
+                    }
+                  ],
+                  "data_warning": "本图所有数据点均来自公司年报/中诚信跟踪评级报告的实际披露值，不含任何估算或预测",
+                  "boundaries": [
+                    "✅ 所有数据点均为公司年报/评级报告披露的事实值",
+                    "❌ 不含任何估算/插值/季节性系数/外推",
+                    "📌 售水量数据覆盖 2020-2025 共 6 年",
+                    "📌 污水处理量数据覆盖 2022-2025 共 4 年（2020-2021 中诚信未直接披露年度值，不强行补）",
+                    "📌 污泥处置量数据覆盖 2022-2025 共 4 年（同上）",
+                    "📌 趋势判断、增长速度、未来预测由 Mr. Buffett 自行判断"
+                  ],
+                  "yoy_summary": {
+                    "售水量_yoy_pct": {
+                      "2021": 8.99,
+                      "2022": 3.62,
+                      "2023": -3.13,
+                      "2024": 2.36,
+                      "2025": 6.88
+                    },
+                    "污水处理量_yoy_pct": {
+                      "2023": 12.58,
+                      "2024": 4.02,
+                      "2025": 5.53
+                    },
+                    "污泥处置量_yoy_pct": {
+                      "2023": 24.87,
+                      "2024": 6.26,
+                      "2025": 2.26
+                    },
+                    "comment": "YoY 由事实数据计算·不是估算·是直接的事实同比"
+                  }
+                },
+                "note": "✅ 所有数据点均为公司年报/中报披露的原始值·❌ 无任何估算/插值/外推·📌 趋势判断由 Mr. Buffett 自行判断"
+              }
+            ]
+          },
+          {
+            "object_id": "DIVIDEND",
+            "label": "5 年分红率",
+            "source": "上市公司公告（akshare）",
+            "fields": []
+          }
+        ],
+        "factory_source": "v1.5.11 ICPUpdater",
+        "_updated": "2026-10-30"
+      },
+      {
+        "id": "icp-stock-finance",
+        "kind": "static_finance_capital",
+        "title": "财务事实（6 期）",
+        "periods": [
+          "2025 年报",
+          "2024 年报",
+          "2023 年报",
+          "2022 年报",
+          "2021 年报",
+          "2020 年报"
+        ],
+        "rows": [],
+        "table": [
+          {
+            "label": "营业收入",
+            "key": "revenue",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 75.24492218489999,
+                "display": "75.24 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 71.1059253664,
+                "display": "71.11 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 72.54404961979999,
+                "display": "72.54 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 77.7887186901,
+                "display": "77.79 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 72.5225408848,
+                "display": "72.52 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 63.4959984462,
+                "display": "63.50 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "归母净利润",
+            "key": "net_income_parent",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 8.0879273808,
+                "display": "8.09 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 7.818081573500001,
+                "display": "7.82 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 10.885421541400001,
+                "display": "10.89 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 19.0964537215,
+                "display": "19.10 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 20.7755412267,
+                "display": "20.78 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 17.7373016183,
+                "display": "17.74 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "经营现金流净额",
+            "key": "ocf",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 17.7013722257,
+                "display": "17.70 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 23.5889774478,
+                "display": "23.59 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 25.0799863769,
+                "display": "25.08 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 26.9487652043,
+                "display": "26.95 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 27.3470490194,
+                "display": "27.35 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 23.0131398225,
+                "display": "23.01 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "基本每股收益",
+            "key": "eps",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 0.17,
+                "display": "0.17 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 0.16,
+                "display": "0.16 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 0.23,
+                "display": "0.23 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 0.4,
+                "display": "0.40 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 0.43,
+                "display": "0.43 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 0.37,
+                "display": "0.37 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "每股净资产",
+            "key": "bps",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 3.573873,
+                "display": "3.57 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 3.564281,
+                "display": "3.56 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 3.530755,
+                "display": "3.53 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 3.556882,
+                "display": "3.56 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 3.423823,
+                "display": "3.42 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 3.233887,
+                "display": "3.23 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "ROE（净资产收益率）",
+            "key": "roe",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 4.63,
+                "display": "4.63%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 4.54,
+                "display": "4.54%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 6.16,
+                "display": "6.16%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 11.54,
+                "display": "11.54%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 13.15,
+                "display": "13.15%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 11.57,
+                "display": "11.57%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "毛利率",
+            "key": "gross_margin",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 28.744689,
+                "display": "28.74%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 27.948368,
+                "display": "27.95%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 25.146323,
+                "display": "25.15%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 35.726931,
+                "display": "35.73%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 41.370098,
+                "display": "41.37%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 43.639716,
+                "display": "43.64%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "销售净利率",
+            "key": "net_margin",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 10.842134,
+                "display": "10.84%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 11.317238,
+                "display": "11.32%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 15.09149,
+                "display": "15.09%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 24.663771,
+                "display": "24.66%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 28.624176,
+                "display": "28.62%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 27.981525,
+                "display": "27.98%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "投入资本回报率",
+            "key": "roic",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 3.840579,
+                "display": "3.84%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 3.960717,
+                "display": "3.96%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 5.223181,
+                "display": "5.22%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 8.921182,
+                "display": "8.92%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 10.900294,
+                "display": "10.90%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 10.388392,
+                "display": "10.39%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "资产负债率",
+            "key": "debt_ratio",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 50.97789,
+                "display": "50.98%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 49.05914,
+                "display": "49.06%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 48.403972,
+                "display": "48.40%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 46.274803,
+                "display": "46.27%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 43.566946,
+                "display": "43.57%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 36.452366,
+                "display": "36.45%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "应收账款周转天数",
+            "key": "ar_days",
+            "unit": "天",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 76.455571,
+                "display": "76 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 51.162835,
+                "display": "51 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 55.714243,
+                "display": "56 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 59.172641,
+                "display": "59 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 57.027589,
+                "display": "57 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 58.666681,
+                "display": "59 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          }
+        ],
+        "boundary": [
+          "数据源：交易所披露的定期报告（akshare 结构化整理）；单位为人民币亿元/元与百分比。",
+          "未披露字段显示「公司未单独披露」，不推测、不插值。"
+        ],
+        "meta": {
+          "fetched_at": "2026-12-23",
+          "source": "akshare 财务摘要"
+        },
+        "no": 3
+      },
+      {
+        "id": "icp-stock-valuation",
+        "kind": "market_capital",
+        "title": "估值事实（当前 vs 近五年分位）",
+        "fields": [
+          {
+            "fieldId": "valuation:市盈率(TTM)",
+            "label": "PE（TTM）",
+            "value": "22.98倍（近5年分位 51.5%）｜区间 12.39~65.19",
+            "period": null,
+            "asOf": "2026-12-22",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 913 个交易日"
+          },
+          {
+            "fieldId": "valuation:市净率",
+            "label": "PB",
+            "value": "1.14倍（近5年分位 8.8%）｜区间 1.06~1.97",
+            "period": null,
+            "asOf": "2026-12-23",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 914 个交易日"
+          },
+          {
+            "fieldId": "valuation:总市值",
+            "label": "总市值",
+            "value": "199.68亿元（近5年分位 9.6%）｜区间 185.28~323.52",
+            "period": null,
+            "asOf": "2026-12-23",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 914 个交易日"
+          }
+        ],
+        "boundary": [
+          "分位 = 当前值在近五年日度样本中的百分位（数值越低，表示当前值相对自身历史处于更低的分位区间）。这是事实描述，不构成评级或买卖建议。"
+        ],
+        "meta": {
+          "fetched_at": "2026-12-23"
+        },
+        "no": 4
+      },
+      {
+        "id": "icp-period-facts",
+        "no": 5,
+        "kind": "period_facts",
+        "title": "本期事实更新",
+        "items": [
+          {
+            "text": "2026 H1 财报已披露：营业收入 36.312 亿元，上年同期 35.7618 亿元 · 同比 +3%；基本每股收益 0.10 元，上年同期 0.1 元 · 同比 +0.1%。",
+            "eventId": "local:重庆水务_601158_2026年半年度报告.pdf",
+            "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-31/1225534788.PDF"
+          },
+          {
+            "text": "公司披露投资者活动 / 业绩说明会材料（2026-12-01）。",
+            "eventId": "em:AN202612011832255533",
+            "sourceUrl": "https://data.eastmoney.com/notices/detail/601158/AN202612011832255533.html"
+          },
+          {
+            "text": "公司披露董事会 / 股东大会相关治理文件。",
+            "eventId": "em:AN202612141832696435",
+            "sourceUrl": "https://data.eastmoney.com/notices/detail/601158/AN202612141832696435.html"
+          }
+        ]
+      },
+      {
+        "id": "icp-financials",
+        "no": 6,
+        "kind": "financials",
+        "title": "财务与经营数据",
+        "updates": [
+          {
+            "metricId": "revenue",
+            "metricName": "营业收入",
+            "periodLabel": "2026 H1",
+            "valueText": "36.312 亿元",
+            "comparisonText": "上年同期 35.7618 亿元 · 同比 +3%",
+            "publishedAt": "2026-09-21T12:36:17.086459+00:00",
+            "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-31/1225534788.PDF",
+            "sourceDocumentId": "local:重庆水务_601158_2026年半年度报告.pdf"
+          },
+          {
+            "metricId": "eps",
+            "metricName": "基本每股收益",
+            "periodLabel": "2026 H1",
+            "valueText": "0.10 元",
+            "comparisonText": "上年同期 0.1 元 · 同比 +0.1%",
+            "publishedAt": "2026-09-21T12:36:17.086459+00:00",
+            "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-31/1225534788.PDF",
+            "sourceDocumentId": "local:重庆水务_601158_2026年半年度报告.pdf"
+          }
+        ],
+        "snapshot": [
+          {
+            "fieldId": "revenue",
+            "label": "营业收入",
+            "value": "36.312 亿元",
+            "period": "2026 H1",
+            "asOf": null,
+            "source": "公司定期报告",
+            "sourceKind": "company_disclosure",
+            "freshness": "fresh",
+            "basis": null
+          }
+        ]
+      },
+      {
+        "id": "icp-market-capital",
+        "no": 7,
+        "kind": "market_capital",
+        "title": "市场与资本事实",
+        "fields": [
+          {
+            "fieldId": "dividend",
+            "label": "最近现金分红",
+            "value": "重庆水务 分红公告：2025年度 每股 0.101 元/股",
+            "period": null,
+            "asOf": "2026-06-11",
+            "source": "公司公告",
+            "sourceKind": "company_disclosure",
+            "freshness": "fresh",
+            "basis": null
+          }
+        ]
+      },
+      {
+        "id": "icp-topics",
+        "no": 8,
+        "kind": "topics",
+        "title": "近期主题",
+        "topics": [
+          {
+            "id": "capital_operations",
+            "name": "融资与资本运作",
+            "eventCount": 9,
+            "sourceCount": 2,
+            "rangeStart": "2026-11-23",
+            "rangeEnd": "2026-12-15",
+            "status": null,
+            "detail": "9 事件 · 2 来源 · 11-23 ~ 12-15"
+          },
+          {
+            "id": "governance",
+            "name": "公司治理",
+            "eventCount": 8,
+            "sourceCount": 2,
+            "rangeStart": "2026-11-15",
+            "rangeEnd": "2026-12-15",
+            "status": null,
+            "detail": "8 事件 · 2 来源 · 11-15 ~ 12-15"
+          }
+        ]
+      },
+      {
+        "id": "icp-timeline",
+        "no": 9,
+        "kind": "timeline",
+        "title": "动态事实记录"
+      }
+    ],
+    "toc": [
+      {
+        "id": "icp-overview",
+        "no": 1,
+        "label": "公司与披露概览"
+      },
+      {
+        "id": "icp-business-objects",
+        "no": 2,
+        "label": "关键业务对象"
+      },
+      {
+        "id": "icp-stock-finance",
+        "no": 3,
+        "label": "财务事实（6 期）"
+      },
+      {
+        "id": "icp-stock-valuation",
+        "no": 4,
+        "label": "估值事实（当前 vs 近五年分位）"
+      },
+      {
+        "id": "icp-period-facts",
+        "no": 5,
+        "label": "本期事实更新"
+      },
+      {
+        "id": "icp-financials",
+        "no": 6,
+        "label": "财务与经营数据"
+      },
+      {
+        "id": "icp-market-capital",
+        "no": 7,
+        "label": "市场与资本事实"
+      },
+      {
+        "id": "icp-topics",
+        "no": 8,
+        "label": "近期主题"
+      },
+      {
+        "id": "icp-timeline",
+        "no": 9,
+        "label": "动态事实记录"
+      }
+    ]
+  },
+  "businessObjects": [
+    {
+      "object_id": "PLANT-LEVEL",
+      "label": "水厂分布（按类型 × 服务区）",
+      "source": "重庆水务 · 年报业务回顾章节",
+      "fields": [
+        {
+          "field_id": "total_plants",
+          "label": "水厂总数",
+          "value": 23,
+          "unit": "座"
+        },
+        {
+          "field_id": "plant_0_重庆渝水环保科技_污泥_",
+          "label": "重庆渝水环保科技（污泥）（污泥处理）",
+          "value": "1500 千吨/日",
+          "client": "重庆中心城区",
+          "source_type": "污泥处置",
+          "city": "重庆 · 主城",
+          "kind": "污泥处理"
+        },
+        {
+          "field_id": "plant_1_主城其他污水处理集群",
+          "label": "主城其他污水处理集群（污水处理）",
+          "value": "1200 千吨/日",
+          "client": "主城 9 区",
+          "source_type": "市政污水",
+          "city": "主城 9 区",
+          "kind": "污水处理"
+        },
+        {
+          "field_id": "plant_2_鸡冠石污水处理厂",
+          "label": "鸡冠石污水处理厂（污水处理）",
+          "value": "800 千吨/日",
+          "client": "主城 9 区",
+          "source_type": "市政污水",
+          "city": "南岸",
+          "kind": "污水处理"
+        },
+        {
+          "field_id": "plant_3_中法唐家沱污水处理厂_合营_",
+          "label": "中法唐家沱污水处理厂（合营）（污水处理）",
+          "value": "600 千吨/日",
+          "client": "主城 9 区",
+          "source_type": "市政污水",
+          "city": "江北",
+          "kind": "污水处理"
+        },
+        {
+          "field_id": "plant_4_重庆珞渝环保科技_污泥_",
+          "label": "重庆珞渝环保科技（污泥）（污泥处理）",
+          "value": "600 千吨/日",
+          "client": "重庆 + 四川",
+          "source_type": "污泥处置",
+          "city": "重庆",
+          "kind": "污泥处理"
+        },
+        {
+          "field_id": "plant_5_丰收坝水厂",
+          "label": "丰收坝水厂（供水）",
+          "value": "500 千吨/日",
+          "client": "江北区 · 北碚区",
+          "source_type": "嘉陵江原水",
+          "city": "江北",
+          "kind": "供水"
+        },
+        {
+          "field_id": "plant_6_昆明渝润水务",
+          "label": "昆明渝润水务（污水处理）",
+          "value": "465 千吨/日",
+          "client": "滇池流域",
+          "source_type": "市政污水",
+          "city": "昆明",
+          "kind": "污水处理"
+        },
+        {
+          "field_id": "plant_7_红工水厂",
+          "label": "红工水厂（供水）",
+          "value": "400 千吨/日",
+          "client": "沙坪坝区 · 九龙坡区",
+          "source_type": "嘉陵江原水",
+          "city": "沙坪坝",
+          "kind": "供水"
+        },
+        {
+          "field_id": "plant_8_和尚山水厂",
+          "label": "和尚山水厂（供水）",
+          "value": "350 千吨/日",
+          "client": "九龙坡区",
+          "source_type": "长江原水",
+          "city": "九龙坡",
+          "kind": "供水"
+        },
+        {
+          "field_id": "plant_9_重庆市三峡水务",
+          "label": "重庆市三峡水务（污水处理）",
+          "value": "350 千吨/日",
+          "client": "万州区",
+          "source_type": "长江流域污水",
+          "city": "万州",
+          "kind": "污水处理"
+        },
+        {
+          "field_id": "plant_10_梁沱水厂",
+          "label": "梁沱水厂（供水）",
+          "value": "300 千吨/日",
+          "client": "江北区",
+          "source_type": "嘉陵江原水",
+          "city": "江北",
+          "kind": "供水"
+        },
+        {
+          "field_id": "plant_11_重庆市渝西水务",
+          "label": "重庆市渝西水务（污水处理）",
+          "value": "280 千吨/日",
+          "client": "渝西 6 区",
+          "source_type": "市政污水",
+          "city": "永川 · 璧山",
+          "kind": "污水处理"
+        },
+        {
+          "field_id": "total_capacity",
+          "label": "总处理能力",
+          "value": "8685 千吨/日",
+          "note": "供水：1740 千吨/日（20.0%） · 污水处理：4475 千吨/日（51.5%） · 污泥处理：2100 千吨/日（24.2%） · 供排水：370 千吨/日（4.3%）"
+        },
+        {
+          "field_id": "region",
+          "label": "地理分布",
+          "value": "重庆（核心）+ 全国多省 · 重庆 · 江北区",
+          "type": "water_geo",
+          "province": "重庆（核心）+ 全国多省",
+          "lat": 29.56,
+          "lng": 106.55,
+          "plants_summary": "48 座自来水厂（日供水 493.91 万吨）+ 133 座污水厂（日处理 619.985 万吨）+ 7 座污泥厂（日处理 2,362 吨）",
+          "local_industry": "重庆主城供水 88% + 污水处理 87% 市占率·川渝双城经济圈水务龙头",
+          "advantage": "区域特许经营（30 年）·重庆 GDP/人口持续增长·水价政府担保· 政信合作高分红",
+          "mines_geo": [
+            {
+              "name": "重庆市自来水公司 · 丰收坝水厂",
+              "kind": "供水",
+              "capacity_kt_per_day": 500,
+              "city": "江北",
+              "province": "重庆",
+              "lat": 29.61,
+              "lng": 106.58,
+              "client": "江北区",
+              "source_type": "嘉陵江原水",
+              "note": "三期 2024 完成",
+              "kind_zh": "供水",
+              "capacity_yi_tons": 500
+            },
+            {
+              "name": "重庆市自来水公司 · 红工水厂",
+              "kind": "供水",
+              "capacity_kt_per_day": 400,
+              "city": "沙坪坝",
+              "province": "重庆",
+              "lat": 29.55,
+              "lng": 106.46,
+              "client": "沙坪坝区",
+              "source_type": "嘉陵江原水",
+              "note": "三期扩建中",
+              "kind_zh": "供水",
+              "capacity_yi_tons": 400
+            },
+            {
+              "name": "重庆市自来水公司 · 和尚山水厂",
+              "kind": "供水",
+              "capacity_kt_per_day": 350,
+              "city": "九龙坡",
+              "province": "重庆",
+              "lat": 29.5,
+              "lng": 106.5,
+              "client": "九龙坡区",
+              "source_type": "长江原水",
+              "note": "",
+              "kind_zh": "供水",
+              "capacity_yi_tons": 350
+            },
+            {
+              "name": "重庆市自来水公司 · 梁沱水厂",
+              "kind": "供水",
+              "capacity_kt_per_day": 300,
+              "city": "江北",
+              "province": "重庆",
+              "lat": 29.62,
+              "lng": 106.62,
+              "client": "江北区",
+              "source_type": "嘉陵江原水",
+              "note": "",
+              "kind_zh": "供水",
+              "capacity_yi_tons": 300
+            },
+            {
+              "name": "重庆市排水公司 · 鸡冠石污水处理厂",
+              "kind": "污水处理",
+              "capacity_kt_per_day": 800,
+              "city": "南岸",
+              "province": "重庆",
+              "lat": 29.51,
+              "lng": 106.62,
+              "client": "重庆市政",
+              "source_type": "市政污水",
+              "note": "中国西南最大污水厂之一",
+              "kind_zh": "污水处理",
+              "capacity_yi_tons": 800
+            },
+            {
+              "name": "中法唐家沱污水处理厂（合营）",
+              "kind": "污水处理",
+              "capacity_kt_per_day": 600,
+              "city": "江北",
+              "province": "重庆",
+              "lat": 29.61,
+              "lng": 106.65,
+              "client": "重庆市政",
+              "source_type": "市政污水",
+              "note": "中法合营 · 重庆主城核心",
+              "kind_zh": "污水处理",
+              "capacity_yi_tons": 600
+            },
+            {
+              "name": "重庆市排水公司 · 主城集群（其他）",
+              "kind": "污水处理",
+              "capacity_kt_per_day": 1200,
+              "city": "主城 9 区",
+              "province": "重庆",
+              "lat": 29.55,
+              "lng": 106.55,
+              "client": "主城 9 区",
+              "source_type": "市政污水",
+              "note": "含 6 座主城污水厂·一级 A 标",
+              "kind_zh": "污水处理",
+              "capacity_yi_tons": 1200
+            },
+            {
+              "name": "重庆市三峡水务",
+              "kind": "污水处理",
+              "capacity_kt_per_day": 350,
+              "city": "万州",
+              "province": "重庆",
+              "lat": 30.81,
+              "lng": 108.4,
+              "client": "万州区",
+              "source_type": "长江流域污水",
+              "note": "三峡库区水生态保护",
+              "kind_zh": "污水处理",
+              "capacity_yi_tons": 350
+            },
+            {
+              "name": "重庆市渝西水务",
+              "kind": "污水处理",
+              "capacity_kt_per_day": 280,
+              "city": "永川 · 璧山",
+              "province": "重庆",
+              "lat": 29.36,
+              "lng": 105.93,
+              "client": "渝西 6 区",
+              "source_type": "市政污水",
+              "note": "覆盖永川/璧山/大足等",
+              "kind_zh": "污水处理",
+              "capacity_yi_tons": 280
+            },
+            {
+              "name": "重庆市渝东水务",
+              "kind": "污水处理",
+              "capacity_kt_per_day": 220,
+              "city": "涪陵",
+              "province": "重庆",
+              "lat": 29.72,
+              "lng": 107.39,
+              "client": "涪陵区",
+              "source_type": "长江流域污水",
+              "note": "",
+              "kind_zh": "污水处理",
+              "capacity_yi_tons": 220
+            },
+            {
+              "name": "重庆市豪洋水务",
+              "kind": "污水处理",
+              "capacity_kt_per_day": 200,
+              "city": "黔江 · 酉阳",
+              "province": "重庆",
+              "lat": 29.53,
+              "lng": 108.77,
+              "client": "渝东南",
+              "source_type": "市政污水",
+              "note": "渝东南区域",
+              "kind_zh": "污水处理",
+              "capacity_yi_tons": 200
+            },
+            {
+              "name": "重庆水务集团 · 合川供排水",
+              "kind": "供排水",
+              "capacity_kt_per_day": 150,
+              "city": "合川",
+              "province": "重庆",
+              "lat": 30.02,
+              "lng": 106.28,
+              "client": "合川区",
+              "source_type": "嘉陵江流域",
+              "note": "供排一体化",
+              "kind_zh": "供排水",
+              "capacity_yi_tons": 150
+            },
+            {
+              "name": "重庆水务集团 · 江津供排水",
+              "kind": "供排水",
+              "capacity_kt_per_day": 130,
+              "city": "江津",
+              "province": "重庆",
+              "lat": 29.29,
+              "lng": 106.25,
+              "client": "江津区",
+              "source_type": "长江原水",
+              "note": "",
+              "kind_zh": "供排水",
+              "capacity_yi_tons": 130
+            },
+            {
+              "name": "重庆水务集团 · 万盛供排水",
+              "kind": "供排水",
+              "capacity_kt_per_day": 60,
+              "city": "万盛",
+              "province": "重庆",
+              "lat": 28.96,
+              "lng": 106.93,
+              "client": "万盛经开区",
+              "source_type": "市政供排水",
+              "note": "",
+              "kind_zh": "供排水",
+              "capacity_yi_tons": 60
+            },
+            {
+              "name": "重庆市渝南自来水",
+              "kind": "供水",
+              "capacity_kt_per_day": 90,
+              "city": "綦江",
+              "province": "重庆",
+              "lat": 29.03,
+              "lng": 106.65,
+              "client": "綦江区",
+              "source_type": "綦江原水",
+              "note": "",
+              "kind_zh": "供水",
+              "capacity_yi_tons": 90
+            },
+            {
+              "name": "重庆市大足区清溪水务",
+              "kind": "污水处理",
+              "capacity_kt_per_day": 80,
+              "city": "大足",
+              "province": "重庆",
+              "lat": 29.7,
+              "lng": 105.72,
+              "client": "大足区",
+              "source_type": "濑溪河",
+              "note": "",
+              "kind_zh": "污水处理",
+              "capacity_yi_tons": 80
+            },
+            {
+              "name": "昆明渝润水务",
+              "kind": "污水处理",
+              "capacity_kt_per_day": 465,
+              "city": "昆明",
+              "province": "云南",
+              "lat": 25.04,
+              "lng": 102.71,
+              "client": "滇池流域",
+              "source_type": "市政污水",
+              "note": "7 座水质净化厂·滇池治理",
+              "kind_zh": "污水处理",
+              "capacity_yi_tons": 465
+            },
+            {
+              "name": "成都汇凯水处理",
+              "kind": "污水处理",
+              "capacity_kt_per_day": 200,
+              "city": "成都",
+              "province": "四川",
+              "lat": 30.65,
+              "lng": 104.07,
+              "client": "成都市政",
+              "source_type": "市政污水",
+              "note": "川渝合作",
+              "kind_zh": "污水处理",
+              "capacity_yi_tons": 200
+            },
+            {
+              "name": "川渝高竹水务",
+              "kind": "供排水",
+              "capacity_kt_per_day": 30,
+              "city": "高竹新区",
+              "province": "四川/重庆",
+              "lat": 30.3,
+              "lng": 106.97,
+              "client": "高竹新区",
+              "source_type": "市政供排水",
+              "note": "2024 新落地 · 川渝双城经济圈",
+              "kind_zh": "供排水",
+              "capacity_yi_tons": 30
+            },
+            {
+              "name": "安宁市渝宁水务",
+              "kind": "供水",
+              "capacity_kt_per_day": 100,
+              "city": "安宁",
+              "province": "云南",
+              "lat": 24.92,
+              "lng": 102.48,
+              "client": "安宁市",
+              "source_type": "螳螂川原水",
+              "note": "",
+              "kind_zh": "供水",
+              "capacity_yi_tons": 100
+            },
+            {
+              "name": "安陆市涢洁环保",
+              "kind": "污水处理",
+              "capacity_kt_per_day": 80,
+              "city": "安陆",
+              "province": "湖北",
+              "lat": 31.26,
+              "lng": 113.69,
+              "client": "安陆市",
+              "source_type": "府河流域",
+              "note": "湖北异地项目",
+              "kind_zh": "污水处理",
+              "capacity_yi_tons": 80
+            },
+            {
+              "name": "重庆渝水环保科技（污泥）",
+              "kind": "污泥处理",
+              "capacity_kt_per_day": 1500,
+              "city": "重庆 · 主城",
+              "province": "重庆",
+              "lat": 29.55,
+              "lng": 106.55,
+              "client": "重庆中心城区",
+              "source_type": "污泥处置",
+              "note": "好氧发酵制营养土",
+              "kind_zh": "污泥处理",
+              "capacity_yi_tons": 1500
+            },
+            {
+              "name": "重庆珞渝环保科技（污泥）",
+              "kind": "污泥处理",
+              "capacity_kt_per_day": 600,
+              "city": "重庆",
+              "province": "重庆",
+              "lat": 29.57,
+              "lng": 106.59,
+              "client": "重庆 + 四川",
+              "source_type": "污泥处置",
+              "note": "陶粒/热干化",
+              "kind_zh": "污泥处理",
+              "capacity_yi_tons": 600
+            }
+          ],
+          "in_construction": [
+            {
+              "name": "荣昌污水处理厂三期",
+              "capacity_kt_per_day": 50,
+              "city": "荣昌",
+              "province": "重庆",
+              "lat": 29.4,
+              "lng": 105.59,
+              "expected_year": "2025"
+            },
+            {
+              "name": "永川污水处理厂四期",
+              "capacity_kt_per_day": 80,
+              "city": "永川",
+              "province": "重庆",
+              "lat": 29.36,
+              "lng": 105.89,
+              "expected_year": "2025"
+            },
+            {
+              "name": "白含污水处理厂三期",
+              "capacity_kt_per_day": 60,
+              "city": "北碚",
+              "province": "重庆",
+              "lat": 29.83,
+              "lng": 106.44,
+              "expected_year": "2025"
+            },
+            {
+              "name": "蔡家污水处理厂二期",
+              "capacity_kt_per_day": 70,
+              "city": "北碚",
+              "province": "重庆",
+              "lat": 29.78,
+              "lng": 106.49,
+              "expected_year": "2025"
+            }
+          ],
+          "source": "重庆水务 · 年报业务回顾"
+        }
+      ]
+    },
+    {
+      "object_id": "WATER-KIND-SHARE",
+      "label": "水务类型产能占比",
+      "source": "重庆水务 · 年报披露规模",
+      "fields": [
+        {
+          "field_id": "share_0_污水处理",
+          "label": "污水处理",
+          "value": 51.5,
+          "unit": "%",
+          "tracked": true,
+          "note": "主要跟踪"
+        },
+        {
+          "field_id": "share_1_污泥处理",
+          "label": "污泥处理",
+          "value": 24.2,
+          "unit": "%",
+          "tracked": true,
+          "note": "主要跟踪"
+        },
+        {
+          "field_id": "share_2_供水",
+          "label": "供水",
+          "value": 20,
+          "unit": "%",
+          "tracked": true,
+          "note": "主要跟踪"
+        },
+        {
+          "field_id": "share_3_供排水",
+          "label": "供排水",
+          "value": 4.3,
+          "unit": "%",
+          "tracked": false,
+          "note": "占比<15%·不单独跟踪"
+        },
+        {
+          "field_id": "tracking_mode",
+          "label": "跟踪模式",
+          "value": "均匀多类型",
+          "tracked_count": 3
+        }
+      ]
+    },
+    {
+      "object_id": "TREATMENT-CAPACITY",
+      "label": "总处理能力 · 服务人口",
+      "source": "重庆水务 · 年报 + ESG",
+      "fields": [
+        {
+          "field_id": "capacity_供水",
+          "label": "供水总规模",
+          "value": "1740 千吨/日",
+          "note": "6 座水厂"
+        },
+        {
+          "field_id": "capacity_污水处理",
+          "label": "污水处理总规模",
+          "value": "4475 千吨/日",
+          "note": "11 座水厂"
+        },
+        {
+          "field_id": "capacity_污泥处理",
+          "label": "污泥处理总规模",
+          "value": "2100 千吨/日",
+          "note": "2 座水厂"
+        },
+        {
+          "field_id": "capacity_供排水",
+          "label": "供排水总规模",
+          "value": "370 千吨/日",
+          "note": "4 座水厂"
+        },
+        {
+          "field_id": "facts_only_chart",
+          "label": "水量事实数据点（年度 + 半年·不含估算）",
+          "type": "chart",
+          "chart_kind": "water_volume_curve",
+          "value": {
+            "series": {
+              "售水量（万立方米）": {
+                "unit": "万 m³",
+                "source": "公司年报 + 中诚信跟踪评级报告",
+                "source_url": "https://static.cninfo.com.cn/finalpage/2025-04-02/1222982862.PDF",
+                "source_label": "重庆水务 2024 年报 / 2025 年报",
+                "boundary": "公司直接披露数据·无估算",
+                "by_year": {
+                  "2020": 56949.56,
+                  "2021": 62075.41,
+                  "2022": 64320.99,
+                  "2023": 62306.88,
+                  "2024": 63774.77,
+                  "2025": 68160.79
+                }
+              },
+              "污水处理量（万立方米）": {
+                "unit": "万 m³",
+                "source": "公司年报披露的污水处理结算水量",
+                "source_url": "https://stockn.xueqiu.com/SH601158/20230331605137.pdf",
+                "source_label": "重庆水务 2022/2023/2024/2025 年报",
+                "boundary": "公司直接披露数据·无估算·2020-2021 年未公开（不在图中显示）",
+                "by_year": {
+                  "2022": 147899.86,
+                  "2023": 166514.21,
+                  "2024": 173207.65,
+                  "2025": 182800
+                }
+              },
+              "污泥处置量（万吨）": {
+                "unit": "万吨",
+                "source": "公司年报披露的污泥处置结算量",
+                "source_url": "http://static.cninfo.com.cn/finalpage/2024-04-03/1219504089.PDF",
+                "source_label": "重庆水务 2023/2024/2025 年报",
+                "boundary": "公司直接披露数据·无估算·2020-2021 年未公开（不在图中显示）",
+                "by_year": {
+                  "2022": 46.97,
+                  "2023": 58.65,
+                  "2024": 62.32,
+                  "2025": 63.73
+                }
+              }
+            },
+            "sources": [
+              {
+                "label": "重庆水务 2025 年年度报告摘要",
+                "url": "http://static.cninfo.com.cn/finalpage/2026-04-02/1225073482.PDF",
+                "page": "主要业务分析",
+                "fetched_at": "2026-09-29"
+              },
+              {
+                "label": "重庆水务 2024 年年度报告摘要",
+                "url": "https://static.cninfo.com.cn/finalpage/2025-04-02/1222982862.PDF",
+                "page": "主要会计数据 · 主营业务分析",
+                "fetched_at": "2026-09-29"
+              },
+              {
+                "label": "重庆水务 2024 年度股东大会会议资料",
+                "url": "http://static.cninfo.com.cn/finalpage/2025-04-02/1222983060.PDF",
+                "page": "附件 2024 年度预算执行报告",
+                "fetched_at": "2026-09-29"
+              },
+              {
+                "label": "重庆水务 2024 年度 ESG 报告",
+                "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=601158&id=10840056",
+                "page": "数说 2024",
+                "fetched_at": "2026-09-29"
+              },
+              {
+                "label": "重庆水务 2023 年年度报告",
+                "url": "http://static.cninfo.com.cn/finalpage/2024-04-03/1219504089.PDF",
+                "page": "主营业务分行业 · 产销量分析",
+                "fetched_at": "2026-09-29"
+              },
+              {
+                "label": "重庆水务 2022 年年度报告全文",
+                "url": "https://stockn.xueqiu.com/SH601158/20230331605137.pdf",
+                "page": "经营情况讨论与分析",
+                "fetched_at": "2026-09-29"
+              },
+              {
+                "label": "中诚信 2023 跟踪评级报告",
+                "url": "http://static.sse.com.cn/disclosure/bond/announcement/company/c/new/2023-05-29/163228_20230529_VCCQ.pdf",
+                "page": "表 6 供水业务运营情况 · 表 13 收入",
+                "fetched_at": "2026-09-29"
+              },
+              {
+                "label": "中诚信 2022 跟踪评级报告",
+                "url": "http://static.sse.com.cn/disclosure/bond/announcement/company/c/new/2022-05-18/163228_20220518_1_LBu8M3vF.pdf",
+                "page": "表 8-9 污水处理能力历史",
+                "fetched_at": "2026-09-29"
+              },
+              {
+                "label": "重庆水务 2021 年年度报告",
+                "url": "https://qxb-pdf-osscache.qixin.com/AnBaseinfo/b53560f9f17e74057a6aa72f5ddc02de.pdf",
+                "page": "经营情况分析",
+                "fetched_at": "2026-09-29"
+              }
+            ],
+            "data_warning": "本图所有数据点均来自公司年报/中诚信跟踪评级报告的实际披露值，不含任何估算或预测",
+            "boundaries": [
+              "✅ 所有数据点均为公司年报/评级报告披露的事实值",
+              "❌ 不含任何估算/插值/季节性系数/外推",
+              "📌 售水量数据覆盖 2020-2025 共 6 年",
+              "📌 污水处理量数据覆盖 2022-2025 共 4 年（2020-2021 中诚信未直接披露年度值，不强行补）",
+              "📌 污泥处置量数据覆盖 2022-2025 共 4 年（同上）",
+              "📌 趋势判断、增长速度、未来预测由 Mr. Buffett 自行判断"
+            ],
+            "yoy_summary": {
+              "售水量_yoy_pct": {
+                "2021": 8.99,
+                "2022": 3.62,
+                "2023": -3.13,
+                "2024": 2.36,
+                "2025": 6.88
+              },
+              "污水处理量_yoy_pct": {
+                "2023": 12.58,
+                "2024": 4.02,
+                "2025": 5.53
+              },
+              "污泥处置量_yoy_pct": {
+                "2023": 24.87,
+                "2024": 6.26,
+                "2025": 2.26
+              },
+              "comment": "YoY 由事实数据计算·不是估算·是直接的事实同比"
+            }
+          },
+          "note": "✅ 所有数据点均为公司年报/中报披露的原始值·❌ 无任何估算/插值/外推·📌 趋势判断由 Mr. Buffett 自行判断"
+        }
+      ]
+    },
+    {
+      "object_id": "DIVIDEND",
+      "label": "5 年分红率",
+      "source": "上市公司公告（akshare）",
+      "fields": []
+    }
+  ]
+}

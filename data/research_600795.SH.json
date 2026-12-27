@@ -1,0 +1,4324 @@
+{
+  "security": {
+    "id": "600795.SH",
+    "name": "国电电力",
+    "ticker": "600795.SH"
+  },
+  "demo": false,
+  "mode": "first_visit",
+  "window": {
+    "label": "近 30 天研究动态",
+    "currentStart": "2026-08-20T08:30:00+00:00",
+    "currentEnd": "2026-09-19T08:30:00+00:00",
+    "lastViewedAt": null
+  },
+  "summary": {
+    "primaryEventCount": 84,
+    "dataChangeCount": 3,
+    "latestUpdatedAt": "2026-12-23T09:17:36.852046+00:00"
+  },
+  "headerText": "近 30 天研究动态：84 个独立事件 · 3 项数据更新",
+  "latestUpdatedText": "2026-12-23 17:17",
+  "materialSummaries": [
+    {
+      "text": "公司披露董事会 / 股东大会相关治理文件。",
+      "eventId": "em:AN202612161832782962",
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600795/AN202612161832782962.html"
+    },
+    {
+      "text": "公司披露融资或资本运作相关材料。",
+      "eventId": "emnews:202612223961483082",
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961483082.html"
+    }
+  ],
+  "snapshot": {
+    "available": true,
+    "maxFields": 8,
+    "financial": [
+      {
+        "fieldId": "revenue",
+        "label": "营业收入",
+        "value": "790.291 亿元",
+        "period": "2026 H1",
+        "asOf": null,
+        "source": "公司定期报告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      },
+      {
+        "fieldId": "net_income",
+        "label": "归母净利润",
+        "value": "30.1398 亿元",
+        "period": "2026 H1",
+        "asOf": null,
+        "source": "公司定期报告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      }
+    ],
+    "market": [],
+    "actions": [
+      {
+        "fieldId": "dividend",
+        "label": "最近现金分红",
+        "value": "我国海拔最高超超临界火电项目全容量投产，火电或迎困境反转、供需改善、分红提升三重…",
+        "period": null,
+        "asOf": "2026-12-23",
+        "source": "公司公告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      }
+    ],
+    "fields": [
+      {
+        "fieldId": "revenue",
+        "label": "营业收入",
+        "value": "790.291 亿元",
+        "period": "2026 H1",
+        "asOf": null,
+        "source": "公司定期报告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      },
+      {
+        "fieldId": "net_income",
+        "label": "归母净利润",
+        "value": "30.1398 亿元",
+        "period": "2026 H1",
+        "asOf": null,
+        "source": "公司定期报告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      },
+      {
+        "fieldId": "dividend",
+        "label": "最近现金分红",
+        "value": "我国海拔最高超超临界火电项目全容量投产，火电或迎困境反转、供需改善、分红提升三重…",
+        "period": null,
+        "asOf": "2026-12-23",
+        "source": "公司公告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      }
+    ]
+  },
+  "supportingMaterials": [
+    {
+      "id": "filing",
+      "label": "公司原始披露",
+      "count": 19,
+      "moreCount": 16,
+      "items": [
+        {
+          "eventId": "em:AN202612161832782961",
+          "date": "12-17",
+          "title": "董事会会议决议公告",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/600795/AN202612161832782961.html"
+        },
+        {
+          "eventId": "em:AN202612161832782962",
+          "date": "12-17",
+          "title": "董事会会议决议公告",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/600795/AN202612161832782962.html"
+        },
+        {
+          "eventId": "em:AN202612161832782963",
+          "date": "12-17",
+          "title": "国电电力关于收购控股股东部分资产暨关联交易",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/600795/AN202612161832782963.html"
+        }
+      ]
+    },
+    {
+      "id": "financial",
+      "label": "定期报告",
+      "count": 1,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "local:国电电力_600795_2026年半年度报告.pdf",
+          "date": "09-21",
+          "title": "半年度报告披露",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-18/1225477125.PDF"
+        }
+      ]
+    },
+    {
+      "id": "report",
+      "label": "机构材料",
+      "count": 2,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "emreport:AP202610281831126601",
+          "date": "10-28",
+          "title": "业绩受电价和煤价双向挤压，电价回暖信号显现明年业绩有望修复",
+          "sourceUrl": "https://data.eastmoney.com/report/info/AP202610281831126601.html"
+        },
+        {
+          "eventId": "emreport:AP202610271831009184",
+          "date": "10-27",
+          "title": "Q3业绩如期承压，明年水火均有弹性",
+          "sourceUrl": "https://data.eastmoney.com/report/info/AP202610271831009184.html"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "label": "相关报道",
+      "count": 53,
+      "moreCount": 50,
+      "items": [
+        {
+          "eventId": "emnews:202612223961591986",
+          "date": "12-23",
+          "title": "11月用电量增速创下半年最高 第三产业和居民用电为主要拉动力",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612223961591986.html"
+        },
+        {
+          "eventId": "emnews:202612223961483082",
+          "date": "12-23",
+          "title": "国电电力24.70亿元收购的时间差：约三分之二对价投向水电，短期盈利先看煤电",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612223961483082.html"
+        },
+        {
+          "eventId": "emnews:202612213960086482",
+          "date": "12-21",
+          "title": "整合发电资源！国家能源集团6家能源企业注入国电电力",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612213960086482.html"
+        }
+      ]
+    },
+    {
+      "id": "echo",
+      "label": "ABC 材料",
+      "count": 3,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "local:国电电力_月报_2026年10月.pdf",
+          "date": "10-30",
+          "title": "国电电力 2026年10月跟踪月报",
+          "sourceUrl": "国电电力_月报_2026年10月.pdf"
+        },
+        {
+          "eventId": "local:国电电力_月报_2026年9月.pdf",
+          "date": "10-12",
+          "title": "国电电力 2026年9月跟踪月报",
+          "sourceUrl": "国电电力_月报_2026年9月.pdf"
+        },
+        {
+          "eventId": "local:国电电力_月报_2026年8月.pdf",
+          "date": "09-21",
+          "title": "国电电力 2026年8月跟踪月报",
+          "sourceUrl": "国电电力_月报_2026年8月.pdf"
+        }
+      ]
+    }
+  ],
+  "supportingTotal": 78,
+  "excludedMarketTrading": [
+    "emnews:202612233961693252",
+    "emnews:202612223960751277",
+    "emnews:202612193959659347",
+    "emnews:202612183958376532",
+    "emnews:202612173958008083",
+    "emnews:202612173957354645",
+    "emnews:202612163956236738",
+    "emnews:202612153955164442",
+    "emnews:202612123954068470",
+    "emnews:202612113952835563",
+    "emnews:202612103951789249",
+    "emnews:202612093950558859",
+    "emnews:202612083950138218",
+    "emnews:202612083949504393",
+    "emnews:202612053948199925",
+    "emnews:202612043947032426",
+    "emnews:202612033945872195",
+    "emnews:202612023944687385",
+    "emnews:202612013943431065",
+    "emnews:202611283942283885",
+    "emnews:202611273941176925",
+    "emnews:202611263940015768",
+    "emnews:202611253938986086",
+    "emnews:202611243937817148",
+    "emnews:202611213936711659",
+    "emnews:202611203935504337",
+    "emnews:202611193934453180",
+    "emnews:202611183933362342",
+    "emnews:202611173932428488",
+    "emnews:202611143931198453",
+    "emnews:202611133930120627",
+    "emnews:202611123928893537",
+    "emnews:202611113927833196",
+    "emnews:202611103926784960"
+  ],
+  "dataUpdates": [
+    {
+      "metricId": "revenue",
+      "metricName": "营业收入",
+      "periodLabel": "2026 H1",
+      "valueText": "790.291 亿元",
+      "comparisonText": "上年同期 776.547 亿元 · 同比 +1.77%",
+      "publishedAt": "2026-09-21T12:36:16.443457+00:00",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-18/1225477125.PDF",
+      "sourceDocumentId": "local:国电电力_600795_2026年半年度报告.pdf"
+    },
+    {
+      "metricId": "net_income",
+      "metricName": "归母净利润",
+      "periodLabel": "2026 H1",
+      "valueText": "30.1398 亿元",
+      "comparisonText": "上年同期 36.866 亿元 · 同比 -18.25%",
+      "publishedAt": "2026-09-21T12:36:16.443457+00:00",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-18/1225477125.PDF",
+      "sourceDocumentId": "local:国电电力_600795_2026年半年度报告.pdf"
+    },
+    {
+      "metricId": "eps",
+      "metricName": "基本每股收益",
+      "periodLabel": "2026 H1",
+      "valueText": "0.17 元",
+      "comparisonText": "上年同期 0.207 元 · 同比 -18.36%",
+      "publishedAt": "2026-09-21T12:36:16.443457+00:00",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-18/1225477125.PDF",
+      "sourceDocumentId": "local:国电电力_600795_2026年半年度报告.pdf"
+    }
+  ],
+  "dataUpdatesHidden": 0,
+  "hotTopics": [
+    {
+      "id": "governance",
+      "name": "公司治理",
+      "eventCount": 27,
+      "sourceCount": 2,
+      "rangeStart": "2026-11-10",
+      "rangeEnd": "2026-12-17",
+      "status": null,
+      "detail": "27 事件 · 2 来源 · 11-10 ~ 12-17"
+    },
+    {
+      "id": "capital_operations",
+      "name": "融资与资本运作",
+      "eventCount": 9,
+      "sourceCount": 2,
+      "rangeStart": "2026-12-14",
+      "rangeEnd": "2026-12-22",
+      "status": null,
+      "detail": "9 事件 · 2 来源 · 12-14 ~ 12-22"
+    },
+    {
+      "id": "buyback_dividend",
+      "name": "回购与分红",
+      "eventCount": 3,
+      "sourceCount": 1,
+      "rangeStart": "2026-11-26",
+      "rangeEnd": "2026-12-23",
+      "status": null,
+      "detail": "3 事件 · 1 来源 · 11-26 ~ 12-23"
+    }
+  ],
+  "sourceFilters": [
+    {
+      "id": "all",
+      "name": "全部",
+      "count": 84
+    },
+    {
+      "id": "filing",
+      "name": "公司公告",
+      "count": 17
+    },
+    {
+      "id": "financial",
+      "name": "财报",
+      "count": 1
+    },
+    {
+      "id": "report",
+      "name": "研报",
+      "count": 2
+    },
+    {
+      "id": "news",
+      "name": "新闻",
+      "count": 61
+    },
+    {
+      "id": "echo",
+      "name": "ABC",
+      "count": 3
+    }
+  ],
+  "timeline": [
+    {
+      "eventId": "emnews:202612233962143016",
+      "clusterId": "emnews:202612233962143016",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "现金分红（分派）实施公告",
+      "originalTitle": "我国海拔最高超超临界火电项目全容量投产，火电或迎困境反转、供需改善、分红提升三重驱动丨盘中雷达",
+      "summary": "公司披露现金分红相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T10:02:02+00:00",
+      "availableAt": "2026-12-23T10:02:02+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.850535+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612233962143016.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend",
+        "operations"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        },
+        {
+          "id": "operations",
+          "name": "经营进展"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612233962050484",
+      "clusterId": "emnews:202612233962050484",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "煤价降了 利润为何没跟上？",
+      "originalTitle": "火电企业转型新考题：煤价降了 利润为何没跟上？",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T09:19:57+00:00",
+      "availableAt": "2026-12-23T09:19:57+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.850550+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612233962050484.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961591986",
+      "clusterId": "emnews:202612223961591986",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "11月用电量增速创下半年最高 第三产业和居民用电为主要拉动力",
+      "originalTitle": "11月用电量增速创下半年最高 第三产业和居民用电为主要拉动力",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T08:20:45+00:00",
+      "availableAt": "2026-12-23T09:17:36.850564+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.850564+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961591986.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961483082",
+      "clusterId": "emnews:202612223961483082",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "国电电力24.70亿元收购的时间差：约三分之二对价投向水电，短期盈利先看煤电",
+      "originalTitle": "国电电力24.70亿元收购的时间差：约三分之二对价投向水电，短期盈利先看煤电",
+      "summary": "公司披露融资或资本运作相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T20:50:13+00:00",
+      "availableAt": "2026-12-23T09:17:36.850590+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.850590+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961483082.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "capital_operations"
+      ],
+      "topics": [
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612213960086482",
+      "clusterId": "emnews:202612213960086482",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "整合发电资源！国家能源集团6家能源企业注入国电电力",
+      "originalTitle": "整合发电资源！国家能源集团6家能源企业注入国电电力",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-21",
+      "publishedAt": "2026-12-21T11:10:16+00:00",
+      "availableAt": "2026-12-23T09:17:36.850623+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.850623+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213960086482.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213960002052",
+      "clusterId": "emnews:202612213960002052",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "11月全社会用电量同比增长4.3% 增速创下半年来最高丨盘前线索",
+      "originalTitle": "11月全社会用电量同比增长4.3% 增速创下半年来最高丨盘前线索",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-21",
+      "publishedAt": "2026-12-21T09:12:49+00:00",
+      "availableAt": "2026-12-23T09:17:36.850638+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.850638+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213960002052.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213959994513",
+      "clusterId": "emnews:202612213959994513",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "主动ETF最新加仓中国广核、国电电力 新进松原安全、睿创微纳",
+      "originalTitle": "主动ETF最新加仓中国广核、国电电力 新进松原安全、睿创微纳",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-21",
+      "publishedAt": "2026-12-21T09:07:37+00:00",
+      "availableAt": "2026-12-23T09:17:36.850650+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.850650+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213959994513.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612193959505197",
+      "clusterId": "emnews:202612193959505197",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "预计今年底全国发电总装机增长10.5%",
+      "originalTitle": "预计今年底全国发电总装机增长10.5%",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-19",
+      "publishedAt": "2026-12-19T06:12:33+00:00",
+      "availableAt": "2026-12-23T09:17:36.850675+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.850675+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612193959505197.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612183959425590",
+      "clusterId": "emnews:202612183959425590",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "机构今日看好这些个股",
+      "originalTitle": "机构今日看好这些个股",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-19",
+      "publishedAt": "2026-12-18T23:05:04+00:00",
+      "availableAt": "2026-12-23T09:17:36.850687+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.850687+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612183959425590.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612173957858176",
+      "clusterId": "emnews:202612173957858176",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "国电电力拟24.7亿元收购控股股东部分资产，标的公司发电项目多数尚未投产",
+      "originalTitle": "国电电力拟24.7亿元收购控股股东部分资产，标的公司发电项目多数尚未投产",
+      "summary": "公司披露融资或资本运作相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-17T13:57:08+00:00",
+      "availableAt": "2026-12-23T09:17:36.850733+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.850733+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612173957858176.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "capital_operations",
+        "operations"
+      ],
+      "topics": [
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        },
+        {
+          "id": "operations",
+          "name": "经营进展"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612173957496019",
+      "clusterId": "emnews:202612173957496019",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "600795，宣布重要收购！",
+      "originalTitle": "600795，宣布重要收购！",
+      "summary": "公司披露融资或资本运作相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-17T08:44:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.850745+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.850745+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612173957496019.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "capital_operations"
+      ],
+      "topics": [
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612173957495468",
+      "clusterId": "emnews:202612173957495468",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "财闻早知道丨特朗普称愿意向中国出口更多芯片 OpenAI最快明年2月提交IPO申请",
+      "originalTitle": "财闻早知道丨特朗普称愿意向中国出口更多芯片 OpenAI最快明年2月提交IPO申请",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-17T08:38:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.850757+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.850757+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://forex.eastmoney.com/a/202612173957495468.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612173957708391",
+      "clusterId": "emnews:202612173957708391",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "盘前必读丨美股芯片股强劲反弹；科创半导体ETF华夏增持2股",
+      "originalTitle": "盘前必读丨美股芯片股强劲反弹；科创半导体ETF华夏增持2股",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-17T08:07:06+00:00",
+      "availableAt": "2026-12-23T09:17:36.850782+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.850782+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612173957708391.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612173957302882",
+      "clusterId": "emnews:202612173957302882",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "早新闻 | 事关资本市场“小作文”，监管层最新发声",
+      "originalTitle": "早新闻 | 事关资本市场“小作文”，监管层最新发声",
+      "summary": "公司披露监管或诉讼相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-17T07:34:10+00:00",
+      "availableAt": "2026-12-23T09:17:36.850794+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.850794+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612173957302882.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "regulation_litigation"
+      ],
+      "topics": [
+        {
+          "id": "regulation_litigation",
+          "name": "监管与诉讼"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612173957287186",
+      "clusterId": "emnews:202612173957287186",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "股份回购公告",
+      "originalTitle": "上证早知道｜301391，获机构净买入5335.58万元；300470，拟回购2亿—3亿元并注销",
+      "summary": "公司披露股份回购相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-17T06:51:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.850805+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.850805+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612173957287186.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612173957285363",
+      "clusterId": "emnews:202612173957285363",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "能源早新闻丨国电电力重要人事调整",
+      "originalTitle": "能源早新闻丨国电电力重要人事调整",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-17T06:32:47+00:00",
+      "availableAt": "2026-12-23T09:17:36.850817+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.850817+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612173957285363.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612161832782962",
+      "clusterId": "em:AN202612161832782962",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "董事会会议决议公告",
+      "originalTitle": "[高管人员任职变动] 国电电力:国电电力关于董事会秘书辞职暨聘任董事会秘书的公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-17T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.851831+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.851831+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600795/AN202612161832782962.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202612161832782961",
+      "clusterId": "em:AN202612161832782961",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "董事会会议决议公告",
+      "originalTitle": "[高管人员任职变动] 国电电力:国电电力八届五十次董事会决议公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-17T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.851843+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.851843+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600795/AN202612161832782961.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202612161832782963",
+      "clusterId": "em:AN202612161832782963",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "国电电力关于收购控股股东部分资产暨关联交易",
+      "originalTitle": "[收购出售资产/股权] 国电电力:国电电力关于收购控股股东部分资产暨关联交易的公告",
+      "summary": "公司披露融资或资本运作相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-17T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.851858+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.851858+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600795/AN202612161832782963.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "capital_operations"
+      ],
+      "topics": [
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612163957185288",
+      "clusterId": "emnews:202612163957185288",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "12月16日晚间重要公告集锦",
+      "originalTitle": "12月16日晚间重要公告集锦",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-16T22:31:33+00:00",
+      "availableAt": "2026-12-23T09:17:36.850832+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.850832+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612163957185288.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612163957183561",
+      "clusterId": "emnews:202612163957183561",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "12月16日中证投资资讯",
+      "originalTitle": "【中证快报】12月16日中证投资资讯",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-16T22:30:22+00:00",
+      "availableAt": "2026-12-23T09:17:36.850844+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.850844+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612163957183561.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612163957166495",
+      "clusterId": "emnews:202612163957166495",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "“小作文”不实！",
+      "originalTitle": "AI芯片龙头辟谣：“小作文”不实！",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-16T22:01:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.850856+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.850856+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612163957166495.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612163957133088",
+      "clusterId": "emnews:202612163957133088",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "公告精选｜长鑫科技拟“曲线增资”中兴通讯H股1.48亿股，朱一明再度增持兆易创新！",
+      "originalTitle": "公告精选｜长鑫科技拟“曲线增资”中兴通讯H股1.48亿股，朱一明再度增持兆易创新！",
+      "summary": "公司披露融资或资本运作相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-16T21:44:55+00:00",
+      "availableAt": "2026-12-23T09:17:36.850867+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.850867+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612163957133088.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "capital_operations"
+      ],
+      "topics": [
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612163957108568",
+      "clusterId": "emnews:202612163957108568",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "国电电力24.7亿元收购6项电力资产 推进集团资产整合｜速读",
+      "originalTitle": "国电电力24.7亿元收购6项电力资产 推进集团资产整合｜速读公告",
+      "summary": "公司披露融资或资本运作相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-16T21:31:32+00:00",
+      "availableAt": "2026-12-23T09:17:36.850879+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.850879+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612163957108568.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "capital_operations"
+      ],
+      "topics": [
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612163957031460",
+      "clusterId": "emnews:202612163957031460",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "董事会会议决议公告",
+      "originalTitle": "国电电力：刘春峰辞去董事会秘书职务 聘任任晓霞为董事会秘书",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-16T19:34:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.850891+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.850891+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612163957031460.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612163957012656",
+      "clusterId": "emnews:202612163957012656",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "12月16日晚间沪深上市公司重大事项公告最新快递",
+      "originalTitle": "12月16日晚间沪深上市公司重大事项公告最新快递",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-16T19:32:21+00:00",
+      "availableAt": "2026-12-23T09:17:36.850905+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.850905+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612163957012656.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612163957010775",
+      "clusterId": "emnews:202612163957010775",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "董事会会议决议公告",
+      "originalTitle": "国电电力：董事会审议通过《关于聘任公司董事会秘书的议案》等议案",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-16T19:20:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.850918+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.850918+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612163957010775.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612163956991649",
+      "clusterId": "emnews:202612163956991649",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "晚间公告丨12月16日这些公告有看头",
+      "originalTitle": "晚间公告丨12月16日这些公告有看头",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-16T18:55:21+00:00",
+      "availableAt": "2026-12-23T09:17:36.850930+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.850930+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612163956991649.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612163956975413",
+      "clusterId": "emnews:202612163956975413",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "总价24.7亿元！国电电力拟再添置多项电力资产，可新增控股装机容量1254万千瓦",
+      "originalTitle": "总价24.7亿元！国电电力拟再添置多项电力资产，可新增控股装机容量1254万千瓦",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-16T18:34:22+00:00",
+      "availableAt": "2026-12-23T09:17:36.850941+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.850941+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612163956975413.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612163956907024",
+      "clusterId": "emnews:202612163956907024",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "拟合计24.7亿元收购控股股东部分资产",
+      "originalTitle": "国电电力：拟合计24.7亿元收购控股股东部分资产",
+      "summary": "公司披露融资或资本运作相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-16T16:39:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.850965+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.850965+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612163956907024.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "capital_operations"
+      ],
+      "topics": [
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612163956891719",
+      "clusterId": "emnews:202612163956891719",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "董事会会议决议公告",
+      "originalTitle": "国电电力：刘春峰辞任公司董事会秘书职务，任晓霞接任",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-16T16:23:07+00:00",
+      "availableAt": "2026-12-23T09:17:36.850977+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.850977+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612163956891719.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612163956888879",
+      "clusterId": "emnews:202612163956888879",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "董事会会议决议公告",
+      "originalTitle": "国电电力：刘春峰辞去董事会秘书职位",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-16T16:17:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.850990+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.850990+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612163956888879.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612163956881098",
+      "clusterId": "emnews:202612163956881098",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "拟24.7亿元收购控股股东多项电力资产",
+      "originalTitle": "国电电力：拟24.7亿元收购控股股东多项电力资产",
+      "summary": "公司披露融资或资本运作相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-16T16:16:45+00:00",
+      "availableAt": "2026-12-23T09:17:36.851004+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.851004+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612163956881098.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "capital_operations"
+      ],
+      "topics": [
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612153956073298",
+      "clusterId": "emnews:202612153956073298",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "今冬全国用电负荷首创冬季历史新高",
+      "originalTitle": "今冬全国用电负荷首创冬季历史新高",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-16",
+      "publishedAt": "2026-12-15T21:44:46+00:00",
+      "availableAt": "2026-12-23T09:17:36.851027+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.851027+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612153956073298.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612153956059097",
+      "clusterId": "emnews:202612153956059097",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "14.53亿千瓦！全国用电负荷，创冬季新高",
+      "originalTitle": "14.53亿千瓦！全国用电负荷，创冬季新高",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-16",
+      "publishedAt": "2026-12-15T20:34:19+00:00",
+      "availableAt": "2026-12-23T09:17:36.851040+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.851040+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612153956059097.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612141832694409",
+      "clusterId": "em:AN202612141832694409",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "国电电力2026年第三次临时股东会会议资料",
+      "originalTitle": "[股东大会资料] 国电电力:国电电力2026年第三次临时股东会会议资料",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-15T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.851871+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.851871+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600795/AN202612141832694409.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612143954649471",
+      "clusterId": "emnews:202612143954649471",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "四预警齐发！电力板块应声走强 多股获融资客抢筹(名单)",
+      "originalTitle": "四预警齐发！电力板块应声走强 多股获融资客抢筹(名单)",
+      "summary": "公司披露融资或资本运作相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-14",
+      "publishedAt": "2026-12-14T15:09:43+00:00",
+      "availableAt": "2026-12-23T09:17:36.851068+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.851068+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612143954649471.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "capital_operations"
+      ],
+      "topics": [
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202612111832633561",
+      "clusterId": "em:AN202612111832633561",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "国电电力关于控股股东延期履行避免同业竞争承诺",
+      "originalTitle": "[其他] 国电电力:国电电力关于控股股东延期履行避免同业竞争承诺的公告",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-12",
+      "publishedAt": "2026-12-12T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.851890+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.851890+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600795/AN202612111832633561.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612111832633560",
+      "clusterId": "em:AN202612111832633560",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "国电电力关于预计2027年度日常关联交易额度",
+      "originalTitle": "[关联交易] 国电电力:国电电力关于预计2027年度日常关联交易额度的公告",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-12",
+      "publishedAt": "2026-12-12T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.851903+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.851903+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600795/AN202612111832633560.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612111832633562",
+      "clusterId": "em:AN202612111832633562",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "董事会会议决议公告",
+      "originalTitle": "[董事会决议公告] 国电电力:国电电力八届四十九次董事会决议公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-12",
+      "publishedAt": "2026-12-12T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.851915+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.851915+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600795/AN202612111832633562.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202612111832633563",
+      "clusterId": "em:AN202612111832633563",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "国电电力关于召开2026年第三次临时股东会的",
+      "originalTitle": "[召开股东大会通知] 国电电力:国电电力关于召开2026年第三次临时股东会的通知",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-12",
+      "publishedAt": "2026-12-12T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.851927+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.851927+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600795/AN202612111832633563.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612113953877236",
+      "clusterId": "emnews:202612113953877236",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "预计2027年度日常关联交易额度",
+      "originalTitle": "国电电力：关于预计2027年度日常关联交易额度的公告",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-12",
+      "publishedAt": "2026-12-11T21:26:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.851092+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.851092+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612113953877236.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612113953867171",
+      "clusterId": "emnews:202612113953867171",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "董事会会议决议公告",
+      "originalTitle": "国电电力：第八届四十九次董事会决议公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-12",
+      "publishedAt": "2026-12-11T21:19:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.851105+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.851105+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612113953867171.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612113953769874",
+      "clusterId": "emnews:202612113953769874",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "召开2026年第三次临时股东会的",
+      "originalTitle": "国电电力：关于召开2026年第三次临时股东会的通知",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-12",
+      "publishedAt": "2026-12-11T20:12:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.851118+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.851118+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612113953769874.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612113953203368",
+      "clusterId": "emnews:202612113953203368",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "主动ETF减持唐山港、中国石油、世纪华通",
+      "originalTitle": "主动ETF减持唐山港、中国石油、世纪华通",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-11",
+      "publishedAt": "2026-12-11T09:05:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.851132+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.851132+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612113953203368.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612103952409174",
+      "clusterId": "emnews:202612103952409174",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "公用事业行业今日净流出资金1.12亿元，华电新能等10股净流出资金超千万元",
+      "originalTitle": "公用事业行业今日净流出资金1.12亿元，华电新能等10股净流出资金超千万元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-11",
+      "publishedAt": "2026-12-10T17:45:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.851167+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.851167+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612103952409174.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612103952026414",
+      "clusterId": "emnews:202612103952026414",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "主动ETF减持唐山港、晶科能源、国电电力",
+      "originalTitle": "主动ETF减持唐山港、晶科能源、国电电力",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-10",
+      "publishedAt": "2026-12-10T09:02:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.851180+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.851180+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612103952026414.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612103951583988",
+      "clusterId": "emnews:202612103951583988",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "万亿级售电市场迎新政 强监管加速行业洗牌",
+      "originalTitle": "万亿级售电市场迎新政 强监管加速行业洗牌",
+      "summary": "公司披露监管或诉讼相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-10",
+      "publishedAt": "2026-12-10T03:33:06+00:00",
+      "availableAt": "2026-12-23T09:17:36.851204+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.851204+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612103951583988.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "regulation_litigation"
+      ],
+      "topics": [
+        {
+          "id": "regulation_litigation",
+          "name": "监管与诉讼"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202612081832485755",
+      "clusterId": "em:AN202612081832485755",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "国电电力关于选举职工董事",
+      "originalTitle": "[高管人员任职变动] 国电电力:国电电力关于选举职工董事的公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-09",
+      "publishedAt": "2026-12-09T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.851939+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.851939+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600795/AN202612081832485755.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612083950277755",
+      "clusterId": "emnews:202612083950277755",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "选举职工董事",
+      "originalTitle": "国电电力：关于选举职工董事的公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-09",
+      "publishedAt": "2026-12-08T20:26:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.851230+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.851230+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612083950277755.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612083949975096",
+      "clusterId": "emnews:202612083949975096",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "2025年辽宁上市公司ESG主动评级：29家上调，CCC档减至7家",
+      "originalTitle": "2025年辽宁上市公司ESG主动评级：29家上调，CCC档减至7家",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-08",
+      "publishedAt": "2026-12-08T14:13:09+00:00",
+      "availableAt": "2026-12-23T09:17:36.851261+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.851261+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612083949975096.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612073948702897",
+      "clusterId": "emnews:202612073948702897",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "江苏银行新进前十，网宿科技获加仓",
+      "originalTitle": "主动ETF最新持仓：江苏银行新进前十，网宿科技获加仓",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-07",
+      "publishedAt": "2026-12-07T09:26:05+00:00",
+      "availableAt": "2026-12-23T09:17:36.851284+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.851284+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612073948702897.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612073948695361",
+      "clusterId": "emnews:202612073948695361",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "主动ETF减持国电电力、国泰海通、天山铝业",
+      "originalTitle": "主动ETF减持国电电力、国泰海通、天山铝业",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-07",
+      "publishedAt": "2026-12-07T09:04:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.851302+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.851302+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612073948695361.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611303942561435",
+      "clusterId": "emnews:202611303942561435",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "以“风光”绘就绿色版图",
+      "originalTitle": "国家能源集团：以“风光”绘就绿色版图",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-30",
+      "publishedAt": "2026-11-30T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.851383+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.851383+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611303942561435.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611273941045837",
+      "clusterId": "emnews:202611273941045837",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "基金公司出招 助投资者看清主动ETF“明牌”",
+      "originalTitle": "基金公司出招 助投资者看清主动ETF“明牌”",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-27",
+      "publishedAt": "2026-11-27T07:36:52+00:00",
+      "availableAt": "2026-12-23T09:17:36.851422+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.851422+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611273941045837.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202611261832070360",
+      "clusterId": "em:AN202611261832070360",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "董事会会议决议公告",
+      "originalTitle": "[股东大会决议公告] 国电电力:国电电力2026年第二次临时股东会决议公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-27",
+      "publishedAt": "2026-11-27T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.851960+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.851960+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600795/AN202611261832070360.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202611261832070361",
+      "clusterId": "em:AN202611261832070361",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "国电电力关于选举董事长、变更法定代表人",
+      "originalTitle": "[法定代表人变更] 国电电力:国电电力关于选举董事长、变更法定代表人的公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-27",
+      "publishedAt": "2026-11-27T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.851973+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.851973+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600795/AN202611261832070361.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202611261832070359",
+      "clusterId": "em:AN202611261832070359",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "北京市时代九和律师事务所关于国电电力发展股份有限公司2026年第二次临时股东会法律意见书",
+      "originalTitle": "[法律意见书] 国电电力:北京市时代九和律师事务所关于国电电力发展股份有限公司2026年第二次临时股东会法律意见书",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-27",
+      "publishedAt": "2026-11-27T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.851984+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.851984+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600795/AN202611261832070359.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611263940994943",
+      "clusterId": "emnews:202611263940994943",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "股份回购公告",
+      "originalTitle": "今夜，20多家A股公司密集公告回购",
+      "summary": "公司披露股份回购相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-27",
+      "publishedAt": "2026-11-26T23:50:25+00:00",
+      "availableAt": "2026-12-23T09:17:36.851434+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.851434+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611263940994943.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202611263940788021",
+      "clusterId": "emnews:202611263940788021",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "董事会会议决议公告",
+      "originalTitle": "国电电力：2026年第二次临时股东会决议公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-27",
+      "publishedAt": "2026-11-26T19:54:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.851445+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.851445+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611263940788021.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202611263940787765",
+      "clusterId": "emnews:202611263940787765",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "选举董事长、变更法定代表人",
+      "originalTitle": "国电电力：关于选举董事长、变更法定代表人的公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-27",
+      "publishedAt": "2026-11-26T19:54:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.851459+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.851459+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611263940787765.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202611263940740058",
+      "clusterId": "emnews:202611263940740058",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "选举胡文森为公司董事长",
+      "originalTitle": "国电电力：选举胡文森为公司董事长",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-27",
+      "publishedAt": "2026-11-26T18:59:19+00:00",
+      "availableAt": "2026-12-23T09:17:36.851472+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.851472+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611263940740058.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202611263940677281",
+      "clusterId": "emnews:202611263940677281",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "选举胡文森为董事长",
+      "originalTitle": "国电电力：选举胡文森为董事长",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-27",
+      "publishedAt": "2026-11-26T17:10:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.851484+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.851484+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611263940677281.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202611263939970927",
+      "clusterId": "emnews:202611263939970927",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "主动ETF调仓动向曝光 宽基产品持续吸金",
+      "originalTitle": "主动ETF调仓动向曝光 宽基产品持续吸金",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-26",
+      "publishedAt": "2026-11-26T06:57:23+00:00",
+      "availableAt": "2026-12-23T09:17:36.851507+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.851507+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611263939970927.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611253939522517",
+      "clusterId": "emnews:202611253939522517",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "临时股东大会通知",
+      "originalTitle": "国电电力：将于2026年11月26日召开2026年第二次临时股东大会",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-26",
+      "publishedAt": "2026-11-25T16:01:02+00:00",
+      "availableAt": "2026-12-23T09:17:36.851519+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.851519+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://stock.eastmoney.com/a/202611253939522517.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202611243938606610",
+      "clusterId": "emnews:202611243938606610",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "2026年前三季度盈利承压，核电逆势增长，特高压招标放量",
+      "originalTitle": "电力行业脱水研报：2026年前三季度盈利承压，核电逆势增长，特高压招标放量",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-25",
+      "publishedAt": "2026-11-24T19:25:59+00:00",
+      "availableAt": "2026-12-23T09:17:36.851547+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.851547+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611243938606610.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202611201831898008",
+      "clusterId": "em:AN202611201831898008",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "董事会会议决议公告",
+      "originalTitle": "[董事会决议公告] 国电电力:国电电力八届四十七次董事会决议公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-21",
+      "publishedAt": "2026-11-21T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.851997+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.851997+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600795/AN202611201831898008.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202611203936327978",
+      "clusterId": "emnews:202611203936327978",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "董事会会议决议公告",
+      "originalTitle": "国电电力：第八届董事会第四十七次会议决议公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-21",
+      "publishedAt": "2026-11-20T20:37:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.851581+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.851581+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611203936327978.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202611193934753211",
+      "clusterId": "emnews:202611193934753211",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "国家能源局印发指导意见，到2030年流域水风光一体化基地建设取得积极进展丨盘前线索",
+      "originalTitle": "国家能源局印发指导意见，到2030年流域水风光一体化基地建设取得积极进展丨盘前线索",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-19",
+      "publishedAt": "2026-11-19T08:55:59+00:00",
+      "availableAt": "2026-12-23T09:17:36.851606+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.851606+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611193934753211.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611143931335615",
+      "clusterId": "emnews:202611143931335615",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "国电电力（600795.SH）脱水研报：煤价上涨挤压火电盈利，水电增量与电价修复有望释放业绩弹性",
+      "originalTitle": "国电电力（600795.SH）脱水研报：煤价上涨挤压火电盈利，水电增量与电价修复有望释放业绩弹性",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-14",
+      "publishedAt": "2026-11-14T14:28:41+00:00",
+      "availableAt": "2026-12-23T09:17:36.851666+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.851666+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611143931335615.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611113928317973",
+      "clusterId": "emnews:202611113928317973",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "风光利用率连续三年回落，电力市场何以支撑高比例新能源消纳",
+      "originalTitle": "风光利用率连续三年回落，电力市场何以支撑高比例新能源消纳",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-11",
+      "publishedAt": "2026-11-11T13:58:31+00:00",
+      "availableAt": "2026-12-23T09:17:36.851729+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.851729+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611113928317973.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202611101831584103",
+      "clusterId": "em:AN202611101831584103",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "国电电力2026年第二次临时股东会会议资料",
+      "originalTitle": "[股东大会资料] 国电电力:国电电力2026年第二次临时股东会会议资料",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-11",
+      "publishedAt": "2026-11-11T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.852010+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852010+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600795/AN202611101831584103.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202611101831583101",
+      "clusterId": "em:AN202611101831583101",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "国电电力关于召开2026年第二次临时股东会的",
+      "originalTitle": "[召开股东大会通知] 国电电力:国电电力关于召开2026年第二次临时股东会的通知",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-11",
+      "publishedAt": "2026-11-11T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.852022+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852022+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600795/AN202611101831583101.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202611101831583100",
+      "clusterId": "em:AN202611101831583100",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "董事会会议决议公告",
+      "originalTitle": "[高管人员任职变动] 国电电力:国电电力八届四十六次董事会决议公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-11",
+      "publishedAt": "2026-11-11T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.852034+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852034+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600795/AN202611101831583100.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202611101831583098",
+      "clusterId": "em:AN202611101831583098",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "国电电力关于选举公司董事并调整专门委员会委员",
+      "originalTitle": "[高管人员任职变动] 国电电力:国电电力关于选举公司董事并调整专门委员会委员的公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-11",
+      "publishedAt": "2026-11-11T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.852046+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852046+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600795/AN202611101831583098.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202611103927512822",
+      "clusterId": "emnews:202611103927512822",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "选举公司董事并调整专门委员会委员",
+      "originalTitle": "国电电力：关于选举公司董事并调整专门委员会委员的公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-11",
+      "publishedAt": "2026-11-10T20:25:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.851754+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.851754+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611103927512822.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202611103927470853",
+      "clusterId": "emnews:202611103927470853",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "召开2026年第二次临时股东会的",
+      "originalTitle": "国电电力：关于召开2026年第二次临时股东会的通知",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-11",
+      "publishedAt": "2026-11-10T19:14:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.851765+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.851765+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611103927470853.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611103927470756",
+      "clusterId": "emnews:202611103927470756",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "董事会会议决议公告",
+      "originalTitle": "国电电力：第八届董事会第四十六次会议决议公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-11",
+      "publishedAt": "2026-11-10T19:14:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.851777+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.851777+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611103927470756.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "local:国电电力_月报_2026年10月.pdf",
+      "clusterId": "cluster:国电电力_月报_2026年10月.pdf",
+      "isNew": false,
+      "sourceType": "echo",
+      "sourceLabel": "ABC",
+      "sourceName": "ABC 月报",
+      "title": "国电电力 2026年10月跟踪月报",
+      "originalTitle": "国电电力 2026年10月跟踪月报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "10-30",
+      "publishedAt": "2026-10-30T10:42:01.607245+00:00",
+      "availableAt": "2026-10-30T10:42:01.607245+00:00",
+      "ingestedAt": "2026-10-30T10:42:01.607245+00:00",
+      "lateIngest": false,
+      "sourceUrl": "国电电力_月报_2026年10月.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emreport:AP202610281831126601",
+      "clusterId": "emreport:AP202610281831126601",
+      "isNew": false,
+      "sourceType": "report",
+      "sourceLabel": "研报",
+      "sourceName": "国信证券",
+      "title": "业绩受电价和煤价双向挤压，电价回暖信号显现明年业绩有望修复",
+      "originalTitle": "业绩受电价和煤价双向挤压，电价回暖信号显现明年业绩有望修复",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "10-28",
+      "publishedAt": "2026-10-28T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.851803+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.851803+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202610281831126601.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    }
+  ],
+  "newBoundaryIndex": null,
+  "importantUpdates": [
+    {
+      "eventId": "em:AN202612161832782963",
+      "title": "国电电力关于收购控股股东部分资产暨关联交易",
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600795/AN202612161832782963.html",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "date": "12-17"
+    }
+  ],
+  "recentReports": [
+    {
+      "title": "业绩受电价和煤价双向挤压，电价回暖信号显现明年业绩有望修复",
+      "sourceName": "国信证券",
+      "date": "10-28",
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202610281831126601.html"
+    },
+    {
+      "title": "Q3业绩如期承压，明年水火均有弹性",
+      "sourceName": "国金证券",
+      "date": "10-27",
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202610271831009184.html"
+    }
+  ],
+  "topicNames": {
+    "financial_results": "业绩披露",
+    "buyback_dividend": "回购与分红",
+    "governance": "公司治理",
+    "equity_incentive": "股权激励与员工持股",
+    "capital_operations": "融资与资本运作",
+    "operations": "经营进展",
+    "regulation_litigation": "监管与诉讼",
+    "management_communication": "管理层沟通"
+  },
+  "sourceNames": {
+    "filing": "公司公告",
+    "financial": "财报",
+    "call": "业绩会",
+    "echo": "ABC",
+    "report": "研报",
+    "news": "新闻",
+    "repost": "转载"
+  },
+  "filters": {
+    "topic": null,
+    "source": null
+  },
+  "icp": {
+    "title": "公司 ICP",
+    "subtitle": "信息与事实画像",
+    "subtitleEn": "Company Information & Context Profile",
+    "sections": [
+      {
+        "id": "icp-overview",
+        "no": 1,
+        "kind": "overview",
+        "title": "公司与披露概览",
+        "facts": [
+          {
+            "k": "证券",
+            "v": "600795.SH 国电电力"
+          },
+          {
+            "k": "市场",
+            "v": "A股"
+          },
+          {
+            "k": "最新报告期",
+            "v": "2026 前三季度"
+          },
+          {
+            "k": "本窗口",
+            "v": "84 个独立事件 · 3 项数据更新"
+          },
+          {
+            "k": "最近更新",
+            "v": "2026-12-23 17:17"
+          },
+          {
+            "k": "三季报核验日期",
+            "v": "2026-10-28"
+          }
+        ],
+        "boundary": [
+          "本页仅按公司公告与定期报告披露的事实进行组织，不含评级、目标价、买卖建议、收益预测、护城河判断、资本配置判断或“1 美元测试”结论。",
+          "未披露的字段仅显示「公司未单独披露」，不做推断。"
+        ]
+      },
+      {
+        "id": "icp-quarterly-finance",
+        "kind": "static_finance_capital",
+        "title": "2026 三季报核验 · 财务数据",
+        "periods": [
+          "2026 前三季度"
+        ],
+        "rows": [],
+        "table": [
+          {
+            "key": "revenue",
+            "label": "营业收入",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 1243.5519876012,
+                "display": "1,243.55 亿元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623604.PDF#page=8",
+                "source_label": "国电电力:国电电力2026年三季度报告 · PDF 第 8 页",
+                "source_document_id": "1225623604",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "net_income_parent",
+            "label": "归母净利润",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 39.6133420967,
+                "display": "39.61 亿元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623604.PDF#page=1",
+                "source_label": "国电电力:国电电力2026年三季度报告 · PDF 第 1 页",
+                "source_document_id": "1225623604",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "ocf",
+            "label": "经营现金流净额",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 376.52255152059996,
+                "display": "376.52 亿元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623604.PDF#page=1",
+                "source_label": "国电电力:国电电力2026年三季度报告 · PDF 第 1 页",
+                "source_document_id": "1225623604",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "eps",
+            "label": "基本每股收益",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 0.222,
+                "display": "0.2220 元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623604.PDF#page=2",
+                "source_label": "国电电力:国电电力2026年三季度报告 · PDF 第 2 页",
+                "source_document_id": "1225623604",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "bps",
+            "label": "每股净资产",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": null,
+                "display": "待核验（本季报未单列或计算口径未确认）",
+                "is_missing": true,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623604.PDF",
+                "source_label": "国电电力:国电电力2026年三季度报告",
+                "source_document_id": "1225623604",
+                "verification_status": "not_verified",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "roe",
+            "label": "加权平均净资产收益率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 6.519,
+                "display": "6.52 %",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623604.PDF#page=2",
+                "source_label": "国电电力:国电电力2026年三季度报告 · PDF 第 2 页",
+                "source_document_id": "1225623604",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "gross_margin",
+            "label": "毛利率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 12.4110891791679,
+                "display": "12.41 %",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623604.PDF#page=8",
+                "source_label": "国电电力:国电电力2026年三季度报告 · PDF 第 8 页；计算：(营业收入−营业成本)÷营业收入×100%",
+                "source_document_id": "1225623604",
+                "verification_status": "verified_calculation",
+                "formula": "(营业收入−营业成本)÷营业收入×100%",
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "net_margin",
+            "label": "销售净利率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 5.745448273636056,
+                "display": "5.75 %",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623604.PDF#page=9",
+                "source_label": "国电电力:国电电力2026年三季度报告 · PDF 第 9 页；计算：合并净利润（含少数股东损益）÷营业收入×100%",
+                "source_document_id": "1225623604",
+                "verification_status": "verified_calculation",
+                "formula": "合并净利润（含少数股东损益）÷营业收入×100%",
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "debt_ratio",
+            "label": "资产负债率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 73.55301600460875,
+                "display": "73.55 %",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623604.PDF#page=6",
+                "source_label": "国电电力:国电电力2026年三季度报告 · PDF 第 6 页；计算：期末合并负债合计÷期末合并资产总计×100%",
+                "source_document_id": "1225623604",
+                "verification_status": "verified_calculation",
+                "formula": "期末合并负债合计÷期末合并资产总计×100%",
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "roic",
+            "label": "投入资本回报率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": null,
+                "display": "待核验（本季报未单列或计算口径未确认）",
+                "is_missing": true,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623604.PDF",
+                "source_label": "国电电力:国电电力2026年三季度报告",
+                "source_document_id": "1225623604",
+                "verification_status": "not_verified",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "ar_days",
+            "label": "应收账款周转天数",
+            "unit": "天",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": null,
+                "display": "待核验（本季报未单列或计算口径未确认）",
+                "is_missing": true,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623604.PDF",
+                "source_label": "国电电力:国电电力2026年三季度报告",
+                "source_document_id": "1225623604",
+                "verification_status": "not_verified",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          }
+        ],
+        "boundary": [
+          "人民币；中国企业会计准则；合并报表；收入、利润、现金流为1—9月累计，资产负债指标为9月末；未年化。",
+          "原文链接指向官方 PDF 对应页。缺失与待核验不等于零；历史表格保留原报告期。",
+          "毛利率按营业收入减营业成本计算；净利率为含少数股东损益的合并净利润/营业收入；资产负债率按期末合并报表计算。"
+        ],
+        "meta": {
+          "fetched_at": "2026-10-28",
+          "source": "国电电力:国电电力2026年三季度报告",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623604.PDF"
+        },
+        "no": 2
+      },
+      {
+        "id": "icp-business-objects",
+        "no": 3,
+        "kind": "business_objects",
+        "title": "关键业务对象",
+        "objects": [
+          {
+            "object_id": "GUODIAN-CORE",
+            "label": "国电电力 · 核心业务追踪",
+            "source": "2025 年报 + 2026 H1 业绩说明会",
+            "fields": [
+              {
+                "field_id": "thermal_capacity",
+                "label": "火电装机",
+                "value": 5000,
+                "unit": "万千瓦",
+                "yoy_pct": null,
+                "note": "",
+                "verification_status": "historical_not_recertified",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "renewable_capacity",
+                "label": "新能源装机",
+                "value": 1500,
+                "unit": "万千瓦",
+                "yoy_pct": 25,
+                "note": "",
+                "verification_status": "historical_not_recertified",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "payout_2025",
+                "label": "2025 派息率",
+                "value": 35,
+                "unit": "%",
+                "yoy_pct": null,
+                "note": "",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "region",
+                "label": "电站地理位置",
+                "value": "全国多省 大同·石嘴山·鄂尔多斯·长三角·四川·新疆·浙江 · 大渡河流域 + 新疆伊犁/吐鲁番 + 山西/宁夏坑口 + 沿海",
+                "type": "geo",
+                "province": "全国多省",
+                "lat": 39.92,
+                "lng": 116.4,
+                "mines_summary": "国电投旗下最大上市平台·无自营煤矿·坑口煤电联营+水电流域梯级",
+                "local_industry": "煤电一体化（坑口）+ 水电梯级开发 + 海风新能源 + 沙戈荒基地",
+                "advantage": "央企国家电投控股·装机分布合理（沿海+坑口+流域）·多电源互补",
+                "mines_geo": [],
+                "power_plants": [
+                  {
+                    "name": "大同发电",
+                    "lat": 40.09,
+                    "lng": 113.3,
+                    "capacity_mw": 2520,
+                    "type": "coal",
+                    "anchor_city": "山西大同",
+                    "note": "坑口电站·晋北煤源"
+                  },
+                  {
+                    "name": "石嘴山发电",
+                    "lat": 38.97,
+                    "lng": 106.39,
+                    "capacity_mw": 1980,
+                    "type": "coal",
+                    "anchor_city": "宁夏石嘴山",
+                    "note": "坑口·宁东煤源"
+                  },
+                  {
+                    "name": "鄂尔多斯发电",
+                    "lat": 39.61,
+                    "lng": 109.78,
+                    "capacity_mw": 1320,
+                    "type": "coal",
+                    "anchor_city": "内蒙古鄂尔多斯",
+                    "note": "坑口·蒙西外送"
+                  },
+                  {
+                    "name": "上海庙发电",
+                    "lat": 38.34,
+                    "lng": 106.69,
+                    "capacity_mw": 2640,
+                    "type": "coal",
+                    "anchor_city": "内蒙古鄂尔多斯上海庙",
+                    "note": "绿色智慧火光互补示范"
+                  },
+                  {
+                    "name": "浙江舟山海上风电二期",
+                    "lat": 29.27,
+                    "lng": 122.18,
+                    "capacity_mw": 504,
+                    "type": "wind",
+                    "anchor_city": "浙江象山",
+                    "note": "56台×9MW·海上风电"
+                  },
+                  {
+                    "name": "大岗山水电站",
+                    "lat": 29.45,
+                    "lng": 102.21,
+                    "capacity_mw": 2600,
+                    "type": "hydro",
+                    "anchor_city": "四川雅安石棉",
+                    "note": "大渡河干流骨干"
+                  },
+                  {
+                    "name": "双江口水电站（在建）",
+                    "lat": 31.1,
+                    "lng": 101.85,
+                    "capacity_mw": 2000,
+                    "type": "hydro",
+                    "anchor_city": "四川阿坝马尔康",
+                    "note": "大渡河控制性水库"
+                  },
+                  {
+                    "name": "金川水电站（在建）",
+                    "lat": 31.48,
+                    "lng": 102.07,
+                    "capacity_mw": 360,
+                    "type": "hydro",
+                    "anchor_city": "四川阿坝金川",
+                    "note": "大渡河上游"
+                  },
+                  {
+                    "name": "沙坪一级水电站（在建）",
+                    "lat": 30.16,
+                    "lng": 102.85,
+                    "capacity_mw": 360,
+                    "type": "hydro",
+                    "anchor_city": "四川乐山金口河",
+                    "note": "大渡河中游"
+                  },
+                  {
+                    "name": "枕头坝二级水电站（在建）",
+                    "lat": 29.85,
+                    "lng": 103.05,
+                    "capacity_mw": 230,
+                    "type": "hydro",
+                    "anchor_city": "四川乐山",
+                    "note": "大渡河中游"
+                  },
+                  {
+                    "name": "老鹰岩二级水电站（在建）",
+                    "lat": 29.55,
+                    "lng": 102.4,
+                    "capacity_mw": 270,
+                    "type": "hydro",
+                    "anchor_city": "四川雅安汉源",
+                    "note": "大渡河"
+                  },
+                  {
+                    "name": "尼勒克一级水电站",
+                    "lat": 43.79,
+                    "lng": 84.94,
+                    "capacity_mw": 220,
+                    "type": "hydro",
+                    "anchor_city": "新疆伊犁尼勒克",
+                    "note": "喀什河"
+                  },
+                  {
+                    "name": "霍山抽水蓄能（在建）",
+                    "lat": 31.4,
+                    "lng": 116.32,
+                    "capacity_mw": 1200,
+                    "type": "hydro",
+                    "anchor_city": "安徽六安霍山",
+                    "note": "抽水蓄能"
+                  }
+                ],
+                "source": "公司年报 + 公开电站地理信息",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              }
+            ]
+          }
+        ],
+        "factory_source": "v1.5.11 ICPUpdater",
+        "_updated": "2026-10-30",
+        "boundary": [
+          "本节原有年度/历史字段保留原期；三季报未覆盖的字段未重新认证。当前已核实数据见“三季报原文与经营字段”。"
+        ]
+      },
+      {
+        "id": "icp-quarterly-operations",
+        "kind": "business_objects",
+        "title": "三季报原文与经营字段",
+        "objects": [
+          {
+            "object_id": "VERIFIED-Q3",
+            "label": "2026 前三季度 · 已核实披露",
+            "fields": [
+              {
+                "field_id": "q3_report",
+                "label": "三季报 PDF",
+                "value": "国电电力:国电电力2026年三季度报告",
+                "period_or_as_of": "2026-09-30",
+                "status": "disclosed",
+                "source": {
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623604.PDF",
+                  "doc_name": "公司/交易所原始披露",
+                  "doc_id": "1225623604"
+                }
+              },
+              {
+                "field_id": "q3_basis",
+                "label": "口径与核验说明",
+                "value": "人民币；中国企业会计准则；合并报表；收入、利润、现金流为1—9月累计，资产负债指标为9月末；未年化。；原文链接指向官方 PDF 对应页。缺失与待核验不等于零；历史表格保留原报告期。；毛利率按营业收入减营业成本计算；净利率为含少数股东损益的合并净利润/营业收入；资产负债率按期末合并报表计算。",
+                "status": "disclosed"
+              }
+            ]
+          },
+          {
+            "object_id": "Q3-HISTORY-NOTE",
+            "label": "历史字段核验范围",
+            "fields": [
+              {
+                "field_id": "historical_review_scope",
+                "label": "核验状态",
+                "value": "本节旧字段保留原期；三季报未覆盖的历史值尚未重新认证，不代表本期最新值。已核实的本期数据及PDF见本页三季报区。",
+                "status": "disclosed"
+              }
+            ]
+          }
+        ],
+        "no": 4
+      },
+      {
+        "id": "icp-stock-finance",
+        "kind": "static_finance_capital",
+        "title": "财务事实（6 期）",
+        "periods": [
+          "2025 年报",
+          "2024 年报",
+          "2023 年报",
+          "2022 年报",
+          "2021 年报",
+          "2020 年报"
+        ],
+        "rows": [],
+        "table": [
+          {
+            "label": "营业收入",
+            "key": "revenue",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 1702.4399413370002,
+                "display": "1,702.44 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 1791.8200741253,
+                "display": "1,791.82 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 1809.9887816894,
+                "display": "1,809.99 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 1946.7414209095002,
+                "display": "1,946.74 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 1684.3384102446,
+                "display": "1,684.34 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 1443.0151685391,
+                "display": "1,443.02 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "归母净利润",
+            "key": "net_income_parent",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 71.6141906253,
+                "display": "71.61 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 98.3101573047,
+                "display": "98.31 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 56.08589563,
+                "display": "56.09 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 28.2118524395,
+                "display": "28.21 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": -17.333553874,
+                "display": "-17.33 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 43.538053260299996,
+                "display": "43.54 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "经营现金流净额",
+            "key": "ocf",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 536.6823903225,
+                "display": "536.68 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 556.3960799349,
+                "display": "556.40 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 425.83798711099996,
+                "display": "425.84 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 377.38186349550006,
+                "display": "377.38 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 241.2193936221,
+                "display": "241.22 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 422.41530004599997,
+                "display": "422.42 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "基本每股收益",
+            "key": "eps",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 0.402,
+                "display": "0.40 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 0.551,
+                "display": "0.55 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 0.314,
+                "display": "0.31 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 0.154,
+                "display": "0.15 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": -0.103,
+                "display": "-0.10 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 0.218,
+                "display": "0.22 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "每股净资产",
+            "key": "bps",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 3.334379,
+                "display": "3.33 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 3.141702,
+                "display": "3.14 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 2.733982,
+                "display": "2.73 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 2.526446,
+                "display": "2.53 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 2.456757,
+                "display": "2.46 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 2.543647,
+                "display": "2.54 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "ROE（净资产收益率）",
+            "key": "roe",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 12.283,
+                "display": "12.28%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 18.598,
+                "display": "18.60%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 11.834,
+                "display": "11.83%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 6.072,
+                "display": "6.07%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": -3.097,
+                "display": "-3.10%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 6.299,
+                "display": "6.30%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "毛利率",
+            "key": "gross_margin",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 15.537885,
+                "display": "15.54%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 14.235729,
+                "display": "14.24%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 14.618409,
+                "display": "14.62%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 13.484083,
+                "display": "13.48%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 7.250131,
+                "display": "7.25%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 20.786641,
+                "display": "20.79%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "销售净利率",
+            "key": "net_margin",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 8.063149,
+                "display": "8.06%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 9.288337,
+                "display": "9.29%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 6.614539,
+                "display": "6.61%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 3.563635,
+                "display": "3.56%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": -2.032189,
+                "display": "-2.03%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 6.620077,
+                "display": "6.62%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "投入资本回报率",
+            "key": "roic",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 3.719244,
+                "display": "3.72%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 4.914708,
+                "display": "4.91%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 4.135556,
+                "display": "4.14%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 3.925975,
+                "display": "3.93%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 2.400149,
+                "display": "2.40%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 4.664088,
+                "display": "4.66%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "资产负债率",
+            "key": "debt_ratio",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 73.447387,
+                "display": "73.45%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 73.404516,
+                "display": "73.40%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 73.918562,
+                "display": "73.92%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 73.29031,
+                "display": "73.29%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 72.060831,
+                "display": "72.06%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 66.827524,
+                "display": "66.83%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "应收账款周转天数",
+            "key": "ar_days",
+            "unit": "天",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 57.898787,
+                "display": "58 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 50.743196,
+                "display": "51 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 43.384923,
+                "display": "43 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 38.688809,
+                "display": "39 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 38.696665,
+                "display": "39 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 42.179061,
+                "display": "42 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          }
+        ],
+        "boundary": [
+          "数据源：交易所披露的定期报告（akshare 结构化整理）；单位为人民币亿元/元与百分比。",
+          "未披露字段显示「公司未单独披露」，不推测、不插值。"
+        ],
+        "meta": {
+          "fetched_at": "2026-12-23",
+          "source": "akshare 财务摘要"
+        },
+        "no": 5
+      },
+      {
+        "id": "icp-stock-valuation",
+        "kind": "market_capital",
+        "title": "估值事实（当前 vs 近五年分位）",
+        "fields": [
+          {
+            "fieldId": "valuation:市盈率(TTM)",
+            "label": "PE（TTM）",
+            "value": "21.63倍（近5年分位 70.8%）｜区间 -44.78~64.66",
+            "period": null,
+            "asOf": "2026-12-22",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 913 个交易日"
+          },
+          {
+            "fieldId": "valuation:市净率",
+            "label": "PB",
+            "value": "1.53倍（近5年分位 60.2%）｜区间 0.95~2.13",
+            "period": null,
+            "asOf": "2026-12-22",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 913 个交易日"
+          },
+          {
+            "fieldId": "valuation:总市值",
+            "label": "总市值",
+            "value": "939.94亿元（近5年分位 85.1%）｜区间 440.54~1082.62",
+            "period": null,
+            "asOf": "2026-12-22",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 913 个交易日"
+          }
+        ],
+        "boundary": [
+          "分位 = 当前值在近五年日度样本中的百分位（数值越低，表示当前值相对自身历史处于更低的分位区间）。这是事实描述，不构成评级或买卖建议。"
+        ],
+        "meta": {
+          "fetched_at": "2026-12-23"
+        },
+        "no": 6
+      },
+      {
+        "id": "icp-period-facts",
+        "no": 7,
+        "kind": "period_facts",
+        "title": "本期事实更新",
+        "items": [
+          {
+            "text": "公司披露董事会 / 股东大会相关治理文件。",
+            "eventId": "em:AN202612161832782962",
+            "sourceUrl": "https://data.eastmoney.com/notices/detail/600795/AN202612161832782962.html"
+          },
+          {
+            "text": "公司披露融资或资本运作相关材料。",
+            "eventId": "emnews:202612223961483082",
+            "sourceUrl": "https://finance.eastmoney.com/a/202612223961483082.html"
+          }
+        ]
+      },
+      {
+        "id": "icp-financials",
+        "no": 8,
+        "kind": "financials",
+        "title": "财务与经营数据",
+        "updates": [
+          {
+            "metricId": "revenue",
+            "metricName": "营业收入",
+            "periodLabel": "2026 H1",
+            "valueText": "790.291 亿元",
+            "comparisonText": "上年同期 776.547 亿元 · 同比 +1.77%",
+            "publishedAt": "2026-09-21T12:36:16.443457+00:00",
+            "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-18/1225477125.PDF",
+            "sourceDocumentId": "local:国电电力_600795_2026年半年度报告.pdf"
+          },
+          {
+            "metricId": "net_income",
+            "metricName": "归母净利润",
+            "periodLabel": "2026 H1",
+            "valueText": "30.1398 亿元",
+            "comparisonText": "上年同期 36.866 亿元 · 同比 -18.25%",
+            "publishedAt": "2026-09-21T12:36:16.443457+00:00",
+            "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-18/1225477125.PDF",
+            "sourceDocumentId": "local:国电电力_600795_2026年半年度报告.pdf"
+          },
+          {
+            "metricId": "eps",
+            "metricName": "基本每股收益",
+            "periodLabel": "2026 H1",
+            "valueText": "0.17 元",
+            "comparisonText": "上年同期 0.207 元 · 同比 -18.36%",
+            "publishedAt": "2026-09-21T12:36:16.443457+00:00",
+            "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-18/1225477125.PDF",
+            "sourceDocumentId": "local:国电电力_600795_2026年半年度报告.pdf"
+          }
+        ],
+        "snapshot": [
+          {
+            "fieldId": "revenue",
+            "label": "营业收入",
+            "value": "790.291 亿元",
+            "period": "2026 H1",
+            "asOf": null,
+            "source": "公司定期报告",
+            "sourceKind": "company_disclosure",
+            "freshness": "fresh",
+            "basis": null
+          },
+          {
+            "fieldId": "net_income",
+            "label": "归母净利润",
+            "value": "30.1398 亿元",
+            "period": "2026 H1",
+            "asOf": null,
+            "source": "公司定期报告",
+            "sourceKind": "company_disclosure",
+            "freshness": "fresh",
+            "basis": null
+          }
+        ]
+      },
+      {
+        "id": "icp-market-capital",
+        "no": 9,
+        "kind": "market_capital",
+        "title": "市场与资本事实",
+        "fields": [
+          {
+            "fieldId": "dividend",
+            "label": "最近现金分红",
+            "value": "我国海拔最高超超临界火电项目全容量投产，火电或迎困境反转、供需改善、分红提升三重…",
+            "period": null,
+            "asOf": "2026-12-23",
+            "source": "公司公告",
+            "sourceKind": "company_disclosure",
+            "freshness": "fresh",
+            "basis": null
+          }
+        ]
+      },
+      {
+        "id": "icp-topics",
+        "no": 10,
+        "kind": "topics",
+        "title": "近期主题",
+        "topics": [
+          {
+            "id": "governance",
+            "name": "公司治理",
+            "eventCount": 27,
+            "sourceCount": 2,
+            "rangeStart": "2026-11-10",
+            "rangeEnd": "2026-12-17",
+            "status": null,
+            "detail": "27 事件 · 2 来源 · 11-10 ~ 12-17"
+          },
+          {
+            "id": "capital_operations",
+            "name": "融资与资本运作",
+            "eventCount": 9,
+            "sourceCount": 2,
+            "rangeStart": "2026-12-14",
+            "rangeEnd": "2026-12-22",
+            "status": null,
+            "detail": "9 事件 · 2 来源 · 12-14 ~ 12-22"
+          },
+          {
+            "id": "buyback_dividend",
+            "name": "回购与分红",
+            "eventCount": 3,
+            "sourceCount": 1,
+            "rangeStart": "2026-11-26",
+            "rangeEnd": "2026-12-23",
+            "status": null,
+            "detail": "3 事件 · 1 来源 · 11-26 ~ 12-23"
+          }
+        ]
+      },
+      {
+        "id": "icp-timeline",
+        "no": 11,
+        "kind": "timeline",
+        "title": "动态事实记录"
+      }
+    ],
+    "toc": [
+      {
+        "id": "icp-overview",
+        "no": 1,
+        "label": "公司与披露概览"
+      },
+      {
+        "id": "icp-quarterly-finance",
+        "no": 2,
+        "label": "2026 三季报核验 · 财务数据"
+      },
+      {
+        "id": "icp-business-objects",
+        "no": 3,
+        "label": "关键业务对象"
+      },
+      {
+        "id": "icp-quarterly-operations",
+        "no": 4,
+        "label": "三季报原文与经营字段"
+      },
+      {
+        "id": "icp-stock-finance",
+        "no": 5,
+        "label": "财务事实（6 期）"
+      },
+      {
+        "id": "icp-stock-valuation",
+        "no": 6,
+        "label": "估值事实（当前 vs 近五年分位）"
+      },
+      {
+        "id": "icp-period-facts",
+        "no": 7,
+        "label": "本期事实更新"
+      },
+      {
+        "id": "icp-financials",
+        "no": 8,
+        "label": "财务与经营数据"
+      },
+      {
+        "id": "icp-market-capital",
+        "no": 9,
+        "label": "市场与资本事实"
+      },
+      {
+        "id": "icp-topics",
+        "no": 10,
+        "label": "近期主题"
+      },
+      {
+        "id": "icp-timeline",
+        "no": 11,
+        "label": "动态事实记录"
+      }
+    ]
+  },
+  "quarterlyReview": {
+    "as_of": "2026-10-28",
+    "report_end": "2026-09-30",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623604.PDF",
+    "basis": "人民币；中国企业会计准则；合并报表；收入、利润、现金流为1—9月累计，资产负债指标为9月末；未年化。"
+  },
+  "businessObjects": [
+    {
+      "object_id": "GUODIAN-CORE",
+      "label": "国电电力 · 核心业务追踪",
+      "source": "2025 年报 + 2026 H1 业绩说明会",
+      "fields": [
+        {
+          "field_id": "thermal_capacity",
+          "label": "火电装机",
+          "value": 5000,
+          "unit": "万千瓦",
+          "yoy_pct": null,
+          "note": ""
+        },
+        {
+          "field_id": "renewable_capacity",
+          "label": "新能源装机",
+          "value": 1500,
+          "unit": "万千瓦",
+          "yoy_pct": 25,
+          "note": ""
+        },
+        {
+          "field_id": "payout_2025",
+          "label": "2025 派息率",
+          "value": 35,
+          "unit": "%",
+          "yoy_pct": null,
+          "note": ""
+        },
+        {
+          "field_id": "region",
+          "label": "电站地理位置",
+          "value": "全国多省 大同·石嘴山·鄂尔多斯·长三角·四川·新疆·浙江 · 大渡河流域 + 新疆伊犁/吐鲁番 + 山西/宁夏坑口 + 沿海",
+          "type": "geo",
+          "province": "全国多省",
+          "lat": 39.92,
+          "lng": 116.4,
+          "mines_summary": "国电投旗下最大上市平台·无自营煤矿·坑口煤电联营+水电流域梯级",
+          "local_industry": "煤电一体化（坑口）+ 水电梯级开发 + 海风新能源 + 沙戈荒基地",
+          "advantage": "央企国家电投控股·装机分布合理（沿海+坑口+流域）·多电源互补",
+          "mines_geo": [],
+          "power_plants": [
+            {
+              "name": "大同发电",
+              "lat": 40.09,
+              "lng": 113.3,
+              "capacity_mw": 2520,
+              "type": "coal",
+              "anchor_city": "山西大同",
+              "note": "坑口电站·晋北煤源"
+            },
+            {
+              "name": "石嘴山发电",
+              "lat": 38.97,
+              "lng": 106.39,
+              "capacity_mw": 1980,
+              "type": "coal",
+              "anchor_city": "宁夏石嘴山",
+              "note": "坑口·宁东煤源"
+            },
+            {
+              "name": "鄂尔多斯发电",
+              "lat": 39.61,
+              "lng": 109.78,
+              "capacity_mw": 1320,
+              "type": "coal",
+              "anchor_city": "内蒙古鄂尔多斯",
+              "note": "坑口·蒙西外送"
+            },
+            {
+              "name": "上海庙发电",
+              "lat": 38.34,
+              "lng": 106.69,
+              "capacity_mw": 2640,
+              "type": "coal",
+              "anchor_city": "内蒙古鄂尔多斯上海庙",
+              "note": "绿色智慧火光互补示范"
+            },
+            {
+              "name": "浙江舟山海上风电二期",
+              "lat": 29.27,
+              "lng": 122.18,
+              "capacity_mw": 504,
+              "type": "wind",
+              "anchor_city": "浙江象山",
+              "note": "56台×9MW·海上风电"
+            },
+            {
+              "name": "大岗山水电站",
+              "lat": 29.45,
+              "lng": 102.21,
+              "capacity_mw": 2600,
+              "type": "hydro",
+              "anchor_city": "四川雅安石棉",
+              "note": "大渡河干流骨干"
+            },
+            {
+              "name": "双江口水电站（在建）",
+              "lat": 31.1,
+              "lng": 101.85,
+              "capacity_mw": 2000,
+              "type": "hydro",
+              "anchor_city": "四川阿坝马尔康",
+              "note": "大渡河控制性水库"
+            },
+            {
+              "name": "金川水电站（在建）",
+              "lat": 31.48,
+              "lng": 102.07,
+              "capacity_mw": 360,
+              "type": "hydro",
+              "anchor_city": "四川阿坝金川",
+              "note": "大渡河上游"
+            },
+            {
+              "name": "沙坪一级水电站（在建）",
+              "lat": 30.16,
+              "lng": 102.85,
+              "capacity_mw": 360,
+              "type": "hydro",
+              "anchor_city": "四川乐山金口河",
+              "note": "大渡河中游"
+            },
+            {
+              "name": "枕头坝二级水电站（在建）",
+              "lat": 29.85,
+              "lng": 103.05,
+              "capacity_mw": 230,
+              "type": "hydro",
+              "anchor_city": "四川乐山",
+              "note": "大渡河中游"
+            },
+            {
+              "name": "老鹰岩二级水电站（在建）",
+              "lat": 29.55,
+              "lng": 102.4,
+              "capacity_mw": 270,
+              "type": "hydro",
+              "anchor_city": "四川雅安汉源",
+              "note": "大渡河"
+            },
+            {
+              "name": "尼勒克一级水电站",
+              "lat": 43.79,
+              "lng": 84.94,
+              "capacity_mw": 220,
+              "type": "hydro",
+              "anchor_city": "新疆伊犁尼勒克",
+              "note": "喀什河"
+            },
+            {
+              "name": "霍山抽水蓄能（在建）",
+              "lat": 31.4,
+              "lng": 116.32,
+              "capacity_mw": 1200,
+              "type": "hydro",
+              "anchor_city": "安徽六安霍山",
+              "note": "抽水蓄能"
+            }
+          ],
+          "source": "公司年报 + 公开电站地理信息"
+        }
+      ]
+    }
+  ]
+}

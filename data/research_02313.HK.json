@@ -1,0 +1,1599 @@
+{
+  "security": {
+    "id": "02313.HK",
+    "name": "申洲国际",
+    "ticker": "02313.HK"
+  },
+  "demo": false,
+  "mode": "first_visit",
+  "window": {
+    "label": "近 30 天研究动态",
+    "currentStart": "2026-08-20T08:30:00+00:00",
+    "currentEnd": "2026-09-19T08:30:00+00:00",
+    "lastViewedAt": null
+  },
+  "summary": {
+    "primaryEventCount": 19,
+    "dataChangeCount": 0,
+    "latestUpdatedAt": "2026-12-23T09:17:36.877155+00:00"
+  },
+  "headerText": "近 30 天研究动态：19 个独立事件 · 0 项数据更新",
+  "latestUpdatedText": "2026-12-23 17:17",
+  "materialSummaries": [],
+  "snapshot": {
+    "available": true,
+    "maxFields": 8,
+    "financial": [],
+    "market": [],
+    "actions": [
+      {
+        "fieldId": "dividend",
+        "label": "最近现金分红",
+        "value": "申洲国际 分红公告：2025末期 每股 1.2 港元/股",
+        "period": null,
+        "asOf": "2026-06-03",
+        "source": "公司公告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      }
+    ],
+    "fields": [
+      {
+        "fieldId": "dividend",
+        "label": "最近现金分红",
+        "value": "申洲国际 分红公告：2025末期 每股 1.2 港元/股",
+        "period": null,
+        "asOf": "2026-06-03",
+        "source": "公司公告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      }
+    ]
+  },
+  "supportingMaterials": [
+    {
+      "id": "filing",
+      "label": "公司原始披露",
+      "count": 2,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "em:AN202612011832240515",
+          "date": "12-01",
+          "title": "截至二零二六年十一月三十日止之股份发行人的证券变动月报表",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/02313/AN202612011832240515.html"
+        },
+        {
+          "eventId": "ann:02313:2026-06-03:2025末期",
+          "date": "06-03",
+          "title": "2025末期 每股 1.2 港元/股",
+          "sourceUrl": "dividends/申洲国际_2025年度业绩公告.pdf"
+        }
+      ]
+    },
+    {
+      "id": "financial",
+      "label": "定期报告",
+      "count": 4,
+      "moreCount": 1,
+      "items": [
+        {
+          "eventId": "local:申洲国际_02313_2024年报.pdf",
+          "date": "10-20",
+          "title": "年度报告披露",
+          "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0423/2025042301231_c.pdf"
+        },
+        {
+          "eventId": "local:申洲国际HK_02313_2024年报.pdf",
+          "date": "09-30",
+          "title": "年度报告披露",
+          "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0423/2025042301231_c.pdf"
+        },
+        {
+          "eventId": "local:申洲国际_02313_2026年中期报告.pdf",
+          "date": "09-21",
+          "title": "半年度报告披露",
+          "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500357_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "label": "相关报道",
+      "count": 10,
+      "moreCount": 7,
+      "items": [
+        {
+          "eventId": "emnews:202612143954676334",
+          "date": "12-14",
+          "title": "摩根大通上调公司目标价至61港元 申洲国际(02313)盘中涨超4%",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612143954676334.html"
+        },
+        {
+          "eventId": "emnews:202612103952566529",
+          "date": "12-11",
+          "title": "中国运动鞋服市场，“越南制造”越来越多了",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612103952566529.html"
+        },
+        {
+          "eventId": "emnews:202612063948514986",
+          "date": "12-06",
+          "title": "明日生效！恒生科技指数成份股由30只扩容至50只，纳入立讯精密、中际旭创等",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612063948514986.html"
+        }
+      ]
+    },
+    {
+      "id": "echo",
+      "label": "ABC 材料",
+      "count": 3,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "local:申洲国际HK_月报_2026年10月.pdf",
+          "date": "11-02",
+          "title": "申洲国际 2026年10月跟踪月报",
+          "sourceUrl": "申洲国际HK_月报_2026年10月.pdf"
+        },
+        {
+          "eventId": "local:申洲国际HK_月报_2026年9月.pdf",
+          "date": "10-12",
+          "title": "申洲国际 2026年9月跟踪月报",
+          "sourceUrl": "申洲国际HK_月报_2026年9月.pdf"
+        },
+        {
+          "eventId": "local:申洲国际HK_月报_2026年8月.pdf",
+          "date": "09-21",
+          "title": "申洲国际 2026年8月跟踪月报",
+          "sourceUrl": "申洲国际HK_月报_2026年8月.pdf"
+        }
+      ]
+    }
+  ],
+  "supportingTotal": 19,
+  "excludedMarketTrading": [],
+  "dataUpdates": [],
+  "dataUpdatesHidden": 0,
+  "hotTopics": [
+    {
+      "id": "financial_results",
+      "name": "业绩披露",
+      "eventCount": 4,
+      "sourceCount": 2,
+      "rangeStart": "2026-09-21",
+      "rangeEnd": "2026-10-20",
+      "status": null,
+      "detail": "4 事件 · 2 来源 · 09-21 ~ 10-20"
+    }
+  ],
+  "sourceFilters": [
+    {
+      "id": "all",
+      "name": "全部",
+      "count": 19
+    },
+    {
+      "id": "filing",
+      "name": "公司公告",
+      "count": 1
+    },
+    {
+      "id": "financial",
+      "name": "财报",
+      "count": 4
+    },
+    {
+      "id": "news",
+      "name": "新闻",
+      "count": 11
+    },
+    {
+      "id": "echo",
+      "name": "ABC",
+      "count": 3
+    }
+  ],
+  "timeline": [
+    {
+      "eventId": "emnews:202612213960194156",
+      "clusterId": "emnews:202612213960194156",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "申万宏源维持和铂医药买入评级",
+      "originalTitle": "港股评级汇总：申万宏源维持和铂医药买入评级",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-21",
+      "publishedAt": "2026-12-21T15:13:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.876976+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.876976+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213960194156.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612143954676334",
+      "clusterId": "emnews:202612143954676334",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "摩根大通上调公司目标价至61港元 申洲国际(02313)盘中涨超4%",
+      "originalTitle": "摩根大通上调公司目标价至61港元 申洲国际(02313)盘中涨超4%",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-14",
+      "publishedAt": "2026-12-14T15:39:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.876999+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.876999+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612143954676334.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612103952566529",
+      "clusterId": "emnews:202612103952566529",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中国运动鞋服市场，“越南制造”越来越多了",
+      "originalTitle": "中国运动鞋服市场，“越南制造”越来越多了",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-11",
+      "publishedAt": "2026-12-10T20:45:36+00:00",
+      "availableAt": "2026-12-23T09:17:36.877018+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.877018+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612103952566529.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612063948514986",
+      "clusterId": "emnews:202612063948514986",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "明日生效！恒生科技指数成份股由30只扩容至50只，纳入立讯精密、中际旭创等",
+      "originalTitle": "明日生效！恒生科技指数成份股由30只扩容至50只，纳入立讯精密、中际旭创等",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-06",
+      "publishedAt": "2026-12-06T13:23:50+00:00",
+      "availableAt": "2026-12-23T09:17:36.877035+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.877035+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612063948514986.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612063948510796",
+      "clusterId": "emnews:202612063948510796",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "12月7日起恒生科技指数迎大调整 恒生科技指数成分股扩容至50只",
+      "originalTitle": "12月7日起恒生科技指数迎大调整 恒生科技指数成分股扩容至50只",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-06",
+      "publishedAt": "2026-12-06T12:34:19+00:00",
+      "availableAt": "2026-12-23T09:17:36.877056+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.877056+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612063948510796.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612043947720784",
+      "clusterId": "emnews:202612043947720784",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "30→50！恒生科技指数大扩容，12月4日收市后实施，7日生效",
+      "originalTitle": "30→50！恒生科技指数大扩容，12月4日收市后实施，7日生效",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-05",
+      "publishedAt": "2026-12-04T16:48:50+00:00",
+      "availableAt": "2026-12-23T09:17:36.877070+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.877070+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612043947720784.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612033946615326",
+      "clusterId": "emnews:202612033946615326",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "1874只破发、437只创新高：一张横跨五年的港股强弱分化图谱",
+      "originalTitle": "1874只破发、437只创新高：一张横跨五年的港股强弱分化图谱",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-04",
+      "publishedAt": "2026-12-03T17:34:02+00:00",
+      "availableAt": "2026-12-23T09:17:36.877083+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.877083+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202612033946615326.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612011832240515",
+      "clusterId": "em:AN202612011832240515",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "截至二零二六年十一月三十日止之股份发行人的证券变动月报表",
+      "originalTitle": "[月報表] 截至二零二六年十一月三十日止之股份发行人的证券变动月报表",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-01",
+      "publishedAt": "2026-12-01T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.877155+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.877155+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/02313/AN202612011832240515.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611213936554926",
+      "clusterId": "emnews:202611213936554926",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "恒生科技指数增加20只成份股",
+      "originalTitle": "恒生科技指数增加20只成份股",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-21",
+      "publishedAt": "2026-11-21T07:29:46+00:00",
+      "availableAt": "2026-12-23T09:17:36.877097+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.877097+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611213936554926.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611203936457983",
+      "clusterId": "emnews:202611203936457983",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "恒生科技成份股将由30只增至50只",
+      "originalTitle": "恒生科技成份股将由30只增至50只",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-21",
+      "publishedAt": "2026-11-20T22:10:31+00:00",
+      "availableAt": "2026-12-23T09:17:36.877117+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.877117+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611203936457983.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611203936308556",
+      "clusterId": "emnews:202611203936308556",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "宁德时代、立讯精密等获纳入",
+      "originalTitle": "恒生指数季检结果公布：宁德时代、立讯精密等获纳入",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-21",
+      "publishedAt": "2026-11-20T20:12:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.877130+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.877130+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611203936308556.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611203936241368",
+      "clusterId": "emnews:202611203936241368",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "宁德时代、中际旭创、立讯精密将纳入恒生科技指数",
+      "originalTitle": "宁德时代、中际旭创、立讯精密将纳入恒生科技指数",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-21",
+      "publishedAt": "2026-11-20T18:34:41+00:00",
+      "availableAt": "2026-12-23T09:17:36.877143+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.877143+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611203936241368.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:申洲国际HK_月报_2026年10月.pdf",
+      "clusterId": "cluster:申洲国际HK_月报_2026年10月.pdf",
+      "isNew": false,
+      "sourceType": "echo",
+      "sourceLabel": "ABC",
+      "sourceName": "ABC 月报",
+      "title": "申洲国际 2026年10月跟踪月报",
+      "originalTitle": "申洲国际 2026年10月跟踪月报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-02",
+      "publishedAt": "2026-11-02T01:27:14.677307+00:00",
+      "availableAt": "2026-11-02T01:27:14.677307+00:00",
+      "ingestedAt": "2026-11-02T01:27:14.677307+00:00",
+      "lateIngest": false,
+      "sourceUrl": "申洲国际HK_月报_2026年10月.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:申洲国际_02313_2024年报.pdf",
+      "clusterId": "cluster:申洲国际_02313_2024年报.pdf",
+      "isNew": false,
+      "sourceType": "financial",
+      "sourceLabel": "财报",
+      "sourceName": "年度报告（本地归档）",
+      "title": "年度报告披露",
+      "originalTitle": "申洲国际 2024年报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "10-20",
+      "publishedAt": "2026-10-20T05:05:48.476530+00:00",
+      "availableAt": "2026-10-20T05:05:48.476530+00:00",
+      "ingestedAt": "2026-10-20T05:05:48.476530+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0423/2025042301231_c.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "financial_results"
+      ],
+      "topics": [
+        {
+          "id": "financial_results",
+          "name": "业绩披露"
+        }
+      ]
+    },
+    {
+      "eventId": "local:申洲国际HK_月报_2026年9月.pdf",
+      "clusterId": "cluster:申洲国际HK_月报_2026年9月.pdf",
+      "isNew": false,
+      "sourceType": "echo",
+      "sourceLabel": "ABC",
+      "sourceName": "ABC 月报",
+      "title": "申洲国际 2026年9月跟踪月报",
+      "originalTitle": "申洲国际 2026年9月跟踪月报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "10-12",
+      "publishedAt": "2026-10-11T22:53:07.250732+00:00",
+      "availableAt": "2026-10-11T22:53:07.250732+00:00",
+      "ingestedAt": "2026-10-11T22:53:07.250732+00:00",
+      "lateIngest": false,
+      "sourceUrl": "申洲国际HK_月报_2026年9月.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:申洲国际HK_02313_2024年报.pdf",
+      "clusterId": "cluster:申洲国际HK_02313_2024年报.pdf",
+      "isNew": false,
+      "sourceType": "financial",
+      "sourceLabel": "财报",
+      "sourceName": "年度报告（本地归档）",
+      "title": "年度报告披露",
+      "originalTitle": "申洲国际 2024年报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "09-30",
+      "publishedAt": "2026-09-30T00:19:02.091130+00:00",
+      "availableAt": "2026-09-30T00:19:02.091130+00:00",
+      "ingestedAt": "2026-09-30T00:19:02.091130+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0423/2025042301231_c.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "financial_results"
+      ],
+      "topics": [
+        {
+          "id": "financial_results",
+          "name": "业绩披露"
+        }
+      ]
+    },
+    {
+      "eventId": "local:申洲国际_02313_2026年中期报告.pdf",
+      "clusterId": "cluster:申洲国际_02313_2026年中期报告.pdf",
+      "isNew": false,
+      "sourceType": "financial",
+      "sourceLabel": "财报",
+      "sourceName": "定期报告（本地归档）",
+      "title": "半年度报告披露",
+      "originalTitle": "申洲国际 2026年中期报告",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "09-21",
+      "publishedAt": "2026-09-21T12:36:16.862459+00:00",
+      "availableAt": "2026-09-21T12:36:16.862459+00:00",
+      "ingestedAt": "2026-09-21T12:36:16.862459+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500357_c.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "financial_results"
+      ],
+      "topics": [
+        {
+          "id": "financial_results",
+          "name": "业绩披露"
+        }
+      ]
+    },
+    {
+      "eventId": "local:申洲国际HK_月报_2026年8月.pdf",
+      "clusterId": "cluster:申洲国际HK_月报_2026年8月.pdf",
+      "isNew": false,
+      "sourceType": "echo",
+      "sourceLabel": "ABC",
+      "sourceName": "ABC 月报",
+      "title": "申洲国际 2026年8月跟踪月报",
+      "originalTitle": "申洲国际 2026年8月跟踪月报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "09-21",
+      "publishedAt": "2026-09-21T12:36:16.860459+00:00",
+      "availableAt": "2026-09-21T12:36:16.860459+00:00",
+      "ingestedAt": "2026-09-21T12:36:16.860459+00:00",
+      "lateIngest": false,
+      "sourceUrl": "申洲国际HK_月报_2026年8月.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:申洲国际HK_2025年报.pdf",
+      "clusterId": "cluster:申洲国际HK_2025年报.pdf",
+      "isNew": false,
+      "sourceType": "financial",
+      "sourceLabel": "财报",
+      "sourceName": "年度报告（本地归档）",
+      "title": "年度报告披露",
+      "originalTitle": "申洲国际 2025年报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "09-21",
+      "publishedAt": "2026-09-21T12:36:16.858459+00:00",
+      "availableAt": "2026-09-21T12:36:16.858459+00:00",
+      "ingestedAt": "2026-09-21T12:36:16.858459+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0423/2026042301550_c.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "financial_results"
+      ],
+      "topics": [
+        {
+          "id": "financial_results",
+          "name": "业绩披露"
+        }
+      ]
+    }
+  ],
+  "newBoundaryIndex": null,
+  "importantUpdates": [
+    {
+      "eventId": "local:申洲国际_02313_2024年报.pdf",
+      "title": "年度报告披露",
+      "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0423/2025042301231_c.pdf",
+      "sourceLabel": "财报",
+      "sourceName": "年度报告（本地归档）",
+      "date": "10-20"
+    },
+    {
+      "eventId": "local:申洲国际HK_02313_2024年报.pdf",
+      "title": "年度报告披露",
+      "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0423/2025042301231_c.pdf",
+      "sourceLabel": "财报",
+      "sourceName": "年度报告（本地归档）",
+      "date": "09-30"
+    },
+    {
+      "eventId": "local:申洲国际_02313_2026年中期报告.pdf",
+      "title": "半年度报告披露",
+      "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500357_c.pdf",
+      "sourceLabel": "财报",
+      "sourceName": "定期报告（本地归档）",
+      "date": "09-21"
+    },
+    {
+      "eventId": "local:申洲国际HK_2025年报.pdf",
+      "title": "年度报告披露",
+      "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0423/2026042301550_c.pdf",
+      "sourceLabel": "财报",
+      "sourceName": "年度报告（本地归档）",
+      "date": "09-21"
+    }
+  ],
+  "recentReports": [],
+  "topicNames": {
+    "financial_results": "业绩披露",
+    "buyback_dividend": "回购与分红",
+    "governance": "公司治理",
+    "equity_incentive": "股权激励与员工持股",
+    "capital_operations": "融资与资本运作",
+    "operations": "经营进展",
+    "regulation_litigation": "监管与诉讼",
+    "management_communication": "管理层沟通"
+  },
+  "sourceNames": {
+    "filing": "公司公告",
+    "financial": "财报",
+    "call": "业绩会",
+    "echo": "ABC",
+    "report": "研报",
+    "news": "新闻",
+    "repost": "转载"
+  },
+  "filters": {
+    "topic": null,
+    "source": null
+  },
+  "icp": {
+    "title": "公司 ICP",
+    "subtitle": "信息与事实画像",
+    "subtitleEn": "Company Information & Context Profile",
+    "sections": [
+      {
+        "id": "icp-business-objects",
+        "no": 1,
+        "kind": "business_objects",
+        "title": "关键业务对象",
+        "objects": [
+          {
+            "object_id": "SHENZHOU-CORE",
+            "label": "申洲国际 · 核心业务追踪",
+            "source": "2025 年报 + 2026 H1 业绩说明会",
+            "fields": [
+              {
+                "field_id": "revenue_2025",
+                "label": "2025 收入",
+                "value": 250,
+                "unit": "亿元",
+                "yoy_pct": 8,
+                "note": ""
+              },
+              {
+                "field_id": "key_customers",
+                "label": "主要客户",
+                "value": "耐克 30% / 阿迪 25% / 优衣库 20%",
+                "unit": "",
+                "yoy_pct": null,
+                "note": ""
+              },
+              {
+                "field_id": "payout_2025",
+                "label": "2025 派息率",
+                "value": 60,
+                "unit": "%",
+                "yoy_pct": null,
+                "note": ""
+              }
+            ]
+          }
+        ],
+        "factory_source": "v1.5.11 ICPUpdater"
+      },
+      {
+        "id": "icp-overview",
+        "no": 2,
+        "kind": "overview",
+        "title": "公司与披露概览",
+        "facts": [
+          {
+            "k": "证券",
+            "v": "02313.HK 申洲国际"
+          },
+          {
+            "k": "市场",
+            "v": "港股"
+          },
+          {
+            "k": "本窗口",
+            "v": "19 个独立事件 · 0 项数据更新"
+          },
+          {
+            "k": "最近更新",
+            "v": "2026-12-23 17:17"
+          }
+        ],
+        "boundary": [
+          "本页仅按公司公告与定期报告披露的事实进行组织，不含评级、目标价、买卖建议、收益预测、护城河判断、资本配置判断或“1 美元测试”结论。",
+          "未披露的字段仅显示「公司未单独披露」，不做推断。"
+        ]
+      },
+      {
+        "id": "icp-stock-finance",
+        "kind": "static_finance_capital",
+        "title": "财务事实（6 期）",
+        "periods": [
+          "2025 年报",
+          "2024 年报",
+          "2023 年报",
+          "2022 年报",
+          "2021 年报",
+          "2020 年报"
+        ],
+        "rows": [],
+        "table": [
+          {
+            "label": "营业收入",
+            "key": "revenue",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 309.93732,
+                "display": "309.94 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 286.62938,
+                "display": "286.63 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 249.69792,
+                "display": "249.70 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 277.81412,
+                "display": "277.81 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 238.45006,
+                "display": "238.45 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 230.30648,
+                "display": "230.31 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "归母净利润",
+            "key": "net_income_parent",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 58.25262,
+                "display": "58.25 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 62.40581,
+                "display": "62.41 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 45.57263,
+                "display": "45.57 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 45.62783,
+                "display": "45.63 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 33.71702,
+                "display": "33.72 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 51.06736,
+                "display": "51.07 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "基本每股收益",
+            "key": "eps",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 3.88,
+                "display": "3.88 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 4.15,
+                "display": "4.15 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 3.03,
+                "display": "3.03 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 3.04,
+                "display": "3.04 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 2.24,
+                "display": "2.24 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 3.4,
+                "display": "3.40 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "每股净资产",
+            "key": "bps",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 24.947444747692,
+                "display": "24.95 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 23.856824744397,
+                "display": "23.86 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 21.870194795447,
+                "display": "21.87 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 20.463256177913,
+                "display": "20.46 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 18.478782152834,
+                "display": "18.48 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 18.149724956315,
+                "display": "18.15 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "ROE（净资产收益率）",
+            "key": "roe",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 15.88459159341,
+                "display": "15.88%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 18.162287074468,
+                "display": "18.16%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 14.326457837298,
+                "display": "14.33%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 15.59299506658,
+                "display": "15.59%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 12.250346474378,
+                "display": "12.25%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 19.473331082237,
+                "display": "19.47%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "毛利率",
+            "key": "gross_margin",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 26.345197796767,
+                "display": "26.35%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 28.1021331449,
+                "display": "28.10%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 24.268828510866,
+                "display": "24.27%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 22.050171531958,
+                "display": "22.05%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 24.280333584315,
+                "display": "24.28%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 31.239277331667,
+                "display": "31.24%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "销售净利率",
+            "key": "net_margin",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 18.7949679632,
+                "display": "18.79%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 21.7723005227,
+                "display": "21.77%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 18.2511051754,
+                "display": "18.25%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 16.4252450523,
+                "display": "16.43%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 14.139979667,
+                "display": "14.14%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 22.0690490341,
+                "display": "22.07%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "投入资本回报率",
+            "key": "roic",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 19.428700493187,
+                "display": "19.43%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 20.159989838244,
+                "display": "20.16%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 13.916656892182,
+                "display": "13.92%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 13.981415691333,
+                "display": "13.98%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 11.629185613619,
+                "display": "11.63%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 21.397307621158,
+                "display": "21.40%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "资产负债率",
+            "key": "debt_ratio",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 34.158858346,
+                "display": "34.16%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 32.4904014186,
+                "display": "32.49%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 32.3872716658,
+                "display": "32.39%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 29.2624571869,
+                "display": "29.26%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 34.0569519926,
+                "display": "34.06%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 25.9985703261,
+                "display": "26.00%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "每股经营现金流",
+            "key": "ocf_per_share",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 3.691669982482,
+                "display": "3.69 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 3.50777370702,
+                "display": "3.51 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 3.476880739956,
+                "display": "3.48 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 3.078799257672,
+                "display": "3.08 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 2.391095294464,
+                "display": "2.39 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 3.828156107496,
+                "display": "3.83 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          }
+        ],
+        "boundary": [
+          "数据源：交易所披露的定期报告（akshare 结构化整理）；单位为人民币亿元/元与百分比。",
+          "未披露字段显示「公司未单独披露」，不推测、不插值。"
+        ],
+        "meta": {
+          "fetched_at": "2026-12-23",
+          "source": "akshare 财务摘要"
+        },
+        "no": 3
+      },
+      {
+        "id": "icp-stock-valuation",
+        "kind": "market_capital",
+        "title": "估值事实（当前 vs 近五年分位）",
+        "fields": [
+          {
+            "fieldId": "valuation:市盈率(TTM)",
+            "label": "PE（TTM）",
+            "value": "12.38倍（近5年分位 19.3%）｜区间 9.17~41.23",
+            "period": null,
+            "asOf": "2026-12-22",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 913 个交易日"
+          },
+          {
+            "fieldId": "valuation:市净率",
+            "label": "PB",
+            "value": "1.51倍（近5年分位 7.6%）｜区间 1.17~7.05",
+            "period": null,
+            "asOf": "2026-12-22",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 913 个交易日"
+          },
+          {
+            "fieldId": "valuation:总市值",
+            "label": "总市值",
+            "value": "648.92亿元（近5年分位 9.4%）｜区间 503.15~2378.1",
+            "period": null,
+            "asOf": "2026-12-22",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 913 个交易日"
+          }
+        ],
+        "boundary": [
+          "分位 = 当前值在近五年日度样本中的百分位（数值越低，表示当前值相对自身历史处于更低的分位区间）。这是事实描述，不构成评级或买卖建议。"
+        ],
+        "meta": {
+          "fetched_at": "2026-12-23"
+        },
+        "no": 4
+      },
+      {
+        "id": "icp-market-capital",
+        "no": 5,
+        "kind": "market_capital",
+        "title": "市场与资本事实",
+        "fields": [
+          {
+            "fieldId": "dividend",
+            "label": "最近现金分红",
+            "value": "申洲国际 分红公告：2025末期 每股 1.2 港元/股",
+            "period": null,
+            "asOf": "2026-06-03",
+            "source": "公司公告",
+            "sourceKind": "company_disclosure",
+            "freshness": "fresh",
+            "basis": null
+          }
+        ]
+      },
+      {
+        "id": "icp-topics",
+        "no": 6,
+        "kind": "topics",
+        "title": "近期主题",
+        "topics": [
+          {
+            "id": "financial_results",
+            "name": "业绩披露",
+            "eventCount": 4,
+            "sourceCount": 2,
+            "rangeStart": "2026-09-21",
+            "rangeEnd": "2026-10-20",
+            "status": null,
+            "detail": "4 事件 · 2 来源 · 09-21 ~ 10-20"
+          }
+        ]
+      },
+      {
+        "id": "icp-timeline",
+        "no": 7,
+        "kind": "timeline",
+        "title": "动态事实记录"
+      }
+    ],
+    "toc": [
+      {
+        "id": "icp-business-objects",
+        "no": 1,
+        "label": "关键业务对象"
+      },
+      {
+        "id": "icp-overview",
+        "no": 2,
+        "label": "公司与披露概览"
+      },
+      {
+        "id": "icp-stock-finance",
+        "no": 3,
+        "label": "财务事实（6 期）"
+      },
+      {
+        "id": "icp-stock-valuation",
+        "no": 4,
+        "label": "估值事实（当前 vs 近五年分位）"
+      },
+      {
+        "id": "icp-market-capital",
+        "no": 5,
+        "label": "市场与资本事实"
+      },
+      {
+        "id": "icp-topics",
+        "no": 6,
+        "label": "近期主题"
+      },
+      {
+        "id": "icp-timeline",
+        "no": 7,
+        "label": "动态事实记录"
+      }
+    ]
+  }
+}

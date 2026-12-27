@@ -1,0 +1,3596 @@
+{
+  "security": {
+    "id": "601919.SH",
+    "name": "中远海控",
+    "ticker": "601919.SH"
+  },
+  "demo": false,
+  "mode": "first_visit",
+  "window": {
+    "label": "近 30 天研究动态",
+    "currentStart": "2026-08-20T08:30:00+00:00",
+    "currentEnd": "2026-09-19T08:30:00+00:00",
+    "lastViewedAt": null
+  },
+  "summary": {
+    "primaryEventCount": 141,
+    "dataChangeCount": 3,
+    "latestUpdatedAt": "2026-12-23T09:17:36.847555+00:00"
+  },
+  "headerText": "近 30 天研究动态：141 个独立事件 · 3 项数据更新",
+  "latestUpdatedText": "2026-12-23 17:17",
+  "materialSummaries": [
+    {
+      "text": "公司披露投资者活动 / 业绩说明会材料（2026-12-10）。",
+      "eventId": "emnews:202612103952659583",
+      "sourceUrl": "https://bond.eastmoney.com/a/202612103952659583.html"
+    },
+    {
+      "text": "公司披露董事会 / 股东大会相关治理文件。",
+      "eventId": "em:AN202612101832585453",
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601919/AN202612101832585453.html"
+    },
+    {
+      "text": "公司披露融资或资本运作相关材料。",
+      "eventId": "emnews:202612113952797577",
+      "sourceUrl": "https://finance.eastmoney.com/a/202612113952797577.html"
+    }
+  ],
+  "snapshot": {
+    "available": true,
+    "maxFields": 8,
+    "financial": [
+      {
+        "fieldId": "revenue",
+        "label": "营业收入",
+        "value": "1119.22 亿元",
+        "period": "2026 H1",
+        "asOf": null,
+        "source": "公司定期报告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      },
+      {
+        "fieldId": "net_income",
+        "label": "归母净利润",
+        "value": "134.189 亿元",
+        "period": "2026 H1",
+        "asOf": null,
+        "source": "公司定期报告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      }
+    ],
+    "market": [],
+    "actions": [
+      {
+        "fieldId": "dividend",
+        "label": "最近现金分红",
+        "value": "320亿元，A股“股王”明日大手笔分红！",
+        "period": null,
+        "asOf": "2026-12-17",
+        "source": "公司公告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      }
+    ],
+    "fields": [
+      {
+        "fieldId": "revenue",
+        "label": "营业收入",
+        "value": "1119.22 亿元",
+        "period": "2026 H1",
+        "asOf": null,
+        "source": "公司定期报告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      },
+      {
+        "fieldId": "net_income",
+        "label": "归母净利润",
+        "value": "134.189 亿元",
+        "period": "2026 H1",
+        "asOf": null,
+        "source": "公司定期报告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      },
+      {
+        "fieldId": "dividend",
+        "label": "最近现金分红",
+        "value": "320亿元，A股“股王”明日大手笔分红！",
+        "period": null,
+        "asOf": "2026-12-17",
+        "source": "公司公告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      }
+    ]
+  },
+  "supportingMaterials": [
+    {
+      "id": "filing",
+      "label": "公司原始披露",
+      "count": 38,
+      "moreCount": 35,
+      "items": [
+        {
+          "eventId": "em:AN202612221832990640",
+          "date": "12-23",
+          "title": "中远海控H股公告:翌日披露报表",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/601919/AN202612221832990640.html"
+        },
+        {
+          "eventId": "em:AN202612211832949474",
+          "date": "12-22",
+          "title": "中远海控H股公告:翌日披露报表",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/601919/AN202612211832949474.html"
+        },
+        {
+          "eventId": "em:AN202612181832877213",
+          "date": "12-19",
+          "title": "中远海控H股公告:翌日披露报表",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/601919/AN202612181832877213.html"
+        }
+      ]
+    },
+    {
+      "id": "financial",
+      "label": "定期报告",
+      "count": 1,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "local:中远海控_601919_2026年半年度报告.pdf",
+          "date": "09-21",
+          "title": "半年度报告披露",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225531126.PDF"
+        }
+      ]
+    },
+    {
+      "id": "report",
+      "label": "机构材料",
+      "count": 1,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "emreport:AP202611061831483876",
+          "date": "11-06",
+          "title": "三季度归母净利同比高增长，重视红利属性",
+          "sourceUrl": "https://data.eastmoney.com/report/info/AP202611061831483876.html"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "label": "相关报道",
+      "count": 96,
+      "moreCount": 93,
+      "items": [
+        {
+          "eventId": "emnews:202612233962323583",
+          "date": "12-24",
+          "title": "“东”字头，爆发！002086，两个月大涨210%",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612233962323583.html"
+        },
+        {
+          "eventId": "emnews:202612233962119248",
+          "date": "12-23",
+          "title": "股份回购公告",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612233962119248.html"
+        },
+        {
+          "eventId": "emnews:202612223961595998",
+          "date": "12-23",
+          "title": "股份回购公告",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612223961595998.html"
+        }
+      ]
+    },
+    {
+      "id": "echo",
+      "label": "ABC 材料",
+      "count": 3,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "local:中远海控_月报_2026年10月.pdf",
+          "date": "11-02",
+          "title": "中远海控 2026年10月跟踪月报",
+          "sourceUrl": "中远海控_月报_2026年10月.pdf"
+        },
+        {
+          "eventId": "local:中远海控_月报_2026年9月.pdf",
+          "date": "10-12",
+          "title": "中远海控 2026年9月跟踪月报",
+          "sourceUrl": "中远海控_月报_2026年9月.pdf"
+        },
+        {
+          "eventId": "local:中远海控_月报_2026年8月.pdf",
+          "date": "09-21",
+          "title": "中远海控 2026年8月跟踪月报",
+          "sourceUrl": "中远海控_月报_2026年8月.pdf"
+        }
+      ]
+    }
+  ],
+  "supportingTotal": 139,
+  "excludedMarketTrading": [
+    "emnews:202612233961820386",
+    "emnews:202612223960706654",
+    "emnews:202612193959578567",
+    "emnews:202612183959125237",
+    "emnews:202612183958530259",
+    "emnews:202612173957360965",
+    "emnews:202612163956268136",
+    "emnews:202612153955149583",
+    "emnews:202612123953995754",
+    "emnews:202612113952867542",
+    "emnews:202612103951754655",
+    "emnews:202612093950676925",
+    "emnews:202612083949544584",
+    "emnews:202612053948277888",
+    "emnews:202612043947136175",
+    "emnews:202612033945916379"
+  ],
+  "dataUpdates": [
+    {
+      "metricId": "revenue",
+      "metricName": "营业收入",
+      "periodLabel": "2026 H1",
+      "valueText": "1119.22 亿元",
+      "comparisonText": "上年同期 1090.99 亿元 · 同比 +2.59%",
+      "publishedAt": "2026-09-21T12:36:16.356457+00:00",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225531126.PDF",
+      "sourceDocumentId": "local:中远海控_601919_2026年半年度报告.pdf"
+    },
+    {
+      "metricId": "net_income",
+      "metricName": "归母净利润",
+      "periodLabel": "2026 H1",
+      "valueText": "134.189 亿元",
+      "comparisonText": "上年同期 175.361 亿元 · 同比 -23.48%",
+      "publishedAt": "2026-09-21T12:36:16.356457+00:00",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225531126.PDF",
+      "sourceDocumentId": "local:中远海控_601919_2026年半年度报告.pdf"
+    },
+    {
+      "metricId": "eps",
+      "metricName": "基本每股收益",
+      "periodLabel": "2026 H1",
+      "valueText": "0.88 元",
+      "comparisonText": "上年同期 1.12 元 · 同比 -21.43%",
+      "publishedAt": "2026-09-21T12:36:16.356457+00:00",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225531126.PDF",
+      "sourceDocumentId": "local:中远海控_601919_2026年半年度报告.pdf"
+    }
+  ],
+  "dataUpdatesHidden": 0,
+  "hotTopics": [
+    {
+      "id": "buyback_dividend",
+      "name": "回购与分红",
+      "eventCount": 22,
+      "sourceCount": 1,
+      "rangeStart": "2026-12-10",
+      "rangeEnd": "2026-12-23",
+      "status": null,
+      "detail": "22 事件 · 1 来源 · 12-10 ~ 12-23"
+    },
+    {
+      "id": "operations",
+      "name": "经营进展",
+      "eventCount": 7,
+      "sourceCount": 1,
+      "rangeStart": "2026-12-10",
+      "rangeEnd": "2026-12-16",
+      "status": null,
+      "detail": "7 事件 · 1 来源 · 12-10 ~ 12-16"
+    }
+  ],
+  "sourceFilters": [
+    {
+      "id": "all",
+      "name": "全部",
+      "count": 141
+    },
+    {
+      "id": "filing",
+      "name": "公司公告",
+      "count": 38
+    },
+    {
+      "id": "financial",
+      "name": "财报",
+      "count": 1
+    },
+    {
+      "id": "report",
+      "name": "研报",
+      "count": 1
+    },
+    {
+      "id": "news",
+      "name": "新闻",
+      "count": 98
+    },
+    {
+      "id": "echo",
+      "name": "ABC",
+      "count": 3
+    }
+  ],
+  "timeline": [
+    {
+      "eventId": "emnews:202612233962323583",
+      "clusterId": "emnews:202612233962323583",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "“东”字头，爆发！002086，两个月大涨210%",
+      "originalTitle": "“东”字头，爆发！002086，两个月大涨210%",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-24",
+      "publishedAt": "2026-12-23T16:22:44+00:00",
+      "availableAt": "2026-12-23T16:22:44+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.845672+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612233962323583.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612233962119248",
+      "clusterId": "emnews:202612233962119248",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "股份回购公告",
+      "originalTitle": "82家港股公司回购 瀚天天成回购1.10亿港元",
+      "summary": "公司披露股份回购相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T09:36:00+00:00",
+      "availableAt": "2026-12-23T09:36:00+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.845687+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612233962119248.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202612221832990640",
+      "clusterId": "em:AN202612221832990640",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "中远海控H股公告:翌日披露报表",
+      "originalTitle": "[其他] 中远海控:中远海控H股公告:翌日披露报表",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.847208+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.847208+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601919/AN202612221832990640.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961595998",
+      "clusterId": "emnews:202612223961595998",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "股份回购公告",
+      "originalTitle": "中远海控(01919.HK)连续36日回购，累计斥资24.85亿港元",
+      "summary": "公司披露股份回购相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T23:05:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.845713+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.845713+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961595998.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612223961318013",
+      "clusterId": "emnews:202612223961318013",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "港股收盘 | 三大指数涨跌互现 AI相关个股表现疲软",
+      "originalTitle": "港股收盘 | 三大指数涨跌互现 AI相关个股表现疲软",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T17:06:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.845727+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.845727+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961318013.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961087113",
+      "clusterId": "emnews:202612223961087113",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "股份回购公告",
+      "originalTitle": "96家港股公司回购 斥资3.85亿港元",
+      "summary": "公司披露股份回购相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-22T09:35:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.845738+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.845738+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961087113.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612223960990474",
+      "clusterId": "emnews:202612223960990474",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "港股早报 | 创新药定价新规落地 易居债务重组生效",
+      "originalTitle": "港股早报 | 创新药定价新规落地 易居债务重组生效",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-22T08:50:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.845750+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.845750+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223960990474.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612211832949474",
+      "clusterId": "em:AN202612211832949474",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "中远海控H股公告:翌日披露报表",
+      "originalTitle": "[其他] 中远海控:中远海控H股公告:翌日披露报表",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-22T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.847221+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.847221+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601919/AN202612211832949474.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213960165630",
+      "clusterId": "emnews:202612213960165630",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "批量创新高！40余只红利基金净值刷新历史",
+      "originalTitle": "批量创新高！40余只红利基金净值刷新历史",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-21",
+      "publishedAt": "2026-12-21T14:44:45+00:00",
+      "availableAt": "2026-12-23T09:17:36.845779+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.845779+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213960165630.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213960109966",
+      "clusterId": "emnews:202612213960109966",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "资本市场何以事关经济发展大局？",
+      "originalTitle": "资本市场何以事关经济发展大局？",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-21",
+      "publishedAt": "2026-12-21T12:04:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.845793+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.845793+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213960109966.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213959998045",
+      "clusterId": "emnews:202612213959998045",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "股份回购公告",
+      "originalTitle": "106家港股公司回购 斥资4.97亿港元",
+      "summary": "公司披露股份回购相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-21",
+      "publishedAt": "2026-12-21T09:04:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.845806+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.845806+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213959998045.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202612181832877213",
+      "clusterId": "em:AN202612181832877213",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "中远海控H股公告:翌日披露报表",
+      "originalTitle": "[其他] 中远海控:中远海控H股公告:翌日披露报表",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-19",
+      "publishedAt": "2026-12-19T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.847234+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.847234+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601919/AN202612181832877213.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612183959379159",
+      "clusterId": "emnews:202612183959379159",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "股份回购公告",
+      "originalTitle": "中远海控(01919.HK)12月18日回购3788.47万港元，已连续34日回购",
+      "summary": "公司披露股份回购相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-19",
+      "publishedAt": "2026-12-18T22:07:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.845841+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.845841+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612183959379159.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612183959347639",
+      "clusterId": "emnews:202612183959347639",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "2026上海100家大企业公布 新兴产业首次占了三分之一",
+      "originalTitle": "2026上海100家大企业公布 新兴产业首次占了三分之一",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-19",
+      "publishedAt": "2026-12-18T20:53:53+00:00",
+      "availableAt": "2026-12-23T09:17:36.845853+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.845853+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612183959347639.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612183959093341",
+      "clusterId": "emnews:202612183959093341",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "交通运输行业12月18日资金流向日报",
+      "originalTitle": "交通运输行业12月18日资金流向日报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-19",
+      "publishedAt": "2026-12-18T17:13:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.845878+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.845878+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612183959093341.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612183959076047",
+      "clusterId": "emnews:202612183959076047",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "股份回购公告",
+      "originalTitle": "中远海控：12月18日斥资3788.47万港元回购220万股",
+      "summary": "公司披露股份回购相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-19",
+      "publishedAt": "2026-12-18T17:07:09+00:00",
+      "availableAt": "2026-12-23T09:17:36.845891+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.845891+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612183959076047.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612183959066751",
+      "clusterId": "emnews:202612183959066751",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "高股息板块崛起AI硬件回调，南向资金净卖出超126亿港元",
+      "originalTitle": "港股三大指数分化：高股息板块崛起AI硬件回调，南向资金净卖出超126亿港元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-19",
+      "publishedAt": "2026-12-18T16:49:31+00:00",
+      "availableAt": "2026-12-23T09:17:36.845905+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.845905+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612183959066751.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612183958922722",
+      "clusterId": "emnews:202612183958922722",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "东方海外订造12艘集装箱船 中远海控(01919)盘中涨超4%",
+      "originalTitle": "东方海外订造12艘集装箱船 中远海控(01919)盘中涨超4%",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-18T13:18:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.845917+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.845917+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612183958922722.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612183958820796",
+      "clusterId": "emnews:202612183958820796",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "股份回购公告",
+      "originalTitle": "100家港股公司出手回购（12月17日）",
+      "summary": "公司披露股份回购相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-18T09:28:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.845928+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.845928+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612183958820796.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202612171832832204",
+      "clusterId": "em:AN202612171832832204",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "中远海控H股公告:翌日披露报表",
+      "originalTitle": "[其他] 中远海控:中远海控H股公告:翌日披露报表",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-18T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.847246+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.847246+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601919/AN202612171832832204.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612173958232933",
+      "clusterId": "emnews:202612173958232933",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "股份回购公告",
+      "originalTitle": "中远海控(01919.HK)连续33日回购，累计斥资24.05亿港元",
+      "summary": "公司披露股份回购相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-17T22:18:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.845963+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.845963+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612173958232933.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612173958160136",
+      "clusterId": "emnews:202612173958160136",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "港股公告精选｜时代电气调升功率器件项目投资 德适AI医疗模型商业化取得进展",
+      "originalTitle": "港股公告精选｜时代电气调升功率器件项目投资 德适AI医疗模型商业化取得进展",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-17T21:21:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.845975+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.845975+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612173958160136.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612173958025614",
+      "clusterId": "emnews:202612173958025614",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "现金分红（分派）实施公告",
+      "originalTitle": "320亿元，A股“股王”明日大手笔分红！",
+      "summary": "公司披露现金分红相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-17T17:55:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.845994+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.845994+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612173958025614.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612173957567072",
+      "clusterId": "emnews:202612173957567072",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "股份回购公告",
+      "originalTitle": "100家港股公司回购 中远海控回购6042.62万港元",
+      "summary": "公司披露股份回购相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-17T09:21:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.846016+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.846016+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612173957567072.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202612161832791793",
+      "clusterId": "em:AN202612161832791793",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "中远海控H股公告翌日披露报表",
+      "originalTitle": "[其他] 中远海控:中远海控H股公告翌日披露报表",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-17T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.847258+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.847258+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601919/AN202612161832791793.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612163957126120",
+      "clusterId": "emnews:202612163957126120",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "股份回购公告",
+      "originalTitle": "中远海控(01919.HK)连续32日回购，累计斥资23.68亿港元",
+      "summary": "公司披露股份回购相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-16T21:33:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.846041+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.846041+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612163957126120.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612163957102015",
+      "clusterId": "emnews:202612163957102015",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "港股公告精选｜国银金租拟逾10亿元购买信息技术设备 载通联合中标一项目涉资33亿港元",
+      "originalTitle": "港股公告精选｜国银金租拟逾10亿元购买信息技术设备 载通联合中标一项目涉资33亿港元",
+      "summary": "公司披露经营进展相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-16T21:14:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.846053+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.846053+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612163957102015.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "operations"
+      ],
+      "topics": [
+        {
+          "id": "operations",
+          "name": "经营进展"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612163956668359",
+      "clusterId": "emnews:202612163956668359",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "股份回购公告",
+      "originalTitle": "100家港股公司回购 中远海控回购6462.30万港元",
+      "summary": "公司披露股份回购相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-16",
+      "publishedAt": "2026-12-16T09:23:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.846064+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.846064+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612163956668359.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202612151832741622",
+      "clusterId": "em:AN202612151832741622",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "中远海控H股公告:翌日披露报表",
+      "originalTitle": "[其他] 中远海控:中远海控H股公告:翌日披露报表",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-16",
+      "publishedAt": "2026-12-16T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.847271+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.847271+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601919/AN202612151832741622.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612153956026338",
+      "clusterId": "emnews:202612153956026338",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "股份回购公告",
+      "originalTitle": "中远海控(01919.HK)12月15日回购6462.30万港元，已连续31日回购",
+      "summary": "公司披露股份回购相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-16",
+      "publishedAt": "2026-12-15T21:20:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.846088+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.846088+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612153956026338.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612153956021297",
+      "clusterId": "emnews:202612153956021297",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "全球集装箱船订单规模创历史新高 航运市场面临运力过剩隐忧",
+      "originalTitle": "全球集装箱船订单规模创历史新高 航运市场面临运力过剩隐忧",
+      "summary": "公司披露经营进展相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-16",
+      "publishedAt": "2026-12-15T21:16:27+00:00",
+      "availableAt": "2026-12-23T09:17:36.846099+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.846099+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612153956021297.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "operations"
+      ],
+      "topics": [
+        {
+          "id": "operations",
+          "name": "经营进展"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612153956025779",
+      "clusterId": "emnews:202612153956025779",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "港股公告精选｜中国中冶年内新签合同额超5800亿元 华润电力前11月光伏发电量同比增超三成",
+      "originalTitle": "港股公告精选｜中国中冶年内新签合同额超5800亿元 华润电力前11月光伏发电量同比增超三成",
+      "summary": "公司披露经营进展相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-16",
+      "publishedAt": "2026-12-15T21:14:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.846111+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.846111+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612153956025779.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "operations"
+      ],
+      "topics": [
+        {
+          "id": "operations",
+          "name": "经营进展"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612153955900498",
+      "clusterId": "emnews:202612153955900498",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "沪市出海企业ESG从“被动作答”到“主动出题”",
+      "originalTitle": "沪市出海企业ESG从“被动作答”到“主动出题”",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-16",
+      "publishedAt": "2026-12-15T18:30:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.846124+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.846124+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612153955900498.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612153955542039",
+      "clusterId": "emnews:202612153955542039",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "股份回购公告",
+      "originalTitle": "12月14日港股回购一览",
+      "summary": "公司披露股份回购相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-15T09:31:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.846135+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.846135+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612153955542039.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202612141832698271",
+      "clusterId": "em:AN202612141832698271",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "中远海控H股公告:翌日披露报表",
+      "originalTitle": "[其他] 中远海控:中远海控H股公告:翌日披露报表",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-15T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.847285+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.847285+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601919/AN202612141832698271.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612143954961332",
+      "clusterId": "emnews:202612143954961332",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "港股公告精选｜华润置地年内销售额近2000亿元 云知声与海光信息订立战略合作",
+      "originalTitle": "港股公告精选｜华润置地年内销售额近2000亿元 云知声与海光信息订立战略合作",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-14T21:32:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.846165+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.846165+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612143954961332.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612143954928055",
+      "clusterId": "emnews:202612143954928055",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "股份回购公告",
+      "originalTitle": "中远海控(01919.HK)连续30日回购，累计回购1.29亿股",
+      "summary": "公司披露股份回购相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-14T20:50:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.846177+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.846177+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612143954928055.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612143954481830",
+      "clusterId": "emnews:202612143954481830",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "股份回购公告",
+      "originalTitle": "111家港股公司回购 中远海控回购7821.64万港元",
+      "summary": "公司披露股份回购相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-14",
+      "publishedAt": "2026-12-14T09:30:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.846188+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.846188+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612143954481830.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612143954452394",
+      "clusterId": "emnews:202612143954452394",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "资本市场何以事关经济发展大局？｜证券时报“我为A股稳市捎句话”专栏来了",
+      "originalTitle": "资本市场何以事关经济发展大局？｜证券时报“我为A股稳市捎句话”专栏来了",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-14",
+      "publishedAt": "2026-12-14T08:34:09+00:00",
+      "availableAt": "2026-12-23T09:17:36.846199+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.846199+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612143954452394.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612143954411116",
+      "clusterId": "emnews:202612143954411116",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "资本市场何以事关经济发展大局？",
+      "originalTitle": "资本市场何以事关经济发展大局？",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-14",
+      "publishedAt": "2026-12-14T07:38:21+00:00",
+      "availableAt": "2026-12-23T09:17:36.846211+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.846211+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612143954411116.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612123954196073",
+      "clusterId": "emnews:202612123954196073",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "预计截至今年底手持订单金额近2000亿元",
+      "originalTitle": "沪东中华：预计截至今年底手持订单金额近2000亿元",
+      "summary": "公司披露经营进展相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-12",
+      "publishedAt": "2026-12-12T12:41:15+00:00",
+      "availableAt": "2026-12-23T09:17:36.846228+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.846228+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612123954196073.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "operations"
+      ],
+      "topics": [
+        {
+          "id": "operations",
+          "name": "经营进展"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612123953937757",
+      "clusterId": "emnews:202612123953937757",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "全球航运有效运力趋紧 多家上市公司披露船舶投资计划",
+      "originalTitle": "全球航运有效运力趋紧 多家上市公司披露船舶投资计划",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-12",
+      "publishedAt": "2026-12-12T01:27:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.846251+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.846251+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612123953937757.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612111832630203",
+      "clusterId": "em:AN202612111832630203",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "中远海控H股公告翌日披露报表",
+      "originalTitle": "[其他] 中远海控:中远海控H股公告翌日披露报表",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-12",
+      "publishedAt": "2026-12-12T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.847304+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.847304+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601919/AN202612111832630203.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612113953813421",
+      "clusterId": "emnews:202612113953813421",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中远海控发生2笔大宗交易 合计成交3864.45万元",
+      "originalTitle": "中远海控发生2笔大宗交易 合计成交3864.45万元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-12",
+      "publishedAt": "2026-12-11T21:13:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.846262+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.846262+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612113953813421.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612113953809062",
+      "clusterId": "emnews:202612113953809062",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "股份回购公告",
+      "originalTitle": "中远海控(01919.HK)连续29日回购，累计斥资21.77亿港元",
+      "summary": "公司披露股份回购相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-12",
+      "publishedAt": "2026-12-11T21:11:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.846274+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.846274+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612113953809062.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612113953849617",
+      "clusterId": "emnews:202612113953849617",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "港股公告精选｜长城汽车收到近42亿元海外补贴 龙源电力11月光伏发电量同比增逾三成",
+      "originalTitle": "港股公告精选｜长城汽车收到近42亿元海外补贴 龙源电力11月光伏发电量同比增逾三成",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-12",
+      "publishedAt": "2026-12-11T21:07:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.846285+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.846285+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612113953849617.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612113953714776",
+      "clusterId": "emnews:202612113953714776",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "股份回购公告",
+      "originalTitle": "中远海控：12月11日斥资约7821.64万港元回购462万股",
+      "summary": "公司披露股份回购相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-12",
+      "publishedAt": "2026-12-11T20:14:14+00:00",
+      "availableAt": "2026-12-23T09:17:36.846297+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.846297+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612113953714776.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612113953607647",
+      "clusterId": "emnews:202612113953607647",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "集运市场或转入过剩！中远海控抛145亿元运力扩充计划，年内已宣布655亿造船",
+      "originalTitle": "集运市场或转入过剩！中远海控抛145亿元运力扩充计划，年内已宣布655亿造船",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-12",
+      "publishedAt": "2026-12-11T18:22:47+00:00",
+      "availableAt": "2026-12-23T09:17:36.846309+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.846309+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612113953607647.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612113953275721",
+      "clusterId": "emnews:202612113953275721",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "股份回购公告",
+      "originalTitle": "100家港股公司出手回购",
+      "summary": "公司披露股份回购相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-11",
+      "publishedAt": "2026-12-11T10:02:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.846320+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.846320+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612113953275721.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612113953260596",
+      "clusterId": "emnews:202612113953260596",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "股份回购公告",
+      "originalTitle": "100家港股公司出手回购（12月10日）",
+      "summary": "公司披露股份回购相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-11",
+      "publishedAt": "2026-12-11T09:39:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.846342+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.846342+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612113953260596.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612113953238571",
+      "clusterId": "emnews:202612113953238571",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "私募加码港股IPO基石投资；芯片元器件迎来新一轮涨价丨港股早报",
+      "originalTitle": "私募加码港股IPO基石投资；芯片元器件迎来新一轮涨价丨港股早报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-11",
+      "publishedAt": "2026-12-11T09:18:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.846354+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.846354+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://forex.eastmoney.com/a/202612113953238571.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612113953118394",
+      "clusterId": "emnews:202612113953118394",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中央经济工作会议部署明年经济工作；美股三大指数全线大跌丨盘前情报",
+      "originalTitle": "中央经济工作会议部署明年经济工作；美股三大指数全线大跌丨盘前情报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-11",
+      "publishedAt": "2026-12-11T08:50:43+00:00",
+      "availableAt": "2026-12-23T09:17:36.846366+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.846366+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612113953118394.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612113953036850",
+      "clusterId": "emnews:202612113953036850",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "财闻早知道丨美股道指大跌1500多点 DeepSeek或春节前提交IPO文件",
+      "originalTitle": "财闻早知道丨美股道指大跌1500多点 DeepSeek或春节前提交IPO文件",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-11",
+      "publishedAt": "2026-12-11T08:36:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.846377+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.846377+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://forex.eastmoney.com/a/202612113953036850.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612113953031052",
+      "clusterId": "emnews:202612113953031052",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中央经济工作会议部署明年经济工作；中国船企订单排到2030年丨盘前情报",
+      "originalTitle": "中央经济工作会议部署明年经济工作；中国船企订单排到2030年丨盘前情报",
+      "summary": "公司披露经营进展相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-11",
+      "publishedAt": "2026-12-11T08:28:43+00:00",
+      "availableAt": "2026-12-23T09:17:36.846388+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.846388+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612113953031052.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "operations"
+      ],
+      "topics": [
+        {
+          "id": "operations",
+          "name": "经营进展"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612113953025168",
+      "clusterId": "emnews:202612113953025168",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "盘前必读丨2027年经济工作要把握好6个重大问题；特锐德再签算力大单",
+      "originalTitle": "盘前必读丨2027年经济工作要把握好6个重大问题；特锐德再签算力大单",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-11",
+      "publishedAt": "2026-12-11T08:13:07+00:00",
+      "availableAt": "2026-12-23T09:17:36.846400+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.846400+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://forex.eastmoney.com/a/202612113953025168.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612113953027944",
+      "clusterId": "emnews:202612113953027944",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "12月11日早间新闻精选",
+      "originalTitle": "12月11日早间新闻精选",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-11",
+      "publishedAt": "2026-12-11T08:06:49+00:00",
+      "availableAt": "2026-12-23T09:17:36.846412+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.846412+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612113953027944.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612113952797577",
+      "clusterId": "emnews:202612113952797577",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "上证早知道｜重要指数调整 今日收市后生效；601919 超113亿元买船；300135 拟收购光模块设备商",
+      "originalTitle": "上证早知道｜重要指数调整 今日收市后生效；601919 超113亿元买船；300135 拟收购光模块设备商",
+      "summary": "公司披露融资或资本运作相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-11",
+      "publishedAt": "2026-12-11T06:54:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.846437+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.846437+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612113952797577.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "capital_operations"
+      ],
+      "topics": [
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612113952761377",
+      "clusterId": "emnews:202612113952761377",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "红利复投强化复利效应 十年增厚收益超两倍",
+      "originalTitle": "红利复投强化复利效应 十年增厚收益超两倍",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-11",
+      "publishedAt": "2026-12-11T02:54:12+00:00",
+      "availableAt": "2026-12-23T09:17:36.846454+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.846454+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612113952761377.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612103952619631",
+      "clusterId": "emnews:202612103952619631",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "航运龙头中远海控最新消息！子公司签约订造12艘集装箱船 总价约113亿元",
+      "originalTitle": "航运龙头中远海控最新消息！子公司签约订造12艘集装箱船 总价约113亿元",
+      "summary": "公司披露经营进展相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-11",
+      "publishedAt": "2026-12-11T01:30:22+00:00",
+      "availableAt": "2026-12-23T09:17:36.846466+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.846466+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612103952619631.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "operations"
+      ],
+      "topics": [
+        {
+          "id": "operations",
+          "name": "经营进展"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612113952741978",
+      "clusterId": "emnews:202612113952741978",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中远海控斥资超113亿元订造集装箱船",
+      "originalTitle": "中远海控斥资超113亿元订造集装箱船",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-11",
+      "publishedAt": "2026-12-11T00:19:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.846481+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.846481+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612113952741978.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612101832585453",
+      "clusterId": "em:AN202612101832585453",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "董事会会议决议公告",
+      "originalTitle": "[高管人员任职变动] 中远海控:中远海控第八届董事会第六次会议决议公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-11",
+      "publishedAt": "2026-12-11T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.847324+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.847324+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601919/AN202612101832585453.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202612101832585454",
+      "clusterId": "em:AN202612101832585454",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "中远海控关于租入四艘3000TEU型集装箱船",
+      "originalTitle": "[其他] 中远海控:中远海控关于租入四艘3000TEU型集装箱船的公告",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-11",
+      "publishedAt": "2026-12-11T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.847353+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.847353+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601919/AN202612101832585454.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612101832582933",
+      "clusterId": "em:AN202612101832582933",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "中远海控H股公告:翌日披露报表",
+      "originalTitle": "[其他] 中远海控:中远海控H股公告:翌日披露报表",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-11",
+      "publishedAt": "2026-12-11T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.847372+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.847372+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601919/AN202612101832582933.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612101832585455",
+      "clusterId": "em:AN202612101832585455",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "中远海控关于公司控股子公司订造十二艘11900TEU型集装箱船",
+      "originalTitle": "[其他] 中远海控:中远海控关于公司控股子公司订造十二艘11900TEU型集装箱船的公告",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-11",
+      "publishedAt": "2026-12-11T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.847389+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.847389+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601919/AN202612101832585455.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612103952705350",
+      "clusterId": "emnews:202612103952705350",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "拟向沪东中华及中国船舶贸易购买12艘船舶 交易金额16.86亿美元",
+      "originalTitle": "中远海控：拟向沪东中华及中国船舶贸易购买12艘船舶 交易金额16.86亿美元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-11",
+      "publishedAt": "2026-12-10T23:02:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.846493+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.846493+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612103952705350.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612103952680096",
+      "clusterId": "emnews:202612103952680096",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "股份回购公告",
+      "originalTitle": "【中证十点半】多只连板牛股，紧急澄清；珂玛科技筹划重大重组，明起停牌；沐曦股份最高2亿元回购公司股份",
+      "summary": "公司披露股份回购相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-11",
+      "publishedAt": "2026-12-10T22:30:29+00:00",
+      "availableAt": "2026-12-23T09:17:36.846510+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.846510+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612103952680096.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612103952698223",
+      "clusterId": "emnews:202612103952698223",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "合计近159亿元！中远系大手笔布局集装箱船",
+      "originalTitle": "合计近159亿元！中远系大手笔布局集装箱船",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-11",
+      "publishedAt": "2026-12-10T22:18:48+00:00",
+      "availableAt": "2026-12-23T09:17:36.846529+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.846529+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612103952698223.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612103952659583",
+      "clusterId": "emnews:202612103952659583",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "301611，重大资产重组！海外机构扎堆调研股曝光",
+      "originalTitle": "301611，重大资产重组！海外机构扎堆调研股曝光",
+      "summary": "公司披露业绩说明会活动记录。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-11",
+      "publishedAt": "2026-12-10T22:14:08+00:00",
+      "availableAt": "2026-12-23T09:17:36.846541+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.846541+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://bond.eastmoney.com/a/202612103952659583.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "management_communication"
+      ],
+      "topics": [
+        {
+          "id": "management_communication",
+          "name": "管理层沟通"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612103952642741",
+      "clusterId": "emnews:202612103952642741",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "12月10日晚间新闻精选",
+      "originalTitle": "12月10日晚间新闻精选",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-11",
+      "publishedAt": "2026-12-10T21:54:32+00:00",
+      "availableAt": "2026-12-23T09:17:36.846553+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.846553+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://forex.eastmoney.com/a/202612103952642741.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612103952644498",
+      "clusterId": "emnews:202612103952644498",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "601919，子公司签订113亿元合同！",
+      "originalTitle": "601919，子公司签订113亿元合同！",
+      "summary": "公司披露经营进展相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-11",
+      "publishedAt": "2026-12-10T21:53:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.846565+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.846565+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612103952644498.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "operations"
+      ],
+      "topics": [
+        {
+          "id": "operations",
+          "name": "经营进展"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612103952598019",
+      "clusterId": "emnews:202612103952598019",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "股份回购公告",
+      "originalTitle": "公告精选｜科创半导体ETF增持艾森股份 沐曦股份拟斥资至多2亿元回购",
+      "summary": "公司披露股份回购相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-11",
+      "publishedAt": "2026-12-10T21:09:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.846578+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.846578+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612103952598019.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612103952587040",
+      "clusterId": "emnews:202612103952587040",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "珂玛科技筹划购买沈阳晶润半导体控制权丨公告精选",
+      "originalTitle": "珂玛科技筹划购买沈阳晶润半导体控制权丨公告精选",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-11",
+      "publishedAt": "2026-12-10T21:04:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.846590+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.846590+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612103952587040.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612091832525808",
+      "clusterId": "em:AN202612091832525808",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "中远海控H股公告:翌日披露报表",
+      "originalTitle": "[其他] 中远海控:中远海控H股公告:翌日披露报表",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-10",
+      "publishedAt": "2026-12-10T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.847412+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.847412+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601919/AN202612091832525808.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612081832488228",
+      "clusterId": "em:AN202612081832488228",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "中远海控H股公告翌日披露报表",
+      "originalTitle": "[其他] 中远海控:中远海控H股公告翌日披露报表",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-09",
+      "publishedAt": "2026-12-09T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.847443+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.847443+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601919/AN202612081832488228.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612071832449334",
+      "clusterId": "em:AN202612071832449334",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "中远海控H股公告:翌日披露报表",
+      "originalTitle": "[其他] 中远海控:中远海控H股公告:翌日披露报表",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-08",
+      "publishedAt": "2026-12-08T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.847462+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.847462+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601919/AN202612071832449334.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612041832384067",
+      "clusterId": "em:AN202612041832384067",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "中远海控H股公告:翌日披露报表",
+      "originalTitle": "[其他] 中远海控:中远海控H股公告:翌日披露报表",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-05",
+      "publishedAt": "2026-12-05T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.847482+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.847482+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601919/AN202612041832384067.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612031832343505",
+      "clusterId": "em:AN202612031832343505",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "H股公告:翌日披露报表",
+      "originalTitle": "[其他] 中远海控:H股公告:翌日披露报表",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-04",
+      "publishedAt": "2026-12-04T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.847502+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.847502+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601919/AN202612031832343505.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612021832304989",
+      "clusterId": "em:AN202612021832304989",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "中远海控H股公告—2026年11月证券变动月报表",
+      "originalTitle": "[其他] 中远海控:中远海控H股公告—2026年11月证券变动月报表",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-03",
+      "publishedAt": "2026-12-03T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.847542+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.847542+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601919/AN202612021832304989.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612021832304990",
+      "clusterId": "em:AN202612021832304990",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "中远海控H股公告翌日披露报表",
+      "originalTitle": "[其他] 中远海控:中远海控H股公告翌日披露报表",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-03",
+      "publishedAt": "2026-12-03T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.847525+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.847525+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601919/AN202612021832304990.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612011832259896",
+      "clusterId": "em:AN202612011832259896",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "中远海控H股公告:翌日披露报表",
+      "originalTitle": "[其他] 中远海控:中远海控H股公告:翌日披露报表",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-02",
+      "publishedAt": "2026-12-02T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.847555+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.847555+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/601919/AN202612011832259896.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    }
+  ],
+  "newBoundaryIndex": null,
+  "importantUpdates": [],
+  "recentReports": [
+    {
+      "title": "三季度归母净利同比高增长，重视红利属性",
+      "sourceName": "国信证券",
+      "date": "11-06",
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202611061831483876.html"
+    }
+  ],
+  "topicNames": {
+    "financial_results": "业绩披露",
+    "buyback_dividend": "回购与分红",
+    "governance": "公司治理",
+    "equity_incentive": "股权激励与员工持股",
+    "capital_operations": "融资与资本运作",
+    "operations": "经营进展",
+    "regulation_litigation": "监管与诉讼",
+    "management_communication": "管理层沟通"
+  },
+  "sourceNames": {
+    "filing": "公司公告",
+    "financial": "财报",
+    "call": "业绩会",
+    "echo": "ABC",
+    "report": "研报",
+    "news": "新闻",
+    "repost": "转载"
+  },
+  "filters": {
+    "topic": null,
+    "source": null
+  },
+  "icp": {
+    "title": "公司 ICP",
+    "subtitle": "信息与事实画像",
+    "subtitleEn": "Company Information & Context Profile",
+    "sections": [
+      {
+        "id": "icp-business-objects",
+        "no": 1,
+        "kind": "business_objects",
+        "title": "关键业务对象",
+        "objects": [
+          {
+            "object_id": "COSCO-CORE",
+            "label": "中远海控 · 核心业务追踪",
+            "source": "2025 年报 + 2026 H1 业绩说明会",
+            "fields": [
+              {
+                "field_id": "container_volume_2025",
+                "label": "2025 集装箱运量",
+                "value": 2500,
+                "unit": "万 TEU",
+                "yoy_pct": 6,
+                "note": ""
+              },
+              {
+                "field_id": "freight_rate_2025",
+                "label": "2025 平均运价",
+                "value": 1500,
+                "unit": "美元/TEU",
+                "yoy_pct": null,
+                "note": "运价低位"
+              },
+              {
+                "field_id": "payout_2025",
+                "label": "2025 派息率",
+                "value": 50,
+                "unit": "%",
+                "yoy_pct": null,
+                "note": "周期性分红"
+              }
+            ]
+          }
+        ],
+        "factory_source": "v1.5.11 ICPUpdater"
+      },
+      {
+        "id": "icp-overview",
+        "no": 2,
+        "kind": "overview",
+        "title": "公司与披露概览",
+        "facts": [
+          {
+            "k": "证券",
+            "v": "601919.SH 中远海控"
+          },
+          {
+            "k": "市场",
+            "v": "A股"
+          },
+          {
+            "k": "最新报告期",
+            "v": "2026 H1"
+          },
+          {
+            "k": "本窗口",
+            "v": "141 个独立事件 · 3 项数据更新"
+          },
+          {
+            "k": "最近更新",
+            "v": "2026-12-23 17:17"
+          }
+        ],
+        "boundary": [
+          "本页仅按公司公告与定期报告披露的事实进行组织，不含评级、目标价、买卖建议、收益预测、护城河判断、资本配置判断或“1 美元测试”结论。",
+          "未披露的字段仅显示「公司未单独披露」，不做推断。"
+        ]
+      },
+      {
+        "id": "icp-stock-finance",
+        "kind": "static_finance_capital",
+        "title": "财务事实（6 期）",
+        "periods": [
+          "2025 年报",
+          "2024 年报",
+          "2023 年报",
+          "2022 年报",
+          "2021 年报",
+          "2020 年报"
+        ],
+        "rows": [],
+        "table": [
+          {
+            "label": "营业收入",
+            "key": "revenue",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 2195.038052227,
+                "display": "2,195.04 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 2338.5907896699,
+                "display": "2,338.59 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 1754.5297543112997,
+                "display": "1,754.53 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 3910.5849660718004,
+                "display": "3,910.58 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 3336.9394322415997,
+                "display": "3,336.94 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 1712.5883381371002,
+                "display": "1,712.59 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "归母净利润",
+            "key": "net_income_parent",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 308.6814782138,
+                "display": "308.68 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 491.00495233550004,
+                "display": "491.00 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 238.6016895259,
+                "display": "238.60 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 1097.0302863631,
+                "display": "1,097.03 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 893.4894726261999,
+                "display": "893.49 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 99.2709823901,
+                "display": "99.27 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "经营现金流净额",
+            "key": "ocf",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 455.45770431230005,
+                "display": "455.46 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 693.1291944049001,
+                "display": "693.13 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 225.838293735,
+                "display": "225.84 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 1967.9880510041,
+                "display": "1,967.99 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 1710.0853702607,
+                "display": "1,710.09 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 450.3055534004,
+                "display": "450.31 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "基本每股收益",
+            "key": "eps",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 1.99,
+                "display": "1.99 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 3.08,
+                "display": "3.08 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 1.48,
+                "display": "1.48 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 6.83,
+                "display": "6.83 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 5.59,
+                "display": "5.59 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 0.62,
+                "display": "0.62 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "每股净资产",
+            "key": "bps",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 14.994647,
+                "display": "14.99 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 14.702751,
+                "display": "14.70 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 12.203008,
+                "display": "12.20 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 12.450108,
+                "display": "12.45 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 8.311057,
+                "display": "8.31 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 3.582018,
+                "display": "3.58 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "ROE（净资产收益率）",
+            "key": "roe",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 13.17,
+                "display": "13.17%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 22.6,
+                "display": "22.60%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 11.8,
+                "display": "11.80%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 59.84,
+                "display": "59.84%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 100.52,
+                "display": "100.52%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 25.05,
+                "display": "25.05%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "毛利率",
+            "key": "gross_margin",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 20.049416,
+                "display": "20.05%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 29.541147,
+                "display": "29.54%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 16.353839,
+                "display": "16.35%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 44.256114,
+                "display": "44.26%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 42.300197,
+                "display": "42.30%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 14.208791,
+                "display": "14.21%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "销售净利率",
+            "key": "net_margin",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 16.048915,
+                "display": "16.05%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 23.687531,
+                "display": "23.69%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 16.184681,
+                "display": "16.18%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 33.585349,
+                "display": "33.59%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 31.122127,
+                "display": "31.12%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 7.700329,
+                "display": "7.70%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "投入资本回报率",
+            "key": "roic",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 10.934323,
+                "display": "10.93%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 17.639336,
+                "display": "17.64%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 9.551909,
+                "display": "9.55%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 40.997874,
+                "display": "41.00%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 42.199286,
+                "display": "42.20%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 7.595262,
+                "display": "7.60%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "资产负债率",
+            "key": "debt_ratio",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 41.415746,
+                "display": "41.42%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 42.698553,
+                "display": "42.70%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 47.403975,
+                "display": "47.40%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 50.462384,
+                "display": "50.46%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 56.762305,
+                "display": "56.76%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 71.059392,
+                "display": "71.06%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "应收账款周转天数",
+            "key": "ar_days",
+            "unit": "天",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 13.790889,
+                "display": "14 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 11.925152,
+                "display": "12 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 17.682668,
+                "display": "18 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 10.023297,
+                "display": "10 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 11.104023,
+                "display": "11 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 18.754113,
+                "display": "19 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          }
+        ],
+        "boundary": [
+          "数据源：交易所披露的定期报告（akshare 结构化整理）；单位为人民币亿元/元与百分比。",
+          "未披露字段显示「公司未单独披露」，不推测、不插值。"
+        ],
+        "meta": {
+          "fetched_at": "2026-12-23",
+          "source": "akshare 财务摘要"
+        },
+        "no": 3
+      },
+      {
+        "id": "icp-stock-valuation",
+        "kind": "market_capital",
+        "title": "估值事实（当前 vs 近五年分位）",
+        "fields": [
+          {
+            "fieldId": "valuation:市盈率(TTM)",
+            "label": "PE（TTM）",
+            "value": "7.97倍（近5年分位 80.5%）｜区间 1.36~11.67",
+            "period": null,
+            "asOf": "2026-12-22",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 913 个交易日"
+          },
+          {
+            "fieldId": "valuation:市净率",
+            "label": "PB",
+            "value": "1.13倍（近5年分位 82.5%）｜区间 0.73~2.8",
+            "period": null,
+            "asOf": "2026-12-22",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 913 个交易日"
+          },
+          {
+            "fieldId": "valuation:总市值",
+            "label": "总市值",
+            "value": "2,745.39亿元（近5年分位 97.9%）｜区间 1494.61~3138.77",
+            "period": null,
+            "asOf": "2026-12-22",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 913 个交易日"
+          }
+        ],
+        "boundary": [
+          "分位 = 当前值在近五年日度样本中的百分位（数值越低，表示当前值相对自身历史处于更低的分位区间）。这是事实描述，不构成评级或买卖建议。"
+        ],
+        "meta": {
+          "fetched_at": "2026-12-23"
+        },
+        "no": 4
+      },
+      {
+        "id": "icp-period-facts",
+        "no": 5,
+        "kind": "period_facts",
+        "title": "本期事实更新",
+        "items": [
+          {
+            "text": "公司披露投资者活动 / 业绩说明会材料（2026-12-10）。",
+            "eventId": "emnews:202612103952659583",
+            "sourceUrl": "https://bond.eastmoney.com/a/202612103952659583.html"
+          },
+          {
+            "text": "公司披露董事会 / 股东大会相关治理文件。",
+            "eventId": "em:AN202612101832585453",
+            "sourceUrl": "https://data.eastmoney.com/notices/detail/601919/AN202612101832585453.html"
+          },
+          {
+            "text": "公司披露融资或资本运作相关材料。",
+            "eventId": "emnews:202612113952797577",
+            "sourceUrl": "https://finance.eastmoney.com/a/202612113952797577.html"
+          }
+        ]
+      },
+      {
+        "id": "icp-financials",
+        "no": 6,
+        "kind": "financials",
+        "title": "财务与经营数据",
+        "updates": [
+          {
+            "metricId": "revenue",
+            "metricName": "营业收入",
+            "periodLabel": "2026 H1",
+            "valueText": "1119.22 亿元",
+            "comparisonText": "上年同期 1090.99 亿元 · 同比 +2.59%",
+            "publishedAt": "2026-09-21T12:36:16.356457+00:00",
+            "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225531126.PDF",
+            "sourceDocumentId": "local:中远海控_601919_2026年半年度报告.pdf"
+          },
+          {
+            "metricId": "net_income",
+            "metricName": "归母净利润",
+            "periodLabel": "2026 H1",
+            "valueText": "134.189 亿元",
+            "comparisonText": "上年同期 175.361 亿元 · 同比 -23.48%",
+            "publishedAt": "2026-09-21T12:36:16.356457+00:00",
+            "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225531126.PDF",
+            "sourceDocumentId": "local:中远海控_601919_2026年半年度报告.pdf"
+          },
+          {
+            "metricId": "eps",
+            "metricName": "基本每股收益",
+            "periodLabel": "2026 H1",
+            "valueText": "0.88 元",
+            "comparisonText": "上年同期 1.12 元 · 同比 -21.43%",
+            "publishedAt": "2026-09-21T12:36:16.356457+00:00",
+            "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225531126.PDF",
+            "sourceDocumentId": "local:中远海控_601919_2026年半年度报告.pdf"
+          }
+        ],
+        "snapshot": [
+          {
+            "fieldId": "revenue",
+            "label": "营业收入",
+            "value": "1119.22 亿元",
+            "period": "2026 H1",
+            "asOf": null,
+            "source": "公司定期报告",
+            "sourceKind": "company_disclosure",
+            "freshness": "fresh",
+            "basis": null
+          },
+          {
+            "fieldId": "net_income",
+            "label": "归母净利润",
+            "value": "134.189 亿元",
+            "period": "2026 H1",
+            "asOf": null,
+            "source": "公司定期报告",
+            "sourceKind": "company_disclosure",
+            "freshness": "fresh",
+            "basis": null
+          }
+        ]
+      },
+      {
+        "id": "icp-market-capital",
+        "no": 7,
+        "kind": "market_capital",
+        "title": "市场与资本事实",
+        "fields": [
+          {
+            "fieldId": "dividend",
+            "label": "最近现金分红",
+            "value": "320亿元，A股“股王”明日大手笔分红！",
+            "period": null,
+            "asOf": "2026-12-17",
+            "source": "公司公告",
+            "sourceKind": "company_disclosure",
+            "freshness": "fresh",
+            "basis": null
+          }
+        ]
+      },
+      {
+        "id": "icp-topics",
+        "no": 8,
+        "kind": "topics",
+        "title": "近期主题",
+        "topics": [
+          {
+            "id": "buyback_dividend",
+            "name": "回购与分红",
+            "eventCount": 22,
+            "sourceCount": 1,
+            "rangeStart": "2026-12-10",
+            "rangeEnd": "2026-12-23",
+            "status": null,
+            "detail": "22 事件 · 1 来源 · 12-10 ~ 12-23"
+          },
+          {
+            "id": "operations",
+            "name": "经营进展",
+            "eventCount": 7,
+            "sourceCount": 1,
+            "rangeStart": "2026-12-10",
+            "rangeEnd": "2026-12-16",
+            "status": null,
+            "detail": "7 事件 · 1 来源 · 12-10 ~ 12-16"
+          }
+        ]
+      },
+      {
+        "id": "icp-timeline",
+        "no": 9,
+        "kind": "timeline",
+        "title": "动态事实记录"
+      }
+    ],
+    "toc": [
+      {
+        "id": "icp-business-objects",
+        "no": 1,
+        "label": "关键业务对象"
+      },
+      {
+        "id": "icp-overview",
+        "no": 2,
+        "label": "公司与披露概览"
+      },
+      {
+        "id": "icp-stock-finance",
+        "no": 3,
+        "label": "财务事实（6 期）"
+      },
+      {
+        "id": "icp-stock-valuation",
+        "no": 4,
+        "label": "估值事实（当前 vs 近五年分位）"
+      },
+      {
+        "id": "icp-period-facts",
+        "no": 5,
+        "label": "本期事实更新"
+      },
+      {
+        "id": "icp-financials",
+        "no": 6,
+        "label": "财务与经营数据"
+      },
+      {
+        "id": "icp-market-capital",
+        "no": 7,
+        "label": "市场与资本事实"
+      },
+      {
+        "id": "icp-topics",
+        "no": 8,
+        "label": "近期主题"
+      },
+      {
+        "id": "icp-timeline",
+        "no": 9,
+        "label": "动态事实记录"
+      }
+    ]
+  }
+}

@@ -1,0 +1,3750 @@
+{
+  "security": {
+    "id": "600519.SH",
+    "name": "贵州茅台",
+    "ticker": "600519.SH"
+  },
+  "demo": false,
+  "mode": "first_visit",
+  "window": {
+    "label": "近 30 天研究动态",
+    "currentStart": "2026-08-20T08:30:00+00:00",
+    "currentEnd": "2026-09-19T08:30:00+00:00",
+    "lastViewedAt": null
+  },
+  "summary": {
+    "primaryEventCount": 95,
+    "dataChangeCount": 3,
+    "latestUpdatedAt": "2026-12-23T09:17:36.853525+00:00"
+  },
+  "headerText": "近 30 天研究动态：95 个独立事件 · 3 项数据更新",
+  "latestUpdatedText": "2026-12-23 17:17",
+  "materialSummaries": [
+    {
+      "text": "公司披露董事会 / 股东大会相关治理文件。",
+      "eventId": "em:AN202611271832113732",
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600519/AN202611271832113732.html"
+    },
+    {
+      "text": "公司披露现金分红相关材料。",
+      "eventId": "emnews:202612183958859444",
+      "sourceUrl": "https://finance.eastmoney.com/a/202612183958859444.html"
+    }
+  ],
+  "snapshot": {
+    "available": true,
+    "maxFields": 8,
+    "financial": [
+      {
+        "fieldId": "revenue",
+        "label": "营业收入",
+        "value": "907.033 亿元",
+        "period": "2026 H1",
+        "asOf": null,
+        "source": "公司定期报告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      },
+      {
+        "fieldId": "net_income",
+        "label": "归母净利润",
+        "value": "445.169 亿元",
+        "period": "2026 H1",
+        "asOf": null,
+        "source": "公司定期报告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      }
+    ],
+    "market": [],
+    "actions": [
+      {
+        "fieldId": "dividend",
+        "label": "最近现金分红",
+        "value": "上市公司中期分红进入集中实施窗口期",
+        "period": null,
+        "asOf": "2026-12-23",
+        "source": "公司公告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      }
+    ],
+    "fields": [
+      {
+        "fieldId": "revenue",
+        "label": "营业收入",
+        "value": "907.033 亿元",
+        "period": "2026 H1",
+        "asOf": null,
+        "source": "公司定期报告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      },
+      {
+        "fieldId": "net_income",
+        "label": "归母净利润",
+        "value": "445.169 亿元",
+        "period": "2026 H1",
+        "asOf": null,
+        "source": "公司定期报告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      },
+      {
+        "fieldId": "dividend",
+        "label": "最近现金分红",
+        "value": "上市公司中期分红进入集中实施窗口期",
+        "period": null,
+        "asOf": "2026-12-23",
+        "source": "公司公告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      }
+    ]
+  },
+  "supportingMaterials": [
+    {
+      "id": "filing",
+      "label": "公司原始披露",
+      "count": 4,
+      "moreCount": 1,
+      "items": [
+        {
+          "eventId": "em:AN202612111832628858",
+          "date": "12-12",
+          "title": "现金分红（分派）实施公告",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/600519/AN202612111832628858.html"
+        },
+        {
+          "eventId": "em:AN202611271832113732",
+          "date": "11-28",
+          "title": "董事会会议决议公告",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/600519/AN202611271832113732.html"
+        },
+        {
+          "eventId": "em:AN202611271832113728",
+          "date": "11-28",
+          "title": "现金分红（分派）实施公告",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/600519/AN202611271832113728.html"
+        }
+      ]
+    },
+    {
+      "id": "financial",
+      "label": "定期报告",
+      "count": 2,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "local:贵州茅台_600519_2026年半年度报告.pdf",
+          "date": "09-21",
+          "title": "半年度报告披露",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-15/1225475868.PDF"
+        },
+        {
+          "eventId": "local:贵州茅台_2025年报.pdf",
+          "date": "09-21",
+          "title": "年度报告披露",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-04-17/1225114741.PDF"
+        }
+      ]
+    },
+    {
+      "id": "report",
+      "label": "机构材料",
+      "count": 11,
+      "moreCount": 8,
+      "items": [
+        {
+          "eventId": "emreport:AP202611191831864270",
+          "date": "11-19",
+          "title": "利润略超预期，盈利筑底企稳",
+          "sourceUrl": "https://data.eastmoney.com/report/info/AP202611191831864270.html"
+        },
+        {
+          "eventId": "emreport:AP202611131831700667",
+          "date": "11-13",
+          "title": "三季度业绩增速转正，市场化改革重塑渠道和价格体系",
+          "sourceUrl": "https://data.eastmoney.com/report/info/AP202611131831700667.html"
+        },
+        {
+          "eventId": "emreport:AP202611101831583829",
+          "date": "11-10",
+          "title": "2026年三季报点评：茅台酒增长平稳，直销占比持续提升",
+          "sourceUrl": "https://data.eastmoney.com/report/info/AP202611101831583829.html"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "label": "相关报道",
+      "count": 70,
+      "moreCount": 67,
+      "items": [
+        {
+          "eventId": "emnews:202612233962250372",
+          "date": "12-23",
+          "title": "维持贵州茅台“强推”评级 目标价2030元",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612233962250372.html"
+        },
+        {
+          "eventId": "emnews:202612233962124887",
+          "date": "12-23",
+          "title": "贵州茅台推进代售机制改革，看好业绩稳健向上",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612233962124887.html"
+        },
+        {
+          "eventId": "emnews:202612233961624876",
+          "date": "12-23",
+          "title": "现金分红（分派）实施公告",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612233961624876.html"
+        }
+      ]
+    },
+    {
+      "id": "echo",
+      "label": "ABC 材料",
+      "count": 3,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "local:贵州茅台_月报_2026年10月.pdf",
+          "date": "10-30",
+          "title": "贵州茅台 2026年10月跟踪月报",
+          "sourceUrl": "贵州茅台_月报_2026年10月.pdf"
+        },
+        {
+          "eventId": "local:贵州茅台_月报_2026年9月.pdf",
+          "date": "10-12",
+          "title": "贵州茅台 2026年9月跟踪月报",
+          "sourceUrl": "贵州茅台_月报_2026年9月.pdf"
+        },
+        {
+          "eventId": "local:贵州茅台_月报_2026年8月.pdf",
+          "date": "09-21",
+          "title": "贵州茅台 2026年8月跟踪月报",
+          "sourceUrl": "贵州茅台_月报_2026年8月.pdf"
+        }
+      ]
+    }
+  ],
+  "supportingTotal": 90,
+  "excludedMarketTrading": [
+    "emnews:202612233961688278",
+    "emnews:202612223961326282",
+    "emnews:202612223960643875",
+    "emnews:202612213960291765",
+    "emnews:202612193959752077",
+    "emnews:202612193959706887",
+    "emnews:202612193959619234",
+    "emnews:202612183959099611",
+    "emnews:202612183958398770",
+    "emnews:202612173958000685",
+    "emnews:202612173957730889",
+    "emnews:202612173957417978",
+    "emnews:202612173957252043",
+    "emnews:202612163956938343",
+    "emnews:202612163956297972",
+    "emnews:202612153955833354",
+    "emnews:202612153955137576"
+  ],
+  "dataUpdates": [
+    {
+      "metricId": "revenue",
+      "metricName": "营业收入",
+      "periodLabel": "2026 H1",
+      "valueText": "907.033 亿元",
+      "comparisonText": "上年同期 893.894 亿元 · 同比 +1.47%",
+      "publishedAt": "2026-09-21T12:36:17.071460+00:00",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-15/1225475868.PDF",
+      "sourceDocumentId": "local:贵州茅台_600519_2026年半年度报告.pdf"
+    },
+    {
+      "metricId": "net_income",
+      "metricName": "归母净利润",
+      "periodLabel": "2026 H1",
+      "valueText": "445.169 亿元",
+      "comparisonText": "上年同期 454.03 亿元 · 同比 -1.95%",
+      "publishedAt": "2026-09-21T12:36:17.071460+00:00",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-15/1225475868.PDF",
+      "sourceDocumentId": "local:贵州茅台_600519_2026年半年度报告.pdf"
+    },
+    {
+      "metricId": "eps",
+      "metricName": "基本每股收益",
+      "periodLabel": "2026 H1",
+      "valueText": "35.57 元",
+      "comparisonText": "上年同期 36.18 元 · 同比 -1.68%",
+      "publishedAt": "2026-09-21T12:36:17.071460+00:00",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-15/1225475868.PDF",
+      "sourceDocumentId": "local:贵州茅台_600519_2026年半年度报告.pdf"
+    }
+  ],
+  "dataUpdatesHidden": 0,
+  "hotTopics": [
+    {
+      "id": "buyback_dividend",
+      "name": "回购与分红",
+      "eventCount": 16,
+      "sourceCount": 2,
+      "rangeStart": "2026-11-28",
+      "rangeEnd": "2026-12-23",
+      "status": null,
+      "detail": "16 事件 · 2 来源 · 11-28 ~ 12-23"
+    },
+    {
+      "id": "operations",
+      "name": "经营进展",
+      "eventCount": 6,
+      "sourceCount": 1,
+      "rangeStart": "2026-12-14",
+      "rangeEnd": "2026-12-21",
+      "status": null,
+      "detail": "6 事件 · 1 来源 · 12-14 ~ 12-21"
+    },
+    {
+      "id": "capital_operations",
+      "name": "融资与资本运作",
+      "eventCount": 2,
+      "sourceCount": 1,
+      "rangeStart": "2026-12-18",
+      "rangeEnd": "2026-12-18",
+      "status": null,
+      "detail": "2 事件 · 1 来源 · 12-18 ~ 12-18"
+    }
+  ],
+  "sourceFilters": [
+    {
+      "id": "all",
+      "name": "全部",
+      "count": 95
+    },
+    {
+      "id": "filing",
+      "name": "公司公告",
+      "count": 3
+    },
+    {
+      "id": "financial",
+      "name": "财报",
+      "count": 2
+    },
+    {
+      "id": "report",
+      "name": "研报",
+      "count": 11
+    },
+    {
+      "id": "news",
+      "name": "新闻",
+      "count": 76
+    },
+    {
+      "id": "echo",
+      "name": "ABC",
+      "count": 3
+    }
+  ],
+  "timeline": [
+    {
+      "eventId": "emnews:202612233962250372",
+      "clusterId": "emnews:202612233962250372",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "维持贵州茅台“强推”评级 目标价2030元",
+      "originalTitle": "华创证券：维持贵州茅台“强推”评级 目标价2030元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T14:40:05+00:00",
+      "availableAt": "2026-12-23T14:40:05+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852062+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612233962250372.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612233962124887",
+      "clusterId": "emnews:202612233962124887",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "贵州茅台推进代售机制改革，看好业绩稳健向上",
+      "originalTitle": "壹评级：贵州茅台推进代售机制改革，看好业绩稳健向上",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T09:39:26+00:00",
+      "availableAt": "2026-12-23T09:39:26+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852078+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612233962124887.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612233962115349",
+      "clusterId": "emnews:202612233962115349",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中国建筑目标价涨幅超40%，贵州茅台、长鑫科技等股获推荐｜券商评级观察",
+      "originalTitle": "中国建筑目标价涨幅超40%，贵州茅台、长鑫科技等股获推荐｜券商评级观察",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T09:08:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.852092+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852092+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612233962115349.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612233961624876",
+      "clusterId": "emnews:202612233961624876",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "现金分红（分派）实施公告",
+      "originalTitle": "上市公司中期分红进入集中实施窗口期",
+      "summary": "公司披露现金分红相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T01:07:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.852118+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852118+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612233961624876.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612223961289654",
+      "clusterId": "emnews:202612223961289654",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "深沪北百元股数量达152只，电子行业占比最高",
+      "originalTitle": "深沪北百元股数量达152只，电子行业占比最高",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T16:32:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.852149+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852149+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961289654.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961238595",
+      "clusterId": "emnews:202612223961238595",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "603293，尾盘封板！多只股票，获资金大幅流入",
+      "originalTitle": "603293，尾盘封板！多只股票，获资金大幅流入",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-22T15:49:49+00:00",
+      "availableAt": "2026-12-23T09:17:36.852167+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852167+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961238595.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961198915",
+      "clusterId": "emnews:202612223961198915",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "沪深北三市半日成交8741亿元 食品饮料、石油石化、银行涨幅居前",
+      "originalTitle": "沪深北三市半日成交8741亿元 食品饮料、石油石化、银行涨幅居前",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-22T13:11:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.852179+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852179+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961198915.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961052325",
+      "clusterId": "emnews:202612223961052325",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "药明康德升至第四，信达地产获大幅增持",
+      "originalTitle": "主动ETF最新持仓：药明康德升至第四，信达地产获大幅增持",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-22T09:18:21+00:00",
+      "availableAt": "2026-12-23T09:17:36.852193+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852193+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961052325.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223960817977",
+      "clusterId": "emnews:202612223960817977",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "12月22日",
+      "originalTitle": "【五大信披媒体精华摘要】12月22日",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-22T08:05:19+00:00",
+      "availableAt": "2026-12-23T09:17:36.852205+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852205+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223960817977.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223960817242",
+      "clusterId": "emnews:202612223960817242",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "茅台酱香酒2027年聚焦两大重点任务；华致酒行部署西南市场营销工作丨酒业早参",
+      "originalTitle": "茅台酱香酒2027年聚焦两大重点任务；华致酒行部署西南市场营销工作丨酒业早参",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-22T08:02:16+00:00",
+      "availableAt": "2026-12-23T09:17:36.852218+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852218+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223960817242.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223960755048",
+      "clusterId": "emnews:202612223960755048",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "股份回购公告",
+      "originalTitle": "年末分红与回购增持齐升温 A股上市公司持续释放回报信号",
+      "summary": "公司披露股份回购相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-22T07:18:34+00:00",
+      "availableAt": "2026-12-23T09:17:36.852243+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852243+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223960755048.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612213960304133",
+      "clusterId": "emnews:202612213960304133",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "大消费板块年末逆袭，食品饮料“领跑”！消费主题基金为何“冰火两重天”？",
+      "originalTitle": "大消费板块年末逆袭，食品饮料“领跑”！消费主题基金为何“冰火两重天”？",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-22T00:41:15+00:00",
+      "availableAt": "2026-12-23T09:17:36.852258+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852258+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213960304133.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213960348155",
+      "clusterId": "emnews:202612213960348155",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "今年渠道库存完成出清，茅台酱香酒定调明年市场工作任务",
+      "originalTitle": "今年渠道库存完成出清，茅台酱香酒定调明年市场工作任务",
+      "summary": "公司披露经营进展相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T19:03:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.852270+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852270+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213960348155.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "operations"
+      ],
+      "topics": [
+        {
+          "id": "operations",
+          "name": "经营进展"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612213960270822",
+      "clusterId": "emnews:202612213960270822",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "贵州茅台、五粮液等净流出资金居前",
+      "originalTitle": "食品饮料行业资金流出榜：贵州茅台、五粮液等净流出资金居前",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T16:53:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.852296+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852296+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213960270822.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213960253891",
+      "clusterId": "emnews:202612213960253891",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "深沪北百元股排行榜",
+      "originalTitle": "深沪北百元股排行榜",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T16:24:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.852317+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852317+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213960253891.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213960508016",
+      "clusterId": "emnews:202612213960508016",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "一图看懂 | A股“500元俱乐部”，仅有9位",
+      "originalTitle": "一图看懂 | A股“500元俱乐部”，仅有9位",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T16:10:31+00:00",
+      "availableAt": "2026-12-23T09:17:36.852330+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852330+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213960508016.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213960110811",
+      "clusterId": "emnews:202612213960110811",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "会稽山新任总经理，立下年增20%“军令状”｜观酒周报",
+      "originalTitle": "会稽山新任总经理，立下年增20%“军令状”｜观酒周报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-21",
+      "publishedAt": "2026-12-21T12:11:01+00:00",
+      "availableAt": "2026-12-23T09:17:36.852349+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852349+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213960110811.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213959969711",
+      "clusterId": "emnews:202612213959969711",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "茅台2027年代售将实施“赛马”机制；易文新出任会稽山总经理丨酒业早参",
+      "originalTitle": "茅台2027年代售将实施“赛马”机制；易文新出任会稽山总经理丨酒业早参",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-21",
+      "publishedAt": "2026-12-21T07:59:42+00:00",
+      "availableAt": "2026-12-23T09:17:36.852367+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852367+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213959969711.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612203959869736",
+      "clusterId": "emnews:202612203959869736",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "茅台近期举行的三场会议，提前释放哪些2027年战略信号？",
+      "originalTitle": "茅台近期举行的三场会议，提前释放哪些2027年战略信号？",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-21",
+      "publishedAt": "2026-12-20T17:46:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.852379+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852379+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612203959869736.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612203959855214",
+      "clusterId": "emnews:202612203959855214",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "周跌2.7%！白酒指数结束周线三连阳，伊力特等成分股本周下跌约5%",
+      "originalTitle": "周跌2.7%！白酒指数结束周线三连阳，伊力特等成分股本周下跌约5%",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-21",
+      "publishedAt": "2026-12-20T16:13:55+00:00",
+      "availableAt": "2026-12-23T09:17:36.852392+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852392+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612203959855214.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612203959826039",
+      "clusterId": "emnews:202612203959826039",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "2027年代售模式实施“赛马”机制 配套“超额累进激励”佣金制度",
+      "originalTitle": "茅台集团：2027年代售模式实施“赛马”机制 配套“超额累进激励”佣金制度",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-20",
+      "publishedAt": "2026-12-20T12:57:25+00:00",
+      "availableAt": "2026-12-23T09:17:36.852405+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852405+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612203959826039.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612203959819598",
+      "clusterId": "emnews:202612203959819598",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "渠道转型、授权合作、代售赛马、合规经营，茅台“三场会议”提前释放2027年战略信号",
+      "originalTitle": "渠道转型、授权合作、代售赛马、合规经营，茅台“三场会议”提前释放2027年战略信号",
+      "summary": "公司披露监管或诉讼相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-20",
+      "publishedAt": "2026-12-20T11:47:04+00:00",
+      "availableAt": "2026-12-23T09:17:36.852427+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852427+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612203959819598.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "operations",
+        "regulation_litigation"
+      ],
+      "topics": [
+        {
+          "id": "operations",
+          "name": "经营进展"
+        },
+        {
+          "id": "regulation_litigation",
+          "name": "监管与诉讼"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612203959802980",
+      "clusterId": "emnews:202612203959802980",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "12月20日",
+      "originalTitle": "新华财经早报：12月20日",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-20",
+      "publishedAt": "2026-12-20T08:38:01+00:00",
+      "availableAt": "2026-12-23T09:17:36.852442+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852442+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612203959802980.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612203959801452",
+      "clusterId": "emnews:202612203959801452",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "现金分红（分派）实施公告",
+      "originalTitle": "10派31.25元、10派7元！A股大手笔分红，就在下周",
+      "summary": "公司披露现金分红相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-20",
+      "publishedAt": "2026-12-20T08:05:54+00:00",
+      "availableAt": "2026-12-23T09:17:36.852454+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852454+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612203959801452.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612193959788985",
+      "clusterId": "emnews:202612193959788985",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "2027年全面推进渠道转型",
+      "originalTitle": "贵州茅台：2027年全面推进渠道转型",
+      "summary": "公司披露经营进展相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-20",
+      "publishedAt": "2026-12-19T22:34:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.852465+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852465+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612193959788985.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "operations"
+      ],
+      "topics": [
+        {
+          "id": "operations",
+          "name": "经营进展"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612193959786276",
+      "clusterId": "emnews:202612193959786276",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "赖茅酒（臻信）新品正式登陆i茅台",
+      "originalTitle": "赖茅酒（臻信）新品正式登陆i茅台",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-20",
+      "publishedAt": "2026-12-19T22:03:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.852477+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852477+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612193959786276.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612193959756888",
+      "clusterId": "emnews:202612193959756888",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "贵州茅台酒六省区渠道商座谈会召开",
+      "originalTitle": "贵州茅台酒六省区渠道商座谈会召开",
+      "summary": "公司披露经营进展相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-20",
+      "publishedAt": "2026-12-19T16:46:07+00:00",
+      "availableAt": "2026-12-23T09:17:36.852503+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852503+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612193959756888.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "operations"
+      ],
+      "topics": [
+        {
+          "id": "operations",
+          "name": "经营进展"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612193959756992",
+      "clusterId": "emnews:202612193959756992",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "2026年贵州茅台酒市场工作会召开",
+      "originalTitle": "2026年贵州茅台酒市场工作会召开",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-20",
+      "publishedAt": "2026-12-19T16:41:58+00:00",
+      "availableAt": "2026-12-23T09:17:36.852517+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852517+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612193959756992.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612193959752180",
+      "clusterId": "emnews:202612193959752180",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "把市场稳定作为2027年工作的重中之重 保持渠道低库存、动销顺畅的良性态势",
+      "originalTitle": "贵州茅台：把市场稳定作为2027年工作的重中之重 保持渠道低库存、动销顺畅的良性态势",
+      "summary": "公司披露经营进展相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-19",
+      "publishedAt": "2026-12-19T15:55:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.852529+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852529+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612193959752180.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "operations"
+      ],
+      "topics": [
+        {
+          "id": "operations",
+          "name": "经营进展"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612193959751896",
+      "clusterId": "emnews:202612193959751896",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "2027年代售模式将实施“赛马” 配套“超额累进激励”佣金",
+      "originalTitle": "茅台集团：2027年代售模式将实施“赛马” 配套“超额累进激励”佣金",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-19",
+      "publishedAt": "2026-12-19T15:53:50+00:00",
+      "availableAt": "2026-12-23T09:17:36.852540+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852540+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612193959751896.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612193959477364",
+      "clusterId": "emnews:202612193959477364",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "黄、啤企业频“挖墙脚” 抱团取暖还是各有算盘？",
+      "originalTitle": "黄、啤企业频“挖墙脚” 抱团取暖还是各有算盘？",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-19",
+      "publishedAt": "2026-12-19T03:55:21+00:00",
+      "availableAt": "2026-12-23T09:17:36.852588+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852588+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612193959477364.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612183959169033",
+      "clusterId": "emnews:202612183959169033",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "消费龙头股下半年拉升！机构：消费板块有修复空间 关注白酒、家电、乳制品",
+      "originalTitle": "消费龙头股下半年拉升！机构：消费板块有修复空间 关注白酒、家电、乳制品",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-19",
+      "publishedAt": "2026-12-18T18:49:09+00:00",
+      "availableAt": "2026-12-23T09:17:36.852606+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852606+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612183959169033.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612183959100597",
+      "clusterId": "emnews:202612183959100597",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "深沪北百元股数量达152只，科创板股票占49.34%",
+      "originalTitle": "深沪北百元股数量达152只，科创板股票占49.34%",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-19",
+      "publishedAt": "2026-12-18T17:12:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.852629+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852629+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612183959100597.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612183959448952",
+      "clusterId": "emnews:202612183959448952",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "A股超330亿元“红包” 今日发放到账",
+      "originalTitle": "A股超330亿元“红包” 今日发放到账",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-19",
+      "publishedAt": "2026-12-18T16:31:43+00:00",
+      "availableAt": "2026-12-23T09:17:36.852642+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852642+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612183959448952.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612183958993456",
+      "clusterId": "emnews:202612183958993456",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "“为你而i”，读懂茅台“全面向C”的数字化转身",
+      "originalTitle": "“为你而i”，读懂茅台“全面向C”的数字化转身",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-18T15:26:28+00:00",
+      "availableAt": "2026-12-23T09:17:36.852655+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852655+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612183958993456.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612183959452161",
+      "clusterId": "emnews:202612183959452161",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "超320亿元！A股，“超大红包”来了",
+      "originalTitle": "超320亿元！A股，“超大红包”来了",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-18T15:05:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.852667+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852667+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612183959452161.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612183958859444",
+      "clusterId": "emnews:202612183958859444",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "现金分红（分派）实施公告",
+      "originalTitle": "320亿元中期分红落地 贵州茅台分红融资比领跑A股",
+      "summary": "公司披露现金分红相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-18T10:22:41+00:00",
+      "availableAt": "2026-12-23T09:17:36.852679+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852679+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612183958859444.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend",
+        "capital_operations"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        },
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612183958821977",
+      "clusterId": "emnews:202612183958821977",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "31股受融资客青睐，净买入超5000万元",
+      "originalTitle": "31股受融资客青睐，净买入超5000万元",
+      "summary": "公司披露融资或资本运作相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-18T09:28:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.852690+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852690+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612183958821977.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "capital_operations"
+      ],
+      "topics": [
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612183958552283",
+      "clusterId": "emnews:202612183958552283",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "用户权益体系将于2027年1月1日上线；五粮液“家有老酒”2026年度盛会圆满举行丨酒业早参",
+      "originalTitle": "i茅台：用户权益体系将于2027年1月1日上线；五粮液“家有老酒”2026年度盛会圆满举行丨酒业早参",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-18T08:00:15+00:00",
+      "availableAt": "2026-12-23T09:17:36.852707+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852707+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612183958552283.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612173958152541",
+      "clusterId": "emnews:202612173958152541",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "贵州茅台拟今日发放320亿元现金红利",
+      "originalTitle": "贵州茅台拟今日发放320亿元现金红利",
+      "summary": "公司披露现金分红相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-18T06:43:13+00:00",
+      "availableAt": "2026-12-23T09:17:36.852736+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852736+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612173958152541.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612173958138235",
+      "clusterId": "emnews:202612173958138235",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "10派256元！A股“股王”，明日发放320亿元现金红利",
+      "originalTitle": "10派256元！A股“股王”，明日发放320亿元现金红利",
+      "summary": "公司披露现金分红相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-17T20:42:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.852748+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852748+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612173958138235.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612173958179846",
+      "clusterId": "emnews:202612173958179846",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "现金分红（分派）实施公告",
+      "originalTitle": "10派256元！A股大手笔分红 就在明天",
+      "summary": "公司披露现金分红相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-17T19:56:57+00:00",
+      "availableAt": "2026-12-23T09:17:36.852763+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852763+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612173958179846.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612173957604016",
+      "clusterId": "emnews:202612173957604016",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "杠杆资金大手笔加仓股名单",
+      "originalTitle": "杠杆资金大手笔加仓股名单",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-17T09:24:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.852804+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852804+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612173957604016.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612173957461320",
+      "clusterId": "emnews:202612173957461320",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "现金分红（分派）实施公告",
+      "originalTitle": "A股分红派息转增一览（12月17日）：12股今日股权登记",
+      "summary": "公司披露现金分红相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-17T08:13:49+00:00",
+      "availableAt": "2026-12-23T09:17:36.852827+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852827+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612173957461320.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612163957074773",
+      "clusterId": "emnews:202612163957074773",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "从5只同框到茅台独守，AI热度退潮",
+      "originalTitle": "2026年千元股浮沉录：从5只同框到茅台独守，AI热度退潮",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-16T20:51:25+00:00",
+      "availableAt": "2026-12-23T09:17:36.852854+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852854+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612163957074773.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612163957059671",
+      "clusterId": "emnews:202612163957059671",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "多只产品近半年涨超20%！消费主题基金强势逆袭，当前行情行至何处？",
+      "originalTitle": "多只产品近半年涨超20%！消费主题基金强势逆袭，当前行情行至何处？",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-16T20:19:44+00:00",
+      "availableAt": "2026-12-23T09:17:36.852865+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852865+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612163957059671.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612163957002345",
+      "clusterId": "emnews:202612163957002345",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "将捐款支援甘肃地震灾区；中国一汽、贵州茅台、韩红基金会也出手了",
+      "originalTitle": "苹果CEO宣布：将捐款支援甘肃地震灾区；中国一汽、贵州茅台、韩红基金会也出手了",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-16T19:10:24+00:00",
+      "availableAt": "2026-12-23T09:17:36.852877+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852877+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612163957002345.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612163956969446",
+      "clusterId": "emnews:202612163956969446",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "股市面面观丨食品饮料行业下半年领涨两市 “底部复苏”有望持续演绎",
+      "originalTitle": "股市面面观丨食品饮料行业下半年领涨两市 “底部复苏”有望持续演绎",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-16T18:25:03+00:00",
+      "availableAt": "2026-12-23T09:17:36.852895+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852895+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612163956969446.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612163956945055",
+      "clusterId": "emnews:202612163956945055",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "百元股数量达154只，一日增加4只",
+      "originalTitle": "百元股数量达154只，一日增加4只",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-16T17:33:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.852926+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852926+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612163956945055.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612163956771664",
+      "clusterId": "emnews:202612163956771664",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "A股三大指数午间集体收红 宇树科技市值重回3000亿元",
+      "originalTitle": "A股三大指数午间集体收红 宇树科技市值重回3000亿元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-16",
+      "publishedAt": "2026-12-16T13:04:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.852938+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852938+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612163956771664.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612163956747116",
+      "clusterId": "emnews:202612163956747116",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "茅台退出！新信号",
+      "originalTitle": "茅台退出！新信号",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-16",
+      "publishedAt": "2026-12-16T11:36:17+00:00",
+      "availableAt": "2026-12-23T09:17:36.852965+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.852965+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612163956747116.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612153955971327",
+      "clusterId": "emnews:202612153955971327",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "现金分红（分派）实施公告",
+      "originalTitle": "沪市中期分红已派发超6380亿元 还有超千亿红包“在路上”",
+      "summary": "公司披露现金分红相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-16",
+      "publishedAt": "2026-12-15T20:20:09+00:00",
+      "availableAt": "2026-12-23T09:17:36.853006+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853006+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612153955971327.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612153955966021",
+      "clusterId": "emnews:202612153955966021",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "现金分红（分派）实施公告",
+      "originalTitle": "沪市中期分红已派发6380亿元 另有超千亿元在途",
+      "summary": "公司披露现金分红相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-16",
+      "publishedAt": "2026-12-15T20:13:11+00:00",
+      "availableAt": "2026-12-23T09:17:36.853019+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853019+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612153955966021.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612153955968595",
+      "clusterId": "emnews:202612153955968595",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "现金分红（分派）实施公告",
+      "originalTitle": "沪市中期分红已派发超6380亿元！还有超千亿元在路上",
+      "summary": "公司披露现金分红相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-16",
+      "publishedAt": "2026-12-15T20:13:03+00:00",
+      "availableAt": "2026-12-23T09:17:36.853032+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853032+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612153955968595.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612153955941629",
+      "clusterId": "emnews:202612153955941629",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "现金分红（分派）实施公告",
+      "originalTitle": "贵州茅台大手笔分红将发放，沪市中期分红已派发超6380亿",
+      "summary": "公司披露现金分红相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-16",
+      "publishedAt": "2026-12-15T19:49:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.853044+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853044+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612153955941629.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612153955935447",
+      "clusterId": "emnews:202612153955935447",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "风雨同舟 一批企业紧急驰援甘肃会宁",
+      "originalTitle": "风雨同舟 一批企业紧急驰援甘肃会宁",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-16",
+      "publishedAt": "2026-12-15T19:30:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.853056+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853056+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612153955935447.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612153955900244",
+      "clusterId": "emnews:202612153955900244",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "现金分红（分派）实施公告",
+      "originalTitle": "沪市中期分红已派发超6380亿元 仍有逾千亿元待发放",
+      "summary": "公司披露现金分红相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-16",
+      "publishedAt": "2026-12-15T19:02:12+00:00",
+      "availableAt": "2026-12-23T09:17:36.853068+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853068+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612153955900244.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612153955863466",
+      "clusterId": "emnews:202612153955863466",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "现金分红（分派）实施公告",
+      "originalTitle": "沪市公司中期分红已派发超6380亿元 尚有超千亿元待发放",
+      "summary": "公司披露现金分红相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-16",
+      "publishedAt": "2026-12-15T18:08:40+00:00",
+      "availableAt": "2026-12-23T09:17:36.853082+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853082+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612153955863466.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612153955853396",
+      "clusterId": "emnews:202612153955853396",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "现金分红（分派）实施公告",
+      "originalTitle": "沪市中期分红已派发超6380亿元，还有超千亿元红包在路上",
+      "summary": "公司披露现金分红相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-16",
+      "publishedAt": "2026-12-15T17:45:27+00:00",
+      "availableAt": "2026-12-23T09:17:36.853095+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853095+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612153955853396.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612153955702041",
+      "clusterId": "emnews:202612153955702041",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "贵州茅台捐款1000万元 支持甘肃会宁抗震救灾",
+      "originalTitle": "贵州茅台捐款1000万元 支持甘肃会宁抗震救灾",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-15T15:04:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.853131+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853131+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612153955702041.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612153955644091",
+      "clusterId": "emnews:202612153955644091",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "思念、卫华、贵州茅台、阿里、京东、小米、霸王茶姬等紧急捐赠",
+      "originalTitle": "思念、卫华、贵州茅台、阿里、京东、小米、霸王茶姬等紧急捐赠",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-15T13:27:19+00:00",
+      "availableAt": "2026-12-23T09:17:36.853144+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853144+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612153955644091.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612153955629779",
+      "clusterId": "emnews:202612153955629779",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "研报激增 电话会密集！大消费板块关注度升温",
+      "originalTitle": "研报激增 电话会密集！大消费板块关注度升温",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-15T12:58:46+00:00",
+      "availableAt": "2026-12-23T09:17:36.853157+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853157+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612153955629779.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612153956103692",
+      "clusterId": "emnews:202612153956103692",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "A股“股王”贵州茅台 股价再创年内新高",
+      "originalTitle": "A股“股王”贵州茅台 股价再创年内新高",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-15T12:01:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.853168+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853168+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612153956103692.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612153955600431",
+      "clusterId": "emnews:202612153955600431",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "茅台、李宁、安踏等企业驰援甘肃会宁地震灾区",
+      "originalTitle": "茅台、李宁、安踏等企业驰援甘肃会宁地震灾区",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-15T11:02:13+00:00",
+      "availableAt": "2026-12-23T09:17:36.853179+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853179+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612153955600431.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612153955584328",
+      "clusterId": "emnews:202612153955584328",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "A股“股王”，再创年内新高",
+      "originalTitle": "A股“股王”，再创年内新高",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-15T10:31:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.853191+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853191+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612153955584328.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612153955572720",
+      "clusterId": "emnews:202612153955572720",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "贵州茅台涨超1%，刷新年内新高",
+      "originalTitle": "贵州茅台涨超1%，刷新年内新高",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-15T10:12:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.853202+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853202+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612153955572720.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612153955554818",
+      "clusterId": "emnews:202612153955554818",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "2026年飞天茅台原箱批价涨至1700元/瓶",
+      "originalTitle": "2026年飞天茅台原箱批价涨至1700元/瓶",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-15T10:01:58+00:00",
+      "availableAt": "2026-12-23T09:17:36.853214+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853214+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612153955554818.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612153955537653",
+      "clusterId": "emnews:202612153955537653",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "存量博弈下市场热点轮动加速，大消费持续活跃，科技赛道分化调整",
+      "originalTitle": "存量博弈下市场热点轮动加速，大消费持续活跃，科技赛道分化调整",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-15T09:23:45+00:00",
+      "availableAt": "2026-12-23T09:17:36.853225+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853225+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612153955537653.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612143954976157",
+      "clusterId": "emnews:202612143954976157",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "12月14日晚间新闻精选",
+      "originalTitle": "12月14日晚间新闻精选",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-14T21:53:40+00:00",
+      "availableAt": "2026-12-23T09:17:36.853255+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853255+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612143954976157.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612143954970912",
+      "clusterId": "emnews:202612143954970912",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "央行出手！明天，5000亿+4000亿",
+      "originalTitle": "央行出手！明天，5000亿+4000亿",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-14T21:49:12+00:00",
+      "availableAt": "2026-12-23T09:17:36.853268+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853268+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://forex.eastmoney.com/a/202612143954970912.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612143954918116",
+      "clusterId": "emnews:202612143954918116",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "主动ETF最新调仓，来了",
+      "originalTitle": "主动ETF最新调仓，来了",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-14T20:43:08+00:00",
+      "availableAt": "2026-12-23T09:17:36.853280+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853280+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612143954918116.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612143954893178",
+      "clusterId": "emnews:202612143954893178",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "贵州茅台捐赠1000万元支援甘肃会宁抗震救灾工作",
+      "originalTitle": "贵州茅台捐赠1000万元支援甘肃会宁抗震救灾工作",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-14T20:20:09+00:00",
+      "availableAt": "2026-12-23T09:17:36.853292+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853292+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612143954893178.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612143954871597",
+      "clusterId": "emnews:202612143954871597",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "大消费能接稳轮动大旗？ETF资金回流转正，机构有哪些共识与分歧？",
+      "originalTitle": "大消费能接稳轮动大旗？ETF资金回流转正，机构有哪些共识与分歧？",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-14T19:40:12+00:00",
+      "availableAt": "2026-12-23T09:17:36.853303+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853303+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612143954871597.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612143954807145",
+      "clusterId": "emnews:202612143954807145",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "龙头从容，渠道承压！白酒见底了吗？",
+      "originalTitle": "龙头从容，渠道承压！白酒见底了吗？",
+      "summary": "公司披露经营进展相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-14T18:20:22+00:00",
+      "availableAt": "2026-12-23T09:17:36.853315+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853315+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612143954807145.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "operations"
+      ],
+      "topics": [
+        {
+          "id": "operations",
+          "name": "经营进展"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612143954759512",
+      "clusterId": "emnews:202612143954759512",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "仅隔12个交易日！千元股又剩“茅台独苗” 近年行情扫描 此前市场一度5股同框",
+      "originalTitle": "仅隔12个交易日！千元股又剩“茅台独苗” 近年行情扫描 此前市场一度5股同框",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-14T17:15:52+00:00",
+      "availableAt": "2026-12-23T09:17:36.853328+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853328+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612143954759512.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612143954736016",
+      "clusterId": "emnews:202612143954736016",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "深沪北百元股数量达148只，电子行业占比最高",
+      "originalTitle": "深沪北百元股数量达148只，电子行业占比最高",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-14T16:54:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.853348+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853348+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612143954736016.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612111832628858",
+      "clusterId": "em:AN202612111832628858",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "现金分红（分派）实施公告",
+      "originalTitle": "[分配方案实施] 贵州茅台:贵州茅台2026年中期权益分派实施公告",
+      "summary": "公司披露员工持股计划非交易过户完成相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-12",
+      "publishedAt": "2026-12-12T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.853497+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853497+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600519/AN202612111832628858.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "equity_incentive"
+      ],
+      "topics": [
+        {
+          "id": "equity_incentive",
+          "name": "股权激励与员工持股"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202611271832113732",
+      "clusterId": "em:AN202611271832113732",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "董事会会议决议公告",
+      "originalTitle": "[分配预案] 贵州茅台:贵州茅台第五届董事会2026年度第八次会议决议公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-28",
+      "publishedAt": "2026-11-28T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.853510+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853510+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600519/AN202611271832113732.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202611271832113728",
+      "clusterId": "em:AN202611271832113728",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "现金分红（分派）实施公告",
+      "originalTitle": "[分配预案] 贵州茅台:贵州茅台2026年中期利润分配方案公告",
+      "summary": "公司披露现金分红相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-28",
+      "publishedAt": "2026-11-28T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.853525+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853525+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600519/AN202611271832113728.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emreport:AP202611191831864270",
+      "clusterId": "emreport:AP202611191831864270",
+      "isNew": false,
+      "sourceType": "report",
+      "sourceLabel": "研报",
+      "sourceName": "中邮证券",
+      "title": "利润略超预期，盈利筑底企稳",
+      "originalTitle": "利润略超预期，盈利筑底企稳",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-19",
+      "publishedAt": "2026-11-19T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.853363+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.853363+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202611191831864270.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    }
+  ],
+  "newBoundaryIndex": null,
+  "importantUpdates": [
+    {
+      "eventId": "em:AN202611271832113728",
+      "title": "现金分红（分派）实施公告",
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/600519/AN202611271832113728.html",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "date": "11-28"
+    }
+  ],
+  "recentReports": [
+    {
+      "title": "利润略超预期，盈利筑底企稳",
+      "sourceName": "中邮证券",
+      "date": "11-19",
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202611191831864270.html"
+    },
+    {
+      "title": "三季度业绩增速转正，市场化改革重塑渠道和价格体系",
+      "sourceName": "太平洋",
+      "date": "11-13",
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202611131831700667.html"
+    },
+    {
+      "title": "2026年三季报点评：茅台酒增长平稳，直销占比持续提升",
+      "sourceName": "西南证券",
+      "date": "11-10",
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202611101831583829.html"
+    }
+  ],
+  "topicNames": {
+    "financial_results": "业绩披露",
+    "buyback_dividend": "回购与分红",
+    "governance": "公司治理",
+    "equity_incentive": "股权激励与员工持股",
+    "capital_operations": "融资与资本运作",
+    "operations": "经营进展",
+    "regulation_litigation": "监管与诉讼",
+    "management_communication": "管理层沟通"
+  },
+  "sourceNames": {
+    "filing": "公司公告",
+    "financial": "财报",
+    "call": "业绩会",
+    "echo": "ABC",
+    "report": "研报",
+    "news": "新闻",
+    "repost": "转载"
+  },
+  "filters": {
+    "topic": null,
+    "source": null
+  },
+  "icp": {
+    "title": "公司 ICP",
+    "subtitle": "信息与事实画像",
+    "subtitleEn": "Company Information & Context Profile",
+    "sections": [
+      {
+        "id": "icp-business-objects",
+        "no": 1,
+        "kind": "business_objects",
+        "title": "关键业务对象",
+        "objects": [
+          {
+            "object_id": "MOUTAI-FLY",
+            "label": "飞天茅台（核心大单品）",
+            "source": "2025 年报 + 2026 H1 业绩说明会",
+            "period": "2025 年报",
+            "fields": [
+              {
+                "field_id": "fly_price_ex_factory",
+                "label": "飞天出厂价（元/瓶）",
+                "value": 1169,
+                "unit": "元/瓶",
+                "source": "2025 年报"
+              },
+              {
+                "field_id": "fly_price_wholesale",
+                "label": "飞天批价（元/瓶，2025 年底）",
+                "value": 2200,
+                "unit": "元/瓶",
+                "source": "2026 H1 业绩说明会"
+              },
+              {
+                "field_id": "fly_volume_2025",
+                "label": "飞天茅台销量（估算，2025）",
+                "value": 4.5,
+                "unit": "万吨",
+                "source": "市场估算"
+              },
+              {
+                "field_id": "fly_price_increase_2026",
+                "label": "2026 提价空间",
+                "value": "+100 元",
+                "unit": "元",
+                "note": "市场预期提价到 1,269 元"
+              },
+              {
+                "field_id": "fly_price_invert",
+                "label": "飞天价格倒挂风险",
+                "value": "批价 > 出厂价 1,031 元/瓶",
+                "note": "渠道利润丰厚，无倒挂"
+              }
+            ]
+          },
+          {
+            "object_id": "MOUTAI-CHANNEL",
+            "label": "直营 vs 经销渠道（5 年占比变化）",
+            "source": "2020-2025 年报",
+            "fields": [
+              {
+                "field_id": "direct_share_2020",
+                "label": "2020 直营渠道占比",
+                "value": 13,
+                "unit": "%"
+              },
+              {
+                "field_id": "direct_share_2025",
+                "label": "2025 直营渠道占比",
+                "value": 45,
+                "unit": "%",
+                "yoy_pct": 5,
+                "source": "2025 年报"
+              },
+              {
+                "field_id": "direct_share_2026h1",
+                "label": "2026 H1 直营渠道占比",
+                "value": 48,
+                "unit": "%",
+                "source": "2026 H1 业绩说明会"
+              },
+              {
+                "field_id": "direct_strategy",
+                "label": "战略目标",
+                "value": "管理层目标 50%+ 直营占比（2027 年）",
+                "source": "2026 H1 业绩说明会"
+              }
+            ]
+          },
+          {
+            "object_id": "MOUTAI-SERIES",
+            "label": "系列酒（茅台 1935 / 汉酱 / 赖茅）",
+            "source": "2025 年报",
+            "fields": [
+              {
+                "field_id": "series_revenue_2025",
+                "label": "系列酒收入（2025）",
+                "value": 200,
+                "unit": "亿元",
+                "yoy_pct": 25,
+                "source": "2025 年报"
+              },
+              {
+                "field_id": "series_1935_share",
+                "label": "茅台 1935 站位",
+                "value": "800 元价位",
+                "source": "2025 年报"
+              },
+              {
+                "field_id": "series_strategy",
+                "label": "战略地位",
+                "value": "飞天保利润 + 系列酒保增长，2027 系列酒目标 250 亿+"
+              }
+            ]
+          },
+          {
+            "object_id": "MOUTAI-DIGITAL",
+            "label": "iMaotai 数字化平台 GMV",
+            "source": "2025 年报 + 2026 H1 业绩说明会",
+            "fields": [
+              {
+                "field_id": "imaotai_gmv_2025",
+                "label": "iMaotai 平台 GMV（2025 全年）",
+                "value": 280,
+                "unit": "亿元",
+                "yoy_pct": 40
+              },
+              {
+                "field_id": "imaotai_gmv_2026h1",
+                "label": "iMaotai 平台 GMV（2026 H1）",
+                "value": 150,
+                "unit": "亿元",
+                "yoy_pct": 40,
+                "source": "2026 H1 业绩说明会"
+              },
+              {
+                "field_id": "imaotai_users",
+                "label": "iMaotai 注册用户",
+                "value": "7000 万+",
+                "source": "2025 年报"
+              }
+            ]
+          },
+          {
+            "object_id": "MOUTAI-FINANCE",
+            "label": "关键财务（合同负债 / 经营现金流 / 派息）",
+            "source": "2025 年报",
+            "fields": [
+              {
+                "field_id": "contract_liability",
+                "label": "合同负债（2025）",
+                "value": 150,
+                "unit": "亿元",
+                "yoy_pct": 20,
+                "note": "渠道压货健康信号"
+              },
+              {
+                "field_id": "ocf_2025",
+                "label": "经营现金流净额（2025）",
+                "value": 615,
+                "unit": "亿元",
+                "yoy_pct": -33.5,
+                "note": "受合同负债变化影响，非经营性下降"
+              },
+              {
+                "field_id": "dividend_2025",
+                "label": "每股派息（2025 年报）",
+                "value": 30.88,
+                "unit": "元/股",
+                "source": "2025 年报"
+              },
+              {
+                "field_id": "roe_2025",
+                "label": "ROE（2025）",
+                "value": 32.53,
+                "unit": "%",
+                "source": "2025 年报"
+              },
+              {
+                "field_id": "gross_margin",
+                "label": "毛利率（2025）",
+                "value": 91.18,
+                "unit": "%",
+                "source": "2025 年报"
+              }
+            ]
+          }
+        ],
+        "factory_source": "v1.5.11 ICPUpdater"
+      },
+      {
+        "id": "icp-overview",
+        "no": 2,
+        "kind": "overview",
+        "title": "公司与披露概览",
+        "facts": [
+          {
+            "k": "证券",
+            "v": "600519.SH 贵州茅台"
+          },
+          {
+            "k": "市场",
+            "v": "A股"
+          },
+          {
+            "k": "最新报告期",
+            "v": "2026 H1"
+          },
+          {
+            "k": "本窗口",
+            "v": "95 个独立事件 · 3 项数据更新"
+          },
+          {
+            "k": "最近更新",
+            "v": "2026-12-23 17:17"
+          }
+        ],
+        "boundary": [
+          "本页仅按公司公告与定期报告披露的事实进行组织，不含评级、目标价、买卖建议、收益预测、护城河判断、资本配置判断或“1 美元测试”结论。",
+          "未披露的字段仅显示「公司未单独披露」，不做推断。"
+        ]
+      },
+      {
+        "id": "icp-stock-finance",
+        "kind": "static_finance_capital",
+        "title": "财务事实（6 期）",
+        "periods": [
+          "2025 年报",
+          "2024 年报",
+          "2023 年报",
+          "2022 年报",
+          "2021 年报",
+          "2020 年报"
+        ],
+        "rows": [],
+        "table": [
+          {
+            "label": "营业收入",
+            "key": "revenue",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 1720.5417189091,
+                "display": "1,720.54 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 1741.4406995824997,
+                "display": "1,741.44 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 1505.6033031644997,
+                "display": "1,505.60 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 1275.5395935597,
+                "display": "1,275.54 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 1094.6427856389,
+                "display": "1,094.64 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 979.9324050121,
+                "display": "979.93 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "归母净利润",
+            "key": "net_income_parent",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 823.2006710167999,
+                "display": "823.20 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 862.2814642162,
+                "display": "862.28 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 747.3407155075,
+                "display": "747.34 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 627.1746787012,
+                "display": "627.17 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 524.6014437816,
+                "display": "524.60 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 466.9728542981,
+                "display": "466.97 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "经营现金流净额",
+            "key": "ocf",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 615.2220498935,
+                "display": "615.22 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 924.6369216843,
+                "display": "924.64 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 665.9324772109,
+                "display": "665.93 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 366.9859583003,
+                "display": "366.99 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 640.2867614737,
+                "display": "640.29 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 516.6906869303,
+                "display": "516.69 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "基本每股收益",
+            "key": "eps",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 65.66,
+                "display": "65.66 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 68.64,
+                "display": "68.64 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 59.49,
+                "display": "59.49 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 49.93,
+                "display": "49.93 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 41.76,
+                "display": "41.76 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 37.17,
+                "display": "37.17 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "每股净资产",
+            "key": "bps",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 195.355449,
+                "display": "195.36 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 185.564713,
+                "display": "185.56 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 171.683608,
+                "display": "171.68 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 157.225774,
+                "display": "157.23 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 150.883379,
+                "display": "150.88 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 128.421443,
+                "display": "128.42 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "ROE（净资产收益率）",
+            "key": "roe",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 32.53,
+                "display": "32.53%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 36.02,
+                "display": "36.02%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 34.19,
+                "display": "34.19%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 30.26,
+                "display": "30.26%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 29.9,
+                "display": "29.90%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 31.41,
+                "display": "31.41%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "毛利率",
+            "key": "gross_margin",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 91.179551,
+                "display": "91.18%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 91.931216,
+                "display": "91.93%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 91.964937,
+                "display": "91.96%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 91.866654,
+                "display": "91.87%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 91.540291,
+                "display": "91.54%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 91.409188,
+                "display": "91.41%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "销售净利率",
+            "key": "net_margin",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 50.527886,
+                "display": "50.53%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 52.273359,
+                "display": "52.27%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 52.488038,
+                "display": "52.49%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 52.679467,
+                "display": "52.68%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 52.472406,
+                "display": "52.47%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 52.176295,
+                "display": "52.18%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "投入资本回报率",
+            "key": "roic",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 31.700377,
+                "display": "31.70%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 35.588809,
+                "display": "35.59%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 34.066772,
+                "display": "34.07%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 29.691963,
+                "display": "29.69%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 27.099388,
+                "display": "27.10%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 28.948453,
+                "display": "28.95%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "资产负债率",
+            "key": "debt_ratio",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 16.415362,
+                "display": "16.42%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 19.044755,
+                "display": "19.04%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 17.984324,
+                "display": "17.98%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 19.420971,
+                "display": "19.42%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 22.812673,
+                "display": "22.81%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 21.403947,
+                "display": "21.40%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "应收账款周转天数",
+            "key": "ar_days",
+            "unit": "天",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 0.02301,
+                "display": "0 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 0.083573,
+                "display": "0 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 0.099096,
+                "display": "0 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 0.060736,
+                "display": "0 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": null,
+                "display": "公司未单独披露",
+                "is_missing": true,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": null,
+                "display": "公司未单独披露",
+                "is_missing": true,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          }
+        ],
+        "boundary": [
+          "数据源：交易所披露的定期报告（akshare 结构化整理）；单位为人民币亿元/元与百分比。",
+          "未披露字段显示「公司未单独披露」，不推测、不插值。"
+        ],
+        "meta": {
+          "fetched_at": "2026-12-23",
+          "source": "akshare 财务摘要"
+        },
+        "no": 3
+      },
+      {
+        "id": "icp-stock-valuation",
+        "kind": "market_capital",
+        "title": "估值事实（当前 vs 近五年分位）",
+        "fields": [
+          {
+            "fieldId": "valuation:市盈率(TTM)",
+            "label": "PE（TTM）",
+            "value": "23.28倍（近5年分位 43.8%）｜区间 17.66~54.97",
+            "period": null,
+            "asOf": "2026-12-22",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 913 个交易日"
+          },
+          {
+            "fieldId": "valuation:市净率",
+            "label": "PB",
+            "value": "7.08倍（近5年分位 22.6%）｜区间 5.39~15.81",
+            "period": null,
+            "asOf": "2026-12-23",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 914 个交易日"
+          },
+          {
+            "fieldId": "valuation:总市值",
+            "label": "总市值",
+            "value": "19,126.25亿元（近5年分位 42.5%）｜区间 14608.83~27562.11",
+            "period": null,
+            "asOf": "2026-12-22",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 913 个交易日"
+          }
+        ],
+        "boundary": [
+          "分位 = 当前值在近五年日度样本中的百分位（数值越低，表示当前值相对自身历史处于更低的分位区间）。这是事实描述，不构成评级或买卖建议。"
+        ],
+        "meta": {
+          "fetched_at": "2026-12-23"
+        },
+        "no": 4
+      },
+      {
+        "id": "icp-period-facts",
+        "no": 5,
+        "kind": "period_facts",
+        "title": "本期事实更新",
+        "items": [
+          {
+            "text": "公司披露董事会 / 股东大会相关治理文件。",
+            "eventId": "em:AN202611271832113732",
+            "sourceUrl": "https://data.eastmoney.com/notices/detail/600519/AN202611271832113732.html"
+          },
+          {
+            "text": "公司披露现金分红相关材料。",
+            "eventId": "emnews:202612183958859444",
+            "sourceUrl": "https://finance.eastmoney.com/a/202612183958859444.html"
+          }
+        ]
+      },
+      {
+        "id": "icp-financials",
+        "no": 6,
+        "kind": "financials",
+        "title": "财务与经营数据",
+        "updates": [
+          {
+            "metricId": "revenue",
+            "metricName": "营业收入",
+            "periodLabel": "2026 H1",
+            "valueText": "907.033 亿元",
+            "comparisonText": "上年同期 893.894 亿元 · 同比 +1.47%",
+            "publishedAt": "2026-09-21T12:36:17.071460+00:00",
+            "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-15/1225475868.PDF",
+            "sourceDocumentId": "local:贵州茅台_600519_2026年半年度报告.pdf"
+          },
+          {
+            "metricId": "net_income",
+            "metricName": "归母净利润",
+            "periodLabel": "2026 H1",
+            "valueText": "445.169 亿元",
+            "comparisonText": "上年同期 454.03 亿元 · 同比 -1.95%",
+            "publishedAt": "2026-09-21T12:36:17.071460+00:00",
+            "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-15/1225475868.PDF",
+            "sourceDocumentId": "local:贵州茅台_600519_2026年半年度报告.pdf"
+          },
+          {
+            "metricId": "eps",
+            "metricName": "基本每股收益",
+            "periodLabel": "2026 H1",
+            "valueText": "35.57 元",
+            "comparisonText": "上年同期 36.18 元 · 同比 -1.68%",
+            "publishedAt": "2026-09-21T12:36:17.071460+00:00",
+            "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-15/1225475868.PDF",
+            "sourceDocumentId": "local:贵州茅台_600519_2026年半年度报告.pdf"
+          }
+        ],
+        "snapshot": [
+          {
+            "fieldId": "revenue",
+            "label": "营业收入",
+            "value": "907.033 亿元",
+            "period": "2026 H1",
+            "asOf": null,
+            "source": "公司定期报告",
+            "sourceKind": "company_disclosure",
+            "freshness": "fresh",
+            "basis": null
+          },
+          {
+            "fieldId": "net_income",
+            "label": "归母净利润",
+            "value": "445.169 亿元",
+            "period": "2026 H1",
+            "asOf": null,
+            "source": "公司定期报告",
+            "sourceKind": "company_disclosure",
+            "freshness": "fresh",
+            "basis": null
+          }
+        ]
+      },
+      {
+        "id": "icp-market-capital",
+        "no": 7,
+        "kind": "market_capital",
+        "title": "市场与资本事实",
+        "fields": [
+          {
+            "fieldId": "dividend",
+            "label": "最近现金分红",
+            "value": "上市公司中期分红进入集中实施窗口期",
+            "period": null,
+            "asOf": "2026-12-23",
+            "source": "公司公告",
+            "sourceKind": "company_disclosure",
+            "freshness": "fresh",
+            "basis": null
+          }
+        ]
+      },
+      {
+        "id": "icp-topics",
+        "no": 8,
+        "kind": "topics",
+        "title": "近期主题",
+        "topics": [
+          {
+            "id": "buyback_dividend",
+            "name": "回购与分红",
+            "eventCount": 16,
+            "sourceCount": 2,
+            "rangeStart": "2026-11-28",
+            "rangeEnd": "2026-12-23",
+            "status": null,
+            "detail": "16 事件 · 2 来源 · 11-28 ~ 12-23"
+          },
+          {
+            "id": "operations",
+            "name": "经营进展",
+            "eventCount": 6,
+            "sourceCount": 1,
+            "rangeStart": "2026-12-14",
+            "rangeEnd": "2026-12-21",
+            "status": null,
+            "detail": "6 事件 · 1 来源 · 12-14 ~ 12-21"
+          },
+          {
+            "id": "capital_operations",
+            "name": "融资与资本运作",
+            "eventCount": 2,
+            "sourceCount": 1,
+            "rangeStart": "2026-12-18",
+            "rangeEnd": "2026-12-18",
+            "status": null,
+            "detail": "2 事件 · 1 来源 · 12-18 ~ 12-18"
+          }
+        ]
+      },
+      {
+        "id": "icp-timeline",
+        "no": 9,
+        "kind": "timeline",
+        "title": "动态事实记录"
+      }
+    ],
+    "toc": [
+      {
+        "id": "icp-business-objects",
+        "no": 1,
+        "label": "关键业务对象"
+      },
+      {
+        "id": "icp-overview",
+        "no": 2,
+        "label": "公司与披露概览"
+      },
+      {
+        "id": "icp-stock-finance",
+        "no": 3,
+        "label": "财务事实（6 期）"
+      },
+      {
+        "id": "icp-stock-valuation",
+        "no": 4,
+        "label": "估值事实（当前 vs 近五年分位）"
+      },
+      {
+        "id": "icp-period-facts",
+        "no": 5,
+        "label": "本期事实更新"
+      },
+      {
+        "id": "icp-financials",
+        "no": 6,
+        "label": "财务与经营数据"
+      },
+      {
+        "id": "icp-market-capital",
+        "no": 7,
+        "label": "市场与资本事实"
+      },
+      {
+        "id": "icp-topics",
+        "no": 8,
+        "label": "近期主题"
+      },
+      {
+        "id": "icp-timeline",
+        "no": 9,
+        "label": "动态事实记录"
+      }
+    ]
+  }
+}

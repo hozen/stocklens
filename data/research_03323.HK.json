@@ -1,0 +1,1951 @@
+{
+  "security": {
+    "id": "03323.HK",
+    "name": "中国建材HK",
+    "ticker": "03323.HK"
+  },
+  "demo": false,
+  "mode": "first_visit",
+  "window": {
+    "label": "近 30 天研究动态",
+    "currentStart": "2026-08-20T08:30:00+00:00",
+    "currentEnd": "2026-09-19T08:30:00+00:00",
+    "lastViewedAt": null
+  },
+  "summary": {
+    "primaryEventCount": 27,
+    "dataChangeCount": 0,
+    "latestUpdatedAt": "2026-12-23T09:17:36.878708+00:00"
+  },
+  "headerText": "近 30 天研究动态：27 个独立事件 · 0 项数据更新",
+  "latestUpdatedText": "2026-12-23 17:17",
+  "materialSummaries": [
+    {
+      "text": "公司披露董事会 / 股东大会相关治理文件。",
+      "eventId": "emnews:202611243938732227",
+      "sourceUrl": "http://finance.eastmoney.com/a/202611243938732227.html"
+    },
+    {
+      "text": "公司披露融资或资本运作相关材料。",
+      "eventId": "emnews:202611283942362942",
+      "sourceUrl": "http://finance.eastmoney.com/a/202611283942362942.html"
+    }
+  ],
+  "snapshot": {
+    "available": false,
+    "maxFields": 8,
+    "financial": [],
+    "market": [],
+    "actions": [],
+    "fields": []
+  },
+  "supportingMaterials": [
+    {
+      "id": "filing",
+      "label": "公司原始披露",
+      "count": 2,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "em:AN202612021832312082",
+          "date": "12-02",
+          "title": "内幕消息天山材料监管近况",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/03323/AN202612021832312082.html"
+        },
+        {
+          "eventId": "em:AN202612011832262615",
+          "date": "12-01",
+          "title": "截至2026年11月30日之股份发行人的证券变动月报表",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/03323/AN202612011832262615.html"
+        }
+      ]
+    },
+    {
+      "id": "financial",
+      "label": "定期报告",
+      "count": 3,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "local:中国建材HK_03323_2024年报.pdf",
+          "date": "10-20",
+          "title": "年度报告披露",
+          "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0828/2025082802425_c.pdf"
+        },
+        {
+          "eventId": "local:中国建材HK_03323_2025年报.pdf",
+          "date": "09-30",
+          "title": "年度报告披露",
+          "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042401039_c.pdf"
+        },
+        {
+          "eventId": "local:中国建材HK_03323_2026年中期报告.pdf",
+          "date": "09-21",
+          "title": "半年度报告披露",
+          "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0827/2026082702314_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "label": "相关报道",
+      "count": 16,
+      "moreCount": 13,
+      "items": [
+        {
+          "eventId": "emnews:202612213960422165",
+          "date": "12-22",
+          "title": "推动无机非金属材料产业链赋能现代产业体系",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612213960422165.html"
+        },
+        {
+          "eventId": "emnews:202612183959393066",
+          "date": "12-19",
+          "title": "同业竞争承诺九年未兑 宁夏建材28.81亿元关联交易议案遭中小股东否决",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612183959393066.html"
+        },
+        {
+          "eventId": "emnews:202612103952543069",
+          "date": "12-11",
+          "title": "四大央企共推“链链融合” 构建材料、装备、基建跨链协同格局",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612103952543069.html"
+        }
+      ]
+    },
+    {
+      "id": "echo",
+      "label": "ABC 材料",
+      "count": 3,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "local:中国建材HK_月报_2026年10月.pdf",
+          "date": "11-02",
+          "title": "中国建材HK 2026年10月跟踪月报",
+          "sourceUrl": "中国建材HK_月报_2026年10月.pdf"
+        },
+        {
+          "eventId": "local:中国建材HK_月报_2026年9月.pdf",
+          "date": "10-12",
+          "title": "中国建材HK 2026年9月跟踪月报",
+          "sourceUrl": "中国建材HK_月报_2026年9月.pdf"
+        },
+        {
+          "eventId": "local:中国建材HK_月报_2026年8月.pdf",
+          "date": "09-21",
+          "title": "中国建材HK 2026年8月跟踪月报",
+          "sourceUrl": "中国建材HK_月报_2026年8月.pdf"
+        }
+      ]
+    }
+  ],
+  "supportingTotal": 24,
+  "excludedMarketTrading": [],
+  "dataUpdates": [],
+  "dataUpdatesHidden": 0,
+  "hotTopics": [
+    {
+      "id": "financial_results",
+      "name": "业绩披露",
+      "eventCount": 4,
+      "sourceCount": 3,
+      "rangeStart": "2026-09-21",
+      "rangeEnd": "2026-12-03",
+      "status": null,
+      "detail": "4 事件 · 3 来源 · 09-21 ~ 12-03"
+    },
+    {
+      "id": "regulation_litigation",
+      "name": "监管与诉讼",
+      "eventCount": 2,
+      "sourceCount": 2,
+      "rangeStart": "2026-12-02",
+      "rangeEnd": "2026-12-03",
+      "status": null,
+      "detail": "2 事件 · 2 来源 · 12-02 ~ 12-03"
+    }
+  ],
+  "sourceFilters": [
+    {
+      "id": "all",
+      "name": "全部",
+      "count": 27
+    },
+    {
+      "id": "filing",
+      "name": "公司公告",
+      "count": 3
+    },
+    {
+      "id": "financial",
+      "name": "财报",
+      "count": 3
+    },
+    {
+      "id": "news",
+      "name": "新闻",
+      "count": 18
+    },
+    {
+      "id": "echo",
+      "name": "ABC",
+      "count": 3
+    }
+  ],
+  "timeline": [
+    {
+      "eventId": "emnews:202612213960422165",
+      "clusterId": "emnews:202612213960422165",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "推动无机非金属材料产业链赋能现代产业体系",
+      "originalTitle": "业界：推动无机非金属材料产业链赋能现代产业体系",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T18:42:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.878429+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878429+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213960422165.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612183959393066",
+      "clusterId": "emnews:202612183959393066",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "同业竞争承诺九年未兑 宁夏建材28.81亿元关联交易议案遭中小股东否决",
+      "originalTitle": "同业竞争承诺九年未兑 宁夏建材28.81亿元关联交易议案遭中小股东否决",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-19",
+      "publishedAt": "2026-12-18T22:32:02+00:00",
+      "availableAt": "2026-12-23T09:17:36.878443+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878443+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612183959393066.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612103952543069",
+      "clusterId": "emnews:202612103952543069",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "四大央企共推“链链融合” 构建材料、装备、基建跨链协同格局",
+      "originalTitle": "四大央企共推“链链融合” 构建材料、装备、基建跨链协同格局",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-11",
+      "publishedAt": "2026-12-10T20:03:31+00:00",
+      "availableAt": "2026-12-23T09:17:36.878456+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878456+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612103952543069.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612083950123057",
+      "clusterId": "emnews:202612083950123057",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "巴克莱银行在中国建材的H股好仓比例下降0.22%至4.83%",
+      "originalTitle": "巴克莱银行在中国建材的H股好仓比例下降0.22%至4.83%",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-09",
+      "publishedAt": "2026-12-08T17:18:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.878472+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878472+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612083950123057.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612083950119552",
+      "clusterId": "emnews:202612083950119552",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "巴克莱银行在中国建材的H股好仓比例上升0.43%至5.05%",
+      "originalTitle": "巴克莱银行在中国建材的H股好仓比例上升0.43%至5.05%",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-09",
+      "publishedAt": "2026-12-08T17:17:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.878485+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878485+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612083950119552.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612073948974413",
+      "clusterId": "emnews:202612073948974413",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "贝莱德在中国建材的H股好仓比例下降2.30%至3.90%",
+      "originalTitle": "贝莱德在中国建材的H股好仓比例下降2.30%至3.90%",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-08",
+      "publishedAt": "2026-12-07T17:19:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.878501+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878501+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612073948974413.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612033946730477",
+      "clusterId": "emnews:202612033946730477",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "子公司天山股份收到《行政处罚事先告知书》",
+      "originalTitle": "中国建材：子公司天山股份收到《行政处罚事先告知书》",
+      "summary": "公司披露监管或诉讼相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-04",
+      "publishedAt": "2026-12-03T20:14:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.878514+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878514+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202612033946730477.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "regulation_litigation"
+      ],
+      "topics": [
+        {
+          "id": "regulation_litigation",
+          "name": "监管与诉讼"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612033946601559",
+      "clusterId": "emnews:202612033946601559",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "贝莱德在中国建材的H股好仓比例上升0.67%至6.38%",
+      "originalTitle": "贝莱德在中国建材的H股好仓比例上升0.67%至6.38%",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-04",
+      "publishedAt": "2026-12-03T17:18:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.878532+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878532+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202612033946601559.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612033946385756",
+      "clusterId": "emnews:202612033946385756",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "天山材料因2024年年报虚假记载遭罚200万元 股份简称变更为",
+      "originalTitle": "天山材料因2024年年报虚假记载遭罚200万元 股份简称变更为",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-03",
+      "publishedAt": "2026-12-03T11:22:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.878550+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878550+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202612033946385756.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "financial_results"
+      ],
+      "topics": [
+        {
+          "id": "financial_results",
+          "name": "业绩披露"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612033946288298",
+      "clusterId": "emnews:202612033946288298",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "财政部将在香港发行90亿元人民币国债 ；小米发布具身智能新模型丨港股早报",
+      "originalTitle": "财政部将在香港发行90亿元人民币国债 ；小米发布具身智能新模型丨港股早报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-03",
+      "publishedAt": "2026-12-03T09:14:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.878573+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878573+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://forex.eastmoney.com/a/202612033946288298.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612023945764647",
+      "clusterId": "emnews:202612023945764647",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中联投资拟增持天山材料1.5亿至2亿元A股股份",
+      "originalTitle": "中国建材：中联投资拟增持天山材料1.5亿至2亿元A股股份",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-03",
+      "publishedAt": "2026-12-02T23:03:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.878586+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878586+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202612023945764647.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612023945216587",
+      "clusterId": "emnews:202612023945216587",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "恒生科技指数下跌1.92%，PCB概念涨幅居前｜港股午评",
+      "originalTitle": "恒生科技指数下跌1.92%，PCB概念涨幅居前｜港股午评",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-02",
+      "publishedAt": "2026-12-02T12:20:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.878598+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878598+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202612023945216587.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612021832312113",
+      "clusterId": "em:AN202612021832312113",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "自愿公告中联投资拟增持天山材料股份",
+      "originalTitle": "[其他-雜項] 自愿公告中联投资拟增持天山材料股份",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-02",
+      "publishedAt": "2026-12-02T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.878682+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878682+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/03323/AN202612021832312113.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612021832312082",
+      "clusterId": "em:AN202612021832312082",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "内幕消息天山材料监管近况",
+      "originalTitle": "[其他-雜項] 内幕消息天山材料监管近况",
+      "summary": "公司披露监管或诉讼相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-02",
+      "publishedAt": "2026-12-02T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.878695+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878695+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/03323/AN202612021832312082.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "regulation_litigation"
+      ],
+      "topics": [
+        {
+          "id": "regulation_litigation",
+          "name": "监管与诉讼"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202612011832262615",
+      "clusterId": "em:AN202612011832262615",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "截至2026年11月30日之股份发行人的证券变动月报表",
+      "originalTitle": "[月報表] 截至2026年11月30日之股份发行人的证券变动月报表",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-01",
+      "publishedAt": "2026-12-01T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.878708+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878708+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/03323/AN202612011832262615.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611293942504488",
+      "clusterId": "emnews:202611293942504488",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "A股强劲反弹，后市如何走？机构：重点跟踪这一指标",
+      "originalTitle": "A股强劲反弹，后市如何走？机构：重点跟踪这一指标",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-30",
+      "publishedAt": "2026-11-29T19:25:41+00:00",
+      "availableAt": "2026-12-23T09:17:36.878609+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878609+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611293942504488.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611283942362942",
+      "clusterId": "emnews:202611283942362942",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "AI材料企业，边融资边拿下千万级订单",
+      "originalTitle": "AI材料企业，边融资边拿下千万级订单",
+      "summary": "公司披露融资或资本运作相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-28",
+      "publishedAt": "2026-11-28T14:01:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.878621+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878621+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611283942362942.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "capital_operations",
+        "operations"
+      ],
+      "topics": [
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        },
+        {
+          "id": "operations",
+          "name": "经营进展"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202611253939639430",
+      "clusterId": "emnews:202611253939639430",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "国务院国资委公布28名领导人员职务调整 涉及中国建材等14家央企",
+      "originalTitle": "国务院国资委公布28名领导人员职务调整 涉及中国建材等14家央企",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-26",
+      "publishedAt": "2026-11-25T18:18:29+00:00",
+      "availableAt": "2026-12-23T09:17:36.878634+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878634+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611253939639430.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611253938905384",
+      "clusterId": "emnews:202611253938905384",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "最新！14家央企28名领导职务调整",
+      "originalTitle": "最新！14家央企28名领导职务调整",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-25",
+      "publishedAt": "2026-11-25T07:28:10+00:00",
+      "availableAt": "2026-12-23T09:17:36.878646+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878646+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611253938905384.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611243938732227",
+      "clusterId": "emnews:202611243938732227",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "常张利任中国建材集团有限公司党委书记、董事长",
+      "originalTitle": "常张利任中国建材集团有限公司党委书记、董事长",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-25",
+      "publishedAt": "2026-11-24T21:43:29+00:00",
+      "availableAt": "2026-12-23T09:17:36.878658+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878658+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611243938732227.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202611243938727497",
+      "clusterId": "emnews:202611243938727497",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "国务院国资委公布14户中央企业28名领导人员职务任免",
+      "originalTitle": "国务院国资委公布14户中央企业28名领导人员职务任免",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-25",
+      "publishedAt": "2026-11-24T18:57:09+00:00",
+      "availableAt": "2026-12-23T09:17:36.878669+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.878669+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611243938727497.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:中国建材HK_月报_2026年10月.pdf",
+      "clusterId": "cluster:中国建材HK_月报_2026年10月.pdf",
+      "isNew": false,
+      "sourceType": "echo",
+      "sourceLabel": "ABC",
+      "sourceName": "ABC 月报",
+      "title": "中国建材HK 2026年10月跟踪月报",
+      "originalTitle": "中国建材HK 2026年10月跟踪月报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-02",
+      "publishedAt": "2026-11-02T10:32:05.107984+00:00",
+      "availableAt": "2026-11-02T10:32:05.107984+00:00",
+      "ingestedAt": "2026-11-02T10:32:05.107984+00:00",
+      "lateIngest": false,
+      "sourceUrl": "中国建材HK_月报_2026年10月.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:中国建材HK_03323_2024年报.pdf",
+      "clusterId": "cluster:中国建材HK_03323_2024年报.pdf",
+      "isNew": false,
+      "sourceType": "financial",
+      "sourceLabel": "财报",
+      "sourceName": "年度报告（本地归档）",
+      "title": "年度报告披露",
+      "originalTitle": "中国建材HK 2024年报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "10-20",
+      "publishedAt": "2026-10-20T05:08:27.677046+00:00",
+      "availableAt": "2026-10-20T05:08:27.677046+00:00",
+      "ingestedAt": "2026-10-20T05:08:27.677046+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0828/2025082802425_c.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "financial_results"
+      ],
+      "topics": [
+        {
+          "id": "financial_results",
+          "name": "业绩披露"
+        }
+      ]
+    },
+    {
+      "eventId": "local:中国建材HK_月报_2026年9月.pdf",
+      "clusterId": "cluster:中国建材HK_月报_2026年9月.pdf",
+      "isNew": false,
+      "sourceType": "echo",
+      "sourceLabel": "ABC",
+      "sourceName": "ABC 月报",
+      "title": "中国建材HK 2026年9月跟踪月报",
+      "originalTitle": "中国建材HK 2026年9月跟踪月报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "10-12",
+      "publishedAt": "2026-10-11T22:53:07.673733+00:00",
+      "availableAt": "2026-10-11T22:53:07.673733+00:00",
+      "ingestedAt": "2026-10-11T22:53:07.673733+00:00",
+      "lateIngest": false,
+      "sourceUrl": "中国建材HK_月报_2026年9月.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:中国建材HK_03323_2025年报.pdf",
+      "clusterId": "cluster:中国建材HK_03323_2025年报.pdf",
+      "isNew": false,
+      "sourceType": "financial",
+      "sourceLabel": "财报",
+      "sourceName": "年度报告（本地归档）",
+      "title": "年度报告披露",
+      "originalTitle": "中国建材HK 2025年报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "09-30",
+      "publishedAt": "2026-09-30T00:21:45.040644+00:00",
+      "availableAt": "2026-09-30T00:21:45.040644+00:00",
+      "ingestedAt": "2026-09-30T00:21:45.040644+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042401039_c.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "financial_results"
+      ],
+      "topics": [
+        {
+          "id": "financial_results",
+          "name": "业绩披露"
+        }
+      ]
+    },
+    {
+      "eventId": "local:中国建材HK_月报_2026年8月.pdf",
+      "clusterId": "cluster:中国建材HK_月报_2026年8月.pdf",
+      "isNew": false,
+      "sourceType": "echo",
+      "sourceLabel": "ABC",
+      "sourceName": "ABC 月报",
+      "title": "中国建材HK 2026年8月跟踪月报",
+      "originalTitle": "中国建材HK 2026年8月跟踪月报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "09-21",
+      "publishedAt": "2026-09-21T12:36:15.949456+00:00",
+      "availableAt": "2026-09-21T12:36:15.949456+00:00",
+      "ingestedAt": "2026-09-21T12:36:15.949456+00:00",
+      "lateIngest": false,
+      "sourceUrl": "中国建材HK_月报_2026年8月.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:中国建材HK_03323_2026年中期报告.pdf",
+      "clusterId": "cluster:中国建材HK_03323_2026年中期报告.pdf",
+      "isNew": false,
+      "sourceType": "financial",
+      "sourceLabel": "财报",
+      "sourceName": "定期报告（本地归档）",
+      "title": "半年度报告披露",
+      "originalTitle": "中国建材HK 2026年中期报告",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "09-21",
+      "publishedAt": "2026-09-21T12:36:15.947456+00:00",
+      "availableAt": "2026-09-21T12:36:15.947456+00:00",
+      "ingestedAt": "2026-09-21T12:36:15.947456+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0827/2026082702314_c.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "financial_results"
+      ],
+      "topics": [
+        {
+          "id": "financial_results",
+          "name": "业绩披露"
+        }
+      ]
+    }
+  ],
+  "newBoundaryIndex": null,
+  "importantUpdates": [
+    {
+      "eventId": "local:中国建材HK_03323_2024年报.pdf",
+      "title": "年度报告披露",
+      "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0828/2025082802425_c.pdf",
+      "sourceLabel": "财报",
+      "sourceName": "年度报告（本地归档）",
+      "date": "10-20"
+    },
+    {
+      "eventId": "local:中国建材HK_03323_2025年报.pdf",
+      "title": "年度报告披露",
+      "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042401039_c.pdf",
+      "sourceLabel": "财报",
+      "sourceName": "年度报告（本地归档）",
+      "date": "09-30"
+    },
+    {
+      "eventId": "local:中国建材HK_03323_2026年中期报告.pdf",
+      "title": "半年度报告披露",
+      "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0827/2026082702314_c.pdf",
+      "sourceLabel": "财报",
+      "sourceName": "定期报告（本地归档）",
+      "date": "09-21"
+    }
+  ],
+  "recentReports": [],
+  "topicNames": {
+    "financial_results": "业绩披露",
+    "buyback_dividend": "回购与分红",
+    "governance": "公司治理",
+    "equity_incentive": "股权激励与员工持股",
+    "capital_operations": "融资与资本运作",
+    "operations": "经营进展",
+    "regulation_litigation": "监管与诉讼",
+    "management_communication": "管理层沟通"
+  },
+  "sourceNames": {
+    "filing": "公司公告",
+    "financial": "财报",
+    "call": "业绩会",
+    "echo": "ABC",
+    "report": "研报",
+    "news": "新闻",
+    "repost": "转载"
+  },
+  "filters": {
+    "topic": null,
+    "source": null
+  },
+  "icp": {
+    "title": "公司 ICP",
+    "subtitle": "信息与事实画像",
+    "subtitleEn": "Company Information & Context Profile",
+    "sections": [
+      {
+        "id": "icp-overview",
+        "no": 1,
+        "kind": "overview",
+        "title": "公司与披露概览",
+        "facts": [
+          {
+            "k": "证券",
+            "v": "03323.HK 中国建材HK"
+          },
+          {
+            "k": "市场",
+            "v": "港股"
+          },
+          {
+            "k": "本窗口",
+            "v": "27 个独立事件 · 0 项数据更新"
+          },
+          {
+            "k": "最近更新",
+            "v": "2026-12-23 17:17"
+          },
+          {
+            "k": "最新报告期",
+            "v": "2026 前三季度"
+          },
+          {
+            "k": "三季报核验日期",
+            "v": "2026-10-28"
+          }
+        ],
+        "boundary": [
+          "本页仅按公司公告与定期报告披露的事实进行组织，不含评级、目标价、买卖建议、收益预测、护城河判断、资本配置判断或“1 美元测试”结论。",
+          "未披露的字段仅显示「公司未单独披露」，不做推断。"
+        ]
+      },
+      {
+        "id": "icp-quarterly-finance",
+        "kind": "static_finance_capital",
+        "title": "2026 三季报核验 · 财务数据",
+        "periods": [
+          "2026 前三季度"
+        ],
+        "rows": [],
+        "table": [
+          {
+            "key": "revenue",
+            "label": "营业收入",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 1299.8503809751,
+                "display": "1,299.85 亿元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225621546.PDF#page=8",
+                "source_label": "中国建材2026年第三季度报告 · PDF 第 8 页",
+                "source_document_id": "1225621546",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "net_income_parent",
+            "label": "归母净利润",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": -7.2830249474,
+                "display": "-7.28 亿元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225621546.PDF#page=8",
+                "source_label": "中国建材2026年第三季度报告 · PDF 第 8 页",
+                "source_document_id": "1225621546",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "ocf",
+            "label": "经营现金流净额",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 22.9847981995,
+                "display": "22.98 亿元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225621546.PDF#page=9",
+                "source_label": "中国建材2026年第三季度报告 · PDF 第 9 页",
+                "source_document_id": "1225621546",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "capex_cash",
+            "label": "购建长期资产支付现金",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 69.00923896,
+                "display": "69.01 亿元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225621546.PDF#page=9",
+                "source_label": "中国建材2026年第三季度报告 · PDF 第 9 页",
+                "source_document_id": "1225621546",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          }
+        ],
+        "boundary": [
+          "人民币；本季度公告所列中国企业会计准则合并报表；不与历史港股 IFRS 指标直接拼接同比。",
+          "原文链接指向官方 PDF 对应页。缺失与待核验不等于零；历史表格保留原报告期。",
+          "毛利率按营业收入减营业成本计算；净利率为含少数股东损益的合并净利润/营业收入；资产负债率按期末合并报表计算。"
+        ],
+        "meta": {
+          "fetched_at": "2026-10-28",
+          "source": "中国建材2026年第三季度报告",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225621546.PDF"
+        },
+        "no": 2
+      },
+      {
+        "id": "icp-stock-finance",
+        "kind": "static_finance_capital",
+        "title": "财务事实（6 期）",
+        "periods": [
+          "2025 年报",
+          "2024 年报",
+          "2023 年报",
+          "2022 年报",
+          "2021 年报",
+          "2020 年报"
+        ],
+        "rows": [],
+        "table": [
+          {
+            "label": "营业收入",
+            "key": "revenue",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 1778.47086,
+                "display": "1,778.47 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 1813.00701,
+                "display": "1,813.01 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 2102.16434,
+                "display": "2,102.16 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 2338.79825,
+                "display": "2,338.80 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 2756.18608,
+                "display": "2,756.19 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 2548.42661,
+                "display": "2,548.43 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "归母净利润",
+            "key": "net_income_parent",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": -37.45255,
+                "display": "-37.45 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 23.87299,
+                "display": "23.87 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 38.63048,
+                "display": "38.63 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 81.2955,
+                "display": "81.30 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 162.99953,
+                "display": "163.00 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 125.62708,
+                "display": "125.63 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "基本每股收益",
+            "key": "eps",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": -0.483,
+                "display": "-0.48 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 0.283,
+                "display": "0.28 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 0.458,
+                "display": "0.46 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 0.964,
+                "display": "0.96 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 1.932,
+                "display": "1.93 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 1.489,
+                "display": "1.49 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "每股净资产",
+            "key": "bps",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 12.474129010609,
+                "display": "12.47 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 13.581039633367,
+                "display": "13.58 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 13.871353316955,
+                "display": "13.87 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 13.956861175999,
+                "display": "13.96 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 13.416714795971,
+                "display": "13.42 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 11.88461045285,
+                "display": "11.88 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "ROE（净资产收益率）",
+            "key": "roe",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": -3.255172758335,
+                "display": "-3.26%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 1.968034743078,
+                "display": "1.97%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 3.633174352032,
+                "display": "3.63%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 7.049816540921,
+                "display": "7.05%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 15.342139786465,
+                "display": "15.34%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 14.701818908814,
+                "display": "14.70%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "毛利率",
+            "key": "gross_margin",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 18.696895601652,
+                "display": "18.70%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 18.041482917377,
+                "display": "18.04%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 17.813163456098,
+                "display": "17.81%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 16.940511592815,
+                "display": "16.94%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 23.884646377333,
+                "display": "23.88%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 26.224209669916,
+                "display": "26.22%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "销售净利率",
+            "key": "net_margin",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": -0.5177846996,
+                "display": "-0.52%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 4.0891104994,
+                "display": "4.09%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 4.9475913001,
+                "display": "4.95%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 6.4756217613,
+                "display": "6.48%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 9.3608321583,
+                "display": "9.36%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 8.4962164247,
+                "display": "8.50%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "投入资本回报率",
+            "key": "roic",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": -0.95378843944,
+                "display": "-0.95%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 0.621152075536,
+                "display": "0.62%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 1.017693773442,
+                "display": "1.02%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 2.13897773984,
+                "display": "2.14%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 4.566942761972,
+                "display": "4.57%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 3.568344728702,
+                "display": "3.57%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "资产负债率",
+            "key": "debt_ratio",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 61.9206931834,
+                "display": "61.92%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 60.6224656092,
+                "display": "60.62%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 60.4183046194,
+                "display": "60.42%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 60.134404167,
+                "display": "60.13%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 61.3820210034,
+                "display": "61.38%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 63.8061630094,
+                "display": "63.81%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "每股经营现金流",
+            "key": "ocf_per_share",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 2.965649105711,
+                "display": "2.97 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 2.750033987824,
+                "display": "2.75 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 3.441098064558,
+                "display": "3.44 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 3.124047357768,
+                "display": "3.12 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 5.938454050169,
+                "display": "5.94 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 7.614850785376,
+                "display": "7.61 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          }
+        ],
+        "boundary": [
+          "数据源：交易所披露的定期报告（akshare 结构化整理）；单位为人民币亿元/元与百分比。",
+          "未披露字段显示「公司未单独披露」，不推测、不插值。"
+        ],
+        "meta": {
+          "fetched_at": "2026-12-23",
+          "source": "akshare 财务摘要"
+        },
+        "no": 3
+      },
+      {
+        "id": "icp-stock-valuation",
+        "kind": "market_capital",
+        "title": "估值事实（当前 vs 近五年分位）",
+        "fields": [
+          {
+            "fieldId": "valuation:市盈率(TTM)",
+            "label": "PE（TTM）",
+            "value": "-2.35倍（近5年分位 13.3%）｜区间 -13.01~70.82",
+            "period": null,
+            "asOf": "2026-12-22",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 913 个交易日"
+          },
+          {
+            "fieldId": "valuation:市净率",
+            "label": "PB",
+            "value": "0.18倍（近5年分位 4.9%）｜区间 0.16~0.8",
+            "period": null,
+            "asOf": "2026-12-22",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 913 个交易日"
+          },
+          {
+            "fieldId": "valuation:总市值",
+            "label": "总市值",
+            "value": "203.11亿元（近5年分位 3.8%）｜区间 173.76~970.0",
+            "period": null,
+            "asOf": "2026-12-22",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 913 个交易日"
+          }
+        ],
+        "boundary": [
+          "分位 = 当前值在近五年日度样本中的百分位（数值越低，表示当前值相对自身历史处于更低的分位区间）。这是事实描述，不构成评级或买卖建议。"
+        ],
+        "meta": {
+          "fetched_at": "2026-12-23"
+        },
+        "no": 4
+      },
+      {
+        "id": "icp-period-facts",
+        "no": 5,
+        "kind": "period_facts",
+        "title": "本期事实更新",
+        "items": [
+          {
+            "text": "公司披露董事会 / 股东大会相关治理文件。",
+            "eventId": "emnews:202611243938732227",
+            "sourceUrl": "http://finance.eastmoney.com/a/202611243938732227.html"
+          },
+          {
+            "text": "公司披露融资或资本运作相关材料。",
+            "eventId": "emnews:202611283942362942",
+            "sourceUrl": "http://finance.eastmoney.com/a/202611283942362942.html"
+          }
+        ]
+      },
+      {
+        "id": "icp-topics",
+        "no": 6,
+        "kind": "topics",
+        "title": "近期主题",
+        "topics": [
+          {
+            "id": "financial_results",
+            "name": "业绩披露",
+            "eventCount": 4,
+            "sourceCount": 3,
+            "rangeStart": "2026-09-21",
+            "rangeEnd": "2026-12-03",
+            "status": null,
+            "detail": "4 事件 · 3 来源 · 09-21 ~ 12-03"
+          },
+          {
+            "id": "regulation_litigation",
+            "name": "监管与诉讼",
+            "eventCount": 2,
+            "sourceCount": 2,
+            "rangeStart": "2026-12-02",
+            "rangeEnd": "2026-12-03",
+            "status": null,
+            "detail": "2 事件 · 2 来源 · 12-02 ~ 12-03"
+          }
+        ]
+      },
+      {
+        "id": "icp-timeline",
+        "no": 7,
+        "kind": "timeline",
+        "title": "动态事实记录"
+      },
+      {
+        "id": "icp-quarterly-operations",
+        "kind": "business_objects",
+        "title": "三季报原文与经营字段",
+        "objects": [
+          {
+            "object_id": "VERIFIED-Q3",
+            "label": "2026 前三季度 · 已核实披露",
+            "fields": [
+              {
+                "field_id": "q3_report",
+                "label": "三季报 PDF",
+                "value": "中国建材2026年第三季度报告",
+                "period_or_as_of": "2026-09-30",
+                "status": "disclosed",
+                "source": {
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225621546.PDF",
+                  "doc_name": "公司/交易所原始披露",
+                  "doc_id": "1225621546"
+                }
+              },
+              {
+                "field_id": "q3_basis",
+                "label": "口径与核验说明",
+                "value": "人民币；本季度公告所列中国企业会计准则合并报表；不与历史港股 IFRS 指标直接拼接同比。；原文链接指向官方 PDF 对应页。缺失与待核验不等于零；历史表格保留原报告期。；毛利率按营业收入减营业成本计算；净利率为含少数股东损益的合并净利润/营业收入；资产负债率按期末合并报表计算。",
+                "status": "disclosed"
+              }
+            ]
+          },
+          {
+            "object_id": "Q3-HISTORY-NOTE",
+            "label": "历史字段核验范围",
+            "fields": [
+              {
+                "field_id": "historical_review_scope",
+                "label": "核验状态",
+                "value": "本节旧字段保留原期；三季报未覆盖的历史值尚未重新认证，不代表本期最新值。已核实的本期数据及PDF见本页三季报区。",
+                "status": "disclosed"
+              }
+            ]
+          }
+        ],
+        "no": 8
+      }
+    ],
+    "toc": [
+      {
+        "id": "icp-overview",
+        "no": 1,
+        "label": "公司与披露概览"
+      },
+      {
+        "id": "icp-quarterly-finance",
+        "no": 2,
+        "label": "2026 三季报核验 · 财务数据"
+      },
+      {
+        "id": "icp-stock-finance",
+        "no": 3,
+        "label": "财务事实（6 期）"
+      },
+      {
+        "id": "icp-stock-valuation",
+        "no": 4,
+        "label": "估值事实（当前 vs 近五年分位）"
+      },
+      {
+        "id": "icp-period-facts",
+        "no": 5,
+        "label": "本期事实更新"
+      },
+      {
+        "id": "icp-topics",
+        "no": 6,
+        "label": "近期主题"
+      },
+      {
+        "id": "icp-timeline",
+        "no": 7,
+        "label": "动态事实记录"
+      },
+      {
+        "id": "icp-quarterly-operations",
+        "no": 8,
+        "label": "三季报原文与经营字段"
+      }
+    ]
+  },
+  "quarterlyReview": {
+    "as_of": "2026-10-28",
+    "report_end": "2026-09-30",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225621546.PDF",
+    "basis": "人民币；本季度公告所列中国企业会计准则合并报表；不与历史港股 IFRS 指标直接拼接同比。"
+  }
+}

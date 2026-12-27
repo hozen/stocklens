@@ -1,0 +1,3849 @@
+{
+  "security": {
+    "id": "000651.SZ",
+    "name": "格力电器",
+    "ticker": "000651.SZ"
+  },
+  "demo": false,
+  "mode": "first_visit",
+  "window": {
+    "label": "近 30 天研究动态",
+    "currentStart": "2026-08-20T08:30:00+00:00",
+    "currentEnd": "2026-09-19T08:30:00+00:00",
+    "lastViewedAt": null
+  },
+  "summary": {
+    "primaryEventCount": 88,
+    "dataChangeCount": 3,
+    "latestUpdatedAt": "2026-12-23T09:17:36.860223+00:00"
+  },
+  "headerText": "近 30 天研究动态：88 个独立事件 · 3 项数据更新",
+  "latestUpdatedText": "2026-12-23 17:17",
+  "materialSummaries": [
+    {
+      "text": "公司披露董事会 / 股东大会相关治理文件。",
+      "eventId": "em:AN202611251832037571",
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/000651/AN202611251832037571.html"
+    },
+    {
+      "text": "公司披露融资或资本运作相关材料。",
+      "eventId": "emnews:202612223961173124",
+      "sourceUrl": "https://bond.eastmoney.com/a/202612223961173124.html"
+    }
+  ],
+  "snapshot": {
+    "available": true,
+    "maxFields": 8,
+    "financial": [
+      {
+        "fieldId": "revenue",
+        "label": "营业收入",
+        "value": "893.975 亿元",
+        "period": "2026 H1",
+        "asOf": null,
+        "source": "公司定期报告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      },
+      {
+        "fieldId": "net_income",
+        "label": "归母净利润",
+        "value": "132.776 亿元",
+        "period": "2026 H1",
+        "asOf": null,
+        "source": "公司定期报告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      }
+    ],
+    "market": [],
+    "actions": [
+      {
+        "fieldId": "dividend",
+        "label": "最近现金分红",
+        "value": "千亿科技巨头，大手笔分红",
+        "period": null,
+        "asOf": "2026-11-25",
+        "source": "公司公告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      }
+    ],
+    "fields": [
+      {
+        "fieldId": "revenue",
+        "label": "营业收入",
+        "value": "893.975 亿元",
+        "period": "2026 H1",
+        "asOf": null,
+        "source": "公司定期报告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      },
+      {
+        "fieldId": "net_income",
+        "label": "归母净利润",
+        "value": "132.776 亿元",
+        "period": "2026 H1",
+        "asOf": null,
+        "source": "公司定期报告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      },
+      {
+        "fieldId": "dividend",
+        "label": "最近现金分红",
+        "value": "千亿科技巨头，大手笔分红",
+        "period": null,
+        "asOf": "2026-11-25",
+        "source": "公司公告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      }
+    ]
+  },
+  "supportingMaterials": [
+    {
+      "id": "filing",
+      "label": "公司原始披露",
+      "count": 5,
+      "moreCount": 2,
+      "items": [
+        {
+          "eventId": "em:AN202612011832260549",
+          "date": "12-02",
+          "title": "股份回购进展更新",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/000651/AN202612011832260549.html"
+        },
+        {
+          "eventId": "em:AN202611251832037571",
+          "date": "11-26",
+          "title": "董事会会议决议公告",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/000651/AN202611251832037571.html"
+        },
+        {
+          "eventId": "em:AN202611251832037648",
+          "date": "11-26",
+          "title": "格力电器2026年第一次临时股东会法律意见书",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/000651/AN202611251832037648.html"
+        }
+      ]
+    },
+    {
+      "id": "financial",
+      "label": "定期报告",
+      "count": 1,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "local:格力电器_000651_2026年半年度报告.pdf",
+          "date": "09-21",
+          "title": "半年度报告披露",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225515004.PDF"
+        }
+      ]
+    },
+    {
+      "id": "report",
+      "label": "机构材料",
+      "count": 4,
+      "moreCount": 1,
+      "items": [
+        {
+          "eventId": "emreport:AP202611011831295453",
+          "date": "11-01",
+          "title": "2026年三季报点评：收入降幅收窄，毛利率下滑致利润承压",
+          "sourceUrl": "https://data.eastmoney.com/report/info/AP202611011831295453.html"
+        },
+        {
+          "eventId": "emreport:AP202610291831185908",
+          "date": "10-29",
+          "title": "格力电器：2026Q3收入端跌幅收窄，原材料涨价影响利润空间",
+          "sourceUrl": "https://data.eastmoney.com/report/info/AP202610291831185908.html"
+        },
+        {
+          "eventId": "emreport:AP202610281831069979",
+          "date": "10-28",
+          "title": "原材料高企影响盈利，静待后续修复",
+          "sourceUrl": "https://data.eastmoney.com/report/info/AP202610281831069979.html"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "label": "相关报道",
+      "count": 73,
+      "moreCount": 70,
+      "items": [
+        {
+          "eventId": "emnews:202612233962222680",
+          "date": "12-23",
+          "title": "董明珠急得直骂人！踢脚线电暖器卖断货 店铺客服回应记者",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612233962222680.html"
+        },
+        {
+          "eventId": "emnews:202612223961184574",
+          "date": "12-22",
+          "title": "董明珠透露自己又骂人了",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612223961184574.html"
+        },
+        {
+          "eventId": "emnews:202612223961173124",
+          "date": "12-22",
+          "title": "格力系公司债普遍上涨 “25格力02”涨超26%",
+          "sourceUrl": "https://bond.eastmoney.com/a/202612223961173124.html"
+        }
+      ]
+    },
+    {
+      "id": "echo",
+      "label": "ABC 材料",
+      "count": 3,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "local:格力电器_月报_2026年10月.pdf",
+          "date": "10-30",
+          "title": "格力电器 2026年10月跟踪月报",
+          "sourceUrl": "格力电器_月报_2026年10月.pdf"
+        },
+        {
+          "eventId": "local:格力电器_月报_2026年9月.pdf",
+          "date": "10-12",
+          "title": "格力电器 2026年9月跟踪月报",
+          "sourceUrl": "格力电器_月报_2026年9月.pdf"
+        },
+        {
+          "eventId": "local:格力电器_月报_2026年8月.pdf",
+          "date": "09-21",
+          "title": "格力电器 2026年8月跟踪月报",
+          "sourceUrl": "格力电器_月报_2026年8月.pdf"
+        }
+      ]
+    }
+  ],
+  "supportingTotal": 86,
+  "excludedMarketTrading": [
+    "emnews:202612233961933126",
+    "emnews:202612223960998440",
+    "emnews:202612183958625675",
+    "emnews:202612173957624034",
+    "emnews:202612163956943071",
+    "emnews:202612163956531063",
+    "emnews:202612153955337436",
+    "emnews:202612113953064453",
+    "emnews:202612103952460430",
+    "emnews:202612103952002133",
+    "emnews:202612093950740969",
+    "emnews:202612083950140231",
+    "emnews:202612083950082436",
+    "emnews:202612083949689970",
+    "emnews:202612043947306554",
+    "emnews:202612033946107474",
+    "emnews:202612023944922958",
+    "emnews:202612013943658379",
+    "emnews:202611303942920995",
+    "emnews:202611273941455257",
+    "emnews:202611263940310444",
+    "emnews:202611253939169893",
+    "emnews:202611243938227291",
+    "emnews:202611203935797846",
+    "emnews:202611193935015788",
+    "emnews:202611193934658270"
+  ],
+  "dataUpdates": [
+    {
+      "metricId": "revenue",
+      "metricName": "营业收入",
+      "periodLabel": "2026 H1",
+      "valueText": "893.975 亿元",
+      "comparisonText": "上年同期 973.249 亿元 · 同比 -8.15%",
+      "publishedAt": "2026-09-21T12:36:16.768458+00:00",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225515004.PDF",
+      "sourceDocumentId": "local:格力电器_000651_2026年半年度报告.pdf"
+    },
+    {
+      "metricId": "net_income",
+      "metricName": "归母净利润",
+      "periodLabel": "2026 H1",
+      "valueText": "132.776 亿元",
+      "comparisonText": "上年同期 144.124 亿元 · 同比 -7.87%",
+      "publishedAt": "2026-09-21T12:36:16.768458+00:00",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225515004.PDF",
+      "sourceDocumentId": "local:格力电器_000651_2026年半年度报告.pdf"
+    },
+    {
+      "metricId": "eps",
+      "metricName": "基本每股收益",
+      "periodLabel": "2026 H1",
+      "valueText": "2.38 元",
+      "comparisonText": "上年同期 2.6 元 · 同比 -8.46%",
+      "publishedAt": "2026-09-21T12:36:16.768458+00:00",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225515004.PDF",
+      "sourceDocumentId": "local:格力电器_000651_2026年半年度报告.pdf"
+    }
+  ],
+  "dataUpdatesHidden": 0,
+  "hotTopics": [
+    {
+      "id": "buyback_dividend",
+      "name": "回购与分红",
+      "eventCount": 9,
+      "sourceCount": 3,
+      "rangeStart": "2026-08-25",
+      "rangeEnd": "2026-12-10",
+      "status": null,
+      "detail": "9 事件 · 3 来源 · 08-25 ~ 12-10"
+    },
+    {
+      "id": "governance",
+      "name": "公司治理",
+      "eventCount": 3,
+      "sourceCount": 2,
+      "rangeStart": "2026-11-24",
+      "rangeEnd": "2026-11-26",
+      "status": null,
+      "detail": "3 事件 · 2 来源 · 11-24 ~ 11-26"
+    },
+    {
+      "id": "regulation_litigation",
+      "name": "监管与诉讼",
+      "eventCount": 2,
+      "sourceCount": 1,
+      "rangeStart": "2026-11-20",
+      "rangeEnd": "2026-11-27",
+      "status": null,
+      "detail": "2 事件 · 1 来源 · 11-20 ~ 11-27"
+    }
+  ],
+  "sourceFilters": [
+    {
+      "id": "all",
+      "name": "全部",
+      "count": 88
+    },
+    {
+      "id": "filing",
+      "name": "公司公告",
+      "count": 4
+    },
+    {
+      "id": "financial",
+      "name": "财报",
+      "count": 1
+    },
+    {
+      "id": "report",
+      "name": "研报",
+      "count": 4
+    },
+    {
+      "id": "news",
+      "name": "新闻",
+      "count": 76
+    },
+    {
+      "id": "echo",
+      "name": "ABC",
+      "count": 3
+    }
+  ],
+  "timeline": [
+    {
+      "eventId": "emnews:202612233962222680",
+      "clusterId": "emnews:202612233962222680",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "董明珠急得直骂人！踢脚线电暖器卖断货 店铺客服回应记者",
+      "originalTitle": "董明珠急得直骂人！踢脚线电暖器卖断货 店铺客服回应记者",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T13:46:59+00:00",
+      "availableAt": "2026-12-23T13:46:59+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.858622+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612233962222680.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961184574",
+      "clusterId": "emnews:202612223961184574",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "董明珠透露自己又骂人了",
+      "originalTitle": "董明珠透露自己又骂人了",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-22T13:39:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.858656+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.858656+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961184574.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961173124",
+      "clusterId": "emnews:202612223961173124",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "格力系公司债普遍上涨 “25格力02”涨超26%",
+      "originalTitle": "格力系公司债普遍上涨 “25格力02”涨超26%",
+      "summary": "公司披露融资或资本运作相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-22T13:29:29+00:00",
+      "availableAt": "2026-12-23T09:17:36.858669+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.858669+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://bond.eastmoney.com/a/202612223961173124.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "capital_operations"
+      ],
+      "topics": [
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612223961172826",
+      "clusterId": "emnews:202612223961172826",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "董明珠直播透露自己又骂人",
+      "originalTitle": "董明珠直播透露自己又骂人",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-22T13:27:24+00:00",
+      "availableAt": "2026-12-23T09:17:36.858681+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.858681+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961172826.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223960871315",
+      "clusterId": "emnews:202612223960871315",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "以硬核实力“让世界爱上中国造”",
+      "originalTitle": "中国品牌全球行丨格力电器：以硬核实力“让世界爱上中国造”",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-22T08:45:28+00:00",
+      "availableAt": "2026-12-23T09:17:36.858706+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.858706+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223960871315.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223960601843",
+      "clusterId": "emnews:202612223960601843",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "以硬核实力“让世界爱上中国造”",
+      "originalTitle": "格力电器：以硬核实力“让世界爱上中国造”",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-22T04:44:18+00:00",
+      "availableAt": "2026-12-23T09:17:36.858720+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.858720+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223960601843.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612203959887890",
+      "clusterId": "emnews:202612203959887890",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "取暖桌生意火了 寒流促取暖电器销量猛增",
+      "originalTitle": "取暖桌生意火了 寒流促取暖电器销量猛增",
+      "summary": "公司披露经营进展相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-21",
+      "publishedAt": "2026-12-21T08:57:18+00:00",
+      "availableAt": "2026-12-23T09:17:36.858739+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.858739+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612203959887890.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "operations"
+      ],
+      "topics": [
+        {
+          "id": "operations",
+          "name": "经营进展"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612183958900560",
+      "clusterId": "emnews:202612183958900560",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "“铜占空调成本20%左右”系对空调产品整体成本结构的概括性说明",
+      "originalTitle": "格力电器：“铜占空调成本20%左右”系对空调产品整体成本结构的概括性说明",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-18T12:06:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.858752+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.858752+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612183958900560.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612183958899344",
+      "clusterId": "emnews:202612183958899344",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "第三季度净利润同比下滑主要受消费电器业务同比下降影响",
+      "originalTitle": "格力电器：第三季度净利润同比下滑主要受消费电器业务同比下降影响",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-18T12:02:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.858765+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.858765+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612183958899344.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612163957220768",
+      "clusterId": "emnews:202612163957220768",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "从“三来一补”到领航级工厂 广东家电四十年跃迁",
+      "originalTitle": "粤见先进制造：从“三来一补”到领航级工厂 广东家电四十年跃迁",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-16",
+      "publishedAt": "2026-12-16T14:11:05+00:00",
+      "availableAt": "2026-12-23T09:17:36.858838+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.858838+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612163957220768.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612153956018516",
+      "clusterId": "emnews:202612153956018516",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "广东明确到2030年产业链供应链韧性大幅提升",
+      "originalTitle": "广东明确到2030年产业链供应链韧性大幅提升",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-16",
+      "publishedAt": "2026-12-15T21:07:30+00:00",
+      "availableAt": "2026-12-23T09:17:36.858862+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.858862+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612153956018516.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612153955868522",
+      "clusterId": "emnews:202612153955868522",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "明年规模破6000亿？6类机器人概念梳理",
+      "originalTitle": "明年规模破6000亿？6类机器人概念梳理",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-16",
+      "publishedAt": "2026-12-15T18:17:34+00:00",
+      "availableAt": "2026-12-23T09:17:36.858874+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.858874+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612153955868522.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612153955798359",
+      "clusterId": "emnews:202612153955798359",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "格力旗下一公司被冻结2亿股权",
+      "originalTitle": "格力旗下一公司被冻结2亿股权",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-16",
+      "publishedAt": "2026-12-15T17:00:48+00:00",
+      "availableAt": "2026-12-23T09:17:36.858886+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.858886+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612153955798359.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612143954410932",
+      "clusterId": "emnews:202612143954410932",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "资本提供燃料、学术掌握方向盘 企业家办学反哺源头科研创新",
+      "originalTitle": "资本提供燃料、学术掌握方向盘 企业家办学反哺源头科研创新",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-14",
+      "publishedAt": "2026-12-14T02:42:21+00:00",
+      "availableAt": "2026-12-23T09:17:36.858913+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.858913+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612143954410932.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612113953836923",
+      "clusterId": "emnews:202612113953836923",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "格力电器发生3笔大宗交易 合计成交2358.76万元",
+      "originalTitle": "格力电器发生3笔大宗交易 合计成交2358.76万元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-12",
+      "publishedAt": "2026-12-11T21:19:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.858926+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.858926+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612113953836923.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612113953399533",
+      "clusterId": "emnews:202612113953399533",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "夯实底层装备研发实力 格力电器推进民用技术向特种工业场景迁移拓展",
+      "originalTitle": "夯实底层装备研发实力 格力电器推进民用技术向特种工业场景迁移拓展",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-11",
+      "publishedAt": "2026-12-11T14:39:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.858939+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.858939+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612113953399533.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612103951839978",
+      "clusterId": "emnews:202612103951839978",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "12月10日",
+      "originalTitle": "【五大信披媒体精华摘要】12月10日",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-10",
+      "publishedAt": "2026-12-10T08:07:11+00:00",
+      "availableAt": "2026-12-23T09:17:36.859018+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.859018+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612103951839978.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612103951546887",
+      "clusterId": "emnews:202612103951546887",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "股份回购公告",
+      "originalTitle": "10月以来A股公司回购增持持续升温",
+      "summary": "公司披露股份回购相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-10",
+      "publishedAt": "2026-12-10T01:18:43+00:00",
+      "availableAt": "2026-12-23T09:17:36.859033+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.859033+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612103951546887.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612093950453791",
+      "clusterId": "emnews:202612093950453791",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "以技术创新为引擎 推动消费扩容提质",
+      "originalTitle": "以技术创新为引擎 推动消费扩容提质",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-09",
+      "publishedAt": "2026-12-09T01:52:39+00:00",
+      "availableAt": "2026-12-23T09:17:36.859058+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.859058+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612093950453791.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612083950156112",
+      "clusterId": "emnews:202612083950156112",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "格力电器携五大板块创新成果亮相珠海航展",
+      "originalTitle": "格力电器携五大板块创新成果亮相珠海航展",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-09",
+      "publishedAt": "2026-12-08T18:07:44+00:00",
+      "availableAt": "2026-12-23T09:17:36.859069+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.859069+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612083950156112.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612073948622633",
+      "clusterId": "emnews:202612073948622633",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "三十载砺剑 珠海航展“蝶变”见证中国制造奇迹",
+      "originalTitle": "三十载砺剑 珠海航展“蝶变”见证中国制造奇迹",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-07",
+      "publishedAt": "2026-12-07T01:40:03+00:00",
+      "availableAt": "2026-12-23T09:17:36.859124+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.859124+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612073948622633.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612063948488850",
+      "clusterId": "emnews:202612063948488850",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "AIE电子展见证中国智造“加速跑”",
+      "originalTitle": "从技术突破到场景落地：AIE电子展见证中国智造“加速跑”",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-06",
+      "publishedAt": "2026-12-06T09:32:23+00:00",
+      "availableAt": "2026-12-23T09:17:36.859151+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.859151+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612063948488850.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612043947738247",
+      "clusterId": "emnews:202612043947738247",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "家用电器行业今日净流入资金11.76亿元，四川长虹等8股净流入资金超5000万元",
+      "originalTitle": "家用电器行业今日净流入资金11.76亿元，四川长虹等8股净流入资金超5000万元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-05",
+      "publishedAt": "2026-12-04T17:11:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.859171+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.859171+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612043947738247.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612043946963513",
+      "clusterId": "emnews:202612043946963513",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "Mini LED电视成彩电市场增长主线",
+      "originalTitle": "Mini LED电视成彩电市场增长主线",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-04",
+      "publishedAt": "2026-12-04T01:31:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.859209+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.859209+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202612043946963513.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612023945649138",
+      "clusterId": "emnews:202612023945649138",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "2026AIE电子展明日开幕！“一展两地”模式 规模再扩大",
+      "originalTitle": "2026AIE电子展明日开幕！“一展两地”模式 规模再扩大",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-03",
+      "publishedAt": "2026-12-02T20:44:22+00:00",
+      "availableAt": "2026-12-23T09:17:36.859233+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.859233+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202612023945649138.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612023945324683",
+      "clusterId": "emnews:202612023945324683",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "广深珠莞四城新品亮相AIE电子展，AI眼镜、机器人等集中发布",
+      "originalTitle": "广深珠莞四城新品亮相AIE电子展，AI眼镜、机器人等集中发布",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-02",
+      "publishedAt": "2026-12-02T15:35:50+00:00",
+      "availableAt": "2026-12-23T09:17:36.859245+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.859245+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202612023945324683.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612023945336881",
+      "clusterId": "emnews:202612023945336881",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "“中国科技第一展”高交会意向成交金额突破1750亿  具身智能加速场景化落地",
+      "originalTitle": "“中国科技第一展”高交会意向成交金额突破1750亿  具身智能加速场景化落地",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-02",
+      "publishedAt": "2026-12-02T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.859276+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.859276+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202612023945336881.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612011832260549",
+      "clusterId": "em:AN202612011832260549",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "股份回购进展更新",
+      "originalTitle": "[回购进展情况] 格力电器:关于股份回购进展情况的公告",
+      "summary": "公司披露股份回购相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-02",
+      "publishedAt": "2026-12-02T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.860195+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.860195+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/000651/AN202612011832260549.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612013944332719",
+      "clusterId": "emnews:202612013944332719",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "股份回购公告",
+      "originalTitle": "格力电器：截至11月30日公司累计回购股份64404592股",
+      "summary": "公司披露股份回购相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-02",
+      "publishedAt": "2026-12-01T20:42:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.859289+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.859289+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202612013944332719.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612013943376987",
+      "clusterId": "emnews:202612013943376987",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "AI不只让家居家电“更聪明”",
+      "originalTitle": "AI不只让家居家电“更聪明”",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-01",
+      "publishedAt": "2026-12-01T05:54:12+00:00",
+      "availableAt": "2026-12-23T09:17:36.859317+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.859317+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202612013943376987.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611303943031552",
+      "clusterId": "emnews:202611303943031552",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "毕业去向落实率要超97%，大学生回炉读技校越来越多",
+      "originalTitle": "毕业去向落实率要超97%，大学生回炉读技校越来越多",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-01",
+      "publishedAt": "2026-11-30T19:33:06+00:00",
+      "availableAt": "2026-12-23T09:17:36.859329+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.859329+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611303943031552.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611303942978193",
+      "clusterId": "emnews:202611303942978193",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "“家里冲进老鼠”，新车创新高的广州车展，重新审视速成车",
+      "originalTitle": "“家里冲进老鼠”，新车创新高的广州车展，重新审视速成车",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-01",
+      "publishedAt": "2026-11-30T18:06:16+00:00",
+      "availableAt": "2026-12-23T09:17:36.859356+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.859356+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611303942978193.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611303942580260",
+      "clusterId": "emnews:202611303942580260",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "国常会释放稳市新信号！大涨之后A股怎么走？数据揭秘胜率",
+      "originalTitle": "国常会释放稳市新信号！大涨之后A股怎么走？数据揭秘胜率",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-30",
+      "publishedAt": "2026-11-30T07:41:09+00:00",
+      "availableAt": "2026-12-23T09:17:36.859389+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.859389+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611303942580260.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611303942580070",
+      "clusterId": "emnews:202611303942580070",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "当AI成为减碳变量，中企交出绿色出海答卷",
+      "originalTitle": "当AI成为减碳变量，中企交出绿色出海答卷",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-30",
+      "publishedAt": "2026-11-30T07:30:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.859401+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.859401+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611303942580070.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611293942463756",
+      "clusterId": "emnews:202611293942463756",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "董明珠体验魏牌V9X EV  广州车展长城魏牌三车齐发加速全动力布局",
+      "originalTitle": "董明珠体验魏牌V9X EV  广州车展长城魏牌三车齐发加速全动力布局",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-29",
+      "publishedAt": "2026-11-29T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.859413+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.859413+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611293942463756.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611283942412285",
+      "clusterId": "emnews:202611283942412285",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "热搜第一！董明珠直播时训斥员工，不满跳过演示提前备好咖啡，魏建军解围",
+      "originalTitle": "热搜第一！董明珠直播时训斥员工，不满跳过演示提前备好咖啡，魏建军解围",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-29",
+      "publishedAt": "2026-11-28T23:28:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.859426+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.859426+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611283942412285.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611283942378824",
+      "clusterId": "emnews:202611283942378824",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "股份回购公告",
+      "originalTitle": "1377家公司、突破1600亿元！A股回购金额有望刷新纪录，注销式回购占比提升",
+      "summary": "公司披露股份回购相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-29",
+      "publishedAt": "2026-11-28T17:29:21+00:00",
+      "availableAt": "2026-12-23T09:17:36.859439+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.859439+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://bank.eastmoney.com/a/202611283942378824.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202611283942358370",
+      "clusterId": "emnews:202611283942358370",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "长城汽车魏建军到访格力电器，董明珠因员工提前备好咖啡当面批评",
+      "originalTitle": "长城汽车魏建军到访格力电器，董明珠因员工提前备好咖啡当面批评",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-28",
+      "publishedAt": "2026-11-28T13:34:18+00:00",
+      "availableAt": "2026-12-23T09:17:36.859452+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.859452+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611283942358370.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611273941634246",
+      "clusterId": "emnews:202611273941634246",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中国神华跌近4% | 盘中速报",
+      "originalTitle": "中国神华跌近4% | 盘中速报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-27",
+      "publishedAt": "2026-11-27T14:16:35+00:00",
+      "availableAt": "2026-12-23T09:17:36.859471+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.859471+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611273941634246.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611273941265150",
+      "clusterId": "emnews:202611273941265150",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "股价涨超60％ 五连板人气股收到上交所监管函",
+      "originalTitle": "11月27日投资避雷针：股价涨超60％ 五连板人气股收到上交所监管函",
+      "summary": "公司披露监管或诉讼相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-27",
+      "publishedAt": "2026-11-27T08:30:38+00:00",
+      "availableAt": "2026-12-23T09:17:36.859498+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.859498+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611273941265150.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "regulation_litigation"
+      ],
+      "topics": [
+        {
+          "id": "regulation_litigation",
+          "name": "监管与诉讼"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202611273941096738",
+      "clusterId": "emnews:202611273941096738",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "股份回购公告",
+      "originalTitle": "30股！高股息率+深度回撤+大手笔回购",
+      "summary": "公司披露股份回购相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-27",
+      "publishedAt": "2026-11-27T07:36:38+00:00",
+      "availableAt": "2026-12-23T09:17:36.859522+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.859522+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611273941096738.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202611273941048255",
+      "clusterId": "emnews:202611273941048255",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "股份回购公告",
+      "originalTitle": "A股回购潮持续升温！年内10家公司斥资超20亿元，注销式回购占比提升",
+      "summary": "公司披露股份回购相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-27",
+      "publishedAt": "2026-11-27T07:19:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.859545+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.859545+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611273941048255.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202611263940968612",
+      "clusterId": "emnews:202611263940968612",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "董明珠痛斥恶意挖人",
+      "originalTitle": "董明珠痛斥恶意挖人",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-27",
+      "publishedAt": "2026-11-26T16:40:31+00:00",
+      "availableAt": "2026-12-23T09:17:36.859572+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.859572+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611263940968612.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611263940971296",
+      "clusterId": "emnews:202611263940971296",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "董明珠、魏建军同框直播，魏建军称现在汽车贬值速度太离谱",
+      "originalTitle": "董明珠、魏建军同框直播，魏建军称现在汽车贬值速度太离谱",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-26",
+      "publishedAt": "2026-11-26T15:22:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.859594+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.859594+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611263940971296.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611263940541256",
+      "clusterId": "emnews:202611263940541256",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "股份回购公告",
+      "originalTitle": "真金白银稳信心！年内超1300家上市公司实施回购",
+      "summary": "公司披露股份回购相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-26",
+      "publishedAt": "2026-11-26T14:04:39+00:00",
+      "availableAt": "2026-12-23T09:17:36.859607+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.859607+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://bank.eastmoney.com/a/202611263940541256.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202611253939917363",
+      "clusterId": "emnews:202611253939917363",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "直击格力股东会，董明珠回应股东关切",
+      "originalTitle": "直击格力股东会，董明珠回应股东关切",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-26",
+      "publishedAt": "2026-11-26T07:32:10+00:00",
+      "availableAt": "2026-12-23T09:17:36.859632+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.859632+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611253939917363.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202611251832037648",
+      "clusterId": "em:AN202611251832037648",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "格力电器2026年第一次临时股东会法律意见书",
+      "originalTitle": "[法律意见书] 格力电器:格力电器2026年第一次临时股东会法律意见书",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-26",
+      "publishedAt": "2026-11-26T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.860210+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.860210+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/000651/AN202611251832037648.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202611251832037571",
+      "clusterId": "em:AN202611251832037571",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "董事会会议决议公告",
+      "originalTitle": "[分配方案决议公告] 格力电器:2026年第一次临时股东会决议公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-26",
+      "publishedAt": "2026-11-26T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.860223+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.860223+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/000651/AN202611251832037571.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202611253939882345",
+      "clusterId": "emnews:202611253939882345",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "深市多领域龙头发展稳中向好 业绩与回报共振显韧性",
+      "originalTitle": "深市多领域龙头发展稳中向好 业绩与回报共振显韧性",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-26",
+      "publishedAt": "2026-11-25T22:44:42+00:00",
+      "availableAt": "2026-12-23T09:17:36.859648+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.859648+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611253939882345.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611253939736640",
+      "clusterId": "emnews:202611253939736640",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "董事会会议决议公告",
+      "originalTitle": "格力电器：2026年第一次临时股东会决议公告",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-26",
+      "publishedAt": "2026-11-25T20:31:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.859669+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.859669+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611253939736640.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202611253939734826",
+      "clusterId": "emnews:202611253939734826",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "深市消费、PCB等领域龙头发展向好 多措并举积极回报股东",
+      "originalTitle": "深市消费、PCB等领域龙头发展向好 多措并举积极回报股东",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-26",
+      "publishedAt": "2026-11-25T20:03:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.859685+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.859685+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611253939734826.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611253939680978",
+      "clusterId": "emnews:202611253939680978",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "三季报业绩探底与出口排产回暖并存，白电涨价仍难传导成本上行压力",
+      "originalTitle": "家电行业脱水研报：三季报业绩探底与出口排产回暖并存，白电涨价仍难传导成本上行压力",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-26",
+      "publishedAt": "2026-11-25T19:08:09+00:00",
+      "availableAt": "2026-12-23T09:17:36.859697+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.859697+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611253939680978.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "financial_results"
+      ],
+      "topics": [
+        {
+          "id": "financial_results",
+          "name": "业绩披露"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202611253939672718",
+      "clusterId": "emnews:202611253939672718",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "深市消费、PCB等领域龙头发展向好，多措并举积极回报投资者",
+      "originalTitle": "深市消费、PCB等领域龙头发展向好，多措并举积极回报投资者",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-26",
+      "publishedAt": "2026-11-25T18:55:57+00:00",
+      "availableAt": "2026-12-23T09:17:36.859709+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.859709+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611253939672718.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611253939644751",
+      "clusterId": "emnews:202611253939644751",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "现金分红（分派）实施公告",
+      "originalTitle": "千亿科技巨头，大手笔分红",
+      "summary": "公司披露现金分红相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-26",
+      "publishedAt": "2026-11-25T18:20:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.859720+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.859720+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611253939644751.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202611253939552318",
+      "clusterId": "emnews:202611253939552318",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中国推动COP31多项合作，绿色产业出海迎来新机遇",
+      "originalTitle": "中国推动COP31多项合作，绿色产业出海迎来新机遇",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-26",
+      "publishedAt": "2026-11-25T16:32:35+00:00",
+      "availableAt": "2026-12-23T09:17:36.859732+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.859732+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611253939552318.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611253939395520",
+      "clusterId": "emnews:202611253939395520",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "预制菜板块早盘涨超2% 好当家10天6板领涨",
+      "originalTitle": "预制菜板块早盘涨超2% 好当家10天6板领涨",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-25",
+      "publishedAt": "2026-11-25T11:23:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.859745+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.859745+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611253939395520.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611243938766721",
+      "clusterId": "emnews:202611243938766721",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "四川长虹、九阳股份等净流入资金居前",
+      "originalTitle": "家用电器行业资金流入榜：四川长虹、九阳股份等净流入资金居前",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-25",
+      "publishedAt": "2026-11-24T22:04:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.859774+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.859774+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611243938766721.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611243938435610",
+      "clusterId": "emnews:202611243938435610",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "临时股东大会通知",
+      "originalTitle": "格力电器：将于2026年11月25日召开2026年第一次临时股东大会",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-24",
+      "publishedAt": "2026-11-24T15:59:54+00:00",
+      "availableAt": "2026-12-23T09:17:36.859786+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.859786+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://stock.eastmoney.com/a/202611243938435610.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202611203936247862",
+      "clusterId": "emnews:202611203936247862",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "AI算力增长 制冷正成为关键基础设施",
+      "originalTitle": "专访格力电器CMO朱磊：AI算力增长 制冷正成为关键基础设施",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-21",
+      "publishedAt": "2026-11-21T08:43:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.859817+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.859817+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611203936247862.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611203936313366",
+      "clusterId": "emnews:202611203936313366",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "从卖产品到输出能力",
+      "originalTitle": "家电龙头的APEC时刻：从卖产品到输出能力",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-21",
+      "publishedAt": "2026-11-20T20:46:09+00:00",
+      "availableAt": "2026-12-23T09:17:36.859830+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.859830+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611203936313366.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611203936133762",
+      "clusterId": "emnews:202611203936133762",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "美的海尔等巨头“变频”入局液冷：千亿赛道的机会与距离",
+      "originalTitle": "美的海尔等巨头“变频”入局液冷：千亿赛道的机会与距离",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-21",
+      "publishedAt": "2026-11-20T16:31:51+00:00",
+      "availableAt": "2026-12-23T09:17:36.859842+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.859842+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611203936133762.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611203936057284",
+      "clusterId": "emnews:202611203936057284",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "2026世界智能制造大会|34家领航级智能工厂亮相 中国智造勇闯转型“无人区”",
+      "originalTitle": "2026世界智能制造大会|34家领航级智能工厂亮相 中国智造勇闯转型“无人区”",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-20",
+      "publishedAt": "2026-11-20T14:53:11+00:00",
+      "availableAt": "2026-12-23T09:17:36.859860+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.859860+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611203936057284.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611203936025726",
+      "clusterId": "emnews:202611203936025726",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "格力电器成为被执行人，执行标的为150元，最新回应",
+      "originalTitle": "格力电器成为被执行人，执行标的为150元，最新回应",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-20",
+      "publishedAt": "2026-11-20T13:53:20+00:00",
+      "availableAt": "2026-12-23T09:17:36.859872+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.859872+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611203936025726.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611203935985155",
+      "clusterId": "emnews:202611203935985155",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "格力最新回应",
+      "originalTitle": "格力最新回应",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-20",
+      "publishedAt": "2026-11-20T13:09:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.859884+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.859884+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611203935985155.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611203935955498",
+      "clusterId": "emnews:202611203935955498",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "格力因150元成被执行人，系起诉侵权诉讼费！回应称已缴纳",
+      "originalTitle": "格力因150元成被执行人，系起诉侵权诉讼费！回应称已缴纳",
+      "summary": "公司披露监管或诉讼相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-20",
+      "publishedAt": "2026-11-20T11:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.859896+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.859896+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611203935955498.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "regulation_litigation"
+      ],
+      "topics": [
+        {
+          "id": "regulation_litigation",
+          "name": "监管与诉讼"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202611203935699047",
+      "clusterId": "emnews:202611203935699047",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "科技早报 | 阿里第二财季营收2715.19亿元；《GTA6》预购收入超16亿美元",
+      "originalTitle": "科技早报 | 阿里第二财季营收2715.19亿元；《GTA6》预购收入超16亿美元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-20",
+      "publishedAt": "2026-11-20T08:05:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.859925+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.859925+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611203935699047.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611193935407524",
+      "clusterId": "emnews:202611193935407524",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "铜价急跌扰动资本市场 产业链影响分化显现",
+      "originalTitle": "铜价急跌扰动资本市场 产业链影响分化显现",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-20",
+      "publishedAt": "2026-11-19T23:23:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.859936+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.859936+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611193935407524.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611193935393021",
+      "clusterId": "emnews:202611193935393021",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "格力电器成为被执行人，公司最新回应",
+      "originalTitle": "格力电器成为被执行人，公司最新回应",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-20",
+      "publishedAt": "2026-11-19T23:06:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.859959+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.859959+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611193935393021.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611193935188341",
+      "clusterId": "emnews:202611193935188341",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "家用电器行业11月19日资金流向日报",
+      "originalTitle": "家用电器行业11月19日资金流向日报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-20",
+      "publishedAt": "2026-11-19T19:34:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.859971+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.859971+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611193935188341.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611193935151046",
+      "clusterId": "emnews:202611193935151046",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "APEC台上的紧张或从容，都是中国企业家走向世界的生动模样",
+      "originalTitle": "APEC台上的紧张或从容，都是中国企业家走向世界的生动模样",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-20",
+      "publishedAt": "2026-11-19T18:41:05+00:00",
+      "availableAt": "2026-12-23T09:17:36.859983+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.859983+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611193935151046.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611193935118150",
+      "clusterId": "emnews:202611193935118150",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "格力电器因150元成被执行人？最新回应！",
+      "originalTitle": "格力电器因150元成被执行人？最新回应！",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-20",
+      "publishedAt": "2026-11-19T17:57:32+00:00",
+      "availableAt": "2026-12-23T09:17:36.859996+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.859996+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611193935118150.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611193935270355",
+      "clusterId": "emnews:202611193935270355",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "市场结构分化明显 家用电器板块领涨",
+      "originalTitle": "市场结构分化明显 家用电器板块领涨",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-20",
+      "publishedAt": "2026-11-19T17:45:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.860010+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.860010+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://stock.eastmoney.com/a/202611193935270355.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611193935119055",
+      "clusterId": "emnews:202611193935119055",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "格力电器成被执行人？公司回应每经：系公司作为原告的案件受理费",
+      "originalTitle": "格力电器成被执行人？公司回应每经：系公司作为原告的案件受理费",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-20",
+      "publishedAt": "2026-11-19T17:44:16+00:00",
+      "availableAt": "2026-12-23T09:17:36.860025+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.860025+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611193935119055.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611193935104250",
+      "clusterId": "emnews:202611193935104250",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "因150元成被执行人？格力电器最新回应",
+      "originalTitle": "因150元成被执行人？格力电器最新回应",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-20",
+      "publishedAt": "2026-11-19T17:32:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.860040+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.860040+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611193935104250.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611193935073315",
+      "clusterId": "emnews:202611193935073315",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "APEC时刻的深市上市公司，向全球市场“递名片”",
+      "originalTitle": "APEC时刻的深市上市公司，向全球市场“递名片”",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-20",
+      "publishedAt": "2026-11-19T16:49:43+00:00",
+      "availableAt": "2026-12-23T09:17:36.860051+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.860051+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611193935073315.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611193934942796",
+      "clusterId": "emnews:202611193934942796",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "因为150元，格力电器成了被执行人",
+      "originalTitle": "因为150元，格力电器成了被执行人",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-19",
+      "publishedAt": "2026-11-19T13:16:27+00:00",
+      "availableAt": "2026-12-23T09:17:36.860075+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.860075+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611193934942796.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611193934905628",
+      "clusterId": "emnews:202611193934905628",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "格力电器成被执行人",
+      "originalTitle": "格力电器成被执行人",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-19",
+      "publishedAt": "2026-11-19T11:05:55+00:00",
+      "availableAt": "2026-12-23T09:17:36.860089+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.860089+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611193934905628.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611193934376269",
+      "clusterId": "emnews:202611193934376269",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "铜铝价格回落 家电业盈利修复添动能",
+      "originalTitle": "铜铝价格回落 家电业盈利修复添动能",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-19",
+      "publishedAt": "2026-11-19T06:31:19+00:00",
+      "availableAt": "2026-12-23T09:17:36.860116+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.860116+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611193934376269.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611193934364112",
+      "clusterId": "emnews:202611193934364112",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "助力废旧家电循环利用 家电巨头打造全链路闭环体系",
+      "originalTitle": "助力废旧家电循环利用 家电巨头打造全链路闭环体系",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-19",
+      "publishedAt": "2026-11-19T00:18:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.860127+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.860127+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611193934364112.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "ann:000651:2026-08-25:2025末期",
+      "clusterId": "ann:000651:2026-08-25",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "分红公告存档",
+      "title": "2025末期 每股 2.0 元/股",
+      "originalTitle": "格力电器 分红公告：2025末期 每股 2.0 元/股",
+      "summary": "公司披露现金分红相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "08-25",
+      "publishedAt": "2026-08-25T00:00:00+00:00",
+      "availableAt": "2026-08-25T00:00:00+00:00",
+      "ingestedAt": "2026-08-25T00:00:00+00:00",
+      "lateIngest": false,
+      "sourceUrl": "dividends/格力电器_2025年中期权益分派实施公告.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    }
+  ],
+  "newBoundaryIndex": null,
+  "importantUpdates": [
+    {
+      "eventId": "em:AN202612011832260549",
+      "title": "股份回购进展更新",
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/000651/AN202612011832260549.html",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "date": "12-02"
+    }
+  ],
+  "recentReports": [
+    {
+      "title": "2026年三季报点评：收入降幅收窄，毛利率下滑致利润承压",
+      "sourceName": "国信证券",
+      "date": "11-01",
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202611011831295453.html"
+    },
+    {
+      "title": "格力电器：2026Q3收入端跌幅收窄，原材料涨价影响利润空间",
+      "sourceName": "太平洋",
+      "date": "10-29",
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202610291831185908.html"
+    },
+    {
+      "title": "原材料高企影响盈利，静待后续修复",
+      "sourceName": "国盛证券",
+      "date": "10-28",
+      "sourceUrl": "https://data.eastmoney.com/report/info/AP202610281831069979.html"
+    }
+  ],
+  "topicNames": {
+    "financial_results": "业绩披露",
+    "buyback_dividend": "回购与分红",
+    "governance": "公司治理",
+    "equity_incentive": "股权激励与员工持股",
+    "capital_operations": "融资与资本运作",
+    "operations": "经营进展",
+    "regulation_litigation": "监管与诉讼",
+    "management_communication": "管理层沟通"
+  },
+  "sourceNames": {
+    "filing": "公司公告",
+    "financial": "财报",
+    "call": "业绩会",
+    "echo": "ABC",
+    "report": "研报",
+    "news": "新闻",
+    "repost": "转载"
+  },
+  "filters": {
+    "topic": null,
+    "source": null
+  },
+  "icp": {
+    "title": "公司 ICP",
+    "subtitle": "信息与事实画像",
+    "subtitleEn": "Company Information & Context Profile",
+    "sections": [
+      {
+        "id": "icp-business-objects",
+        "no": 1,
+        "kind": "business_objects",
+        "title": "关键业务对象",
+        "objects": [
+          {
+            "object_id": "GREE-CORE",
+            "label": "格力电器 · 核心业务追踪",
+            "source": "2025 年报 + 2026 H1 业绩说明会",
+            "fields": [
+              {
+                "field_id": "revenue_2025",
+                "label": "2025 收入",
+                "value": 2000,
+                "unit": "亿元",
+                "yoy_pct": null,
+                "note": "",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "domestic_share",
+                "label": "家用空调国内份额",
+                "value": 36,
+                "unit": "%",
+                "yoy_pct": null,
+                "note": "",
+                "verification_status": "historical_not_recertified",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "payout_2025",
+                "label": "2025 派息率",
+                "value": 65,
+                "unit": "%",
+                "yoy_pct": null,
+                "note": "高分红",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              }
+            ]
+          }
+        ],
+        "factory_source": "v1.5.11 ICPUpdater",
+        "boundary": [
+          "本节原有年度/历史字段保留原期；三季报未覆盖的字段未重新认证。当前已核实数据见“三季报原文与经营字段”。"
+        ]
+      },
+      {
+        "id": "icp-quarterly-operations",
+        "kind": "business_objects",
+        "title": "三季报原文与经营字段",
+        "objects": [
+          {
+            "object_id": "VERIFIED-Q3",
+            "label": "2026 前三季度 · 已核实披露",
+            "fields": [
+              {
+                "field_id": "q3_report",
+                "label": "三季报 PDF",
+                "value": "格力电器:2026年三季度报告",
+                "period_or_as_of": "2026-09-30",
+                "status": "disclosed",
+                "source": {
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225627217.PDF",
+                  "doc_name": "公司/交易所原始披露",
+                  "doc_id": null
+                }
+              },
+              {
+                "field_id": "q3_basis",
+                "label": "口径与核验说明",
+                "value": "人民币；中国企业会计准则；合并报表；收入、利润、现金流为1—9月累计，资产负债指标为9月末；未年化。；营业收入采用原文1260.750790亿元；AKShare“营业总收入”1265.444527亿元含财务公司利息等收入，不能替代营业收入。；原文链接指向官方 PDF 对应页。缺失与待核验不等于零；历史表格保留原报告期。；毛利率按营业收入减营业成本计算；净利率为含少数股东损益的合并净利润/营业收入；资产负债率按期末合并报表计算。",
+                "status": "disclosed"
+              }
+            ]
+          },
+          {
+            "object_id": "Q3-HISTORY-NOTE",
+            "label": "历史字段核验范围",
+            "fields": [
+              {
+                "field_id": "historical_review_scope",
+                "label": "核验状态",
+                "value": "本节旧字段保留原期；三季报未覆盖的历史值尚未重新认证，不代表本期最新值。已核实的本期数据及PDF见本页三季报区。",
+                "status": "disclosed"
+              }
+            ]
+          }
+        ],
+        "no": 2
+      },
+      {
+        "id": "icp-overview",
+        "no": 3,
+        "kind": "overview",
+        "title": "公司与披露概览",
+        "facts": [
+          {
+            "k": "证券",
+            "v": "000651.SZ 格力电器"
+          },
+          {
+            "k": "市场",
+            "v": "A股"
+          },
+          {
+            "k": "最新报告期",
+            "v": "2026 前三季度"
+          },
+          {
+            "k": "本窗口",
+            "v": "88 个独立事件 · 3 项数据更新"
+          },
+          {
+            "k": "最近更新",
+            "v": "2026-12-23 17:17"
+          },
+          {
+            "k": "三季报核验日期",
+            "v": "2026-10-28"
+          }
+        ],
+        "boundary": [
+          "本页仅按公司公告与定期报告披露的事实进行组织，不含评级、目标价、买卖建议、收益预测、护城河判断、资本配置判断或“1 美元测试”结论。",
+          "未披露的字段仅显示「公司未单独披露」，不做推断。"
+        ]
+      },
+      {
+        "id": "icp-quarterly-finance",
+        "kind": "static_finance_capital",
+        "title": "2026 三季报核验 · 财务数据",
+        "periods": [
+          "2026 前三季度"
+        ],
+        "rows": [],
+        "table": [
+          {
+            "key": "revenue",
+            "label": "营业收入",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 1260.7507904657,
+                "display": "1,260.75 亿元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225627217.PDF#page=2",
+                "source_label": "格力电器:2026年三季度报告 · PDF 第 2 页",
+                "source_document_id": "AN202610261830946065",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "net_income_parent",
+            "label": "归母净利润",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 172.7381543766,
+                "display": "172.74 亿元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225627217.PDF#page=2",
+                "source_label": "格力电器:2026年三季度报告 · PDF 第 2 页",
+                "source_document_id": "AN202610261830946065",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "ocf",
+            "label": "经营现金流净额",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 240.628641265,
+                "display": "240.63 亿元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225627217.PDF#page=2",
+                "source_label": "格力电器:2026年三季度报告 · PDF 第 2 页",
+                "source_document_id": "AN202610261830946065",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "eps",
+            "label": "基本每股收益",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 3.09,
+                "display": "3.0900 元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225627217.PDF#page=2",
+                "source_label": "格力电器:2026年三季度报告 · PDF 第 2 页",
+                "source_document_id": "AN202610261830946065",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "bps",
+            "label": "每股净资产",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": null,
+                "display": "待核验（本季报未单列或计算口径未确认）",
+                "is_missing": true,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225627217.PDF",
+                "source_label": "格力电器:2026年三季度报告",
+                "source_document_id": "AN202610261830946065",
+                "verification_status": "not_verified",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "roe",
+            "label": "加权平均净资产收益率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 11.43,
+                "display": "11.43 %",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225627217.PDF#page=2",
+                "source_label": "格力电器:2026年三季度报告 · PDF 第 2 页",
+                "source_document_id": "AN202610261830946065",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "gross_margin",
+            "label": "毛利率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 27.03213706467804,
+                "display": "27.03 %",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225627217.PDF#page=6",
+                "source_label": "格力电器:2026年三季度报告 · PDF 第 6 页；计算：(营业收入−营业成本)÷营业收入×100%",
+                "source_document_id": "AN202610261830946065",
+                "verification_status": "verified_calculation",
+                "formula": "(营业收入−营业成本)÷营业收入×100%",
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "net_margin",
+            "label": "销售净利率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 13.797688862058468,
+                "display": "13.80 %",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225627217.PDF#page=7",
+                "source_label": "格力电器:2026年三季度报告 · PDF 第 7 页；计算：合并净利润（含少数股东损益）÷营业收入×100%",
+                "source_document_id": "AN202610261830946065",
+                "verification_status": "verified_calculation",
+                "formula": "合并净利润（含少数股东损益）÷营业收入×100%",
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "debt_ratio",
+            "label": "资产负债率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 60.22690620932555,
+                "display": "60.23 %",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225627217.PDF#page=5",
+                "source_label": "格力电器:2026年三季度报告 · PDF 第 5 页；计算：期末合并负债合计÷期末合并资产总计×100%",
+                "source_document_id": "AN202610261830946065",
+                "verification_status": "verified_calculation",
+                "formula": "期末合并负债合计÷期末合并资产总计×100%",
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "roic",
+            "label": "投入资本回报率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": null,
+                "display": "待核验（本季报未单列或计算口径未确认）",
+                "is_missing": true,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225627217.PDF",
+                "source_label": "格力电器:2026年三季度报告",
+                "source_document_id": "AN202610261830946065",
+                "verification_status": "not_verified",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "ar_days",
+            "label": "应收账款周转天数",
+            "unit": "天",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": null,
+                "display": "待核验（本季报未单列或计算口径未确认）",
+                "is_missing": true,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225627217.PDF",
+                "source_label": "格力电器:2026年三季度报告",
+                "source_document_id": "AN202610261830946065",
+                "verification_status": "not_verified",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          }
+        ],
+        "boundary": [
+          "人民币；中国企业会计准则；合并报表；收入、利润、现金流为1—9月累计，资产负债指标为9月末；未年化。",
+          "营业收入采用原文1260.750790亿元；AKShare“营业总收入”1265.444527亿元含财务公司利息等收入，不能替代营业收入。",
+          "原文链接指向官方 PDF 对应页。缺失与待核验不等于零；历史表格保留原报告期。",
+          "毛利率按营业收入减营业成本计算；净利率为含少数股东损益的合并净利润/营业收入；资产负债率按期末合并报表计算。"
+        ],
+        "meta": {
+          "fetched_at": "2026-10-28",
+          "source": "格力电器:2026年三季度报告",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225627217.PDF"
+        },
+        "no": 4
+      },
+      {
+        "id": "icp-stock-finance",
+        "kind": "static_finance_capital",
+        "title": "财务事实（6 期）",
+        "periods": [
+          "2025 年报",
+          "2024 年报",
+          "2023 年报",
+          "2022 年报",
+          "2021 年报",
+          "2020 年报"
+        ],
+        "rows": [],
+        "table": [
+          {
+            "label": "营业收入",
+            "key": "revenue",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 1711.1816127540997,
+                "display": "1,711.18 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 1900.3807160478,
+                "display": "1,900.38 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 2050.1812383420997,
+                "display": "2,050.18 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 1901.5067254213,
+                "display": "1,901.51 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 1896.540335235,
+                "display": "1,896.54 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 1704.9741570240997,
+                "display": "1,704.97 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "归母净利润",
+            "key": "net_income_parent",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 290.0310341166,
+                "display": "290.03 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 321.8457037228,
+                "display": "321.85 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 290.1738760418,
+                "display": "290.17 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 245.0662378246,
+                "display": "245.07 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 230.63732372619998,
+                "display": "230.64 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 221.7510813732,
+                "display": "221.75 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "经营现金流净额",
+            "key": "ocf",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 463.8311475402,
+                "display": "463.83 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 293.6925057066,
+                "display": "293.69 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 563.9842635417,
+                "display": "563.98 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 286.68435921270003,
+                "display": "286.68 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 18.9436325872,
+                "display": "18.94 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 192.3863730916,
+                "display": "192.39 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "基本每股收益",
+            "key": "eps",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 5.2,
+                "display": "5.20 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 5.83,
+                "display": "5.83 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 5.22,
+                "display": "5.22 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 4.43,
+                "display": "4.43 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 4.04,
+                "display": "4.04 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 3.71,
+                "display": "3.71 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "每股净资产",
+            "key": "bps",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 26.052263,
+                "display": "26.05 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 24.532573,
+                "display": "24.53 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 20.739708,
+                "display": "20.74 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 17.181986,
+                "display": "17.18 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 17.525098,
+                "display": "17.53 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 19.148165,
+                "display": "19.15 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "ROE（净资产收益率）",
+            "key": "roe",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 20.3,
+                "display": "20.30%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 25.42,
+                "display": "25.42%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 26.53,
+                "display": "26.53%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 24.19,
+                "display": "24.19%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 21.34,
+                "display": "21.34%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 18.88,
+                "display": "18.88%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "毛利率",
+            "key": "gross_margin",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 29.807323,
+                "display": "29.81%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 29.42824,
+                "display": "29.43%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 30.568654,
+                "display": "30.57%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 26.03546,
+                "display": "26.04%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 24.281423,
+                "display": "24.28%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 26.141723,
+                "display": "26.14%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "销售净利率",
+            "key": "net_margin",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 16.933554,
+                "display": "16.93%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 17.112732,
+                "display": "17.11%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 13.589137,
+                "display": "13.59%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 12.176062,
+                "display": "12.18%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 12.1531,
+                "display": "12.15%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 13.245747,
+                "display": "13.25%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "投入资本回报率",
+            "key": "roic",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 13.989299,
+                "display": "13.99%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 16.653255,
+                "display": "16.65%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 16.612665,
+                "display": "16.61%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 16.887951,
+                "display": "16.89%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 17.659288,
+                "display": "17.66%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 17.366781,
+                "display": "17.37%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "资产负债率",
+            "key": "debt_ratio",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 61.726623,
+                "display": "61.73%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 61.548504,
+                "display": "61.55%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 67.22052,
+                "display": "67.22%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 71.304523,
+                "display": "71.30%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 66.230893,
+                "display": "66.23%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 58.140048,
+                "display": "58.14%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "应收账款周转天数",
+            "key": "ar_days",
+            "unit": "天",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 34.658458,
+                "display": "35 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 31.33607,
+                "display": "31 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 27.288849,
+                "display": "27 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 27.302289,
+                "display": "27 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 21.633404,
+                "display": "22 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 18.383149,
+                "display": "18 天",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          }
+        ],
+        "boundary": [
+          "数据源：交易所披露的定期报告（akshare 结构化整理）；单位为人民币亿元/元与百分比。",
+          "未披露字段显示「公司未单独披露」，不推测、不插值。"
+        ],
+        "meta": {
+          "fetched_at": "2026-12-23",
+          "source": "akshare 财务摘要"
+        },
+        "no": 5
+      },
+      {
+        "id": "icp-stock-valuation",
+        "kind": "market_capital",
+        "title": "估值事实（当前 vs 近五年分位）",
+        "fields": [
+          {
+            "fieldId": "valuation:市盈率(TTM)",
+            "label": "PE（TTM）",
+            "value": "8.89倍（近5年分位 93.5%）｜区间 6.41~9.84",
+            "period": null,
+            "asOf": "2026-12-22",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 913 个交易日"
+          },
+          {
+            "fieldId": "valuation:市净率",
+            "label": "PB",
+            "value": "1.47倍（近5年分位 10.9%）｜区间 1.35~2.58",
+            "period": null,
+            "asOf": "2026-12-23",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 914 个交易日"
+          },
+          {
+            "fieldId": "valuation:总市值",
+            "label": "总市值",
+            "value": "2,205.83亿元（近5年分位 54.7%）｜区间 1649.44~2736.3",
+            "period": null,
+            "asOf": "2026-12-22",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 913 个交易日"
+          }
+        ],
+        "boundary": [
+          "分位 = 当前值在近五年日度样本中的百分位（数值越低，表示当前值相对自身历史处于更低的分位区间）。这是事实描述，不构成评级或买卖建议。"
+        ],
+        "meta": {
+          "fetched_at": "2026-12-23"
+        },
+        "no": 6
+      },
+      {
+        "id": "icp-period-facts",
+        "no": 7,
+        "kind": "period_facts",
+        "title": "本期事实更新",
+        "items": [
+          {
+            "text": "公司披露董事会 / 股东大会相关治理文件。",
+            "eventId": "em:AN202611251832037571",
+            "sourceUrl": "https://data.eastmoney.com/notices/detail/000651/AN202611251832037571.html"
+          },
+          {
+            "text": "公司披露融资或资本运作相关材料。",
+            "eventId": "emnews:202612223961173124",
+            "sourceUrl": "https://bond.eastmoney.com/a/202612223961173124.html"
+          }
+        ]
+      },
+      {
+        "id": "icp-financials",
+        "no": 8,
+        "kind": "financials",
+        "title": "财务与经营数据",
+        "updates": [
+          {
+            "metricId": "revenue",
+            "metricName": "营业收入",
+            "periodLabel": "2026 H1",
+            "valueText": "893.975 亿元",
+            "comparisonText": "上年同期 973.249 亿元 · 同比 -8.15%",
+            "publishedAt": "2026-09-21T12:36:16.768458+00:00",
+            "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225515004.PDF",
+            "sourceDocumentId": "local:格力电器_000651_2026年半年度报告.pdf"
+          },
+          {
+            "metricId": "net_income",
+            "metricName": "归母净利润",
+            "periodLabel": "2026 H1",
+            "valueText": "132.776 亿元",
+            "comparisonText": "上年同期 144.124 亿元 · 同比 -7.87%",
+            "publishedAt": "2026-09-21T12:36:16.768458+00:00",
+            "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225515004.PDF",
+            "sourceDocumentId": "local:格力电器_000651_2026年半年度报告.pdf"
+          },
+          {
+            "metricId": "eps",
+            "metricName": "基本每股收益",
+            "periodLabel": "2026 H1",
+            "valueText": "2.38 元",
+            "comparisonText": "上年同期 2.6 元 · 同比 -8.46%",
+            "publishedAt": "2026-09-21T12:36:16.768458+00:00",
+            "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225515004.PDF",
+            "sourceDocumentId": "local:格力电器_000651_2026年半年度报告.pdf"
+          }
+        ],
+        "snapshot": [
+          {
+            "fieldId": "revenue",
+            "label": "营业收入",
+            "value": "893.975 亿元",
+            "period": "2026 H1",
+            "asOf": null,
+            "source": "公司定期报告",
+            "sourceKind": "company_disclosure",
+            "freshness": "fresh",
+            "basis": null
+          },
+          {
+            "fieldId": "net_income",
+            "label": "归母净利润",
+            "value": "132.776 亿元",
+            "period": "2026 H1",
+            "asOf": null,
+            "source": "公司定期报告",
+            "sourceKind": "company_disclosure",
+            "freshness": "fresh",
+            "basis": null
+          }
+        ]
+      },
+      {
+        "id": "icp-market-capital",
+        "no": 9,
+        "kind": "market_capital",
+        "title": "市场与资本事实",
+        "fields": [
+          {
+            "fieldId": "dividend",
+            "label": "最近现金分红",
+            "value": "千亿科技巨头，大手笔分红",
+            "period": null,
+            "asOf": "2026-11-25",
+            "source": "公司公告",
+            "sourceKind": "company_disclosure",
+            "freshness": "fresh",
+            "basis": null
+          }
+        ]
+      },
+      {
+        "id": "icp-topics",
+        "no": 10,
+        "kind": "topics",
+        "title": "近期主题",
+        "topics": [
+          {
+            "id": "buyback_dividend",
+            "name": "回购与分红",
+            "eventCount": 9,
+            "sourceCount": 3,
+            "rangeStart": "2026-08-25",
+            "rangeEnd": "2026-12-10",
+            "status": null,
+            "detail": "9 事件 · 3 来源 · 08-25 ~ 12-10"
+          },
+          {
+            "id": "governance",
+            "name": "公司治理",
+            "eventCount": 3,
+            "sourceCount": 2,
+            "rangeStart": "2026-11-24",
+            "rangeEnd": "2026-11-26",
+            "status": null,
+            "detail": "3 事件 · 2 来源 · 11-24 ~ 11-26"
+          },
+          {
+            "id": "regulation_litigation",
+            "name": "监管与诉讼",
+            "eventCount": 2,
+            "sourceCount": 1,
+            "rangeStart": "2026-11-20",
+            "rangeEnd": "2026-11-27",
+            "status": null,
+            "detail": "2 事件 · 1 来源 · 11-20 ~ 11-27"
+          }
+        ]
+      },
+      {
+        "id": "icp-timeline",
+        "no": 11,
+        "kind": "timeline",
+        "title": "动态事实记录"
+      }
+    ],
+    "toc": [
+      {
+        "id": "icp-business-objects",
+        "no": 1,
+        "label": "关键业务对象"
+      },
+      {
+        "id": "icp-quarterly-operations",
+        "no": 2,
+        "label": "三季报原文与经营字段"
+      },
+      {
+        "id": "icp-overview",
+        "no": 3,
+        "label": "公司与披露概览"
+      },
+      {
+        "id": "icp-quarterly-finance",
+        "no": 4,
+        "label": "2026 三季报核验 · 财务数据"
+      },
+      {
+        "id": "icp-stock-finance",
+        "no": 5,
+        "label": "财务事实（6 期）"
+      },
+      {
+        "id": "icp-stock-valuation",
+        "no": 6,
+        "label": "估值事实（当前 vs 近五年分位）"
+      },
+      {
+        "id": "icp-period-facts",
+        "no": 7,
+        "label": "本期事实更新"
+      },
+      {
+        "id": "icp-financials",
+        "no": 8,
+        "label": "财务与经营数据"
+      },
+      {
+        "id": "icp-market-capital",
+        "no": 9,
+        "label": "市场与资本事实"
+      },
+      {
+        "id": "icp-topics",
+        "no": 10,
+        "label": "近期主题"
+      },
+      {
+        "id": "icp-timeline",
+        "no": 11,
+        "label": "动态事实记录"
+      }
+    ]
+  },
+  "quarterlyReview": {
+    "as_of": "2026-10-28",
+    "report_end": "2026-09-30",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225627217.PDF",
+    "basis": "人民币；中国企业会计准则；合并报表；收入、利润、现金流为1—9月累计，资产负债指标为9月末；未年化。"
+  }
+}

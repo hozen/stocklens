@@ -1,0 +1,3841 @@
+{
+  "security": {
+    "id": "01898.HK",
+    "name": "中煤能源",
+    "ticker": "01898.HK"
+  },
+  "demo": false,
+  "mode": "first_visit",
+  "window": {
+    "label": "近 30 天研究动态",
+    "currentStart": "2026-08-20T08:30:00+00:00",
+    "currentEnd": "2026-09-19T08:30:00+00:00",
+    "lastViewedAt": null
+  },
+  "summary": {
+    "primaryEventCount": 47,
+    "dataChangeCount": 4,
+    "latestUpdatedAt": "2026-12-23T09:17:36.876944+00:00"
+  },
+  "headerText": "近 30 天研究动态：47 个独立事件 · 4 项数据更新",
+  "latestUpdatedText": "2026-12-23 17:17",
+  "materialSummaries": [
+    {
+      "text": "2026 H1 财报已披露：营业收入 731.361 亿元，上年同期 744.471 亿元 · 同比 +74%；归母净利润 81.493 亿元，上年同期 77.007 亿元 · 同比 +7%；基本每股收益 0.61 元，上年同期 0.58 元 · 同比 +0.58%。",
+      "eventId": "local:中煤能源_601898_2026年半年度报告.pdf",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225488919.PDF"
+    },
+    {
+      "text": "公司披露投资者活动 / 业绩说明会材料（2026-12-11）。",
+      "eventId": "emnews:202612113953382684",
+      "sourceUrl": "https://finance.eastmoney.com/a/202612113953382684.html"
+    },
+    {
+      "text": "公司披露董事会 / 股东大会相关治理文件。",
+      "eventId": "emnews:202612103952614545",
+      "sourceUrl": "https://finance.eastmoney.com/a/202612103952614545.html"
+    }
+  ],
+  "snapshot": {
+    "available": true,
+    "maxFields": 8,
+    "financial": [
+      {
+        "fieldId": "revenue",
+        "label": "营业收入",
+        "value": "731.361 亿元",
+        "period": "2026 H1",
+        "asOf": null,
+        "source": "公司定期报告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      },
+      {
+        "fieldId": "net_income",
+        "label": "归母净利润",
+        "value": "81.493 亿元",
+        "period": "2026 H1",
+        "asOf": null,
+        "source": "公司定期报告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      }
+    ],
+    "market": [],
+    "actions": [
+      {
+        "fieldId": "dividend",
+        "label": "最近现金分红",
+        "value": "中煤能源：上市20年累计现金分红约500亿元",
+        "period": null,
+        "asOf": "2026-12-22",
+        "source": "公司公告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      }
+    ],
+    "fields": [
+      {
+        "fieldId": "revenue",
+        "label": "营业收入",
+        "value": "731.361 亿元",
+        "period": "2026 H1",
+        "asOf": null,
+        "source": "公司定期报告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      },
+      {
+        "fieldId": "net_income",
+        "label": "归母净利润",
+        "value": "81.493 亿元",
+        "period": "2026 H1",
+        "asOf": null,
+        "source": "公司定期报告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      },
+      {
+        "fieldId": "dividend",
+        "label": "最近现金分红",
+        "value": "中煤能源：上市20年累计现金分红约500亿元",
+        "period": null,
+        "asOf": "2026-12-22",
+        "source": "公司公告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      }
+    ]
+  },
+  "supportingMaterials": [
+    {
+      "id": "filing",
+      "label": "公司原始披露",
+      "count": 3,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "em:AN202612141832695938",
+          "date": "12-14",
+          "title": "2026年11月份主要生产经营资料",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/01898/AN202612141832695938.html"
+        },
+        {
+          "eventId": "em:AN202612041832383124",
+          "date": "12-04",
+          "title": "股份发行人证券变动的月报表2026年11月",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/01898/AN202612041832383124.html"
+        },
+        {
+          "eventId": "em:AN202611161831755763",
+          "date": "11-16",
+          "title": "2026年10月份主要生产经营资料",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/01898/AN202611161831755763.html"
+        }
+      ]
+    },
+    {
+      "id": "financial",
+      "label": "定期报告",
+      "count": 3,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "local:中煤能源_601898_2026年半年度报告.pdf",
+          "date": "11-02",
+          "title": "半年度报告披露",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225488919.PDF"
+        },
+        {
+          "eventId": "local:中煤能源_2025年报.pdf",
+          "date": "09-21",
+          "title": "年度报告披露",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-03-28/1225047161.PDF"
+        },
+        {
+          "eventId": "local:中煤能源HK_01898_2026年中期报告.pdf",
+          "date": "09-21",
+          "title": "半年度报告披露",
+          "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0821/2026082100261_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "label": "相关报道",
+      "count": 37,
+      "moreCount": 34,
+      "items": [
+        {
+          "eventId": "emnews:202612233961931946",
+          "date": "12-23",
+          "title": "山西省政府与中国中煤举行工作会谈",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612233961931946.html"
+        },
+        {
+          "eventId": "emnews:202612223961164794",
+          "date": "12-22",
+          "title": "现金分红（分派）实施公告",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612223961164794.html"
+        },
+        {
+          "eventId": "emnews:202612223961136113",
+          "date": "12-22",
+          "title": "现金分红（分派）实施公告",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612223961136113.html"
+        }
+      ]
+    },
+    {
+      "id": "echo",
+      "label": "ABC 材料",
+      "count": 3,
+      "moreCount": 0,
+      "items": [
+        {
+          "eventId": "local:中煤能源HK_月报_2026年10月.pdf",
+          "date": "11-02",
+          "title": "中煤能源 2026年10月跟踪月报",
+          "sourceUrl": "中煤能源HK_月报_2026年10月.pdf"
+        },
+        {
+          "eventId": "local:中煤能源HK_月报_2026年9月.pdf",
+          "date": "10-12",
+          "title": "中煤能源 2026年9月跟踪月报",
+          "sourceUrl": "中煤能源HK_月报_2026年9月.pdf"
+        },
+        {
+          "eventId": "local:中煤能源HK_月报_2026年8月.pdf",
+          "date": "09-21",
+          "title": "中煤能源 2026年8月跟踪月报",
+          "sourceUrl": "中煤能源HK_月报_2026年8月.pdf"
+        }
+      ]
+    }
+  ],
+  "supportingTotal": 46,
+  "excludedMarketTrading": [],
+  "dataUpdates": [
+    {
+      "metricId": "revenue",
+      "metricName": "营业收入",
+      "periodLabel": "2026 H1",
+      "valueText": "731.361 亿元",
+      "comparisonText": "上年同期 744.471 亿元 · 同比 +74%",
+      "publishedAt": "2026-11-02T10:38:27.911306+00:00",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225488919.PDF",
+      "sourceDocumentId": "local:中煤能源_601898_2026年半年度报告.pdf"
+    },
+    {
+      "metricId": "net_income",
+      "metricName": "归母净利润",
+      "periodLabel": "2026 H1",
+      "valueText": "81.493 亿元",
+      "comparisonText": "上年同期 77.007 亿元 · 同比 +7%",
+      "publishedAt": "2026-11-02T10:38:27.911306+00:00",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225488919.PDF",
+      "sourceDocumentId": "local:中煤能源_601898_2026年半年度报告.pdf"
+    },
+    {
+      "metricId": "eps",
+      "metricName": "基本每股收益",
+      "periodLabel": "2026 H1",
+      "valueText": "0.61 元",
+      "comparisonText": "上年同期 0.58 元 · 同比 +0.58%",
+      "publishedAt": "2026-11-02T10:38:27.911306+00:00",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225488919.PDF",
+      "sourceDocumentId": "local:中煤能源_601898_2026年半年度报告.pdf"
+    },
+    {
+      "metricId": "roe",
+      "metricName": "加权平均净资产收益率",
+      "periodLabel": "2026 H1",
+      "valueText": "4.95%",
+      "comparisonText": "上年同期 4.95% · 同比 +4.95%",
+      "publishedAt": "2026-11-02T10:38:27.911306+00:00",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225488919.PDF",
+      "sourceDocumentId": "local:中煤能源_601898_2026年半年度报告.pdf"
+    }
+  ],
+  "dataUpdatesHidden": 0,
+  "hotTopics": [
+    {
+      "id": "financial_results",
+      "name": "业绩披露",
+      "eventCount": 3,
+      "sourceCount": 2,
+      "rangeStart": "2026-09-21",
+      "rangeEnd": "2026-11-02",
+      "status": null,
+      "detail": "3 事件 · 2 来源 · 09-21 ~ 11-02"
+    },
+    {
+      "id": "capital_operations",
+      "name": "融资与资本运作",
+      "eventCount": 2,
+      "sourceCount": 1,
+      "rangeStart": "2026-12-07",
+      "rangeEnd": "2026-12-07",
+      "status": null,
+      "detail": "2 事件 · 1 来源 · 12-07 ~ 12-07"
+    },
+    {
+      "id": "buyback_dividend",
+      "name": "回购与分红",
+      "eventCount": 2,
+      "sourceCount": 1,
+      "rangeStart": "2026-12-22",
+      "rangeEnd": "2026-12-22",
+      "status": null,
+      "detail": "2 事件 · 1 来源 · 12-22 ~ 12-22"
+    }
+  ],
+  "sourceFilters": [
+    {
+      "id": "all",
+      "name": "全部",
+      "count": 47
+    },
+    {
+      "id": "filing",
+      "name": "公司公告",
+      "count": 3
+    },
+    {
+      "id": "financial",
+      "name": "财报",
+      "count": 3
+    },
+    {
+      "id": "news",
+      "name": "新闻",
+      "count": 38
+    },
+    {
+      "id": "echo",
+      "name": "ABC",
+      "count": 3
+    }
+  ],
+  "timeline": [
+    {
+      "eventId": "emnews:202612233961931946",
+      "clusterId": "emnews:202612233961931946",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "山西省政府与中国中煤举行工作会谈",
+      "originalTitle": "山西省政府与中国中煤举行工作会谈",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T08:53:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.876368+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.876368+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612233961931946.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961164794",
+      "clusterId": "emnews:202612223961164794",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "现金分红（分派）实施公告",
+      "originalTitle": "中煤能源：上市20年累计现金分红约500亿元",
+      "summary": "公司披露现金分红相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-22T12:48:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.876385+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.876385+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961164794.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612223961136113",
+      "clusterId": "emnews:202612223961136113",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "现金分红（分派）实施公告",
+      "originalTitle": "中煤能源上市二十年：总资产增超7倍 累计现金分红约500亿元",
+      "summary": "公司披露现金分红相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-22T11:05:43+00:00",
+      "availableAt": "2026-12-23T09:17:36.876399+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.876399+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961136113.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612213960528653",
+      "clusterId": "emnews:202612213960528653",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "碳足迹从ESG披露附注走向全球贸易底层凭证",
+      "originalTitle": "碳足迹从ESG披露附注走向全球贸易底层凭证",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-21",
+      "publishedAt": "2026-12-21T10:22:54+00:00",
+      "availableAt": "2026-12-23T09:17:36.876416+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.876416+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213960528653.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213959931668",
+      "clusterId": "emnews:202612213959931668",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "标准筑基 链上溯源 数据贯通 碳足迹从ESG披露附注走向全球贸易底层凭证",
+      "originalTitle": "标准筑基 链上溯源 数据贯通 碳足迹从ESG披露附注走向全球贸易底层凭证",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-21",
+      "publishedAt": "2026-12-21T01:02:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.876429+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.876429+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213959931668.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612173957303773",
+      "clusterId": "emnews:202612173957303773",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "年终岁末、天寒地冻 环渤海港口煤贸易商报价已创年内新高",
+      "originalTitle": "年终岁末、天寒地冻 环渤海港口煤贸易商报价已创年内新高",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-17T08:40:29+00:00",
+      "availableAt": "2026-12-23T09:17:36.876447+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.876447+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612173957303773.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612163957176049",
+      "clusterId": "emnews:202612163957176049",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "A股ESG信息披露从“有没有”转向“优不优”",
+      "originalTitle": "A股ESG信息披露从“有没有”转向“优不优”",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-16",
+      "publishedAt": "2026-12-16T10:19:51+00:00",
+      "availableAt": "2026-12-23T09:17:36.876468+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.876468+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612163957176049.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612163956160189",
+      "clusterId": "emnews:202612163956160189",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "数量先行 分化显现 质量爬坡 A股ESG信息披露从“有没有”转向“优不优”",
+      "originalTitle": "数量先行 分化显现 质量爬坡 A股ESG信息披露从“有没有”转向“优不优”",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-16",
+      "publishedAt": "2026-12-16T00:06:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.876484+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.876484+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612163956160189.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612153955462045",
+      "clusterId": "emnews:202612153955462045",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "港股早报｜中央财办和证监会就资本市场发声 美股三大指数跌超1%",
+      "originalTitle": "港股早报｜中央财办和证监会就资本市场发声 美股三大指数跌超1%",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-15T08:59:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.876499+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.876499+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://forex.eastmoney.com/a/202612153955462045.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612143954922496",
+      "clusterId": "emnews:202612143954922496",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "航锦科技与深度求索无任何业务往来；璞泰来拟合计105.8亿元投建四个项目",
+      "originalTitle": "公告精选：航锦科技与深度求索无任何业务往来；璞泰来拟合计105.8亿元投建四个项目",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-14T20:42:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.876515+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.876515+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612143954922496.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612143954910671",
+      "clusterId": "emnews:202612143954910671",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "11月份公司商品煤产量为852万吨",
+      "originalTitle": "中煤能源：11月份公司商品煤产量为852万吨",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-14T20:04:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.876527+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.876527+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612143954910671.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612143954762011",
+      "clusterId": "emnews:202612143954762011",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中煤能源2026年11月商品煤产量852万吨，同比下降23.7%",
+      "originalTitle": "中煤能源2026年11月商品煤产量852万吨，同比下降23.7%",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-14T17:14:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.876541+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.876541+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612143954762011.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612143954722752",
+      "clusterId": "emnews:202612143954722752",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "11月商品煤销量同比下降6.6%",
+      "originalTitle": "中煤能源：11月商品煤销量同比下降6.6%",
+      "summary": "公司披露经营进展相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-14T16:41:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.876553+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.876553+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612143954722752.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "operations"
+      ],
+      "topics": [
+        {
+          "id": "operations",
+          "name": "经营进展"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612143954718272",
+      "clusterId": "emnews:202612143954718272",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "11月商品煤产量同比下降23.70%",
+      "originalTitle": "中煤能源：11月商品煤产量同比下降23.70%",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-15",
+      "publishedAt": "2026-12-14T16:29:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.876565+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.876565+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612143954718272.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612141832695938",
+      "clusterId": "em:AN202612141832695938",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "2026年11月份主要生产经营资料",
+      "originalTitle": "[海外監管公告-業務發展最新情況] 2026年11月份主要生产经营资料公告",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-14",
+      "publishedAt": "2026-12-14T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.876913+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.876913+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/01898/AN202612141832695938.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612113953382684",
+      "clusterId": "emnews:202612113953382684",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "走进一线看发展 北京上协系列调研助力上市公司高质量发展",
+      "originalTitle": "走进一线看发展 北京上协系列调研助力上市公司高质量发展",
+      "summary": "公司披露业绩说明会活动记录。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-11",
+      "publishedAt": "2026-12-11T14:09:23+00:00",
+      "availableAt": "2026-12-23T09:17:36.876579+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.876579+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612113953382684.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "management_communication"
+      ],
+      "topics": [
+        {
+          "id": "management_communication",
+          "name": "管理层沟通"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612113953335998",
+      "clusterId": "emnews:202612113953335998",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "央企中煤旗下煤矿瞒报亡人事故 涉事5人被建议移送司法",
+      "originalTitle": "央企中煤旗下煤矿瞒报亡人事故 涉事5人被建议移送司法",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-11",
+      "publishedAt": "2026-12-11T11:58:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.876591+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.876591+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612113953335998.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612103952614545",
+      "clusterId": "emnews:202612103952614545",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中国中煤董事长王树东会见上海市经信委主任汤文侃",
+      "originalTitle": "中国中煤董事长王树东会见上海市经信委主任汤文侃",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-11",
+      "publishedAt": "2026-12-10T21:24:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.876602+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.876602+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612103952614545.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612103952557632",
+      "clusterId": "emnews:202612103952557632",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "涉产地虚构、心机商标等！南都发布2026年ESG热点事件",
+      "originalTitle": "涉产地虚构、心机商标等！南都发布2026年ESG热点事件",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-11",
+      "publishedAt": "2026-12-10T20:27:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.876614+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.876614+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612103952557632.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612073948938458",
+      "clusterId": "emnews:202612073948938458",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中煤能源旗下鄂尔多斯能源化工增资至72.4亿元 增幅约11%",
+      "originalTitle": "中煤能源旗下鄂尔多斯能源化工增资至72.4亿元 增幅约11%",
+      "summary": "公司披露融资或资本运作相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-08",
+      "publishedAt": "2026-12-07T16:44:17+00:00",
+      "availableAt": "2026-12-23T09:17:36.876637+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.876637+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612073948938458.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "capital_operations"
+      ],
+      "topics": [
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612073948935425",
+      "clusterId": "emnews:202612073948935425",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中煤能源旗下鄂尔多斯能源化工增资至72.4亿 增幅约11%",
+      "originalTitle": "中煤能源旗下鄂尔多斯能源化工增资至72.4亿 增幅约11%",
+      "summary": "公司披露融资或资本运作相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-08",
+      "publishedAt": "2026-12-07T16:33:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.876649+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.876649+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612073948935425.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "capital_operations"
+      ],
+      "topics": [
+        {
+          "id": "capital_operations",
+          "name": "融资与资本运作"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202612041832383124",
+      "clusterId": "em:AN202612041832383124",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "股份发行人证券变动的月报表2026年11月",
+      "originalTitle": "[月報表] 股份发行人证券变动的月报表2026年11月",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-04",
+      "publishedAt": "2026-12-04T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.876926+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.876926+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/01898/AN202612041832383124.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612013943907550",
+      "clusterId": "emnews:202612013943907550",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中国中煤与上海电气集团开展座谈交流",
+      "originalTitle": "中国中煤与上海电气集团开展座谈交流",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-01",
+      "publishedAt": "2026-12-01T10:48:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.876663+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.876663+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202612013943907550.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612013943705031",
+      "clusterId": "emnews:202612013943705031",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "主动ETF最新加仓桐昆股份、中航光电 新进石化油服、南京证券",
+      "originalTitle": "主动ETF最新加仓桐昆股份、中航光电 新进石化油服、南京证券",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-01",
+      "publishedAt": "2026-12-01T08:56:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.876675+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.876675+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202612013943705031.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611253939568568",
+      "clusterId": "emnews:202611253939568568",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中煤能源等6股净流出资金超千万元",
+      "originalTitle": "煤炭行业资金流出榜：中煤能源等6股净流出资金超千万元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-26",
+      "publishedAt": "2026-11-25T16:53:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.876695+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.876695+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611253939568568.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611243938455824",
+      "clusterId": "emnews:202611243938455824",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中国中煤在南通成立综合能源服务公司",
+      "originalTitle": "中国中煤在南通成立综合能源服务公司",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-25",
+      "publishedAt": "2026-11-24T16:16:03+00:00",
+      "availableAt": "2026-12-23T09:17:36.876712+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.876712+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611243938455824.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611243938381638",
+      "clusterId": "emnews:202611243938381638",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "港股煤炭股延续跌势",
+      "originalTitle": "港股煤炭股延续跌势",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-24",
+      "publishedAt": "2026-11-24T14:19:21+00:00",
+      "availableAt": "2026-12-23T09:17:36.876724+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.876724+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611243938381638.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611243937740952",
+      "clusterId": "emnews:202611243937740952",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "原煤产量稳步爬坡 煤企四季度业绩改善可期",
+      "originalTitle": "原煤产量稳步爬坡 煤企四季度业绩改善可期",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-24",
+      "publishedAt": "2026-11-24T06:31:46+00:00",
+      "availableAt": "2026-12-23T09:17:36.876738+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.876738+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611243937740952.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611233937227785",
+      "clusterId": "emnews:202611233937227785",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "“迎峰度冬”能源保供系列报道 产运销储全链条发力 温暖千家万户“煤”你不行",
+      "originalTitle": "“迎峰度冬”能源保供系列报道 产运销储全链条发力 温暖千家万户“煤”你不行",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-23",
+      "publishedAt": "2026-11-23T14:30:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.876750+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.876750+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611233937227785.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611203936275930",
+      "clusterId": "emnews:202611203936275930",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "财经聚焦丨抢在前、备在先——能源全线迎战今冬“冲峰大考”",
+      "originalTitle": "财经聚焦丨抢在前、备在先——能源全线迎战今冬“冲峰大考”",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-21",
+      "publishedAt": "2026-11-20T19:23:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.876762+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.876762+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611203936275930.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611203936204915",
+      "clusterId": "emnews:202611203936204915",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "2259.95万元资金今日流入煤炭股",
+      "originalTitle": "2259.95万元资金今日流入煤炭股",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-21",
+      "publishedAt": "2026-11-20T17:44:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.876773+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.876773+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611203936204915.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611183934326032",
+      "clusterId": "emnews:202611183934326032",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "11月18日中证投资资讯",
+      "originalTitle": "【中证快报】11月18日中证投资资讯",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-19",
+      "publishedAt": "2026-11-18T22:58:50+00:00",
+      "availableAt": "2026-12-23T09:17:36.876786+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.876786+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611183934326032.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611163932056067",
+      "clusterId": "emnews:202611163932056067",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "2026年10月份主要生产经营数据",
+      "originalTitle": "中煤能源：2026年10月份主要生产经营数据公告",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-17",
+      "publishedAt": "2026-11-16T20:43:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.876799+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.876799+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611163932056067.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611163931888438",
+      "clusterId": "emnews:202611163931888438",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "10月份商品煤产量1089万吨，同比下降4.8%",
+      "originalTitle": "中煤能源：10月份商品煤产量1089万吨，同比下降4.8%",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-17",
+      "publishedAt": "2026-11-16T17:43:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.876811+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.876811+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611163931888438.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202611161831755763",
+      "clusterId": "em:AN202611161831755763",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "2026年10月份主要生产经营资料",
+      "originalTitle": "[海外監管公告-營運業績最新情況] 2026年10月份主要生产经营资料公告",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-16",
+      "publishedAt": "2026-11-16T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.876944+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.876944+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/01898/AN202611161831755763.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611133930048070",
+      "clusterId": "emnews:202611133930048070",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "多种能源协同迎峰度冬 上市公司用行动书写“温暖答卷”",
+      "originalTitle": "多种能源协同迎峰度冬 上市公司用行动书写“温暖答卷”",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-13",
+      "publishedAt": "2026-11-13T07:24:54+00:00",
+      "availableAt": "2026-12-23T09:17:36.876829+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.876829+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611133930048070.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611103927377632",
+      "clusterId": "emnews:202611103927377632",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中国中煤在甘肃通渭成立绿能新能源公司",
+      "originalTitle": "中国中煤在甘肃通渭成立绿能新能源公司",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-11",
+      "publishedAt": "2026-11-10T17:06:48+00:00",
+      "availableAt": "2026-12-23T09:17:36.876843+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.876843+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611103927377632.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611093926306769",
+      "clusterId": "emnews:202611093926306769",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中煤陕西能源化工集团有限公司发生工商变更",
+      "originalTitle": "中煤陕西能源化工集团有限公司发生工商变更",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-10",
+      "publishedAt": "2026-11-09T16:57:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.876862+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.876862+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611093926306769.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611093926289969",
+      "clusterId": "emnews:202611093926289969",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "港股收盘 | 三大指数集体下挫 煤炭和黄金股逆势走强",
+      "originalTitle": "港股收盘 | 三大指数集体下挫 煤炭和黄金股逆势走强",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-10",
+      "publishedAt": "2026-11-09T16:38:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.876874+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.876874+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611093926289969.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611093926180533",
+      "clusterId": "emnews:202611093926180533",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中煤（北京）装备研究院有限公司成立",
+      "originalTitle": "中煤（北京）装备研究院有限公司成立",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-09",
+      "publishedAt": "2026-11-09T13:32:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.876885+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.876885+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611093926180533.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202611093925726844",
+      "clusterId": "emnews:202611093925726844",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "未来之城气象新——首批疏解央企迁驻雄安新区一线观察（经济新方位）",
+      "originalTitle": "未来之城气象新——首批疏解央企迁驻雄安新区一线观察（经济新方位）",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-09",
+      "publishedAt": "2026-11-09T05:52:48+00:00",
+      "availableAt": "2026-12-23T09:17:36.876899+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.876899+00:00",
+      "lateIngest": true,
+      "sourceUrl": "http://finance.eastmoney.com/a/202611093925726844.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:中煤能源_601898_2026年半年度报告.pdf",
+      "clusterId": "cluster:中煤能源_601898_2026年半年度报告.pdf",
+      "isNew": false,
+      "sourceType": "financial",
+      "sourceLabel": "财报",
+      "sourceName": "定期报告（本地归档）",
+      "title": "半年度报告披露",
+      "originalTitle": "中煤能源 2026年半年度报告",
+      "summary": "2026 H1 财报已披露：营业收入 731.361 亿元，上年同期 744.471 亿元 · 同比 +74%；归母净利润 81.493 亿元，上年同期 77.007 亿元 · 同比 +7%。",
+      "summaryPeriod": "2026 H1",
+      "body": "",
+      "date": "11-02",
+      "publishedAt": "2026-11-02T10:38:27.911306+00:00",
+      "availableAt": "2026-11-02T10:38:27.911306+00:00",
+      "ingestedAt": "2026-11-02T10:38:27.911306+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225488919.PDF",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "financial_results"
+      ],
+      "topics": [
+        {
+          "id": "financial_results",
+          "name": "业绩披露"
+        }
+      ]
+    },
+    {
+      "eventId": "local:中煤能源HK_月报_2026年10月.pdf",
+      "clusterId": "cluster:中煤能源HK_月报_2026年10月.pdf",
+      "isNew": false,
+      "sourceType": "echo",
+      "sourceLabel": "ABC",
+      "sourceName": "ABC 月报",
+      "title": "中煤能源 2026年10月跟踪月报",
+      "originalTitle": "中煤能源 2026年10月跟踪月报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-02",
+      "publishedAt": "2026-11-02T01:27:28.458224+00:00",
+      "availableAt": "2026-11-02T01:27:28.458224+00:00",
+      "ingestedAt": "2026-11-02T01:27:28.458224+00:00",
+      "lateIngest": false,
+      "sourceUrl": "中煤能源HK_月报_2026年10月.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:中煤能源HK_月报_2026年9月.pdf",
+      "clusterId": "cluster:中煤能源HK_月报_2026年9月.pdf",
+      "isNew": false,
+      "sourceType": "echo",
+      "sourceLabel": "ABC",
+      "sourceName": "ABC 月报",
+      "title": "中煤能源 2026年9月跟踪月报",
+      "originalTitle": "中煤能源 2026年9月跟踪月报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "10-12",
+      "publishedAt": "2026-10-11T22:53:06.765731+00:00",
+      "availableAt": "2026-10-11T22:53:06.765731+00:00",
+      "ingestedAt": "2026-10-11T22:53:06.765731+00:00",
+      "lateIngest": false,
+      "sourceUrl": "中煤能源HK_月报_2026年9月.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:中煤能源_2025年报.pdf",
+      "clusterId": "cluster:中煤能源_2025年报.pdf",
+      "isNew": false,
+      "sourceType": "financial",
+      "sourceLabel": "财报",
+      "sourceName": "年度报告（本地归档）",
+      "title": "年度报告披露",
+      "originalTitle": "中煤能源 2025年报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "09-21",
+      "publishedAt": "2026-09-21T12:36:16.317457+00:00",
+      "availableAt": "2026-09-21T12:36:16.317457+00:00",
+      "ingestedAt": "2026-09-21T12:36:16.317457+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-03-28/1225047161.PDF",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "financial_results"
+      ],
+      "topics": [
+        {
+          "id": "financial_results",
+          "name": "业绩披露"
+        }
+      ]
+    },
+    {
+      "eventId": "local:中煤能源HK_月报_2026年8月.pdf",
+      "clusterId": "cluster:中煤能源HK_月报_2026年8月.pdf",
+      "isNew": false,
+      "sourceType": "echo",
+      "sourceLabel": "ABC",
+      "sourceName": "ABC 月报",
+      "title": "中煤能源 2026年8月跟踪月报",
+      "originalTitle": "中煤能源 2026年8月跟踪月报",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "09-21",
+      "publishedAt": "2026-09-21T12:36:16.305457+00:00",
+      "availableAt": "2026-09-21T12:36:16.305457+00:00",
+      "ingestedAt": "2026-09-21T12:36:16.305457+00:00",
+      "lateIngest": false,
+      "sourceUrl": "中煤能源HK_月报_2026年8月.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "local:中煤能源HK_01898_2026年中期报告.pdf",
+      "clusterId": "cluster:中煤能源HK_01898_2026年中期报告.pdf",
+      "isNew": false,
+      "sourceType": "financial",
+      "sourceLabel": "财报",
+      "sourceName": "定期报告（本地归档）",
+      "title": "半年度报告披露",
+      "originalTitle": "中煤能源 2026年中期报告",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "09-21",
+      "publishedAt": "2026-09-21T12:36:16.304457+00:00",
+      "availableAt": "2026-09-21T12:36:16.304457+00:00",
+      "ingestedAt": "2026-09-21T12:36:16.304457+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0821/2026082100261_c.pdf",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "financial_results"
+      ],
+      "topics": [
+        {
+          "id": "financial_results",
+          "name": "业绩披露"
+        }
+      ]
+    }
+  ],
+  "newBoundaryIndex": null,
+  "importantUpdates": [
+    {
+      "eventId": "local:中煤能源_601898_2026年半年度报告.pdf",
+      "title": "半年度报告披露",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225488919.PDF",
+      "sourceLabel": "财报",
+      "sourceName": "定期报告（本地归档）",
+      "date": "11-02"
+    },
+    {
+      "eventId": "local:中煤能源_2025年报.pdf",
+      "title": "年度报告披露",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-03-28/1225047161.PDF",
+      "sourceLabel": "财报",
+      "sourceName": "年度报告（本地归档）",
+      "date": "09-21"
+    },
+    {
+      "eventId": "local:中煤能源HK_01898_2026年中期报告.pdf",
+      "title": "半年度报告披露",
+      "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0821/2026082100261_c.pdf",
+      "sourceLabel": "财报",
+      "sourceName": "定期报告（本地归档）",
+      "date": "09-21"
+    }
+  ],
+  "recentReports": [],
+  "topicNames": {
+    "financial_results": "业绩披露",
+    "buyback_dividend": "回购与分红",
+    "governance": "公司治理",
+    "equity_incentive": "股权激励与员工持股",
+    "capital_operations": "融资与资本运作",
+    "operations": "经营进展",
+    "regulation_litigation": "监管与诉讼",
+    "management_communication": "管理层沟通"
+  },
+  "sourceNames": {
+    "filing": "公司公告",
+    "financial": "财报",
+    "call": "业绩会",
+    "echo": "ABC",
+    "report": "研报",
+    "news": "新闻",
+    "repost": "转载"
+  },
+  "filters": {
+    "topic": null,
+    "source": null
+  },
+  "icp": {
+    "title": "公司 ICP",
+    "subtitle": "信息与事实画像",
+    "subtitleEn": "Company Information & Context Profile",
+    "sections": [
+      {
+        "id": "icp-overview",
+        "no": 1,
+        "kind": "overview",
+        "title": "公司与披露概览",
+        "facts": [
+          {
+            "k": "证券",
+            "v": "01898.HK 中煤能源"
+          },
+          {
+            "k": "市场",
+            "v": "港股"
+          },
+          {
+            "k": "最新报告期",
+            "v": "2026 前三季度"
+          },
+          {
+            "k": "本窗口",
+            "v": "47 个独立事件 · 4 项数据更新"
+          },
+          {
+            "k": "最近更新",
+            "v": "2026-12-23 17:17"
+          },
+          {
+            "k": "三季报核验日期",
+            "v": "2026-10-28"
+          }
+        ],
+        "boundary": [
+          "本页仅按公司公告与定期报告披露的事实进行组织，不含评级、目标价、买卖建议、收益预测、护城河判断、资本配置判断或“1 美元测试”结论。",
+          "未披露的字段仅显示「公司未单独披露」，不做推断。"
+        ]
+      },
+      {
+        "id": "icp-quarterly-finance",
+        "kind": "static_finance_capital",
+        "title": "2026 三季报核验 · 财务数据",
+        "periods": [
+          "2026 前三季度"
+        ],
+        "rows": [],
+        "table": [
+          {
+            "key": "revenue",
+            "label": "营业收入",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 1156.35877,
+                "display": "1,156.36 亿元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225619050.PDF#page=13",
+                "source_label": "中煤能源:中国中煤能源股份有限公司2026年第三季度报告 · PDF 第 13 页",
+                "source_document_id": "1225619050",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "net_income_parent",
+            "label": "归母净利润",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 127.48798,
+                "display": "127.49 亿元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225619050.PDF#page=4",
+                "source_label": "中煤能源:中国中煤能源股份有限公司2026年第三季度报告 · PDF 第 4 页",
+                "source_document_id": "1225619050",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "ocf",
+            "label": "经营现金流净额",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 225.75075,
+                "display": "225.75 亿元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225619050.PDF#page=15",
+                "source_label": "中煤能源:中国中煤能源股份有限公司2026年第三季度报告 · PDF 第 15 页",
+                "source_document_id": "1225619050",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "eps",
+            "label": "基本每股收益",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 0.96,
+                "display": "0.9600 元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225619050.PDF#page=2",
+                "source_label": "中煤能源:中国中煤能源股份有限公司2026年第三季度报告 · PDF 第 2 页",
+                "source_document_id": "1225619050",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "bps",
+            "label": "每股净资产",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": null,
+                "display": "待核验（本季报未单列或计算口径未确认）",
+                "is_missing": true,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225619050.PDF",
+                "source_label": "中煤能源:中国中煤能源股份有限公司2026年第三季度报告",
+                "source_document_id": "1225619050",
+                "verification_status": "not_verified",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "roe",
+            "label": "加权平均净资产收益率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 7.76,
+                "display": "7.76 %",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225619050.PDF#page=2",
+                "source_label": "中煤能源:中国中煤能源股份有限公司2026年第三季度报告 · PDF 第 2 页",
+                "source_document_id": "1225619050",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "gross_margin",
+            "label": "毛利率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 27.279619282863223,
+                "display": "27.28 %",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225619050.PDF#page=13",
+                "source_label": "中煤能源:中国中煤能源股份有限公司2026年第三季度报告 · PDF 第 13 页；计算：(营业收入−营业成本)÷营业收入×100%",
+                "source_document_id": "1225619050",
+                "verification_status": "verified_calculation",
+                "formula": "(营业收入−营业成本)÷营业收入×100%",
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "net_margin",
+            "label": "销售净利率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 13.233161192698006,
+                "display": "13.23 %",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225619050.PDF#page=14",
+                "source_label": "中煤能源:中国中煤能源股份有限公司2026年第三季度报告 · PDF 第 14 页；计算：合并净利润（含少数股东损益）÷营业收入×100%",
+                "source_document_id": "1225619050",
+                "verification_status": "verified_calculation",
+                "formula": "合并净利润（含少数股东损益）÷营业收入×100%",
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "debt_ratio",
+            "label": "资产负债率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 46.51940347268791,
+                "display": "46.52 %",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225619050.PDF#page=11",
+                "source_label": "中煤能源:中国中煤能源股份有限公司2026年第三季度报告 · PDF 第 11 页；计算：期末合并负债合计÷期末合并资产总计×100%",
+                "source_document_id": "1225619050",
+                "verification_status": "verified_calculation",
+                "formula": "期末合并负债合计÷期末合并资产总计×100%",
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "roic",
+            "label": "投入资本回报率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": null,
+                "display": "待核验（本季报未单列或计算口径未确认）",
+                "is_missing": true,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225619050.PDF",
+                "source_label": "中煤能源:中国中煤能源股份有限公司2026年第三季度报告",
+                "source_document_id": "1225619050",
+                "verification_status": "not_verified",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "ar_days",
+            "label": "应收账款周转天数",
+            "unit": "天",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": null,
+                "display": "待核验（本季报未单列或计算口径未确认）",
+                "is_missing": true,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225619050.PDF",
+                "source_label": "中煤能源:中国中煤能源股份有限公司2026年第三季度报告",
+                "source_document_id": "1225619050",
+                "verification_status": "not_verified",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          }
+        ],
+        "boundary": [
+          "人民币；中国企业会计准则；合并报表；收入、利润、现金流为1—9月累计，资产负债指标为9月末；未年化。",
+          "本表采用中国企业会计准则；港股国际准则与专项储备处理存在差异，禁止把两种口径混算。",
+          "原文链接指向官方 PDF 对应页。缺失与待核验不等于零；历史表格保留原报告期。",
+          "毛利率按营业收入减营业成本计算；净利率为含少数股东损益的合并净利润/营业收入；资产负债率按期末合并报表计算。"
+        ],
+        "meta": {
+          "fetched_at": "2026-10-28",
+          "source": "中煤能源:中国中煤能源股份有限公司2026年第三季度报告",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225619050.PDF"
+        },
+        "no": 2
+      },
+      {
+        "id": "icp-business-objects",
+        "no": 3,
+        "kind": "business_objects",
+        "title": "关键业务对象",
+        "objects": [
+          {
+            "object_id": "MINE-LEVEL",
+            "label": "矿区分布（按煤种 × 客户分类）",
+            "source": "2025 年报 + 月度产销数据",
+            "fields": [
+              {
+                "field_id": "total_mines",
+                "label": "主要矿区数",
+                "value": 6,
+                "verification_status": "historical_not_recertified",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "mine_0_纳林河二号矿",
+                "label": "纳林河二号矿（动力煤 5500）",
+                "value": "800 万吨/年",
+                "client": "内蒙古电厂",
+                "cost": "240 元/吨",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "mine_1_门克庆矿",
+                "label": "门克庆矿（动力煤 5500）",
+                "value": "800 万吨/年",
+                "client": "蒙西电网",
+                "cost": "240 元/吨",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "mine_2_葫芦素矿",
+                "label": "葫芦素矿（动力煤 5500）",
+                "value": "700 万吨/年",
+                "client": "蒙东",
+                "cost": "245 元/吨",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "mine_3_母杜柴登矿",
+                "label": "母杜柴登矿（动力煤 5500）",
+                "value": "600 万吨/年",
+                "client": "京津唐",
+                "cost": "250 元/吨",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "mine_4_王家塔矿",
+                "label": "王家塔矿（动力煤 5500）",
+                "value": "500 万吨/年",
+                "client": "陕西电厂",
+                "cost": "250 元/吨",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "mine_5_东坡矿",
+                "label": "东坡矿（焦煤）",
+                "value": "200 万吨/年",
+                "client": "山西焦化厂",
+                "cost": "350 元/吨",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "total_production_2025",
+                "label": "2025 总产量",
+                "value": "3,600 万吨/年",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "region",
+                "label": "地理位置",
+                "value": "内蒙古自治区 鄂尔多斯市 · 东胜煤田",
+                "type": "geo",
+                "province": "内蒙古自治区",
+                "lat": 39.61,
+                "lng": 109.78,
+                "mines_summary": "6 矿区集中鄂尔多斯（纳林河/门克庆/葫芦素）",
+                "local_industry": "中煤集团核心产区·央企龙头",
+                "advantage": "央企（中煤集团）控股·产能 3600 万吨·动力煤 90%",
+                "mines_geo": [
+                  {
+                    "name": "纳林河二号矿",
+                    "lat": 39.4,
+                    "lng": 109.5,
+                    "capacity_yi_tons": 800,
+                    "coal_type": "动力煤",
+                    "client": "内蒙古电厂",
+                    "anchor_city": "纳林河"
+                  },
+                  {
+                    "name": "门克庆矿",
+                    "lat": 39.3,
+                    "lng": 109.55,
+                    "capacity_yi_tons": 800,
+                    "coal_type": "动力煤",
+                    "client": "蒙西电网",
+                    "anchor_city": "鄂尔多斯"
+                  },
+                  {
+                    "name": "葫芦素矿",
+                    "lat": 39.4,
+                    "lng": 109.65,
+                    "capacity_yi_tons": 700,
+                    "coal_type": "动力煤",
+                    "client": "蒙东",
+                    "anchor_city": "鄂尔多斯"
+                  },
+                  {
+                    "name": "母杜柴登矿",
+                    "lat": 39.45,
+                    "lng": 109.75,
+                    "capacity_yi_tons": 600,
+                    "coal_type": "动力煤",
+                    "client": "京津唐",
+                    "anchor_city": "鄂尔多斯"
+                  },
+                  {
+                    "name": "王家塔矿",
+                    "lat": 39.25,
+                    "lng": 110.05,
+                    "capacity_yi_tons": 500,
+                    "coal_type": "动力煤",
+                    "client": "陕西电厂",
+                    "anchor_city": "府谷"
+                  },
+                  {
+                    "name": "东坡矿",
+                    "lat": 39.18,
+                    "lng": 111.2,
+                    "capacity_yi_tons": 200,
+                    "coal_type": "焦煤",
+                    "client": "山西焦化",
+                    "anchor_city": "河曲"
+                  }
+                ],
+                "power_plants": [],
+                "source": "公开矿区地理信息·子洲方法",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "object_id": "COAL-SHARE",
+            "label": "煤种业务占比",
+            "source": "2025 年报 + 子洲方法",
+            "fields": [
+              {
+                "field_id": "share_0_动力煤_5500（主流_90%）",
+                "label": "动力煤 5500（主流 90%）",
+                "value": 94.4,
+                "unit": "%",
+                "tracked": true,
+                "note": "★主要跟踪",
+                "verification_status": "historical_not_recertified",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "share_1_焦煤（10%）",
+                "label": "焦煤（10%）",
+                "value": 5.6,
+                "unit": "%",
+                "tracked": false,
+                "note": "占比<20%·不单独跟踪",
+                "verification_status": "historical_not_recertified",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "tracking_mode",
+                "label": "跟踪模式",
+                "value": "绝对主导型（单一煤种≥60%）",
+                "tracked_count": 1,
+                "skipped_count": 1,
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "object_id": "COAL-TYPE-PRICE",
+            "label": "各煤种价格跟踪（子洲方法 · 月度）",
+            "source": "公司月度公告 + 巨潮资讯",
+            "fields": [
+              {
+                "field_id": "price_chart_24m",
+                "label": "各煤种价格月度走势（近 24 月）",
+                "type": "chart",
+                "chart_kind": "coal_price_curve",
+                "value": {
+                  "x_axis": "月份 (1-12)",
+                  "series": {
+                    "动力煤 5500 BSPI": {
+                      "unit": "元/吨",
+                      "source": "CCTD 环渤海动力煤价格指数（cctd.com.cn）",
+                      "boundary": "行业权威指数·非公司单独披露",
+                      "by_year": {
+                        "2024": [
+                          null,
+                          null,
+                          null,
+                          null,
+                          null,
+                          null,
+                          null,
+                          null,
+                          712.8,
+                          715.2,
+                          713.2,
+                          705.8
+                        ],
+                        "2025": [
+                          701.2,
+                          696.5,
+                          686.2,
+                          679.2,
+                          670.5,
+                          664.5,
+                          663.6,
+                          670,
+                          676,
+                          683,
+                          697,
+                          699.2
+                        ],
+                        "2026": [
+                          685.2,
+                          683,
+                          688.2,
+                          693,
+                          703.5,
+                          713.8,
+                          713.8,
+                          716.2,
+                          726.4,
+                          744.3,
+                          754.5,
+                          756.3
+                        ]
+                      }
+                    }
+                  },
+                  "yoy_pct": 7.2,
+                  "latest_year": "2026",
+                  "tracked_types": [
+                    "动力煤 5500（主流 90%）"
+                  ],
+                  "sources": [
+                    {
+                      "label": "焦煤主力合约（大商所 JM0）",
+                      "url": "https://www.dce.com.cn/DCE/QuoteShow/JM.html",
+                      "page": "焦煤期货合约表 · 月度均价（akshare 拉取）",
+                      "fetched_at": "2026-12-23"
+                    },
+                    {
+                      "label": "动力煤 BSPI（CCTD 环渤海）",
+                      "url": "https://www.cctd.com.cn/index.php?m=content&c=index&a=show&catid=23&id=1",
+                      "page": "BSPI · 周度指数 · 月度聚合",
+                      "fetched_at": "2026-12-23"
+                    },
+                    {
+                      "label": "数据拉取脚本",
+                      "url": "projects/investment/research_feed/fetch_coal_price_history.py",
+                      "fetched_at": "2026-09-28"
+                    }
+                  ],
+                  "data_warning": "期货市场参考价·非公司单独披露"
+                },
+                "note": "焦煤=大商所 JM0 主连月均价 · 动力煤=CCTD BSPI 中长期合同机制·非公司单独披露",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "type_0_动力煤_5500（主流_90%）",
+                "label": "动力煤 5500（主流 90%） 价格（最近）",
+                "value": "旧值与所附公告未建立对应；待核验。已披露公司售价见本期经营字段。",
+                "unit": "",
+                "frequency": "月度更新",
+                "source_title": "新集能源：北京市嘉源律师事务所关于中煤新集能源股份有限公司2026年第二次临时股东会的法律意见书",
+                "source_time": 1797523200000,
+                "yoy_pct": null,
+                "pre_q3_review_value": 675,
+                "verification_status": "unverified_source_association",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "type_1_焦煤（10%）",
+                "label": "焦煤（10%） 价格（最近）",
+                "value": "旧值与所附公告未建立对应；待核验。已披露公司售价见本期经营字段。",
+                "unit": "",
+                "frequency": "月度更新",
+                "source_title": "新集能源：北京市嘉源律师事务所关于中煤新集能源股份有限公司2026年第二次临时股东会的法律意见书",
+                "source_time": 1797523200000,
+                "yoy_pct": null,
+                "pre_q3_review_value": 1509,
+                "verification_status": "unverified_source_association",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "update_frequency",
+                "label": "数据更新频率",
+                "value": "焦煤=大商所 JM 主连（日度·月度聚合）· 动力煤=CCTD BSPI（周度·月度聚合）",
+                "source": "源头数据定期拉取（akshare + CCTD）",
+                "note": "v1.5.24 重命名：不是跟踪子洲，而是拉源头价格数据定期更新",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "latest_disclosure",
+                "label": "最新公司公告",
+                "value": "新集能源：北京市嘉源律师事务所关于中煤新集能源股份有限公司2026年第二次临时股东会的法律意见书",
+                "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=601918&announcementId=1225731447",
+                "time": 1797523200000,
+                "note": "v1.5.16 接入（巨潮资讯全文检索）",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "object_id": "LONG-TERM-CONTRACT",
+            "label": "长协 vs 现货（价格机制）",
+            "source": "2025 年报",
+            "fields": [
+              {
+                "field_id": "long_term_share",
+                "label": "长协合同占比",
+                "value": 80,
+                "unit": "%",
+                "note": "5500 大卡基准价 675 元/吨",
+                "verification_status": "historical_not_recertified",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "spot_share",
+                "label": "现货占比",
+                "value": 20,
+                "unit": "%",
+                "verification_status": "historical_not_recertified",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "long_term_price_2025",
+                "label": "2025 长协价（5500 大卡）",
+                "value": 675,
+                "unit": "元/吨",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "object_id": "DIVIDEND",
+            "label": "5 年分红率",
+            "source": "上市公司公告（akshare.stock_history_dividend_detail）",
+            "fields": [
+              {
+                "field_id": "payout_2021",
+                "label": "2021 派息率",
+                "value": 31,
+                "unit": "%",
+                "per_10_shares": "未分红",
+                "net_profit": "—",
+                "source": "手动·来源：港交所公告",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "payout_2022",
+                "label": "2022 派息率",
+                "value": 33,
+                "unit": "%",
+                "per_10_shares": "未分红",
+                "net_profit": "—",
+                "source": "手动·来源：港交所公告",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "payout_2023",
+                "label": "2023 派息率",
+                "value": 36,
+                "unit": "%",
+                "per_10_shares": "未分红",
+                "net_profit": "—",
+                "source": "手动·来源：港交所公告",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "payout_2024",
+                "label": "2024 派息率",
+                "value": 35,
+                "unit": "%",
+                "per_10_shares": "未分红",
+                "net_profit": "—",
+                "source": "手动·来源：港交所公告",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "payout_2025",
+                "label": "2025 派息率",
+                "value": 36,
+                "unit": "%",
+                "per_10_shares": "未分红",
+                "net_profit": "—",
+                "source": "手动·来源：港交所公告",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "avg_payout_5y",
+                "label": "5 年累计派息率",
+                "value": "—",
+                "unit": "%",
+                "total_dividend": "—",
+                "total_net_profit": "—",
+                "note": "累计现金分红 / 累计归母净利润",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              }
+            ]
+          }
+        ],
+        "factory_source": "v1.5.11 ICPUpdater",
+        "_updated": "2026-10-30",
+        "boundary": [
+          "本节原有年度/历史字段保留原期；三季报未覆盖的字段未重新认证。当前已核实数据见“三季报原文与经营字段”。"
+        ]
+      },
+      {
+        "id": "icp-quarterly-operations",
+        "kind": "business_objects",
+        "title": "三季报原文与经营字段",
+        "objects": [
+          {
+            "object_id": "VERIFIED-Q3",
+            "label": "2026 前三季度 · 已核实披露",
+            "fields": [
+              {
+                "field_id": "q3_report",
+                "label": "三季报 PDF",
+                "value": "中煤能源:中国中煤能源股份有限公司2026年第三季度报告",
+                "period_or_as_of": "2026-09-30",
+                "status": "disclosed",
+                "source": {
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225619050.PDF",
+                  "doc_name": "公司/交易所原始披露",
+                  "doc_id": "1225619050"
+                }
+              },
+              {
+                "field_id": "q3_basis",
+                "label": "口径与核验说明",
+                "value": "人民币；中国企业会计准则；合并报表；收入、利润、现金流为1—9月累计，资产负债指标为9月末；未年化。；本表采用中国企业会计准则；港股国际准则与专项储备处理存在差异，禁止把两种口径混算。；原文链接指向官方 PDF 对应页。缺失与待核验不等于零；历史表格保留原报告期。；毛利率按营业收入减营业成本计算；净利率为含少数股东损益的合并净利润/营业收入；资产负债率按期末合并报表计算。",
+                "status": "disclosed"
+              },
+              {
+                "field_id": "q3_coal_production",
+                "label": "商品煤产量",
+                "value": 9338,
+                "unit": "万吨",
+                "period": "2026 前三季度",
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225619050.PDF#page=3",
+                "source_label": "中煤能源:中国中煤能源股份有限公司2026年第三季度报告 第3页",
+                "status": "disclosed",
+                "evidence": "9,338",
+                "period_or_as_of": "2026 前三季度",
+                "source": {
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225619050.PDF#page=3",
+                  "doc_name": "中煤能源:中国中煤能源股份有限公司2026年第三季度报告 第3页",
+                  "doc_id": "1225619050"
+                }
+              },
+              {
+                "field_id": "q3_coal_sales",
+                "label": "商品煤销量",
+                "value": 18272,
+                "unit": "万吨",
+                "period": "2026 前三季度",
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225619050.PDF#page=3",
+                "source_label": "中煤能源:中国中煤能源股份有限公司2026年第三季度报告 第3页",
+                "status": "disclosed",
+                "evidence": "18,272",
+                "period_or_as_of": "2026 前三季度",
+                "source": {
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225619050.PDF#page=3",
+                  "doc_name": "中煤能源:中国中煤能源股份有限公司2026年第三季度报告 第3页",
+                  "doc_id": "1225619050"
+                }
+              },
+              {
+                "field_id": "q3_thermal_price",
+                "label": "自产动力煤销售价格",
+                "value": 514,
+                "unit": "元/吨",
+                "period": "2026 前三季度",
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225619050.PDF#page=6",
+                "source_label": "中煤能源:中国中煤能源股份有限公司2026年第三季度报告 第6页",
+                "status": "disclosed",
+                "evidence": "8,770       514",
+                "period_or_as_of": "2026 前三季度",
+                "source": {
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225619050.PDF#page=6",
+                  "doc_name": "中煤能源:中国中煤能源股份有限公司2026年第三季度报告 第6页",
+                  "doc_id": "1225619050"
+                }
+              },
+              {
+                "field_id": "q3_coking_price",
+                "label": "自产炼焦煤销售价格",
+                "value": 1192,
+                "unit": "元/吨",
+                "period": "2026 前三季度",
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225619050.PDF#page=6",
+                "source_label": "中煤能源:中国中煤能源股份有限公司2026年第三季度报告 第6页",
+                "status": "disclosed",
+                "evidence": "589      1,192",
+                "period_or_as_of": "2026 前三季度",
+                "source": {
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225619050.PDF#page=6",
+                  "doc_name": "中煤能源:中国中煤能源股份有限公司2026年第三季度报告 第6页",
+                  "doc_id": "1225619050"
+                }
+              },
+              {
+                "field_id": "q3_unit_cost",
+                "label": "自产商品煤单位销售成本",
+                "value": 298.66,
+                "unit": "元/吨",
+                "period": "2026 前三季度",
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225619050.PDF#page=6",
+                "source_label": "中煤能源:中国中煤能源股份有限公司2026年第三季度报告 第6页",
+                "status": "disclosed",
+                "evidence": "298.66",
+                "period_or_as_of": "2026 前三季度",
+                "source": {
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225619050.PDF#page=6",
+                  "doc_name": "中煤能源:中国中煤能源股份有限公司2026年第三季度报告 第6页",
+                  "doc_id": "1225619050"
+                }
+              }
+            ]
+          },
+          {
+            "object_id": "Q3-HISTORY-NOTE",
+            "label": "历史字段核验范围",
+            "fields": [
+              {
+                "field_id": "historical_review_scope",
+                "label": "核验状态",
+                "value": "本节旧字段保留原期；三季报未覆盖的历史值尚未重新认证，不代表本期最新值。已核实的本期数据及PDF见本页三季报区。",
+                "status": "disclosed"
+              }
+            ]
+          }
+        ],
+        "no": 4
+      },
+      {
+        "id": "icp-resource-reserves",
+        "kind": "business_objects",
+        "title": "资源储备与接续投入",
+        "objects": [
+          {
+            "name": "中煤能源",
+            "object_id": "RESOURCE-RESERVES",
+            "label": "资源储备与接续投入",
+            "source": "2025 年报基线；潞安补充 2026 年中报。不是全部公司截至今日的最新储量。",
+            "fields": [
+              {
+                "field_id": "reserve_basis",
+                "label": "储量基线与口径",
+                "value": "资源量 263.42 亿吨；可采储量 129.05 亿吨；证实储量 48.94 亿吨。",
+                "status": "disclosed",
+                "period_or_as_of": "2025-12-31",
+                "source": {
+                  "doc_id": "中煤能源_2025年年度报告",
+                  "doc_name": "中煤能源_2025年年度报告 · PDF第32页",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-03-28/1225047161.PDF#page=32",
+                  "local_extract": "tmp\\a100\\中煤能源_2025年年度报告.txt"
+                },
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "reserve_followup",
+                "label": "接续资源事实与待跟踪项",
+                "value": "本年度动用资源量 1.87 亿吨；动用资源量不是商品煤销量。资源补充需拆分外购矿权、勘探增储和在建矿转产，煤化工及电厂资本开支另列。",
+                "status": "tracking_scope",
+                "period_or_as_of": "2025年报；跟踪要求更新于2026-10-28",
+                "source": {
+                  "doc_id": "中煤能源_2025年年度报告",
+                  "doc_name": "中煤能源_2025年年度报告 · PDF第32页",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-03-28/1225047161.PDF#page=32",
+                  "local_extract": "tmp\\a100\\中煤能源_2025年年度报告.txt"
+                },
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "reserve_life",
+                "label": "可用年限与消耗",
+                "value": "待补同范围年度开采量及逐矿服务年限。储采比仅用同口径可采储量÷年度开采量；不以资源量、贸易量或设计产能代替，不视作确定关矿日期。",
+                "status": "tracking_scope",
+                "period_or_as_of": "跟踪要求",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "reserve_full_cost",
+                "label": "补充资源的全成本",
+                "value": "逐项目记录矿权/股权对价、承担净债务、勘探、建设配套、资本化利息和复垦弃置；注明权益比例、已付款与未付承诺，排除重复计算。",
+                "status": "tracking_scope",
+                "period_or_as_of": "跟踪要求",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "reserve_cash",
+                "label": "资金占用与分红空间",
+                "value": "同时列经营现金流、维持性和接替性投入、扩张投入、购矿付款、债务融资及分红。矿权支出属于资源接续现金需求；利润与折旧不能代替实际现金流。",
+                "status": "tracking_scope",
+                "period_or_as_of": "跟踪要求",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "reserve_gaps",
+                "label": "待补证的项目数据",
+                "value": "各项目最新总预算、后续投入、投产及达产日期、归母权益可采储量和实际现金回报尚未逐项核验；暂不计算统一每吨购入成本或项目IRR。",
+                "status": "pending_verification",
+                "period_or_as_of": "核验状态 2026-10-28",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              }
+            ]
+          }
+        ],
+        "factory_source": "RESOURCE_RESERVES_20261028",
+        "no": 5,
+        "boundary": [
+          "本节原有年度/历史字段保留原期；三季报未覆盖的字段未重新认证。当前已核实数据见“三季报原文与经营字段”。"
+        ]
+      },
+      {
+        "id": "icp-stock-finance",
+        "kind": "static_finance_capital",
+        "title": "财务事实（6 期）",
+        "periods": [
+          "2025 年报",
+          "2024 年报",
+          "2023 年报",
+          "2022 年报",
+          "2021 年报",
+          "2020 年报"
+        ],
+        "rows": [],
+        "table": [
+          {
+            "label": "营业收入",
+            "key": "revenue",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 1480.56698,
+                "display": "1,480.57 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 1893.96004,
+                "display": "1,893.96 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 1929.68833,
+                "display": "1,929.69 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 2097.81892,
+                "display": "2,097.82 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 2398.28439,
+                "display": "2,398.28 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 1409.64681,
+                "display": "1,409.65 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "归母净利润",
+            "key": "net_income_parent",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 144.97092,
+                "display": "144.97 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 181.18939,
+                "display": "181.19 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 201.83598,
+                "display": "201.84 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 197.37989,
+                "display": "197.38 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 151.72278,
+                "display": "151.72 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 53.5365,
+                "display": "53.54 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "基本每股收益",
+            "key": "eps",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 1.09,
+                "display": "1.09 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 1.37,
+                "display": "1.37 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 1.52,
+                "display": "1.52 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 1.49,
+                "display": "1.49 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 1.14,
+                "display": "1.14 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 0.4,
+                "display": "0.40 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "每股净资产",
+            "key": "bps",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 12.095169939981,
+                "display": "12.10 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 11.44212598383,
+                "display": "11.44 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 10.8519516379,
+                "display": "10.85 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 9.843660787105,
+                "display": "9.84 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 8.5642199047,
+                "display": "8.56 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 7.591978011901,
+                "display": "7.59 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "ROE（净资产收益率）",
+            "key": "roe",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 9.288403204583,
+                "display": "9.29%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 12.284588929361,
+                "display": "12.28%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 14.70590671841,
+                "display": "14.71%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 16.122317297719,
+                "display": "16.12%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 13.665957065216,
+                "display": "13.67%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 5.412771435216,
+                "display": "5.41%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "毛利率",
+            "key": "gross_margin",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 20.149138406423,
+                "display": "20.15%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 20.022073112477,
+                "display": "20.02%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 23.034107837535,
+                "display": "23.03%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 39.396203388679,
+                "display": "39.40%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 16.405491982942,
+                "display": "16.41%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 14.51826098317,
+                "display": "14.52%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "销售净利率",
+            "key": "net_margin",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 12.0723400167,
+                "display": "12.07%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 12.5262846238,
+                "display": "12.53%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 14.6358728631,
+                "display": "14.64%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 12.2782267926,
+                "display": "12.28%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 9.0084277452,
+                "display": "9.01%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 5.90222406,
+                "display": "5.90%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "投入资本回报率",
+            "key": "roic",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 5.840002898673,
+                "display": "5.84%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 7.683981387756,
+                "display": "7.68%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 8.922922714686,
+                "display": "8.92%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 8.77509593998,
+                "display": "8.78%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 6.495056828224,
+                "display": "6.50%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 2.340601368246,
+                "display": "2.34%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "资产负债率",
+            "key": "debt_ratio",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 45.7942529511,
+                "display": "45.79%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 46.3298901613,
+                "display": "46.33%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 47.7242513903,
+                "display": "47.72%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 51.4807869155,
+                "display": "51.48%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 55.7575067091,
+                "display": "55.76%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 56.0805758874,
+                "display": "56.08%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "每股经营现金流",
+            "key": "ocf_per_share",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 2.246978681124,
+                "display": "2.25 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 2.574915206008,
+                "display": "2.57 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 3.240548364777,
+                "display": "3.24 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 3.29098512298,
+                "display": "3.29 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 3.628294462925,
+                "display": "3.63 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 1.706959089104,
+                "display": "1.71 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          }
+        ],
+        "boundary": [
+          "数据源：交易所披露的定期报告（akshare 结构化整理）；单位为人民币亿元/元与百分比。",
+          "未披露字段显示「公司未单独披露」，不推测、不插值。"
+        ],
+        "meta": {
+          "fetched_at": "2026-12-23",
+          "source": "akshare 财务摘要"
+        },
+        "no": 6
+      },
+      {
+        "id": "icp-stock-valuation",
+        "kind": "market_capital",
+        "title": "估值事实（当前 vs 近五年分位）",
+        "fields": [
+          {
+            "fieldId": "valuation:市盈率(TTM)",
+            "label": "PE（TTM）",
+            "value": "8.13倍（近5年分位 84.8%）｜区间 3.16~11.91",
+            "period": null,
+            "asOf": "2026-12-22",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 913 个交易日"
+          },
+          {
+            "fieldId": "valuation:市净率",
+            "label": "PB",
+            "value": "0.71倍（近5年分位 61.7%）｜区间 0.43~1.12",
+            "period": null,
+            "asOf": "2026-12-22",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 913 个交易日"
+          },
+          {
+            "fieldId": "valuation:总市值",
+            "label": "总市值",
+            "value": "1,397.46亿元（近5年分位 84.3%）｜区间 575.43~1938.42",
+            "period": null,
+            "asOf": "2026-12-22",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 913 个交易日"
+          }
+        ],
+        "boundary": [
+          "分位 = 当前值在近五年日度样本中的百分位（数值越低，表示当前值相对自身历史处于更低的分位区间）。这是事实描述，不构成评级或买卖建议。"
+        ],
+        "meta": {
+          "fetched_at": "2026-12-23"
+        },
+        "no": 7
+      },
+      {
+        "id": "icp-period-facts",
+        "no": 8,
+        "kind": "period_facts",
+        "title": "本期事实更新",
+        "items": [
+          {
+            "text": "2026 H1 财报已披露：营业收入 731.361 亿元，上年同期 744.471 亿元 · 同比 +74%；归母净利润 81.493 亿元，上年同期 77.007 亿元 · 同比 +7%；基本每股收益 0.61 元，上年同期 0.58 元 · 同比 +0.58%。",
+            "eventId": "local:中煤能源_601898_2026年半年度报告.pdf",
+            "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225488919.PDF"
+          },
+          {
+            "text": "公司披露投资者活动 / 业绩说明会材料（2026-12-11）。",
+            "eventId": "emnews:202612113953382684",
+            "sourceUrl": "https://finance.eastmoney.com/a/202612113953382684.html"
+          },
+          {
+            "text": "公司披露董事会 / 股东大会相关治理文件。",
+            "eventId": "emnews:202612103952614545",
+            "sourceUrl": "https://finance.eastmoney.com/a/202612103952614545.html"
+          }
+        ]
+      },
+      {
+        "id": "icp-financials",
+        "no": 9,
+        "kind": "financials",
+        "title": "财务与经营数据",
+        "updates": [
+          {
+            "metricId": "revenue",
+            "metricName": "营业收入",
+            "periodLabel": "2026 H1",
+            "valueText": "731.361 亿元",
+            "comparisonText": "上年同期 744.471 亿元 · 同比 +74%",
+            "publishedAt": "2026-11-02T10:38:27.911306+00:00",
+            "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225488919.PDF",
+            "sourceDocumentId": "local:中煤能源_601898_2026年半年度报告.pdf"
+          },
+          {
+            "metricId": "net_income",
+            "metricName": "归母净利润",
+            "periodLabel": "2026 H1",
+            "valueText": "81.493 亿元",
+            "comparisonText": "上年同期 77.007 亿元 · 同比 +7%",
+            "publishedAt": "2026-11-02T10:38:27.911306+00:00",
+            "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225488919.PDF",
+            "sourceDocumentId": "local:中煤能源_601898_2026年半年度报告.pdf"
+          },
+          {
+            "metricId": "eps",
+            "metricName": "基本每股收益",
+            "periodLabel": "2026 H1",
+            "valueText": "0.61 元",
+            "comparisonText": "上年同期 0.58 元 · 同比 +0.58%",
+            "publishedAt": "2026-11-02T10:38:27.911306+00:00",
+            "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225488919.PDF",
+            "sourceDocumentId": "local:中煤能源_601898_2026年半年度报告.pdf"
+          },
+          {
+            "metricId": "roe",
+            "metricName": "加权平均净资产收益率",
+            "periodLabel": "2026 H1",
+            "valueText": "4.95%",
+            "comparisonText": "上年同期 4.95% · 同比 +4.95%",
+            "publishedAt": "2026-11-02T10:38:27.911306+00:00",
+            "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225488919.PDF",
+            "sourceDocumentId": "local:中煤能源_601898_2026年半年度报告.pdf"
+          }
+        ],
+        "snapshot": [
+          {
+            "fieldId": "revenue",
+            "label": "营业收入",
+            "value": "731.361 亿元",
+            "period": "2026 H1",
+            "asOf": null,
+            "source": "公司定期报告",
+            "sourceKind": "company_disclosure",
+            "freshness": "fresh",
+            "basis": null
+          },
+          {
+            "fieldId": "net_income",
+            "label": "归母净利润",
+            "value": "81.493 亿元",
+            "period": "2026 H1",
+            "asOf": null,
+            "source": "公司定期报告",
+            "sourceKind": "company_disclosure",
+            "freshness": "fresh",
+            "basis": null
+          }
+        ]
+      },
+      {
+        "id": "icp-market-capital",
+        "no": 10,
+        "kind": "market_capital",
+        "title": "市场与资本事实",
+        "fields": [
+          {
+            "fieldId": "dividend",
+            "label": "最近现金分红",
+            "value": "中煤能源：上市20年累计现金分红约500亿元",
+            "period": null,
+            "asOf": "2026-12-22",
+            "source": "公司公告",
+            "sourceKind": "company_disclosure",
+            "freshness": "fresh",
+            "basis": null
+          }
+        ]
+      },
+      {
+        "id": "icp-topics",
+        "no": 11,
+        "kind": "topics",
+        "title": "近期主题",
+        "topics": [
+          {
+            "id": "financial_results",
+            "name": "业绩披露",
+            "eventCount": 3,
+            "sourceCount": 2,
+            "rangeStart": "2026-09-21",
+            "rangeEnd": "2026-11-02",
+            "status": null,
+            "detail": "3 事件 · 2 来源 · 09-21 ~ 11-02"
+          },
+          {
+            "id": "capital_operations",
+            "name": "融资与资本运作",
+            "eventCount": 2,
+            "sourceCount": 1,
+            "rangeStart": "2026-12-07",
+            "rangeEnd": "2026-12-07",
+            "status": null,
+            "detail": "2 事件 · 1 来源 · 12-07 ~ 12-07"
+          },
+          {
+            "id": "buyback_dividend",
+            "name": "回购与分红",
+            "eventCount": 2,
+            "sourceCount": 1,
+            "rangeStart": "2026-12-22",
+            "rangeEnd": "2026-12-22",
+            "status": null,
+            "detail": "2 事件 · 1 来源 · 12-22 ~ 12-22"
+          }
+        ]
+      },
+      {
+        "id": "icp-timeline",
+        "no": 12,
+        "kind": "timeline",
+        "title": "动态事实记录"
+      }
+    ],
+    "toc": [
+      {
+        "id": "icp-overview",
+        "no": 1,
+        "label": "公司与披露概览"
+      },
+      {
+        "id": "icp-quarterly-finance",
+        "no": 2,
+        "label": "2026 三季报核验 · 财务数据"
+      },
+      {
+        "id": "icp-business-objects",
+        "no": 3,
+        "label": "关键业务对象"
+      },
+      {
+        "id": "icp-quarterly-operations",
+        "no": 4,
+        "label": "三季报原文与经营字段"
+      },
+      {
+        "id": "icp-resource-reserves",
+        "no": 5,
+        "label": "资源储备与接续投入"
+      },
+      {
+        "id": "icp-stock-finance",
+        "no": 6,
+        "label": "财务事实（6 期）"
+      },
+      {
+        "id": "icp-stock-valuation",
+        "no": 7,
+        "label": "估值事实（当前 vs 近五年分位）"
+      },
+      {
+        "id": "icp-period-facts",
+        "no": 8,
+        "label": "本期事实更新"
+      },
+      {
+        "id": "icp-financials",
+        "no": 9,
+        "label": "财务与经营数据"
+      },
+      {
+        "id": "icp-market-capital",
+        "no": 10,
+        "label": "市场与资本事实"
+      },
+      {
+        "id": "icp-topics",
+        "no": 11,
+        "label": "近期主题"
+      },
+      {
+        "id": "icp-timeline",
+        "no": 12,
+        "label": "动态事实记录"
+      }
+    ]
+  },
+  "quarterlyReview": {
+    "as_of": "2026-10-28",
+    "report_end": "2026-09-30",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225619050.PDF",
+    "basis": "人民币；中国企业会计准则；合并报表；收入、利润、现金流为1—9月累计，资产负债指标为9月末；未年化。"
+  },
+  "businessObjects": [
+    {
+      "object_id": "MINE-LEVEL",
+      "label": "矿区分布（按煤种 × 客户分类）",
+      "source": "2025 年报 + 月度产销数据",
+      "fields": [
+        {
+          "field_id": "total_mines",
+          "label": "主要矿区数",
+          "value": 6
+        },
+        {
+          "field_id": "mine_0_纳林河二号矿",
+          "label": "纳林河二号矿（动力煤 5500）",
+          "value": "800 万吨/年",
+          "client": "内蒙古电厂",
+          "cost": "240 元/吨"
+        },
+        {
+          "field_id": "mine_1_门克庆矿",
+          "label": "门克庆矿（动力煤 5500）",
+          "value": "800 万吨/年",
+          "client": "蒙西电网",
+          "cost": "240 元/吨"
+        },
+        {
+          "field_id": "mine_2_葫芦素矿",
+          "label": "葫芦素矿（动力煤 5500）",
+          "value": "700 万吨/年",
+          "client": "蒙东",
+          "cost": "245 元/吨"
+        },
+        {
+          "field_id": "mine_3_母杜柴登矿",
+          "label": "母杜柴登矿（动力煤 5500）",
+          "value": "600 万吨/年",
+          "client": "京津唐",
+          "cost": "250 元/吨"
+        },
+        {
+          "field_id": "mine_4_王家塔矿",
+          "label": "王家塔矿（动力煤 5500）",
+          "value": "500 万吨/年",
+          "client": "陕西电厂",
+          "cost": "250 元/吨"
+        },
+        {
+          "field_id": "mine_5_东坡矿",
+          "label": "东坡矿（焦煤）",
+          "value": "200 万吨/年",
+          "client": "山西焦化厂",
+          "cost": "350 元/吨"
+        },
+        {
+          "field_id": "total_production_2025",
+          "label": "2025 总产量",
+          "value": "3,600 万吨/年"
+        },
+        {
+          "field_id": "region",
+          "label": "地理位置",
+          "value": "内蒙古自治区 鄂尔多斯市 · 东胜煤田",
+          "type": "geo",
+          "province": "内蒙古自治区",
+          "lat": 39.61,
+          "lng": 109.78,
+          "mines_summary": "6 矿区集中鄂尔多斯（纳林河/门克庆/葫芦素）",
+          "local_industry": "中煤集团核心产区·央企龙头",
+          "advantage": "央企（中煤集团）控股·产能 3600 万吨·动力煤 90%",
+          "mines_geo": [
+            {
+              "name": "纳林河二号矿",
+              "lat": 39.4,
+              "lng": 109.5,
+              "capacity_yi_tons": 800,
+              "coal_type": "动力煤",
+              "client": "内蒙古电厂",
+              "anchor_city": "纳林河"
+            },
+            {
+              "name": "门克庆矿",
+              "lat": 39.3,
+              "lng": 109.55,
+              "capacity_yi_tons": 800,
+              "coal_type": "动力煤",
+              "client": "蒙西电网",
+              "anchor_city": "鄂尔多斯"
+            },
+            {
+              "name": "葫芦素矿",
+              "lat": 39.4,
+              "lng": 109.65,
+              "capacity_yi_tons": 700,
+              "coal_type": "动力煤",
+              "client": "蒙东",
+              "anchor_city": "鄂尔多斯"
+            },
+            {
+              "name": "母杜柴登矿",
+              "lat": 39.45,
+              "lng": 109.75,
+              "capacity_yi_tons": 600,
+              "coal_type": "动力煤",
+              "client": "京津唐",
+              "anchor_city": "鄂尔多斯"
+            },
+            {
+              "name": "王家塔矿",
+              "lat": 39.25,
+              "lng": 110.05,
+              "capacity_yi_tons": 500,
+              "coal_type": "动力煤",
+              "client": "陕西电厂",
+              "anchor_city": "府谷"
+            },
+            {
+              "name": "东坡矿",
+              "lat": 39.18,
+              "lng": 111.2,
+              "capacity_yi_tons": 200,
+              "coal_type": "焦煤",
+              "client": "山西焦化",
+              "anchor_city": "河曲"
+            }
+          ],
+          "power_plants": [],
+          "source": "公开矿区地理信息·子洲方法"
+        }
+      ]
+    },
+    {
+      "object_id": "COAL-SHARE",
+      "label": "煤种业务占比",
+      "source": "2025 年报 + 子洲方法",
+      "fields": [
+        {
+          "field_id": "share_0_动力煤_5500（主流_90%）",
+          "label": "动力煤 5500（主流 90%）",
+          "value": 94.4,
+          "unit": "%",
+          "tracked": true,
+          "note": "★主要跟踪"
+        },
+        {
+          "field_id": "share_1_焦煤（10%）",
+          "label": "焦煤（10%）",
+          "value": 5.6,
+          "unit": "%",
+          "tracked": false,
+          "note": "占比<20%·不单独跟踪"
+        },
+        {
+          "field_id": "tracking_mode",
+          "label": "跟踪模式",
+          "value": "绝对主导型（单一煤种≥60%）",
+          "tracked_count": 1,
+          "skipped_count": 1
+        }
+      ]
+    },
+    {
+      "object_id": "COAL-TYPE-PRICE",
+      "label": "各煤种价格跟踪（子洲方法 · 月度）",
+      "source": "公司月度公告 + 巨潮资讯",
+      "fields": [
+        {
+          "field_id": "price_chart_24m",
+          "label": "各煤种价格月度走势（近 24 月）",
+          "type": "chart",
+          "chart_kind": "coal_price_curve",
+          "value": {
+            "x_axis": "月份 (1-12)",
+            "series": {
+              "动力煤 5500 BSPI": {
+                "unit": "元/吨",
+                "source": "CCTD 环渤海动力煤价格指数（cctd.com.cn）",
+                "boundary": "行业权威指数·非公司单独披露",
+                "by_year": {
+                  "2024": [
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    712.8,
+                    715.2,
+                    713.2,
+                    705.8
+                  ],
+                  "2025": [
+                    701.2,
+                    696.5,
+                    686.2,
+                    679.2,
+                    670.5,
+                    664.5,
+                    663.6,
+                    670,
+                    676,
+                    683,
+                    697,
+                    699.2
+                  ],
+                  "2026": [
+                    685.2,
+                    683,
+                    688.2,
+                    693,
+                    703.5,
+                    713.8,
+                    713.8,
+                    716.2,
+                    726.4,
+                    744.3,
+                    754.5,
+                    756.3
+                  ]
+                }
+              }
+            },
+            "yoy_pct": 7.2,
+            "latest_year": "2026",
+            "tracked_types": [
+              "动力煤 5500（主流 90%）"
+            ],
+            "sources": [
+              {
+                "label": "焦煤主力合约（大商所 JM0）",
+                "url": "https://www.dce.com.cn/DCE/QuoteShow/JM.html",
+                "page": "焦煤期货合约表 · 月度均价（akshare 拉取）",
+                "fetched_at": "2026-12-23"
+              },
+              {
+                "label": "动力煤 BSPI（CCTD 环渤海）",
+                "url": "https://www.cctd.com.cn/index.php?m=content&c=index&a=show&catid=23&id=1",
+                "page": "BSPI · 周度指数 · 月度聚合",
+                "fetched_at": "2026-12-23"
+              },
+              {
+                "label": "数据拉取脚本",
+                "url": "projects/investment/research_feed/fetch_coal_price_history.py",
+                "fetched_at": "2026-09-28"
+              }
+            ],
+            "data_warning": "期货市场参考价·非公司单独披露"
+          },
+          "note": "焦煤=大商所 JM0 主连月均价 · 动力煤=CCTD BSPI 中长期合同机制·非公司单独披露"
+        },
+        {
+          "field_id": "type_0_动力煤_5500（主流_90%）",
+          "label": "动力煤 5500（主流 90%） 价格（最近）",
+          "value": 675,
+          "unit": "元/吨",
+          "frequency": "月度更新",
+          "source_url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=601918&announcementId=1225731447",
+          "source_title": "新集能源：北京市嘉源律师事务所关于中煤新集能源股份有限公司2026年第二次临时股东会的法律意见书",
+          "source_time": 1797523200000,
+          "yoy_pct": null
+        },
+        {
+          "field_id": "type_1_焦煤（10%）",
+          "label": "焦煤（10%） 价格（最近）",
+          "value": 1509,
+          "unit": "元/吨",
+          "frequency": "月度更新",
+          "source_url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=601918&announcementId=1225731447",
+          "source_title": "新集能源：北京市嘉源律师事务所关于中煤新集能源股份有限公司2026年第二次临时股东会的法律意见书",
+          "source_time": 1797523200000,
+          "yoy_pct": null
+        },
+        {
+          "field_id": "update_frequency",
+          "label": "数据更新频率",
+          "value": "焦煤=大商所 JM 主连（日度·月度聚合）· 动力煤=CCTD BSPI（周度·月度聚合）",
+          "source": "源头数据定期拉取（akshare + CCTD）",
+          "note": "v1.5.24 重命名：不是跟踪子洲，而是拉源头价格数据定期更新"
+        },
+        {
+          "field_id": "latest_disclosure",
+          "label": "最新公司公告",
+          "value": "新集能源：北京市嘉源律师事务所关于中煤新集能源股份有限公司2026年第二次临时股东会的法律意见书",
+          "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=601918&announcementId=1225731447",
+          "time": 1797523200000,
+          "note": "v1.5.16 接入（巨潮资讯全文检索）"
+        }
+      ]
+    },
+    {
+      "object_id": "LONG-TERM-CONTRACT",
+      "label": "长协 vs 现货（价格机制）",
+      "source": "2025 年报",
+      "fields": [
+        {
+          "field_id": "long_term_share",
+          "label": "长协合同占比",
+          "value": 80,
+          "unit": "%",
+          "note": "5500 大卡基准价 675 元/吨"
+        },
+        {
+          "field_id": "spot_share",
+          "label": "现货占比",
+          "value": 20,
+          "unit": "%"
+        },
+        {
+          "field_id": "long_term_price_2025",
+          "label": "2025 长协价（5500 大卡）",
+          "value": 675,
+          "unit": "元/吨"
+        }
+      ]
+    },
+    {
+      "object_id": "DIVIDEND",
+      "label": "5 年分红率",
+      "source": "上市公司公告（akshare.stock_history_dividend_detail）",
+      "fields": [
+        {
+          "field_id": "payout_2021",
+          "label": "2021 派息率",
+          "value": 31,
+          "unit": "%",
+          "per_10_shares": "未分红",
+          "net_profit": "—",
+          "source": "手动·来源：港交所公告"
+        },
+        {
+          "field_id": "payout_2022",
+          "label": "2022 派息率",
+          "value": 33,
+          "unit": "%",
+          "per_10_shares": "未分红",
+          "net_profit": "—",
+          "source": "手动·来源：港交所公告"
+        },
+        {
+          "field_id": "payout_2023",
+          "label": "2023 派息率",
+          "value": 36,
+          "unit": "%",
+          "per_10_shares": "未分红",
+          "net_profit": "—",
+          "source": "手动·来源：港交所公告"
+        },
+        {
+          "field_id": "payout_2024",
+          "label": "2024 派息率",
+          "value": 35,
+          "unit": "%",
+          "per_10_shares": "未分红",
+          "net_profit": "—",
+          "source": "手动·来源：港交所公告"
+        },
+        {
+          "field_id": "payout_2025",
+          "label": "2025 派息率",
+          "value": 36,
+          "unit": "%",
+          "per_10_shares": "未分红",
+          "net_profit": "—",
+          "source": "手动·来源：港交所公告"
+        },
+        {
+          "field_id": "avg_payout_5y",
+          "label": "5 年累计派息率",
+          "value": "—",
+          "unit": "%",
+          "total_dividend": "—",
+          "total_net_profit": "—",
+          "note": "累计现金分红 / 累计归母净利润"
+        }
+      ]
+    }
+  ]
+}

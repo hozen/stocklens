@@ -1,0 +1,3902 @@
+{
+  "security": {
+    "id": "00941.HK",
+    "name": "中国移动HK",
+    "ticker": "00941.HK"
+  },
+  "demo": false,
+  "mode": "first_visit",
+  "window": {
+    "label": "近 30 天研究动态",
+    "currentStart": "2026-08-20T08:30:00+00:00",
+    "currentEnd": "2026-09-19T08:30:00+00:00",
+    "lastViewedAt": null
+  },
+  "summary": {
+    "primaryEventCount": 128,
+    "dataChangeCount": 0,
+    "latestUpdatedAt": "2026-12-23T09:17:36.869795+00:00"
+  },
+  "headerText": "近 30 天研究动态：128 个独立事件 · 0 项数据更新",
+  "latestUpdatedText": "2026-12-23 17:17",
+  "materialSummaries": [
+    {
+      "text": "公司披露投资者活动 / 业绩说明会材料（2026-12-04）。",
+      "eventId": "em:AN202612041832389150",
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/00941/AN202612041832389150.html"
+    },
+    {
+      "text": "公司披露董事会 / 股东大会相关治理文件。",
+      "eventId": "emnews:202612223961375184",
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961375184.html"
+    }
+  ],
+  "snapshot": {
+    "available": true,
+    "maxFields": 8,
+    "financial": [],
+    "market": [],
+    "actions": [
+      {
+        "fieldId": "dividend",
+        "label": "最近现金分红",
+        "value": "A股年内分红总额超2.5万亿元，30家公司分红超百亿元，连续分红成常态",
+        "period": null,
+        "asOf": "2026-12-17",
+        "source": "公司公告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      }
+    ],
+    "fields": [
+      {
+        "fieldId": "dividend",
+        "label": "最近现金分红",
+        "value": "A股年内分红总额超2.5万亿元，30家公司分红超百亿元，连续分红成常态",
+        "period": null,
+        "asOf": "2026-12-17",
+        "source": "公司公告",
+        "sourceKind": "company_disclosure",
+        "freshness": "fresh",
+        "basis": null
+      }
+    ]
+  },
+  "supportingMaterials": [
+    {
+      "id": "filing",
+      "label": "公司原始披露",
+      "count": 16,
+      "moreCount": 13,
+      "items": [
+        {
+          "eventId": "em:AN202612211832956344",
+          "date": "12-21",
+          "title": "公告 - 公司人员",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/00941/AN202612211832956344.html"
+        },
+        {
+          "eventId": "em:AN202612211832951199",
+          "date": "12-21",
+          "title": "董事名单与其角色和职能",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/00941/AN202612211832951199.html"
+        },
+        {
+          "eventId": "em:AN202612211832951187",
+          "date": "12-21",
+          "title": "委任执行董事",
+          "sourceUrl": "https://data.eastmoney.com/notices/detail/00941/AN202612211832951187.html"
+        }
+      ]
+    },
+    {
+      "id": "financial",
+      "label": "定期报告",
+      "count": 4,
+      "moreCount": 1,
+      "items": [
+        {
+          "eventId": "local:中国移动HK_00941_2024年报.pdf",
+          "date": "10-20",
+          "title": "年度报告披露",
+          "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0320/2025032001406_c.pdf"
+        },
+        {
+          "eventId": "local:中国移动HK_00941_2025年报_v2.pdf",
+          "date": "09-30",
+          "title": "年度报告披露",
+          "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0326/2026032600469_c.pdf"
+        },
+        {
+          "eventId": "local:中国移动HK_00941_2025年报.pdf",
+          "date": "09-30",
+          "title": "年度报告披露",
+          "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0423/2026042300753_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "label": "相关报道",
+      "count": 97,
+      "moreCount": 94,
+      "items": [
+        {
+          "eventId": "emnews:202612233961766560",
+          "date": "12-23",
+          "title": "绿电怎么配绿算、新能源怎么稳电网？这个应用场景有新解",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612233961766560.html"
+        },
+        {
+          "eventId": "emnews:202612223961588648",
+          "date": "12-23",
+          "title": "我国将加快推进新一代通信网建设",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612223961588648.html"
+        },
+        {
+          "eventId": "emnews:202612223961540710",
+          "date": "12-23",
+          "title": "减法里的治理增量",
+          "sourceUrl": "https://finance.eastmoney.com/a/202612223961540710.html"
+        }
+      ]
+    },
+    {
+      "id": "echo",
+      "label": "ABC 材料",
+      "count": 6,
+      "moreCount": 3,
+      "items": [
+        {
+          "eventId": "local:中国移动A_月报_2026年10月.pdf",
+          "date": "11-02",
+          "title": "中国移动HK 2026年10月跟踪月报",
+          "sourceUrl": "中国移动A_月报_2026年10月.pdf"
+        },
+        {
+          "eventId": "local:中国移动HK_月报_2026年10月.pdf",
+          "date": "11-02",
+          "title": "中国移动HK 2026年10月跟踪月报",
+          "sourceUrl": "中国移动HK_月报_2026年10月.pdf"
+        },
+        {
+          "eventId": "local:中国移动A_月报_2026年9月.pdf",
+          "date": "10-12",
+          "title": "中国移动HK 2026年9月跟踪月报",
+          "sourceUrl": "中国移动A_月报_2026年9月.pdf"
+        }
+      ]
+    }
+  ],
+  "supportingTotal": 123,
+  "excludedMarketTrading": [
+    "emnews:202612103952409316",
+    "emnews:202612093951104874"
+  ],
+  "dataUpdates": [],
+  "dataUpdatesHidden": 0,
+  "hotTopics": [
+    {
+      "id": "operations",
+      "name": "经营进展",
+      "eventCount": 15,
+      "sourceCount": 1,
+      "rangeStart": "2026-12-17",
+      "rangeEnd": "2026-12-22",
+      "status": null,
+      "detail": "15 事件 · 1 来源 · 12-17 ~ 12-22"
+    },
+    {
+      "id": "regulation_litigation",
+      "name": "监管与诉讼",
+      "eventCount": 10,
+      "sourceCount": 2,
+      "rangeStart": "2026-11-20",
+      "rangeEnd": "2026-12-21",
+      "status": null,
+      "detail": "10 事件 · 2 来源 · 11-20 ~ 12-21"
+    },
+    {
+      "id": "governance",
+      "name": "公司治理",
+      "eventCount": 10,
+      "sourceCount": 2,
+      "rangeStart": "2026-11-20",
+      "rangeEnd": "2026-12-22",
+      "status": null,
+      "detail": "10 事件 · 2 来源 · 11-20 ~ 12-22"
+    }
+  ],
+  "sourceFilters": [
+    {
+      "id": "all",
+      "name": "全部",
+      "count": 128
+    },
+    {
+      "id": "filing",
+      "name": "公司公告",
+      "count": 15
+    },
+    {
+      "id": "financial",
+      "name": "财报",
+      "count": 4
+    },
+    {
+      "id": "news",
+      "name": "新闻",
+      "count": 103
+    },
+    {
+      "id": "echo",
+      "name": "ABC",
+      "count": 6
+    }
+  ],
+  "timeline": [
+    {
+      "eventId": "emnews:202612233961766560",
+      "clusterId": "emnews:202612233961766560",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "绿电怎么配绿算、新能源怎么稳电网？这个应用场景有新解",
+      "originalTitle": "绿电怎么配绿算、新能源怎么稳电网？这个应用场景有新解",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T07:45:36+00:00",
+      "availableAt": "2026-12-23T09:17:36.867814+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.867814+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612233961766560.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612233961656752",
+      "clusterId": "emnews:202612233961656752",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "利好！超5000亿元投资机遇，来了！",
+      "originalTitle": "利好！超5000亿元投资机遇，来了！",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-23T06:16:53+00:00",
+      "availableAt": "2026-12-23T09:17:36.867836+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.867836+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612233961656752.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961588648",
+      "clusterId": "emnews:202612223961588648",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "我国将加快推进新一代通信网建设",
+      "originalTitle": "我国将加快推进新一代通信网建设",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T22:51:30+00:00",
+      "availableAt": "2026-12-23T09:17:36.867860+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.867860+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961588648.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961540710",
+      "clusterId": "emnews:202612223961540710",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "减法里的治理增量",
+      "originalTitle": "设施减47%：减法里的治理增量",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T21:50:30+00:00",
+      "availableAt": "2026-12-23T09:17:36.867884+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.867884+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961540710.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961576342",
+      "clusterId": "emnews:202612223961576342",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "2027中国信通院深度观察报告会在京举办 发布2027深度观察十大趋势",
+      "originalTitle": "2027中国信通院深度观察报告会在京举办 发布2027深度观察十大趋势",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T21:25:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.867909+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.867909+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961576342.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961462968",
+      "clusterId": "emnews:202612223961462968",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "毕向辉履新职",
+      "originalTitle": "中央组织部决定：毕向辉履新职",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T20:30:55+00:00",
+      "availableAt": "2026-12-23T09:17:36.868005+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868005+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961462968.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961560539",
+      "clusterId": "emnews:202612223961560539",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "明年算力网与新一代通信网怎么建？中国信通院给出这些研判",
+      "originalTitle": "明年算力网与新一代通信网怎么建？中国信通院给出这些研判",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T20:28:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.868037+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868037+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961560539.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961444376",
+      "clusterId": "emnews:202612223961444376",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "毕向辉任中国移动总会计师、党组成员",
+      "originalTitle": "毕向辉任中国移动总会计师、党组成员",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T20:14:20+00:00",
+      "availableAt": "2026-12-23T09:17:36.868053+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868053+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961444376.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961588589",
+      "clusterId": "emnews:202612223961588589",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "一张“网” 如何让算力从“建好”到“用好”",
+      "originalTitle": "一张“网” 如何让算力从“建好”到“用好”",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T19:02:42+00:00",
+      "availableAt": "2026-12-23T09:17:36.868066+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868066+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961588589.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961375184",
+      "clusterId": "emnews:202612223961375184",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中国石油集团董事长戴厚良会见中国移动通信集团董事长陈忠岳",
+      "originalTitle": "中国石油集团董事长戴厚良会见中国移动通信集团董事长陈忠岳",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T18:48:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.868080+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868080+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961375184.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612223961311057",
+      "clusterId": "emnews:202612223961311057",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "通信行业今日净流出资金126.87亿元，新易盛等18股净流出资金超亿元",
+      "originalTitle": "通信行业今日净流出资金126.87亿元，新易盛等18股净流出资金超亿元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-23",
+      "publishedAt": "2026-12-22T17:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.868093+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868093+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961311057.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961241214",
+      "clusterId": "emnews:202612223961241214",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "高盛研判三大运营商明年重心：优先加码AI投资 拓展应用释放增长空间",
+      "originalTitle": "高盛研判三大运营商明年重心：优先加码AI投资 拓展应用释放增长空间",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-22T15:56:32+00:00",
+      "availableAt": "2026-12-23T09:17:36.868110+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868110+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961241214.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223961128773",
+      "clusterId": "emnews:202612223961128773",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "6G技术试验走向真实生产车间 业内：2029年底或有商用手机问世",
+      "originalTitle": "6G技术试验走向真实生产车间 业内：2029年底或有商用手机问世",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-22T10:51:59+00:00",
+      "availableAt": "2026-12-23T09:17:36.868122+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868122+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223961128773.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223960631297",
+      "clusterId": "emnews:202612223960631297",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "马斯克送股到账，920万儿童账户获SpaceX股票；Anthropic入指首日重挫；佰维存储被科创50ETF华夏举牌",
+      "originalTitle": "【早报】马斯克送股到账，920万儿童账户获SpaceX股票；Anthropic入指首日重挫；佰维存储被科创50ETF华夏举牌",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-22T07:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.868135+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868135+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223960631297.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223960617985",
+      "clusterId": "emnews:202612223960617985",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中国智造加快进入中东市场（国际视点）",
+      "originalTitle": "中国智造加快进入中东市场（国际视点）",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-22T06:07:28+00:00",
+      "availableAt": "2026-12-23T09:17:36.868148+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868148+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223960617985.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612223960592184",
+      "clusterId": "emnews:202612223960592184",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "大华股份子公司中标中国移动算力大单",
+      "originalTitle": "大华股份子公司中标中国移动算力大单",
+      "summary": "公司披露经营进展相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-22T01:49:18+00:00",
+      "availableAt": "2026-12-23T09:17:36.868159+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868159+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612223960592184.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "operations"
+      ],
+      "topics": [
+        {
+          "id": "operations",
+          "name": "经营进展"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612213960571432",
+      "clusterId": "emnews:202612213960571432",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "近37亿元！大华股份子公司中标中国移动采购项目",
+      "originalTitle": "近37亿元！大华股份子公司中标中国移动采购项目",
+      "summary": "公司披露经营进展相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T23:23:09+00:00",
+      "availableAt": "2026-12-23T09:17:36.868173+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868173+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213960571432.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "operations"
+      ],
+      "topics": [
+        {
+          "id": "operations",
+          "name": "经营进展"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612213960562618",
+      "clusterId": "emnews:202612213960562618",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "子公司约36.94亿元中标中国移动人工智能超节点设备集采项目",
+      "originalTitle": "大华股份：子公司约36.94亿元中标中国移动人工智能超节点设备集采项目",
+      "summary": "公司披露经营进展相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T23:03:42+00:00",
+      "availableAt": "2026-12-23T09:17:36.868196+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868196+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213960562618.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "operations"
+      ],
+      "topics": [
+        {
+          "id": "operations",
+          "name": "经营进展"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612213960543959",
+      "clusterId": "emnews:202612213960543959",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "36.94亿元 大华股份子公司中标AI超节点集采项目",
+      "originalTitle": "36.94亿元 大华股份子公司中标AI超节点集采项目",
+      "summary": "公司披露经营进展相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T22:30:56+00:00",
+      "availableAt": "2026-12-23T09:17:36.868209+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868209+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213960543959.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "operations"
+      ],
+      "topics": [
+        {
+          "id": "operations",
+          "name": "经营进展"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612213960511084",
+      "clusterId": "emnews:202612213960511084",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "大华股份子公司中标中国移动超节点设备采购项目，中标金额约36.94亿元",
+      "originalTitle": "大华股份子公司中标中国移动超节点设备采购项目，中标金额约36.94亿元",
+      "summary": "公司披露经营进展相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T21:38:06+00:00",
+      "availableAt": "2026-12-23T09:17:36.868222+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868222+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213960511084.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "operations"
+      ],
+      "topics": [
+        {
+          "id": "operations",
+          "name": "经营进展"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612213960448028",
+      "clusterId": "emnews:202612213960448028",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "金额近37亿元！002236，子公司中标中国移动算力大单",
+      "originalTitle": "金额近37亿元！002236，子公司中标中国移动算力大单",
+      "summary": "公司披露经营进展相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T20:46:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.868235+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868235+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213960448028.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "operations"
+      ],
+      "topics": [
+        {
+          "id": "operations",
+          "name": "经营进展"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612213960413246",
+      "clusterId": "emnews:202612213960413246",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "子公司中标中国移动36.94亿元集采项目",
+      "originalTitle": "大华股份：子公司中标中国移动36.94亿元集采项目",
+      "summary": "公司披露经营进展相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T20:05:35+00:00",
+      "availableAt": "2026-12-23T09:17:36.868247+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868247+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213960413246.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "operations"
+      ],
+      "topics": [
+        {
+          "id": "operations",
+          "name": "经营进展"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612213960397276",
+      "clusterId": "emnews:202612213960397276",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "子公司中标36.94亿元中国移动人工智能超节点设备采购项目",
+      "originalTitle": "大华股份：子公司中标36.94亿元中国移动人工智能超节点设备采购项目",
+      "summary": "公司披露经营进展相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T19:47:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.868259+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868259+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213960397276.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "operations"
+      ],
+      "topics": [
+        {
+          "id": "operations",
+          "name": "经营进展"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612213960395569",
+      "clusterId": "emnews:202612213960395569",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "子公司中标中国移动人工智能超节点设备集采项目",
+      "originalTitle": "大华股份：子公司中标中国移动人工智能超节点设备集采项目",
+      "summary": "公司披露经营进展相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T19:42:38+00:00",
+      "availableAt": "2026-12-23T09:17:36.868270+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868270+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213960395569.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "operations"
+      ],
+      "topics": [
+        {
+          "id": "operations",
+          "name": "经营进展"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612213960330525",
+      "clusterId": "emnews:202612213960330525",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "牟相军获任中国移动执行董事 自愿放弃年度董事袍金",
+      "originalTitle": "牟相军获任中国移动执行董事 自愿放弃年度董事袍金",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T18:49:38+00:00",
+      "availableAt": "2026-12-23T09:17:36.868282+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868282+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213960330525.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612213960323654",
+      "clusterId": "emnews:202612213960323654",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "牟相军已获委任为公司执行董事",
+      "originalTitle": "中国移动：牟相军已获委任为公司执行董事",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T18:31:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.868294+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868294+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213960323654.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612213960323972",
+      "clusterId": "emnews:202612213960323972",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "委任牟相军为公司执行董事",
+      "originalTitle": "中国移动：委任牟相军为公司执行董事",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-22",
+      "publishedAt": "2026-12-21T18:26:23+00:00",
+      "availableAt": "2026-12-23T09:17:36.868305+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868305+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213960323972.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612213960161486",
+      "clusterId": "emnews:202612213960161486",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "连续两批入围中标中国移动AI超节点集采 合计约88亿元",
+      "originalTitle": "华鲲振宇：连续两批入围中标中国移动AI超节点集采 合计约88亿元",
+      "summary": "公司披露经营进展相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-21",
+      "publishedAt": "2026-12-21T14:35:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.868318+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868318+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213960161486.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "operations"
+      ],
+      "topics": [
+        {
+          "id": "operations",
+          "name": "经营进展"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612213960111873",
+      "clusterId": "emnews:202612213960111873",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中国移动率先开展6G工业场景技术试验",
+      "originalTitle": "中国移动率先开展6G工业场景技术试验",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-21",
+      "publishedAt": "2026-12-21T11:40:51+00:00",
+      "availableAt": "2026-12-23T09:17:36.868344+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868344+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213960111873.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213960070949",
+      "clusterId": "emnews:202612213960070949",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "全线飙涨！AI安全赛道大爆发 发生了什么？",
+      "originalTitle": "全线飙涨！AI安全赛道大爆发 发生了什么？",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-21",
+      "publishedAt": "2026-12-21T10:56:06+00:00",
+      "availableAt": "2026-12-23T09:17:36.868365+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868365+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213960070949.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213960060878",
+      "clusterId": "emnews:202612213960060878",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "烽火通信旗下长江计算中标中国移动新一代人工智能超节点设备集采项目 中标金额超31亿元",
+      "originalTitle": "烽火通信旗下长江计算中标中国移动新一代人工智能超节点设备集采项目 中标金额超31亿元",
+      "summary": "公司披露经营进展相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-21",
+      "publishedAt": "2026-12-21T10:27:39+00:00",
+      "availableAt": "2026-12-23T09:17:36.868395+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868395+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213960060878.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "operations"
+      ],
+      "topics": [
+        {
+          "id": "operations",
+          "name": "经营进展"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612213960045970",
+      "clusterId": "emnews:202612213960045970",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "国产数据库求解AI新命题",
+      "originalTitle": "国产数据库求解AI新命题",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-21",
+      "publishedAt": "2026-12-21T10:15:16+00:00",
+      "availableAt": "2026-12-23T09:17:36.868410+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868410+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213960045970.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213960039162",
+      "clusterId": "emnews:202612213960039162",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "烽火通信旗下长江计算中标中国移动新一代人工智能超节点设备集采项目 中标金额约31.78亿元",
+      "originalTitle": "烽火通信旗下长江计算中标中国移动新一代人工智能超节点设备集采项目 中标金额约31.78亿元",
+      "summary": "公司披露经营进展相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-21",
+      "publishedAt": "2026-12-21T10:07:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.868423+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868423+00:00",
+      "lateIngest": false,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213960039162.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "operations"
+      ],
+      "topics": [
+        {
+          "id": "operations",
+          "name": "经营进展"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612213959968492",
+      "clusterId": "emnews:202612213959968492",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "6G工业场景技术试验启动 全国6G“一盘棋”发展加快推进",
+      "originalTitle": "6G工业场景技术试验启动 全国6G“一盘棋”发展加快推进",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-21",
+      "publishedAt": "2026-12-21T07:54:20+00:00",
+      "availableAt": "2026-12-23T09:17:36.868435+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868435+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213959968492.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213959963922",
+      "clusterId": "emnews:202612213959963922",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "6G工业场景技术试验启动",
+      "originalTitle": "6G工业场景技术试验启动",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-21",
+      "publishedAt": "2026-12-21T07:35:48+00:00",
+      "availableAt": "2026-12-23T09:17:36.868447+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868447+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213959963922.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213959981077",
+      "clusterId": "emnews:202612213959981077",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "股价仅剩0.88元，控股股东拟大手笔增持",
+      "originalTitle": "股价仅剩0.88元，控股股东拟大手笔增持",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-21",
+      "publishedAt": "2026-12-21T06:56:47+00:00",
+      "availableAt": "2026-12-23T09:17:36.868459+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868459+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213959981077.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612213959942641",
+      "clusterId": "emnews:202612213959942641",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "90天！动用一切手段；黑龙江提级调查宰销濒死病猪问题；国家文物局原副局长胡冰被查；苹果Siri团队正研发新一代AI智能体丨每经早参",
+      "originalTitle": "以色列：90天！动用一切手段；黑龙江提级调查宰销濒死病猪问题；国家文物局原副局长胡冰被查；苹果Siri团队正研发新一代AI智能体丨每经早参",
+      "summary": "公司披露监管或诉讼相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-21",
+      "publishedAt": "2026-12-21T05:55:13+00:00",
+      "availableAt": "2026-12-23T09:17:36.868491+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868491+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612213959942641.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "regulation_litigation"
+      ],
+      "topics": [
+        {
+          "id": "regulation_litigation",
+          "name": "监管与诉讼"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202612211832956344",
+      "clusterId": "em:AN202612211832956344",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "公告 - 公司人员",
+      "originalTitle": "[更換董事或重要行政職能或職責的變更] 公告 - 公司人员",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-21",
+      "publishedAt": "2026-12-21T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.869562+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.869562+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/00941/AN202612211832956344.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202612211832951199",
+      "clusterId": "em:AN202612211832951199",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "董事名单与其角色和职能",
+      "originalTitle": "[董事名單和他們的地位和作用] 董事名单与其角色和职能",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-21",
+      "publishedAt": "2026-12-21T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.869585+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.869585+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/00941/AN202612211832951199.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202612211832951187",
+      "clusterId": "em:AN202612211832951187",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "委任执行董事",
+      "originalTitle": "[更換董事或重要行政職能或職責的變更] 委任执行董事",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-21",
+      "publishedAt": "2026-12-21T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.869598+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.869598+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/00941/AN202612211832951187.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612203959875774",
+      "clusterId": "emnews:202612203959875774",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "6G工业场景技术试验在湖北武汉启动",
+      "originalTitle": "6G工业场景技术试验在湖北武汉启动",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-21",
+      "publishedAt": "2026-12-20T18:49:44+00:00",
+      "availableAt": "2026-12-23T09:17:36.868505+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868505+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612203959875774.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612203959872637",
+      "clusterId": "emnews:202612203959872637",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "“国家队”150亿长钱出资中网投基金，已投出宇树等37个IPO",
+      "originalTitle": "“国家队”150亿长钱出资中网投基金，已投出宇树等37个IPO",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-21",
+      "publishedAt": "2026-12-20T18:24:35+00:00",
+      "availableAt": "2026-12-23T09:17:36.868517+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868517+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://bank.eastmoney.com/a/202612203959872637.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612203959834578",
+      "clusterId": "emnews:202612203959834578",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "2030年建成，能“上天入海”！新一代通信网，会给你的生活带来哪些改变？",
+      "originalTitle": "2030年建成，能“上天入海”！新一代通信网，会给你的生活带来哪些改变？",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-20",
+      "publishedAt": "2026-12-20T14:40:39+00:00",
+      "availableAt": "2026-12-23T09:17:36.868529+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868529+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612203959834578.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612193959782014",
+      "clusterId": "emnews:202612193959782014",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "首个物流行业大数据平台“物流有数”发布",
+      "originalTitle": "首个物流行业大数据平台“物流有数”发布",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-20",
+      "publishedAt": "2026-12-19T21:15:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.868548+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868548+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612193959782014.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612193959512810",
+      "clusterId": "emnews:202612193959512810",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "首艘、首次、首台！本周多领域硬核成果上新",
+      "originalTitle": "首艘、首次、首台！本周多领域硬核成果上新",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-19",
+      "publishedAt": "2026-12-19T07:04:15+00:00",
+      "availableAt": "2026-12-23T09:17:36.868570+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868570+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612193959512810.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612183959384865",
+      "clusterId": "emnews:202612183959384865",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "以场景开放激发民营经济活力",
+      "originalTitle": "以场景开放激发民营经济活力",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-19",
+      "publishedAt": "2026-12-18T17:45:26+00:00",
+      "availableAt": "2026-12-23T09:17:36.868596+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868596+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612183959384865.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612183959047340",
+      "clusterId": "emnews:202612183959047340",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "国家发改委一场对接会背后的信号",
+      "originalTitle": "国家发改委一场对接会背后的信号",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-19",
+      "publishedAt": "2026-12-18T16:30:47+00:00",
+      "availableAt": "2026-12-23T09:17:36.868610+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868610+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612183959047340.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612183958999782",
+      "clusterId": "emnews:202612183958999782",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "机载终端、地面基站、空域监管，射频前端芯片先在哪一环落地",
+      "originalTitle": "低空智联网的三层图景：机载终端、地面基站、空域监管，射频前端芯片先在哪一环落地",
+      "summary": "公司披露监管或诉讼相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-18T15:38:28+00:00",
+      "availableAt": "2026-12-23T09:17:36.868621+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868621+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612183958999782.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "regulation_litigation"
+      ],
+      "topics": [
+        {
+          "id": "regulation_litigation",
+          "name": "监管与诉讼"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612183958815889",
+      "clusterId": "emnews:202612183958815889",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "民营企业大利好！国家发展改革委重磅公布",
+      "originalTitle": "民营企业大利好！国家发展改革委重磅公布",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-18T09:25:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.868633+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868633+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612183958815889.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612173958117363",
+      "clusterId": "emnews:202612173958117363",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "开启超节点采购 中国广电入局智算竞争",
+      "originalTitle": "开启超节点采购 中国广电入局智算竞争",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-18T08:27:07+00:00",
+      "availableAt": "2026-12-23T09:17:36.868655+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868655+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612173958117363.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612183958316994",
+      "clusterId": "emnews:202612183958316994",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "“六张网”引领稳投资“量质并进”",
+      "originalTitle": "“六张网”引领稳投资“量质并进”",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-18T07:19:20+00:00",
+      "availableAt": "2026-12-23T09:17:36.868668+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868668+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612183958316994.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612183958312839",
+      "clusterId": "emnews:202612183958312839",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "在云南看词元“出海”链路",
+      "originalTitle": "在云南看词元“出海”链路",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-18T00:17:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.868681+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868681+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612183958312839.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612181832884629",
+      "clusterId": "em:AN202612181832884629",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "海外监管公告中国移动通信集团财务有限公司签署《金融服务协议之补充协议》并调整关联交易预计金额上限",
+      "originalTitle": "[海外監管公告-企業管治相關事宜] 海外监管公告中国移动通信集团财务有限公司签署《金融服务协议之补充协议》并调整关联交易预计金额上限",
+      "summary": "公司披露监管或诉讼相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-18T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.869611+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.869611+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/00941/AN202612181832884629.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "regulation_litigation"
+      ],
+      "topics": [
+        {
+          "id": "regulation_litigation",
+          "name": "监管与诉讼"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202612181832884633",
+      "clusterId": "em:AN202612181832884633",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "董事会会议决议公告",
+      "originalTitle": "[海外監管公告-企業管治相關事宜] 海外监管公告独立非执行董事关于2026年第八次董事会相关事项的独立意见",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-18T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.869633+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.869633+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/00941/AN202612181832884633.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance",
+        "regulation_litigation"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        },
+        {
+          "id": "regulation_litigation",
+          "name": "监管与诉讼"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612173958241441",
+      "clusterId": "emnews:202612173958241441",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "南向资金今日成交活跃股名单（12月17日）",
+      "originalTitle": "南向资金今日成交活跃股名单（12月17日）",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-18",
+      "publishedAt": "2026-12-17T22:18:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.868694+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868694+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612173958241441.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612173957890163",
+      "clusterId": "emnews:202612173957890163",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中国移动266亿元集采大单开标，7家中标候选人均为华为昇腾整机伙伴！业内：明年是运营商算力投资大年",
+      "originalTitle": "中国移动266亿元集采大单开标，7家中标候选人均为华为昇腾整机伙伴！业内：明年是运营商算力投资大年",
+      "summary": "公司披露经营进展相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-17T15:08:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.868714+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868714+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612173957890163.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "operations"
+      ],
+      "topics": [
+        {
+          "id": "operations",
+          "name": "经营进展"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612173957859859",
+      "clusterId": "emnews:202612173957859859",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "现金分红（分派）实施公告",
+      "originalTitle": "A股年内分红总额超2.5万亿元，30家公司分红超百亿元，连续分红成常态",
+      "summary": "公司披露现金分红相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-17T14:09:58+00:00",
+      "availableAt": "2026-12-23T09:17:36.868728+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868728+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612173957859859.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "buyback_dividend"
+      ],
+      "topics": [
+        {
+          "id": "buyback_dividend",
+          "name": "回购与分红"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612173957500385",
+      "clusterId": "emnews:202612173957500385",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "国产算力替代加速，中国移动266亿元超节点集采开标！中标企业报价、规模等罕见一致，业内：明年更是运营商算力投资的大年",
+      "originalTitle": "国产算力替代加速，中国移动266亿元超节点集采开标！中标企业报价、规模等罕见一致，业内：明年更是运营商算力投资的大年",
+      "summary": "公司披露经营进展相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-17T08:55:41+00:00",
+      "availableAt": "2026-12-23T09:17:36.868741+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868741+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612173957500385.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "operations"
+      ],
+      "topics": [
+        {
+          "id": "operations",
+          "name": "经营进展"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612173957482182",
+      "clusterId": "emnews:202612173957482182",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "国产算力迎来放量窗口期 国芯国模协同深化 订单与盈利兑现成关键",
+      "originalTitle": "国产算力迎来放量窗口期 国芯国模协同深化 订单与盈利兑现成关键",
+      "summary": "公司披露经营进展相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-17T08:38:32+00:00",
+      "availableAt": "2026-12-23T09:17:36.868756+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868756+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612173957482182.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [
+        "operations"
+      ],
+      "topics": [
+        {
+          "id": "operations",
+          "name": "经营进展"
+        }
+      ]
+    },
+    {
+      "eventId": "emnews:202612173957364250",
+      "clusterId": "emnews:202612173957364250",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "国产算力迎来放量窗口期",
+      "originalTitle": "国产算力迎来放量窗口期",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-17T08:02:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.868769+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868769+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612173957364250.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612173957249714",
+      "clusterId": "emnews:202612173957249714",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "新一代全国产超节点发布",
+      "originalTitle": "新一代全国产超节点发布",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-17T07:30:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.868781+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868781+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612173957249714.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612173957254774",
+      "clusterId": "emnews:202612173957254774",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "星座组网加速 陆海协同发射 我国商业航天迎来规模化应用关键期",
+      "originalTitle": "星座组网加速 陆海协同发射 我国商业航天迎来规模化应用关键期",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-17T07:06:07+00:00",
+      "availableAt": "2026-12-23T09:17:36.868793+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868793+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612173957254774.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612163957095690",
+      "clusterId": "emnews:202612163957095690",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "“中国移动03星”成功发射 将开展手机直连卫星等技术验证",
+      "originalTitle": "“中国移动03星”成功发射 将开展手机直连卫星等技术验证",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-16T21:01:46+00:00",
+      "availableAt": "2026-12-23T09:17:36.868807+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868807+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612163957095690.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612163957019716",
+      "clusterId": "emnews:202612163957019716",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中国移动MobileAI Token接入豆包工作",
+      "originalTitle": "中国移动MobileAI Token接入豆包工作",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-16T19:44:48+00:00",
+      "availableAt": "2026-12-23T09:17:36.868832+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868832+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612163957019716.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612163957012183",
+      "clusterId": "emnews:202612163957012183",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "002472，股价创年内新高！利好来袭，算力赛道6只低市盈率股获机构重点盯上",
+      "originalTitle": "002472，股价创年内新高！利好来袭，算力赛道6只低市盈率股获机构重点盯上",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-16T19:32:11+00:00",
+      "availableAt": "2026-12-23T09:17:36.868844+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868844+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612163957012183.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612163956948849",
+      "clusterId": "emnews:202612163956948849",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "通信行业今日净流入资金55.73亿元，中际旭创等9股净流入资金超亿元",
+      "originalTitle": "通信行业今日净流入资金55.73亿元，中际旭创等9股净流入资金超亿元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-17",
+      "publishedAt": "2026-12-16T17:34:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.868857+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868857+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612163956948849.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612163956744390",
+      "clusterId": "emnews:202612163956744390",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "中国移动03星成功发射",
+      "originalTitle": "中国移动03星成功发射",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-16",
+      "publishedAt": "2026-12-16T12:10:52+00:00",
+      "availableAt": "2026-12-23T09:17:36.868869+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868869+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612163956744390.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612163956726712",
+      "clusterId": "emnews:202612163956726712",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "今年南下资金净买入超4500亿港元，沪深港通开通以来累计净买入超5.55万亿港元",
+      "originalTitle": "今年南下资金净买入超4500亿港元，沪深港通开通以来累计净买入超5.55万亿港元",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-16",
+      "publishedAt": "2026-12-16T11:04:29+00:00",
+      "availableAt": "2026-12-23T09:17:36.868881+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868881+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612163956726712.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612163956262483",
+      "clusterId": "emnews:202612163956262483",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "截至9月底，我国智算规模达259万PFLOPS，位居世界第二 聚算成网 随取随用（产经视野·聚焦“六张网”）",
+      "originalTitle": "截至9月底，我国智算规模达259万PFLOPS，位居世界第二 聚算成网 随取随用（产经视野·聚焦“六张网”）",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-16",
+      "publishedAt": "2026-12-16T07:31:29+00:00",
+      "availableAt": "2026-12-23T09:17:36.868893+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868893+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612163956262483.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "emnews:202612163956192124",
+      "clusterId": "emnews:202612163956192124",
+      "isNew": false,
+      "sourceType": "news",
+      "sourceLabel": "新闻",
+      "sourceName": "东方财富·新闻",
+      "title": "测试速率下行超万兆上行近千兆 6G将成AI原生时代基础设施",
+      "originalTitle": "测试速率下行超万兆上行近千兆 6G将成AI原生时代基础设施",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-16",
+      "publishedAt": "2026-12-16T05:05:23+00:00",
+      "availableAt": "2026-12-23T09:17:36.868906+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.868906+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://finance.eastmoney.com/a/202612163956192124.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": false,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612041832384962",
+      "clusterId": "em:AN202612041832384962",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "股份发行人证券变动的月报表2026年11月",
+      "originalTitle": "[月報表] 股份发行人证券变动的月报表2026年11月",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-04",
+      "publishedAt": "2026-12-04T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.869684+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.869684+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/00941/AN202612041832384962.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612041832384978",
+      "clusterId": "em:AN202612041832384978",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "翌日披露报表",
+      "originalTitle": "[其他] 翌日披露报表",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-04",
+      "publishedAt": "2026-12-04T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.869670+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.869670+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/00941/AN202612041832384978.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202612041832389150",
+      "clusterId": "em:AN202612041832389150",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "半年度业绩说明会活动记录",
+      "originalTitle": "[海外監管公告-其他] 海外监管公告 召开2026年第三季度业绩说明会",
+      "summary": "公司披露业绩说明会活动记录。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "12-04",
+      "publishedAt": "2026-12-04T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.869650+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.869650+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/00941/AN202612041832389150.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "financial_results",
+        "regulation_litigation",
+        "management_communication"
+      ],
+      "topics": [
+        {
+          "id": "financial_results",
+          "name": "业绩披露"
+        },
+        {
+          "id": "regulation_litigation",
+          "name": "监管与诉讼"
+        },
+        {
+          "id": "management_communication",
+          "name": "管理层沟通"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202611201831877057",
+      "clusterId": "em:AN202611201831877057",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "会计估计变更",
+      "originalTitle": "[內幕消息] 会计估计变更",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-20",
+      "publishedAt": "2026-11-20T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.869795+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.869795+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/00941/AN202611201831877057.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202611201831877030",
+      "clusterId": "em:AN202611201831877030",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "调整持续关连交易之年度上限及拟进行的持续关连交易",
+      "originalTitle": "[持續關連交易] 调整持续关连交易之年度上限及拟进行的持续关连交易",
+      "summary": "",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-20",
+      "publishedAt": "2026-11-20T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.869783+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.869783+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/00941/AN202611201831877030.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [],
+      "topics": []
+    },
+    {
+      "eventId": "em:AN202611201831905715",
+      "clusterId": "em:AN202611201831905715",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "董事会会议决议公告",
+      "originalTitle": "[海外監管公告-董事會/監事會決議] 海外监管公告2026年第七次董事会决议",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-20",
+      "publishedAt": "2026-11-20T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.869771+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.869771+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/00941/AN202611201831905715.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance",
+        "regulation_litigation"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        },
+        {
+          "id": "regulation_litigation",
+          "name": "监管与诉讼"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202611201831905894",
+      "clusterId": "em:AN202611201831905894",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "董事会会议决议公告",
+      "originalTitle": "[海外監管公告-企業管治相關事宜] 海外监管公告独立非执行董事关于2026年第七次董事会相关事项的独立意见",
+      "summary": "公司披露董事会 / 股东大会相关治理材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-20",
+      "publishedAt": "2026-11-20T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.869758+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.869758+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/00941/AN202611201831905894.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "governance",
+        "regulation_litigation"
+      ],
+      "topics": [
+        {
+          "id": "governance",
+          "name": "公司治理"
+        },
+        {
+          "id": "regulation_litigation",
+          "name": "监管与诉讼"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202611201831905943",
+      "clusterId": "em:AN202611201831905943",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "海外监管公告调整日常关联交易预计金额上限并预计2027年度日常关联交易上限",
+      "originalTitle": "[海外監管公告-企業管治相關事宜] 海外监管公告调整日常关联交易预计金额上限并预计2027年度日常关联交易上限",
+      "summary": "公司披露监管或诉讼相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-20",
+      "publishedAt": "2026-11-20T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.869745+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.869745+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/00941/AN202611201831905943.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "regulation_litigation"
+      ],
+      "topics": [
+        {
+          "id": "regulation_litigation",
+          "name": "监管与诉讼"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202611201831906002",
+      "clusterId": "em:AN202611201831906002",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "海外监管公告会计估计变更",
+      "originalTitle": "[海外監管公告-其他] 海外监管公告会计估计变更",
+      "summary": "公司披露监管或诉讼相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-20",
+      "publishedAt": "2026-11-20T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.869730+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.869730+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/00941/AN202611201831906002.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "regulation_litigation"
+      ],
+      "topics": [
+        {
+          "id": "regulation_litigation",
+          "name": "监管与诉讼"
+        }
+      ]
+    },
+    {
+      "eventId": "em:AN202611201831906084",
+      "clusterId": "em:AN202611201831906084",
+      "isNew": false,
+      "sourceType": "filing",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "title": "海外监管公告关于中国移动有限公司会计估计变更事项的专项报告",
+      "originalTitle": "[海外監管公告-其他] 海外监管公告关于中国移动有限公司会计估计变更事项的专项报告",
+      "summary": "公司披露监管或诉讼相关材料。",
+      "summaryPeriod": "",
+      "body": "",
+      "date": "11-20",
+      "publishedAt": "2026-11-20T00:00:00+00:00",
+      "availableAt": "2026-12-23T09:17:36.869704+00:00",
+      "ingestedAt": "2026-12-23T09:17:36.869704+00:00",
+      "lateIngest": true,
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/00941/AN202611201831906084.html",
+      "relatedCount": 0,
+      "relatedMaterials": [],
+      "showOriginalTitle": true,
+      "category": "research",
+      "topicIds": [
+        "regulation_litigation"
+      ],
+      "topics": [
+        {
+          "id": "regulation_litigation",
+          "name": "监管与诉讼"
+        }
+      ]
+    }
+  ],
+  "newBoundaryIndex": null,
+  "importantUpdates": [
+    {
+      "eventId": "em:AN202612041832389150",
+      "title": "半年度业绩说明会活动记录",
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/00941/AN202612041832389150.html",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "date": "12-04"
+    },
+    {
+      "eventId": "em:AN202611201831877030",
+      "title": "调整持续关连交易之年度上限及拟进行的持续关连交易",
+      "sourceUrl": "https://data.eastmoney.com/notices/detail/00941/AN202611201831877030.html",
+      "sourceLabel": "公司公告",
+      "sourceName": "东方财富·公告",
+      "date": "11-20"
+    }
+  ],
+  "recentReports": [],
+  "topicNames": {
+    "financial_results": "业绩披露",
+    "buyback_dividend": "回购与分红",
+    "governance": "公司治理",
+    "equity_incentive": "股权激励与员工持股",
+    "capital_operations": "融资与资本运作",
+    "operations": "经营进展",
+    "regulation_litigation": "监管与诉讼",
+    "management_communication": "管理层沟通"
+  },
+  "sourceNames": {
+    "filing": "公司公告",
+    "financial": "财报",
+    "call": "业绩会",
+    "echo": "ABC",
+    "report": "研报",
+    "news": "新闻",
+    "repost": "转载"
+  },
+  "filters": {
+    "topic": null,
+    "source": null
+  },
+  "icp": {
+    "title": "公司 ICP",
+    "subtitle": "信息与事实画像",
+    "subtitleEn": "Company Information & Context Profile",
+    "sections": [
+      {
+        "id": "icp-business-objects",
+        "no": 1,
+        "kind": "business_objects",
+        "title": "关键业务对象",
+        "objects": [
+          {
+            "object_id": "CMCC-5G_CAPEX",
+            "label": "5G CAPEX 5 年趋势（2024 见顶下行）",
+            "fields": [
+              {
+                "field_id": "capex_2021",
+                "label": "2021 CAPEX",
+                "value": 1836,
+                "unit": "亿元",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "capex_2022",
+                "label": "2022 CAPEX",
+                "value": 1852,
+                "unit": "亿元",
+                "yoy_pct": 0.9,
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "capex_2023",
+                "label": "2023 CAPEX",
+                "value": 1803,
+                "unit": "亿元",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "capex_2024",
+                "label": "2024 CAPEX",
+                "value": 1740,
+                "unit": "亿元",
+                "yoy_pct": -3.5,
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "capex_2025",
+                "label": "2025 CAPEX",
+                "value": 1620,
+                "unit": "亿元",
+                "yoy_pct": -6.9,
+                "note": "确认下行",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "capex_2026h1",
+                "label": "2026 H1 CAPEX",
+                "value": 800,
+                "unit": "亿元",
+                "yoy_pct": -10,
+                "source": "2026 H1 业绩说明会",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "object_id": "CMCC-5G_TOB",
+            "label": "5G toB 业务（工业互联网 / 智慧矿山）",
+            "fields": [
+              {
+                "field_id": "tob_revenue_2025",
+                "label": "2025 toB 收入",
+                "value": 280,
+                "unit": "亿元",
+                "yoy_pct": 25,
+                "source": "2026 H1 业绩说明会",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "tob_revenue_2026h1",
+                "label": "2026 H1 toB 收入",
+                "value": 150,
+                "unit": "亿元",
+                "yoy_pct": 25,
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "key_industries",
+                "label": "重点行业",
+                "value": "工业制造 / 智慧矿山 / 智慧港口 / 智慧医疗",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "object_id": "CMCC-DIVIDEND",
+            "label": "5 年派息率（70%+ 高分红）",
+            "fields": [
+              {
+                "field_id": "payout_2021",
+                "label": "2021 派息率",
+                "value": 73,
+                "unit": "%",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "payout_2022",
+                "label": "2022 派息率",
+                "value": 71,
+                "unit": "%",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "payout_2023",
+                "label": "2023 派息率",
+                "value": 71,
+                "unit": "%",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "payout_2024",
+                "label": "2024 派息率",
+                "value": 72,
+                "unit": "%",
+                "note": "对应股息率 ~7%",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "payout_2025",
+                "label": "2025 派息率",
+                "value": 70,
+                "unit": "%",
+                "yoy_pct": -2,
+                "note": "市场预期 2026 上调至 75%",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "object_id": "CMCC-ARPU",
+            "label": "移动 ARPU（每用户收入）",
+            "fields": [
+              {
+                "field_id": "arpu_2025",
+                "label": "2025 移动 ARPU",
+                "value": 49.5,
+                "unit": "元/月",
+                "source": "2025 年报",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "5g_users_2025",
+                "label": "5G 套餐用户",
+                "value": 10.2,
+                "unit": "亿",
+                "note": "渗透率 90%+",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "5g_share_arpu",
+                "label": "5G 用户 ARPU（vs 4G）",
+                "value": "+15%",
+                "note": "5G 用户 ARPU 比 4G 高 15%",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "object_id": "CMCC-COMPETITION",
+            "label": "与中国电信 / 联通竞争格局",
+            "fields": [
+              {
+                "field_id": "market_share_mobile",
+                "label": "中国移动市场份额",
+                "value": 60,
+                "unit": "%",
+                "note": "三巨头之首",
+                "verification_status": "historical_not_recertified",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "market_share_telecom",
+                "label": "中国电信份额",
+                "value": 22,
+                "unit": "%",
+                "verification_status": "historical_not_recertified",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "market_share_unicom",
+                "label": "中国联通份额",
+                "value": 18,
+                "unit": "%",
+                "verification_status": "historical_not_recertified",
+                "q3_reviewed_at": "2026-10-28"
+              },
+              {
+                "field_id": "5g_telecom_compete",
+                "label": "5G toB 竞争",
+                "value": "中国移动项目数第一（工业互联网 / 智慧矿山）",
+                "source": "2026 H1 业绩说明会",
+                "verification_status": "retained_original_period",
+                "q3_reviewed_at": "2026-10-28"
+              }
+            ]
+          }
+        ],
+        "factory_source": "v1.5.11 ICPUpdater",
+        "boundary": [
+          "本节原有年度/历史字段保留原期；三季报未覆盖的字段未重新认证。当前已核实数据见“三季报原文与经营字段”。"
+        ]
+      },
+      {
+        "id": "icp-quarterly-operations",
+        "kind": "business_objects",
+        "title": "三季报原文与经营字段",
+        "objects": [
+          {
+            "object_id": "VERIFIED-Q3",
+            "label": "2026 前三季度 · 已核实披露",
+            "fields": [
+              {
+                "field_id": "q3_report",
+                "label": "三季报 PDF",
+                "value": "中国移动:2026年第三季度报告",
+                "period_or_as_of": "2026-09-30",
+                "status": "disclosed",
+                "source": {
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-21/1225613028.PDF",
+                  "doc_name": "公司/交易所原始披露",
+                  "doc_id": "1225613028"
+                }
+              },
+              {
+                "field_id": "q3_basis",
+                "label": "口径与核验说明",
+                "value": "人民币；中国企业会计准则；合并报表；收入、利润、现金流为1—9月累计，资产负债指标为9月末；未年化。；原文链接指向官方 PDF 对应页。缺失与待核验不等于零；历史表格保留原报告期。；毛利率按营业收入减营业成本计算；净利率为含少数股东损益的合并净利润/营业收入；资产负债率按期末合并报表计算。",
+                "status": "disclosed"
+              }
+            ]
+          },
+          {
+            "object_id": "Q3-HISTORY-NOTE",
+            "label": "历史字段核验范围",
+            "fields": [
+              {
+                "field_id": "historical_review_scope",
+                "label": "核验状态",
+                "value": "本节旧字段保留原期；三季报未覆盖的历史值尚未重新认证，不代表本期最新值。已核实的本期数据及PDF见本页三季报区。",
+                "status": "disclosed"
+              }
+            ]
+          }
+        ],
+        "no": 2
+      },
+      {
+        "id": "icp-overview",
+        "no": 3,
+        "kind": "overview",
+        "title": "公司与披露概览",
+        "facts": [
+          {
+            "k": "证券",
+            "v": "00941.HK 中国移动HK"
+          },
+          {
+            "k": "市场",
+            "v": "港股"
+          },
+          {
+            "k": "本窗口",
+            "v": "128 个独立事件 · 0 项数据更新"
+          },
+          {
+            "k": "最近更新",
+            "v": "2026-12-23 17:17"
+          },
+          {
+            "k": "最新报告期",
+            "v": "2026 前三季度"
+          },
+          {
+            "k": "三季报核验日期",
+            "v": "2026-10-28"
+          }
+        ],
+        "boundary": [
+          "本页仅按公司公告与定期报告披露的事实进行组织，不含评级、目标价、买卖建议、收益预测、护城河判断、资本配置判断或“1 美元测试”结论。",
+          "未披露的字段仅显示「公司未单独披露」，不做推断。"
+        ]
+      },
+      {
+        "id": "icp-quarterly-finance",
+        "kind": "static_finance_capital",
+        "title": "2026 三季报核验 · 财务数据",
+        "periods": [
+          "2026 前三季度"
+        ],
+        "rows": [],
+        "table": [
+          {
+            "key": "revenue",
+            "label": "营业收入",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 7802.95,
+                "display": "7,802.95 亿元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-21/1225613028.PDF#page=9",
+                "source_label": "中国移动:2026年第三季度报告 · PDF 第 9 页",
+                "source_document_id": "1225613028",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "net_income_parent",
+            "label": "归母净利润",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 1061.98,
+                "display": "1,061.98 亿元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-21/1225613028.PDF#page=9",
+                "source_label": "中国移动:2026年第三季度报告 · PDF 第 9 页",
+                "source_document_id": "1225613028",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "ocf",
+            "label": "经营现金流净额",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 1852.9,
+                "display": "1,852.90 亿元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-21/1225613028.PDF#page=11",
+                "source_label": "中国移动:2026年第三季度报告 · PDF 第 11 页",
+                "source_document_id": "1225613028",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "eps",
+            "label": "基本每股收益",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 4.9,
+                "display": "4.9000 元",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-21/1225613028.PDF#page=3",
+                "source_label": "中国移动:2026年第三季度报告 · PDF 第 3 页",
+                "source_document_id": "1225613028",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "bps",
+            "label": "每股净资产",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": null,
+                "display": "待核验（本季报未单列或计算口径未确认）",
+                "is_missing": true,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-21/1225613028.PDF",
+                "source_label": "中国移动:2026年第三季度报告",
+                "source_document_id": "1225613028",
+                "verification_status": "not_verified",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "roe",
+            "label": "加权平均净资产收益率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 7.5,
+                "display": "7.50 %",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-21/1225613028.PDF#page=3",
+                "source_label": "中国移动:2026年第三季度报告 · PDF 第 3 页",
+                "source_document_id": "1225613028",
+                "verification_status": "verified_pdf",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "gross_margin",
+            "label": "毛利率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": null,
+                "display": "待核验（本季报未单列或计算口径未确认）",
+                "is_missing": true,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-21/1225613028.PDF",
+                "source_label": "中国移动:2026年第三季度报告",
+                "source_document_id": "1225613028",
+                "verification_status": "not_verified",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "net_margin",
+            "label": "销售净利率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 13.626256736234375,
+                "display": "13.63 %",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-21/1225613028.PDF#page=9",
+                "source_label": "中国移动:2026年第三季度报告 · PDF 第 9 页；计算：合并净利润（含少数股东损益）÷营业收入×100%",
+                "source_document_id": "1225613028",
+                "verification_status": "verified_calculation",
+                "formula": "合并净利润（含少数股东损益）÷营业收入×100%",
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "debt_ratio",
+            "label": "资产负债率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": 33.7472750806122,
+                "display": "33.75 %",
+                "is_missing": false,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-21/1225613028.PDF#page=7",
+                "source_label": "中国移动:2026年第三季度报告 · PDF 第 7 页；计算：期末合并负债合计÷期末合并资产总计×100%",
+                "source_document_id": "1225613028",
+                "verification_status": "verified_calculation",
+                "formula": "期末合并负债合计÷期末合并资产总计×100%",
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "roic",
+            "label": "投入资本回报率",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": null,
+                "display": "待核验（本季报未单列或计算口径未确认）",
+                "is_missing": true,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-21/1225613028.PDF",
+                "source_label": "中国移动:2026年第三季度报告",
+                "source_document_id": "1225613028",
+                "verification_status": "not_verified",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          },
+          {
+            "key": "ar_days",
+            "label": "应收账款周转天数",
+            "unit": "天",
+            "cells": [
+              {
+                "period": "2026 前三季度",
+                "value": null,
+                "display": "待核验（本季报未单列或计算口径未确认）",
+                "is_missing": true,
+                "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-21/1225613028.PDF",
+                "source_label": "中国移动:2026年第三季度报告",
+                "source_document_id": "1225613028",
+                "verification_status": "not_verified",
+                "formula": null,
+                "verified_at": "2026-10-28"
+              }
+            ]
+          }
+        ],
+        "boundary": [
+          "人民币；中国企业会计准则；合并报表；收入、利润、现金流为1—9月累计，资产负债指标为9月末；未年化。",
+          "原文链接指向官方 PDF 对应页。缺失与待核验不等于零；历史表格保留原报告期。",
+          "毛利率按营业收入减营业成本计算；净利率为含少数股东损益的合并净利润/营业收入；资产负债率按期末合并报表计算。"
+        ],
+        "meta": {
+          "fetched_at": "2026-10-28",
+          "source": "中国移动:2026年第三季度报告",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-21/1225613028.PDF"
+        },
+        "no": 4
+      },
+      {
+        "id": "icp-stock-finance",
+        "kind": "static_finance_capital",
+        "title": "财务事实（6 期）",
+        "periods": [
+          "2025 年报",
+          "2024 年报",
+          "2023 年报",
+          "2022 年报",
+          "2021 年报",
+          "2020 年报"
+        ],
+        "rows": [],
+        "table": [
+          {
+            "label": "营业收入",
+            "key": "revenue",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 10501.87,
+                "display": "10,501.87 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 10407.59,
+                "display": "10,407.59 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 10093.09,
+                "display": "10,093.09 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 9372.59,
+                "display": "9,372.59 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 8482.58,
+                "display": "8,482.58 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 7680.7,
+                "display": "7,680.70 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "归母净利润",
+            "key": "net_income_parent",
+            "unit": "亿元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 1370.95,
+                "display": "1,370.95 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 1383.73,
+                "display": "1,383.73 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 1317.66,
+                "display": "1,317.66 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 1254.59,
+                "display": "1,254.59 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 1161.48,
+                "display": "1,161.48 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 1078.43,
+                "display": "1,078.43 亿元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "基本每股收益",
+            "key": "eps",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 6.35,
+                "display": "6.35 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 6.45,
+                "display": "6.45 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 6.16,
+                "display": "6.16 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 5.88,
+                "display": "5.88 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 5.67,
+                "display": "5.67 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 5.27,
+                "display": "5.27 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "每股净资产",
+            "key": "bps",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 65.804934732258,
+                "display": "65.80 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 64.126130947489,
+                "display": "64.13 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 61.808982788066,
+                "display": "61.81 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 59.764364420116,
+                "display": "59.76 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 55.572399246931,
+                "display": "55.57 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 52.926612221318,
+                "display": "52.93 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "ROE（净资产收益率）",
+            "key": "roe",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 9.721301879414,
+                "display": "9.72%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 10.123258628031,
+                "display": "10.12%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 9.985752610758,
+                "display": "9.99%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 10.021895612011,
+                "display": "10.02%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 9.862835025853,
+                "display": "9.86%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 9.574601731531,
+                "display": "9.57%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "毛利率",
+            "key": "gross_margin",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 58.227439494109,
+                "display": "58.23%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 58.436006798884,
+                "display": "58.44%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 59.209518591432,
+                "display": "59.21%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 59.784328558061,
+                "display": "59.78%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 62.146776098781,
+                "display": "62.15%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 63.606962907027,
+                "display": "63.61%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "销售净利率",
+            "key": "net_margin",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 13.0704341227,
+                "display": "13.07%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 13.3100938834,
+                "display": "13.31%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 13.071814479,
+                "display": "13.07%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 13.4001380622,
+                "display": "13.40%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 13.7111586333,
+                "display": "13.71%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 14.0794458838,
+                "display": "14.08%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "投入资本回报率",
+            "key": "roic",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 7.188932939387,
+                "display": "7.19%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 7.538756031433,
+                "display": "7.54%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 7.491787041891,
+                "display": "7.49%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 7.810985835082,
+                "display": "7.81%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 7.995572242255,
+                "display": "8.00%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 7.929903485671,
+                "display": "7.93%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "资产负债率",
+            "key": "debt_ratio",
+            "unit": "%",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 32.6725345859,
+                "display": "32.67%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 33.7545128922,
+                "display": "33.75%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 32.4527502726,
+                "display": "32.45%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 32.761692098,
+                "display": "32.76%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 34.2706645805,
+                "display": "34.27%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 33.2841015764,
+                "display": "33.28%",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          },
+          {
+            "label": "每股经营现金流",
+            "key": "ocf_per_share",
+            "unit": "元",
+            "cells": [
+              {
+                "period": "2025 年报",
+                "value": 10.7610641383,
+                "display": "10.76 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2024 年报",
+                "value": 14.673808708936,
+                "display": "14.67 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2023 年报",
+                "value": 14.201379072257,
+                "display": "14.20 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2022 年报",
+                "value": 13.14198739247,
+                "display": "13.14 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2021 年报",
+                "value": 14.762970775148,
+                "display": "14.76 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              },
+              {
+                "period": "2020 年报",
+                "value": 15.030707776132,
+                "display": "15.03 元",
+                "is_missing": false,
+                "source_label": "公司年报",
+                "source_document_id": null,
+                "source_url": null
+              }
+            ]
+          }
+        ],
+        "boundary": [
+          "数据源：交易所披露的定期报告（akshare 结构化整理）；单位为人民币亿元/元与百分比。",
+          "未披露字段显示「公司未单独披露」，不推测、不插值。"
+        ],
+        "meta": {
+          "fetched_at": "2026-12-23",
+          "source": "akshare 财务摘要"
+        },
+        "no": 5
+      },
+      {
+        "id": "icp-stock-valuation",
+        "kind": "market_capital",
+        "title": "估值事实（当前 vs 近五年分位）",
+        "fields": [
+          {
+            "fieldId": "valuation:市盈率(TTM)",
+            "label": "PE（TTM）",
+            "value": "11.38倍（近5年分位 74.5%）｜区间 7.05~12.71",
+            "period": null,
+            "asOf": "2026-12-22",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 913 个交易日"
+          },
+          {
+            "fieldId": "valuation:市净率",
+            "label": "PB",
+            "value": "1.02倍（近5年分位 55.2%）｜区间 0.66~1.25",
+            "period": null,
+            "asOf": "2026-12-22",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 913 个交易日"
+          },
+          {
+            "fieldId": "valuation:总市值",
+            "label": "总市值",
+            "value": "16,953.73亿元（近5年分位 66.3%）｜区间 9582.53~19527.67",
+            "period": null,
+            "asOf": "2026-12-22",
+            "source": "百度股市通（近五年日度）",
+            "sourceKind": "market_data",
+            "freshness": "fresh",
+            "basis": "样本 913 个交易日"
+          }
+        ],
+        "boundary": [
+          "分位 = 当前值在近五年日度样本中的百分位（数值越低，表示当前值相对自身历史处于更低的分位区间）。这是事实描述，不构成评级或买卖建议。"
+        ],
+        "meta": {
+          "fetched_at": "2026-12-23"
+        },
+        "no": 6
+      },
+      {
+        "id": "icp-period-facts",
+        "no": 7,
+        "kind": "period_facts",
+        "title": "本期事实更新",
+        "items": [
+          {
+            "text": "公司披露投资者活动 / 业绩说明会材料（2026-12-04）。",
+            "eventId": "em:AN202612041832389150",
+            "sourceUrl": "https://data.eastmoney.com/notices/detail/00941/AN202612041832389150.html"
+          },
+          {
+            "text": "公司披露董事会 / 股东大会相关治理文件。",
+            "eventId": "emnews:202612223961375184",
+            "sourceUrl": "https://finance.eastmoney.com/a/202612223961375184.html"
+          }
+        ]
+      },
+      {
+        "id": "icp-market-capital",
+        "no": 8,
+        "kind": "market_capital",
+        "title": "市场与资本事实",
+        "fields": [
+          {
+            "fieldId": "dividend",
+            "label": "最近现金分红",
+            "value": "A股年内分红总额超2.5万亿元，30家公司分红超百亿元，连续分红成常态",
+            "period": null,
+            "asOf": "2026-12-17",
+            "source": "公司公告",
+            "sourceKind": "company_disclosure",
+            "freshness": "fresh",
+            "basis": null
+          }
+        ]
+      },
+      {
+        "id": "icp-topics",
+        "no": 9,
+        "kind": "topics",
+        "title": "近期主题",
+        "topics": [
+          {
+            "id": "operations",
+            "name": "经营进展",
+            "eventCount": 15,
+            "sourceCount": 1,
+            "rangeStart": "2026-12-17",
+            "rangeEnd": "2026-12-22",
+            "status": null,
+            "detail": "15 事件 · 1 来源 · 12-17 ~ 12-22"
+          },
+          {
+            "id": "regulation_litigation",
+            "name": "监管与诉讼",
+            "eventCount": 10,
+            "sourceCount": 2,
+            "rangeStart": "2026-11-20",
+            "rangeEnd": "2026-12-21",
+            "status": null,
+            "detail": "10 事件 · 2 来源 · 11-20 ~ 12-21"
+          },
+          {
+            "id": "governance",
+            "name": "公司治理",
+            "eventCount": 10,
+            "sourceCount": 2,
+            "rangeStart": "2026-11-20",
+            "rangeEnd": "2026-12-22",
+            "status": null,
+            "detail": "10 事件 · 2 来源 · 11-20 ~ 12-22"
+          }
+        ]
+      },
+      {
+        "id": "icp-timeline",
+        "no": 10,
+        "kind": "timeline",
+        "title": "动态事实记录"
+      }
+    ],
+    "toc": [
+      {
+        "id": "icp-business-objects",
+        "no": 1,
+        "label": "关键业务对象"
+      },
+      {
+        "id": "icp-quarterly-operations",
+        "no": 2,
+        "label": "三季报原文与经营字段"
+      },
+      {
+        "id": "icp-overview",
+        "no": 3,
+        "label": "公司与披露概览"
+      },
+      {
+        "id": "icp-quarterly-finance",
+        "no": 4,
+        "label": "2026 三季报核验 · 财务数据"
+      },
+      {
+        "id": "icp-stock-finance",
+        "no": 5,
+        "label": "财务事实（6 期）"
+      },
+      {
+        "id": "icp-stock-valuation",
+        "no": 6,
+        "label": "估值事实（当前 vs 近五年分位）"
+      },
+      {
+        "id": "icp-period-facts",
+        "no": 7,
+        "label": "本期事实更新"
+      },
+      {
+        "id": "icp-market-capital",
+        "no": 8,
+        "label": "市场与资本事实"
+      },
+      {
+        "id": "icp-topics",
+        "no": 9,
+        "label": "近期主题"
+      },
+      {
+        "id": "icp-timeline",
+        "no": 10,
+        "label": "动态事实记录"
+      }
+    ]
+  },
+  "quarterlyReview": {
+    "as_of": "2026-10-28",
+    "report_end": "2026-09-30",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-21/1225613028.PDF",
+    "basis": "人民币；中国企业会计准则；合并报表；收入、利润、现金流为1—9月累计，资产负债指标为9月末；未年化。"
+  }
+}
