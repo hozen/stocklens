@@ -95,13 +95,13 @@
           "eventId": "local:阿里巴巴_09988_2024年报.pdf",
           "date": "10-20",
           "title": "年度报告披露",
-          "sourceUrl": "阿里巴巴_09988_2024年报.pdf"
+          "sourceUrl": null
         },
         {
           "eventId": "local:阿里巴巴_09988_2026年中期报告.pdf",
           "date": "09-21",
           "title": "半年度报告披露",
-          "sourceUrl": "阿里巴巴_09988_2026年中期报告.pdf"
+          "sourceUrl": null
         },
         {
           "eventId": "local:阿里巴巴HK_2025年报.pdf",
@@ -147,19 +147,19 @@
           "eventId": "local:阿里巴巴HK_月报_2026年10月.pdf",
           "date": "11-02",
           "title": "阿里巴巴 2026年10月跟踪月报",
-          "sourceUrl": "阿里巴巴HK_月报_2026年10月.pdf"
+          "sourceUrl": null
         },
         {
           "eventId": "local:阿里巴巴HK_月报_2026年9月.pdf",
           "date": "10-12",
           "title": "阿里巴巴 2026年9月跟踪月报",
-          "sourceUrl": "阿里巴巴HK_月报_2026年9月.pdf"
+          "sourceUrl": null
         },
         {
           "eventId": "local:阿里巴巴HK_月报_2026年8月.pdf",
           "date": "09-21",
           "title": "阿里巴巴 2026年8月跟踪月报",
-          "sourceUrl": "阿里巴巴HK_月报_2026年8月.pdf"
+          "sourceUrl": null
         }
       ]
     }

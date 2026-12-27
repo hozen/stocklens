@@ -100,7 +100,7 @@
           "eventId": "local:江阴银行_2025年报.pdf",
           "date": "09-21",
           "title": "年度报告披露",
-          "sourceUrl": "江阴银行_2025年报.pdf"
+          "sourceUrl": null
         },
         {
           "eventId": "local:江阴银行_002807_2026年半年度报告.pdf",
@@ -146,13 +146,13 @@
           "eventId": "local:江阴银行_月报_2026年9月.pdf",
           "date": "10-12",
           "title": "江阴银行 2026年9月跟踪月报",
-          "sourceUrl": "江阴银行_月报_2026年9月.pdf"
+          "sourceUrl": null
         },
         {
           "eventId": "local:江阴银行_月报_2026年8月.pdf",
           "date": "09-21",
           "title": "江阴银行 2026年8月跟踪月报",
-          "sourceUrl": "江阴银行_月报_2026年8月.pdf"
+          "sourceUrl": null
         }
       ]
     }
@@ -1445,7 +1445,7 @@
       "availableAt": "2026-10-12T11:29:52.864604+00:00",
       "ingestedAt": "2026-10-12T11:29:52.864604+00:00",
       "lateIngest": false,
-      "sourceUrl": "江阴银行_月报_2026年9月.pdf",
+      "sourceUrl": null,
       "relatedCount": 0,
       "relatedMaterials": [],
       "showOriginalTitle": false,
@@ -1470,7 +1470,7 @@
       "availableAt": "2026-09-21T12:36:16.806458+00:00",
       "ingestedAt": "2026-09-21T12:36:16.806458+00:00",
       "lateIngest": false,
-      "sourceUrl": "江阴银行_月报_2026年8月.pdf",
+      "sourceUrl": null,
       "relatedCount": 0,
       "relatedMaterials": [],
       "showOriginalTitle": false,
@@ -1495,7 +1495,7 @@
       "availableAt": "2026-09-21T12:36:16.804459+00:00",
       "ingestedAt": "2026-09-21T12:36:16.804459+00:00",
       "lateIngest": false,
-      "sourceUrl": "江阴银行_2025年报.pdf",
+      "sourceUrl": null,
       "relatedCount": 0,
       "relatedMaterials": [],
       "showOriginalTitle": true,
@@ -1548,7 +1548,7 @@
     {
       "eventId": "local:江阴银行_2025年报.pdf",
       "title": "年度报告披露",
-      "sourceUrl": "江阴银行_2025年报.pdf",
+      "sourceUrl": null,
       "sourceLabel": "财报",
       "sourceName": "年度报告（本地归档）",
       "date": "09-21"

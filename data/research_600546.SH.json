@@ -222,19 +222,19 @@
           "eventId": "local:山煤国际_月报_2026年10月.pdf",
           "date": "10-30",
           "title": "山煤国际 2026年10月跟踪月报",
-          "sourceUrl": "山煤国际_月报_2026年10月.pdf"
+          "sourceUrl": null
         },
         {
           "eventId": "local:山煤国际_月报_2026年9月.pdf",
           "date": "10-12",
           "title": "山煤国际 2026年9月跟踪月报",
-          "sourceUrl": "山煤国际_月报_2026年9月.pdf"
+          "sourceUrl": null
         },
         {
           "eventId": "local:山煤国际_月报_2026年8月.pdf",
           "date": "09-21",
           "title": "山煤国际 2026年8月跟踪月报",
-          "sourceUrl": "山煤国际_月报_2026年8月.pdf"
+          "sourceUrl": null
         }
       ]
     }
@@ -1538,7 +1538,7 @@
       "availableAt": "2026-10-30T10:47:29.209287+00:00",
       "ingestedAt": "2026-10-30T10:47:29.209287+00:00",
       "lateIngest": false,
-      "sourceUrl": "山煤国际_月报_2026年10月.pdf",
+      "sourceUrl": null,
       "relatedCount": 0,
       "relatedMaterials": [],
       "showOriginalTitle": false,
@@ -1563,7 +1563,7 @@
       "availableAt": "2026-10-11T22:53:10.586739+00:00",
       "ingestedAt": "2026-10-11T22:53:10.586739+00:00",
       "lateIngest": false,
-      "sourceUrl": "山煤国际_月报_2026年9月.pdf",
+      "sourceUrl": null,
       "relatedCount": 0,
       "relatedMaterials": [],
       "showOriginalTitle": false,
@@ -1588,7 +1588,7 @@
       "availableAt": "2026-09-21T12:36:16.452457+00:00",
       "ingestedAt": "2026-09-21T12:36:16.452457+00:00",
       "lateIngest": false,
-      "sourceUrl": "山煤国际_月报_2026年8月.pdf",
+      "sourceUrl": null,
       "relatedCount": 0,
       "relatedMaterials": [],
       "showOriginalTitle": false,
@@ -2249,7 +2249,7 @@
                     },
                     {
                       "label": "数据拉取脚本",
-                      "url": "projects/investment/research_feed/fetch_coal_price_history.py",
+                      "url": null,
                       "fetched_at": "2026-09-28"
                     }
                   ],
@@ -3887,7 +3887,7 @@
               },
               {
                 "label": "数据拉取脚本",
-                "url": "projects/investment/research_feed/fetch_coal_price_history.py",
+                "url": null,
                 "fetched_at": "2026-09-28"
               }
             ],

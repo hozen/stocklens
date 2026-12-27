@@ -89,7 +89,7 @@
           "eventId": "local:粤海投资_00270_2024年报.pdf",
           "date": "10-20",
           "title": "年度报告披露",
-          "sourceUrl": "粤海投资_00270_2024年报.pdf"
+          "sourceUrl": null
         },
         {
           "eventId": "local:粤海投资HK_00270_2025年报.pdf",
@@ -101,7 +101,7 @@
           "eventId": "local:粤海投资_00270_2026年中期报告.pdf",
           "date": "09-21",
           "title": "半年度报告披露",
-          "sourceUrl": "粤海投资_00270_2026年中期报告.pdf"
+          "sourceUrl": null
         }
       ]
     },
@@ -141,19 +141,19 @@
           "eventId": "local:粤海投资HK_月报_2026年10月.pdf",
           "date": "10-30",
           "title": "粤海投资 2026年10月跟踪月报",
-          "sourceUrl": "粤海投资HK_月报_2026年10月.pdf"
+          "sourceUrl": null
         },
         {
           "eventId": "local:粤海投资HK_月报_2026年9月.pdf",
           "date": "10-12",
           "title": "粤海投资 2026年9月跟踪月报",
-          "sourceUrl": "粤海投资HK_月报_2026年9月.pdf"
+          "sourceUrl": null
         },
         {
           "eventId": "local:粤海投资HK_月报_2026年8月.pdf",
           "date": "09-21",
           "title": "粤海投资 2026年8月跟踪月报",
-          "sourceUrl": "粤海投资HK_月报_2026年8月.pdf"
+          "sourceUrl": null
         }
       ]
     }
@@ -444,7 +444,7 @@
       "availableAt": "2026-10-30T10:42:07.867265+00:00",
       "ingestedAt": "2026-10-30T10:42:07.867265+00:00",
       "lateIngest": false,
-      "sourceUrl": "粤海投资HK_月报_2026年10月.pdf",
+      "sourceUrl": null,
       "relatedCount": 0,
       "relatedMaterials": [],
       "showOriginalTitle": false,
@@ -469,7 +469,7 @@
       "availableAt": "2026-10-20T05:07:02.448769+00:00",
       "ingestedAt": "2026-10-20T05:07:02.448769+00:00",
       "lateIngest": false,
-      "sourceUrl": "粤海投资_00270_2024年报.pdf",
+      "sourceUrl": null,
       "relatedCount": 0,
       "relatedMaterials": [],
       "showOriginalTitle": true,
@@ -501,7 +501,7 @@
       "availableAt": "2026-10-11T22:53:03.344725+00:00",
       "ingestedAt": "2026-10-11T22:53:03.344725+00:00",
       "lateIngest": false,
-      "sourceUrl": "粤海投资HK_月报_2026年9月.pdf",
+      "sourceUrl": null,
       "relatedCount": 0,
       "relatedMaterials": [],
       "showOriginalTitle": false,
@@ -558,7 +558,7 @@
       "availableAt": "2026-09-21T12:36:16.876459+00:00",
       "ingestedAt": "2026-09-21T12:36:16.876459+00:00",
       "lateIngest": false,
-      "sourceUrl": "粤海投资_00270_2026年中期报告.pdf",
+      "sourceUrl": null,
       "relatedCount": 0,
       "relatedMaterials": [],
       "showOriginalTitle": true,
@@ -590,7 +590,7 @@
       "availableAt": "2026-09-21T12:36:16.872459+00:00",
       "ingestedAt": "2026-09-21T12:36:16.872459+00:00",
       "lateIngest": false,
-      "sourceUrl": "粤海投资HK_月报_2026年8月.pdf",
+      "sourceUrl": null,
       "relatedCount": 0,
       "relatedMaterials": [],
       "showOriginalTitle": false,
@@ -644,7 +644,7 @@
     {
       "eventId": "local:粤海投资_00270_2024年报.pdf",
       "title": "年度报告披露",
-      "sourceUrl": "粤海投资_00270_2024年报.pdf",
+      "sourceUrl": null,
       "sourceLabel": "财报",
       "sourceName": "年度报告（本地归档）",
       "date": "10-20"
@@ -660,7 +660,7 @@
     {
       "eventId": "local:粤海投资_00270_2026年中期报告.pdf",
       "title": "半年度报告披露",
-      "sourceUrl": "粤海投资_00270_2026年中期报告.pdf",
+      "sourceUrl": null,
       "sourceLabel": "财报",
       "sourceName": "定期报告（本地归档）",
       "date": "09-21"

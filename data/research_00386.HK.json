@@ -152,19 +152,19 @@
           "eventId": "local:中石化HK_月报_2026年10月.pdf",
           "date": "11-02",
           "title": "中石化HK 2026年10月跟踪月报",
-          "sourceUrl": "中石化HK_月报_2026年10月.pdf"
+          "sourceUrl": null
         },
         {
           "eventId": "local:中石化HK_月报_2026年9月.pdf",
           "date": "10-12",
           "title": "中石化HK 2026年9月跟踪月报",
-          "sourceUrl": "中石化HK_月报_2026年9月.pdf"
+          "sourceUrl": null
         },
         {
           "eventId": "local:中石化HK_月报_2026年8月.pdf",
           "date": "09-21",
           "title": "中石化HK 2026年8月跟踪月报",
-          "sourceUrl": "中石化HK_月报_2026年8月.pdf"
+          "sourceUrl": null
         }
       ]
     }

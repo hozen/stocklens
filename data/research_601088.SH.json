@@ -181,19 +181,19 @@
           "eventId": "local:中国神华A股_月报_2026年10月.pdf",
           "date": "11-02",
           "title": "中国神华A 2026年10月跟踪月报",
-          "sourceUrl": "中国神华A股_月报_2026年10月.pdf"
+          "sourceUrl": null
         },
         {
           "eventId": "local:中国神华A_月报_特刊_20261015.pdf",
           "date": "10-15",
           "title": "中国神华A 20261015 ICP深度版特刊",
-          "sourceUrl": "中国神华A_月报_特刊_20261015.pdf"
+          "sourceUrl": null
         },
         {
           "eventId": "local:中国神华A股_月报_2026年9月.pdf",
           "date": "10-12",
           "title": "中国神华A 2026年9月跟踪月报",
-          "sourceUrl": "中国神华A股_月报_2026年9月.pdf"
+          "sourceUrl": null
         }
       ]
     }
@@ -982,7 +982,7 @@
       "availableAt": "2026-11-02T01:23:21.280898+00:00",
       "ingestedAt": "2026-11-02T01:23:21.280898+00:00",
       "lateIngest": false,
-      "sourceUrl": "中国神华A股_月报_2026年10月.pdf",
+      "sourceUrl": null,
       "relatedCount": 0,
       "relatedMaterials": [],
       "showOriginalTitle": false,
@@ -1057,7 +1057,7 @@
       "availableAt": "2026-10-15T10:29:18.549143+00:00",
       "ingestedAt": "2026-10-15T10:29:18.549143+00:00",
       "lateIngest": false,
-      "sourceUrl": "中国神华A_月报_特刊_20261015.pdf",
+      "sourceUrl": null,
       "relatedCount": 0,
       "relatedMaterials": [],
       "showOriginalTitle": false,
@@ -1082,7 +1082,7 @@
       "availableAt": "2026-10-12T11:29:54.244608+00:00",
       "ingestedAt": "2026-10-12T11:29:54.244608+00:00",
       "lateIngest": false,
-      "sourceUrl": "中国神华A股_月报_2026年9月.pdf",
+      "sourceUrl": null,
       "relatedCount": 0,
       "relatedMaterials": [],
       "showOriginalTitle": false,
@@ -1742,7 +1742,7 @@
                     },
                     {
                       "label": "数据拉取脚本",
-                      "url": "projects/investment/research_feed/fetch_coal_price_history.py",
+                      "url": null,
                       "fetched_at": "2026-09-28"
                     }
                   ],
@@ -3298,7 +3298,7 @@
               },
               {
                 "label": "数据拉取脚本",
-                "url": "projects/investment/research_feed/fetch_coal_price_history.py",
+                "url": null,
                 "fetched_at": "2026-09-28"
               }
             ],

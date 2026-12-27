@@ -45,7 +45,7 @@
           "eventId": "local:danaher_2025年報_10K.pdf",
           "date": "09-21",
           "title": "年度报告披露",
-          "sourceUrl": "danaher_2025年報_10K.pdf"
+          "sourceUrl": null
         }
       ]
     },
@@ -85,19 +85,19 @@
           "eventId": "local:丹纳赫_月报_2026年10月.pdf",
           "date": "11-02",
           "title": "丹纳赫 2026年10月跟踪月报",
-          "sourceUrl": "丹纳赫_月报_2026年10月.pdf"
+          "sourceUrl": null
         },
         {
           "eventId": "local:丹纳赫_月报_2026年9月.pdf",
           "date": "10-12",
           "title": "丹纳赫 2026年9月跟踪月报",
-          "sourceUrl": "丹纳赫_月报_2026年9月.pdf"
+          "sourceUrl": null
         },
         {
           "eventId": "local:丹纳赫_月报_2026年7月.pdf",
           "date": "09-21",
           "title": "丹纳赫 2026年7月跟踪月报",
-          "sourceUrl": "丹纳赫_月报_2026年7月.pdf"
+          "sourceUrl": null
         }
       ]
     }
@@ -483,7 +483,7 @@
       "availableAt": "2026-11-02T10:35:48.959757+00:00",
       "ingestedAt": "2026-11-02T10:35:48.959757+00:00",
       "lateIngest": false,
-      "sourceUrl": "丹纳赫_月报_2026年10月.pdf",
+      "sourceUrl": null,
       "relatedCount": 0,
       "relatedMaterials": [],
       "showOriginalTitle": false,
@@ -540,7 +540,7 @@
       "availableAt": "2026-10-11T22:53:17.252752+00:00",
       "ingestedAt": "2026-10-11T22:53:17.252752+00:00",
       "lateIngest": false,
-      "sourceUrl": "丹纳赫_月报_2026年9月.pdf",
+      "sourceUrl": null,
       "relatedCount": 0,
       "relatedMaterials": [],
       "showOriginalTitle": false,
@@ -565,7 +565,7 @@
       "availableAt": "2026-09-21T12:36:16.359457+00:00",
       "ingestedAt": "2026-09-21T12:36:16.359457+00:00",
       "lateIngest": false,
-      "sourceUrl": "丹纳赫_月报_2026年7月.pdf",
+      "sourceUrl": null,
       "relatedCount": 0,
       "relatedMaterials": [],
       "showOriginalTitle": false,
@@ -590,7 +590,7 @@
       "availableAt": "2026-09-21T12:36:15.569455+00:00",
       "ingestedAt": "2026-09-21T12:36:15.569455+00:00",
       "lateIngest": false,
-      "sourceUrl": "danaher_2025年報_10K.pdf",
+      "sourceUrl": null,
       "relatedCount": 0,
       "relatedMaterials": [],
       "showOriginalTitle": true,
@@ -619,7 +619,7 @@
     {
       "eventId": "local:danaher_2025年報_10K.pdf",
       "title": "年度报告披露",
-      "sourceUrl": "danaher_2025年報_10K.pdf",
+      "sourceUrl": null,
       "sourceLabel": "财报",
       "sourceName": "年度报告（本地归档）",
       "date": "09-21"

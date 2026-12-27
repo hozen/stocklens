@@ -146,19 +146,19 @@
           "eventId": "local:中国神华HK_月报_2026年10月.pdf",
           "date": "11-02",
           "title": "中国神华 2026年10月跟踪月报",
-          "sourceUrl": "中国神华HK_月报_2026年10月.pdf"
+          "sourceUrl": null
         },
         {
           "eventId": "local:中国神华HK_月报_2026年9月.pdf",
           "date": "10-12",
           "title": "中国神华 2026年9月跟踪月报",
-          "sourceUrl": "中国神华HK_月报_2026年9月.pdf"
+          "sourceUrl": null
         },
         {
           "eventId": "local:中国神华HK_月报_2026年8月.pdf",
           "date": "09-21",
           "title": "中国神华 2026年8月跟踪月报",
-          "sourceUrl": "中国神华HK_月报_2026年8月.pdf"
+          "sourceUrl": null
         }
       ]
     }
@@ -3066,7 +3066,7 @@
                     },
                     {
                       "label": "数据拉取脚本",
-                      "url": "projects/investment/research_feed/fetch_coal_price_history.py",
+                      "url": null,
                       "fetched_at": "2026-09-28"
                     }
                   ],
@@ -4523,7 +4523,7 @@
               },
               {
                 "label": "数据拉取脚本",
-                "url": "projects/investment/research_feed/fetch_coal_price_history.py",
+                "url": null,
                 "fetched_at": "2026-09-28"
               }
             ],

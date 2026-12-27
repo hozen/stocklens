@@ -222,19 +222,19 @@
           "eventId": "local:新集能源_月报_2026年10月.pdf",
           "date": "10-30",
           "title": "新集能源 2026年10月跟踪月报",
-          "sourceUrl": "新集能源_月报_2026年10月.pdf"
+          "sourceUrl": null
         },
         {
           "eventId": "local:新集能源_月报_特刊_20261015.pdf",
           "date": "10-15",
           "title": "新集能源 20261015 ICP深度版特刊",
-          "sourceUrl": "新集能源_月报_特刊_20261015.pdf"
+          "sourceUrl": null
         },
         {
           "eventId": "local:新集能源_月报_2026年9月.pdf",
           "date": "10-12",
           "title": "新集能源 2026年9月跟踪月报",
-          "sourceUrl": "新集能源_月报_2026年9月.pdf"
+          "sourceUrl": null
         }
       ]
     }
@@ -1994,7 +1994,7 @@
       "availableAt": "2026-10-30T10:32:19.195489+00:00",
       "ingestedAt": "2026-10-30T10:32:19.195489+00:00",
       "lateIngest": false,
-      "sourceUrl": "新集能源_月报_2026年10月.pdf",
+      "sourceUrl": null,
       "relatedCount": 0,
       "relatedMaterials": [],
       "showOriginalTitle": false,
@@ -2094,7 +2094,7 @@
       "availableAt": "2026-10-15T10:29:18.505142+00:00",
       "ingestedAt": "2026-10-15T10:29:18.505142+00:00",
       "lateIngest": false,
-      "sourceUrl": "新集能源_月报_特刊_20261015.pdf",
+      "sourceUrl": null,
       "relatedCount": 0,
       "relatedMaterials": [],
       "showOriginalTitle": false,
@@ -2119,7 +2119,7 @@
       "availableAt": "2026-10-12T11:29:55.163611+00:00",
       "ingestedAt": "2026-10-12T11:29:55.163611+00:00",
       "lateIngest": false,
-      "sourceUrl": "新集能源_月报_2026年9月.pdf",
+      "sourceUrl": null,
       "relatedCount": 0,
       "relatedMaterials": [],
       "showOriginalTitle": false,
@@ -2169,7 +2169,7 @@
       "availableAt": "2026-09-21T12:36:16.758458+00:00",
       "ingestedAt": "2026-09-21T12:36:16.758458+00:00",
       "lateIngest": false,
-      "sourceUrl": "新集能源_月报_2026年8月.pdf",
+      "sourceUrl": null,
       "relatedCount": 0,
       "relatedMaterials": [],
       "showOriginalTitle": false,
@@ -2935,7 +2935,7 @@
                     },
                     {
                       "label": "数据拉取脚本",
-                      "url": "projects/investment/research_feed/fetch_coal_price_history.py",
+                      "url": null,
                       "fetched_at": "2026-09-28"
                     }
                   ],
@@ -4714,7 +4714,7 @@
               },
               {
                 "label": "数据拉取脚本",
-                "url": "projects/investment/research_feed/fetch_coal_price_history.py",
+                "url": null,
                 "fetched_at": "2026-09-28"
               }
             ],

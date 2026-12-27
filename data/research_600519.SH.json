@@ -217,19 +217,19 @@
           "eventId": "local:贵州茅台_月报_2026年10月.pdf",
           "date": "10-30",
           "title": "贵州茅台 2026年10月跟踪月报",
-          "sourceUrl": "贵州茅台_月报_2026年10月.pdf"
+          "sourceUrl": null
         },
         {
           "eventId": "local:贵州茅台_月报_2026年9月.pdf",
           "date": "10-12",
           "title": "贵州茅台 2026年9月跟踪月报",
-          "sourceUrl": "贵州茅台_月报_2026年9月.pdf"
+          "sourceUrl": null
         },
         {
           "eventId": "local:贵州茅台_月报_2026年8月.pdf",
           "date": "09-21",
           "title": "贵州茅台 2026年8月跟踪月报",
-          "sourceUrl": "贵州茅台_月报_2026年8月.pdf"
+          "sourceUrl": null
         }
       ]
     }

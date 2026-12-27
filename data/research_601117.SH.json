@@ -170,19 +170,19 @@
           "eventId": "local:中国化学_月报_2026年10月.pdf",
           "date": "11-02",
           "title": "中国化学 2026年10月跟踪月报",
-          "sourceUrl": "中国化学_月报_2026年10月.pdf"
+          "sourceUrl": null
         },
         {
           "eventId": "local:中国化学_月报_2026年9月.pdf",
           "date": "10-12",
           "title": "中国化学 2026年9月跟踪月报",
-          "sourceUrl": "中国化学_月报_2026年9月.pdf"
+          "sourceUrl": null
         },
         {
           "eventId": "local:中国化学_月报_2026年8月.pdf",
           "date": "09-21",
           "title": "中国化学 2026年8月跟踪月报",
-          "sourceUrl": "中国化学_月报_2026年8月.pdf"
+          "sourceUrl": null
         }
       ]
     }
@@ -912,7 +912,7 @@
       "availableAt": "2026-11-02T10:31:11.724799+00:00",
       "ingestedAt": "2026-11-02T10:31:11.724799+00:00",
       "lateIngest": false,
-      "sourceUrl": "中国化学_月报_2026年10月.pdf",
+      "sourceUrl": null,
       "relatedCount": 0,
       "relatedMaterials": [],
       "showOriginalTitle": false,
@@ -937,7 +937,7 @@
       "availableAt": "2026-10-12T11:29:54.723610+00:00",
       "ingestedAt": "2026-10-12T11:29:54.723610+00:00",
       "lateIngest": false,
-      "sourceUrl": "中国化学_月报_2026年9月.pdf",
+      "sourceUrl": null,
       "relatedCount": 0,
       "relatedMaterials": [],
       "showOriginalTitle": false,
@@ -994,7 +994,7 @@
       "availableAt": "2026-09-21T12:36:15.824455+00:00",
       "ingestedAt": "2026-09-21T12:36:15.824455+00:00",
       "lateIngest": false,
-      "sourceUrl": "中国化学_月报_2026年8月.pdf",
+      "sourceUrl": null,
       "relatedCount": 0,
       "relatedMaterials": [],
       "showOriginalTitle": false,
@@ -3359,14 +3359,14 @@
             "title": "中国化学 2026年10月跟踪月报",
             "summary": "",
             "source_label": "ABC",
-            "source_url": "中国化学_月报_2026年10月.pdf"
+            "source_url": null
           },
           {
             "date": "10-12",
             "title": "中国化学 2026年9月跟踪月报",
             "summary": "",
             "source_label": "ABC",
-            "source_url": "中国化学_月报_2026年9月.pdf"
+            "source_url": null
           },
           {
             "date": "09-30",
@@ -3380,7 +3380,7 @@
             "title": "中国化学 2026年8月跟踪月报",
             "summary": "",
             "source_label": "ABC",
-            "source_url": "中国化学_月报_2026年8月.pdf"
+            "source_url": null
           },
           {
             "date": "09-21",

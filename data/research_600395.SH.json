@@ -200,19 +200,19 @@
           "eventId": "local:盘江股份_月报_2026年10月.pdf",
           "date": "10-30",
           "title": "盘江股份 2026年10月跟踪月报",
-          "sourceUrl": "盘江股份_月报_2026年10月.pdf"
+          "sourceUrl": null
         },
         {
           "eventId": "local:盘江股份_月报_特刊_20261015.pdf",
           "date": "10-15",
           "title": "盘江股份 20261015 ICP深度版特刊",
-          "sourceUrl": "盘江股份_月报_特刊_20261015.pdf"
+          "sourceUrl": null
         },
         {
           "eventId": "local:盘江股份_月报_2026年9月.pdf",
           "date": "10-12",
           "title": "盘江股份 2026年9月跟踪月报",
-          "sourceUrl": "盘江股份_月报_2026年9月.pdf"
+          "sourceUrl": null
         }
       ]
     }
@@ -811,7 +811,7 @@
       "availableAt": "2026-10-30T10:47:27.400281+00:00",
       "ingestedAt": "2026-10-30T10:47:27.400281+00:00",
       "lateIngest": false,
-      "sourceUrl": "盘江股份_月报_2026年10月.pdf",
+      "sourceUrl": null,
       "relatedCount": 0,
       "relatedMaterials": [],
       "showOriginalTitle": false,
@@ -861,7 +861,7 @@
       "availableAt": "2026-10-15T10:29:18.519142+00:00",
       "ingestedAt": "2026-10-15T10:29:18.519142+00:00",
       "lateIngest": false,
-      "sourceUrl": "盘江股份_月报_特刊_20261015.pdf",
+      "sourceUrl": null,
       "relatedCount": 0,
       "relatedMaterials": [],
       "showOriginalTitle": false,
@@ -886,7 +886,7 @@
       "availableAt": "2026-10-11T22:53:09.767737+00:00",
       "ingestedAt": "2026-10-11T22:53:09.767737+00:00",
       "lateIngest": false,
-      "sourceUrl": "盘江股份_月报_2026年9月.pdf",
+      "sourceUrl": null,
       "relatedCount": 0,
       "relatedMaterials": [],
       "showOriginalTitle": false,
@@ -911,7 +911,7 @@
       "availableAt": "2026-09-21T12:36:16.867459+00:00",
       "ingestedAt": "2026-09-21T12:36:16.867459+00:00",
       "lateIngest": false,
-      "sourceUrl": "盘江股份_月报_2026年8月.pdf",
+      "sourceUrl": null,
       "relatedCount": 0,
       "relatedMaterials": [],
       "showOriginalTitle": false,
@@ -1664,7 +1664,7 @@
                     },
                     {
                       "label": "数据拉取脚本",
-                      "url": "projects/investment/research_feed/fetch_coal_price_history.py",
+                      "url": null,
                       "fetched_at": "2026-09-28"
                     }
                   ],
@@ -3405,7 +3405,7 @@
               },
               {
                 "label": "数据拉取脚本",
-                "url": "projects/investment/research_feed/fetch_coal_price_history.py",
+                "url": null,
                 "fetched_at": "2026-09-28"
               }
             ],

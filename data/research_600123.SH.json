@@ -205,19 +205,19 @@
           "eventId": "local:兰花科创_月报_2026年10月.pdf",
           "date": "10-30",
           "title": "兰花科创 2026年10月跟踪月报",
-          "sourceUrl": "兰花科创_月报_2026年10月.pdf"
+          "sourceUrl": null
         },
         {
           "eventId": "local:兰花科创_月报_特刊_20261015.pdf",
           "date": "10-15",
           "title": "兰花科创 20261015 ICP深度版特刊",
-          "sourceUrl": "兰花科创_月报_特刊_20261015.pdf"
+          "sourceUrl": null
         },
         {
           "eventId": "local:兰花科创_月报_2026年9月.pdf",
           "date": "10-12",
           "title": "兰花科创 2026年9月跟踪月报",
-          "sourceUrl": "兰花科创_月报_2026年9月.pdf"
+          "sourceUrl": null
         }
       ]
     }
@@ -1012,7 +1012,7 @@
       "availableAt": "2026-10-30T10:47:28.056283+00:00",
       "ingestedAt": "2026-10-30T10:47:28.056283+00:00",
       "lateIngest": false,
-      "sourceUrl": "兰花科创_月报_2026年10月.pdf",
+      "sourceUrl": null,
       "relatedCount": 0,
       "relatedMaterials": [],
       "showOriginalTitle": false,
@@ -1112,7 +1112,7 @@
       "availableAt": "2026-10-15T10:29:18.563143+00:00",
       "ingestedAt": "2026-10-15T10:29:18.563143+00:00",
       "lateIngest": false,
-      "sourceUrl": "兰花科创_月报_特刊_20261015.pdf",
+      "sourceUrl": null,
       "relatedCount": 0,
       "relatedMaterials": [],
       "showOriginalTitle": false,
@@ -1137,7 +1137,7 @@
       "availableAt": "2026-10-11T22:53:09.367737+00:00",
       "ingestedAt": "2026-10-11T22:53:09.367737+00:00",
       "lateIngest": false,
-      "sourceUrl": "兰花科创_月报_2026年9月.pdf",
+      "sourceUrl": null,
       "relatedCount": 0,
       "relatedMaterials": [],
       "showOriginalTitle": false,
@@ -1162,7 +1162,7 @@
       "availableAt": "2026-09-21T12:36:16.396457+00:00",
       "ingestedAt": "2026-09-21T12:36:16.396457+00:00",
       "lateIngest": false,
-      "sourceUrl": "兰花科创_月报_2026年8月.pdf",
+      "sourceUrl": null,
       "relatedCount": 0,
       "relatedMaterials": [],
       "showOriginalTitle": false,

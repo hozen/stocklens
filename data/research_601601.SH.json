@@ -166,19 +166,19 @@
           "eventId": "local:中国太保_月报_2026年10月.pdf",
           "date": "10-30",
           "title": "中国太保 2026年10月跟踪月报",
-          "sourceUrl": "中国太保_月报_2026年10月.pdf"
+          "sourceUrl": null
         },
         {
           "eventId": "local:中国太保_月报_2026年9月.pdf",
           "date": "10-12",
           "title": "中国太保 2026年9月跟踪月报",
-          "sourceUrl": "中国太保_月报_2026年9月.pdf"
+          "sourceUrl": null
         },
         {
           "eventId": "local:中国太保_月报_2026年8月.pdf",
           "date": "09-21",
           "title": "中国太保 2026年8月跟踪月报",
-          "sourceUrl": "中国太保_月报_2026年8月.pdf"
+          "sourceUrl": null
         }
       ]
     }
@@ -1833,7 +1833,7 @@
       "availableAt": "2026-10-30T10:48:32.143489+00:00",
       "ingestedAt": "2026-10-30T10:48:32.143489+00:00",
       "lateIngest": false,
-      "sourceUrl": "中国太保_月报_2026年10月.pdf",
+      "sourceUrl": null,
       "relatedCount": 0,
       "relatedMaterials": [],
       "showOriginalTitle": false,
@@ -1933,7 +1933,7 @@
       "availableAt": "2026-10-11T22:53:14.825747+00:00",
       "ingestedAt": "2026-10-11T22:53:14.825747+00:00",
       "lateIngest": false,
-      "sourceUrl": "中国太保_月报_2026年9月.pdf",
+      "sourceUrl": null,
       "relatedCount": 0,
       "relatedMaterials": [],
       "showOriginalTitle": false,
@@ -1958,7 +1958,7 @@
       "availableAt": "2026-09-21T12:36:15.881456+00:00",
       "ingestedAt": "2026-09-21T12:36:15.881456+00:00",
       "lateIngest": false,
-      "sourceUrl": "中国太保_月报_2026年8月.pdf",
+      "sourceUrl": null,
       "relatedCount": 0,
       "relatedMaterials": [],
       "showOriginalTitle": false,

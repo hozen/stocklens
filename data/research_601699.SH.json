@@ -210,19 +210,19 @@
           "eventId": "local:潞安环能_月报_2026年10月.pdf",
           "date": "10-30",
           "title": "潞安环能 2026年10月跟踪月报",
-          "sourceUrl": "潞安环能_月报_2026年10月.pdf"
+          "sourceUrl": null
         },
         {
           "eventId": "local:潞安环能_月报_特刊_20261015.pdf",
           "date": "10-15",
           "title": "潞安环能 20261015 ICP深度版特刊",
-          "sourceUrl": "潞安环能_月报_特刊_20261015.pdf"
+          "sourceUrl": null
         },
         {
           "eventId": "local:潞安环能_月报_2026年9月.pdf",
           "date": "10-12",
           "title": "潞安环能 2026年9月跟踪月报",
-          "sourceUrl": "潞安环能_月报_2026年9月.pdf"
+          "sourceUrl": null
         }
       ]
     }
@@ -1695,7 +1695,7 @@
       "availableAt": "2026-10-30T10:47:28.664285+00:00",
       "ingestedAt": "2026-10-30T10:47:28.664285+00:00",
       "lateIngest": false,
-      "sourceUrl": "潞安环能_月报_2026年10月.pdf",
+      "sourceUrl": null,
       "relatedCount": 0,
       "relatedMaterials": [],
       "showOriginalTitle": false,
@@ -1745,7 +1745,7 @@
       "availableAt": "2026-10-15T10:29:18.573143+00:00",
       "ingestedAt": "2026-10-15T10:29:18.573143+00:00",
       "lateIngest": false,
-      "sourceUrl": "潞安环能_月报_特刊_20261015.pdf",
+      "sourceUrl": null,
       "relatedCount": 0,
       "relatedMaterials": [],
       "showOriginalTitle": false,
@@ -1770,7 +1770,7 @@
       "availableAt": "2026-10-11T22:53:15.210748+00:00",
       "ingestedAt": "2026-10-11T22:53:15.210748+00:00",
       "lateIngest": false,
-      "sourceUrl": "潞安环能_月报_2026年9月.pdf",
+      "sourceUrl": null,
       "relatedCount": 0,
       "relatedMaterials": [],
       "showOriginalTitle": false,
@@ -1795,7 +1795,7 @@
       "availableAt": "2026-09-21T12:36:16.853459+00:00",
       "ingestedAt": "2026-09-21T12:36:16.853459+00:00",
       "lateIngest": false,
-      "sourceUrl": "潞安环能_月报_2026年8月.pdf",
+      "sourceUrl": null,
       "relatedCount": 0,
       "relatedMaterials": [],
       "showOriginalTitle": false,

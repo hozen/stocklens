@@ -205,13 +205,13 @@
           "eventId": "local:苏农银行_月报_2026年9月.pdf",
           "date": "10-12",
           "title": "苏农银行 2026年9月跟踪月报",
-          "sourceUrl": "苏农银行_月报_2026年9月.pdf"
+          "sourceUrl": null
         },
         {
           "eventId": "local:苏农银行_月报_2026年8月.pdf",
           "date": "09-21",
           "title": "苏农银行 2026年8月跟踪月报",
-          "sourceUrl": "苏农银行_月报_2026年8月.pdf"
+          "sourceUrl": null
         }
       ]
     }
@@ -1334,7 +1334,7 @@
       "availableAt": "2026-10-11T22:53:16.431751+00:00",
       "ingestedAt": "2026-10-11T22:53:16.431751+00:00",
       "lateIngest": false,
-      "sourceUrl": "苏农银行_月报_2026年9月.pdf",
+      "sourceUrl": null,
       "relatedCount": 0,
       "relatedMaterials": [],
       "showOriginalTitle": false,
@@ -1359,7 +1359,7 @@
       "availableAt": "2026-09-21T12:36:17.056459+00:00",
       "ingestedAt": "2026-09-21T12:36:17.056459+00:00",
       "lateIngest": false,
-      "sourceUrl": "苏农银行_月报_2026年8月.pdf",
+      "sourceUrl": null,
       "relatedCount": 0,
       "relatedMaterials": [],
       "showOriginalTitle": false,

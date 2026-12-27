@@ -152,19 +152,19 @@
           "eventId": "local:中国移动A_月报_2026年10月.pdf",
           "date": "11-02",
           "title": "中国移动HK 2026年10月跟踪月报",
-          "sourceUrl": "中国移动A_月报_2026年10月.pdf"
+          "sourceUrl": null
         },
         {
           "eventId": "local:中国移动HK_月报_2026年10月.pdf",
           "date": "11-02",
           "title": "中国移动HK 2026年10月跟踪月报",
-          "sourceUrl": "中国移动HK_月报_2026年10月.pdf"
+          "sourceUrl": null
         },
         {
           "eventId": "local:中国移动A_月报_2026年9月.pdf",
           "date": "10-12",
           "title": "中国移动HK 2026年9月跟踪月报",
-          "sourceUrl": "中国移动A_月报_2026年9月.pdf"
+          "sourceUrl": null
         }
       ]
     }

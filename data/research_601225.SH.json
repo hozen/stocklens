@@ -216,19 +216,19 @@
           "eventId": "local:陕西煤业_月报_2026年10月.pdf",
           "date": "10-30",
           "title": "陕西煤业 2026年10月跟踪月报",
-          "sourceUrl": "陕西煤业_月报_2026年10月.pdf"
+          "sourceUrl": null
         },
         {
           "eventId": "local:陕西煤业_月报_特刊_20261015.pdf",
           "date": "10-15",
           "title": "陕西煤业 20261015 ICP深度版特刊",
-          "sourceUrl": "陕西煤业_月报_特刊_20261015.pdf"
+          "sourceUrl": null
         },
         {
           "eventId": "local:陕西煤业_月报_2026年9月.pdf",
           "date": "10-12",
           "title": "陕西煤业 2026年9月跟踪月报",
-          "sourceUrl": "陕西煤业_月报_2026年9月.pdf"
+          "sourceUrl": null
         }
       ]
     }
@@ -1667,7 +1667,7 @@
       "availableAt": "2026-10-30T10:47:26.830279+00:00",
       "ingestedAt": "2026-10-30T10:47:26.830279+00:00",
       "lateIngest": false,
-      "sourceUrl": "陕西煤业_月报_2026年10月.pdf",
+      "sourceUrl": null,
       "relatedCount": 0,
       "relatedMaterials": [],
       "showOriginalTitle": false,
@@ -1742,7 +1742,7 @@
       "availableAt": "2026-10-15T10:29:18.534142+00:00",
       "ingestedAt": "2026-10-15T10:29:18.534142+00:00",
       "lateIngest": false,
-      "sourceUrl": "陕西煤业_月报_特刊_20261015.pdf",
+      "sourceUrl": null,
       "relatedCount": 0,
       "relatedMaterials": [],
       "showOriginalTitle": false,
@@ -1767,7 +1767,7 @@
       "availableAt": "2026-10-12T11:29:56.100614+00:00",
       "ingestedAt": "2026-10-12T11:29:56.100614+00:00",
       "lateIngest": false,
-      "sourceUrl": "陕西煤业_月报_2026年9月.pdf",
+      "sourceUrl": null,
       "relatedCount": 0,
       "relatedMaterials": [],
       "showOriginalTitle": false,
@@ -1792,7 +1792,7 @@
       "availableAt": "2026-09-21T12:36:17.161460+00:00",
       "ingestedAt": "2026-09-21T12:36:17.161460+00:00",
       "lateIngest": false,
-      "sourceUrl": "陕西煤业_月报_2026年8月.pdf",
+      "sourceUrl": null,
       "relatedCount": 0,
       "relatedMaterials": [],
       "showOriginalTitle": false,
@@ -2447,7 +2447,7 @@
                     },
                     {
                       "label": "数据拉取脚本",
-                      "url": "projects/investment/research_feed/fetch_coal_price_history.py",
+                      "url": null,
                       "fetched_at": "2026-09-28"
                     }
                   ],
@@ -4063,7 +4063,7 @@
               },
               {
                 "label": "数据拉取脚本",
-                "url": "projects/investment/research_feed/fetch_coal_price_history.py",
+                "url": null,
                 "fetched_at": "2026-09-28"
               }
             ],

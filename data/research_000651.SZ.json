@@ -211,19 +211,19 @@
           "eventId": "local:格力电器_月报_2026年10月.pdf",
           "date": "10-30",
           "title": "格力电器 2026年10月跟踪月报",
-          "sourceUrl": "格力电器_月报_2026年10月.pdf"
+          "sourceUrl": null
         },
         {
           "eventId": "local:格力电器_月报_2026年9月.pdf",
           "date": "10-12",
           "title": "格力电器 2026年9月跟踪月报",
-          "sourceUrl": "格力电器_月报_2026年9月.pdf"
+          "sourceUrl": null
         },
         {
           "eventId": "local:格力电器_月报_2026年8月.pdf",
           "date": "09-21",
           "title": "格力电器 2026年8月跟踪月报",
-          "sourceUrl": "格力电器_月报_2026年8月.pdf"
+          "sourceUrl": null
         }
       ]
     }
@@ -2459,7 +2459,7 @@
       "availableAt": "2026-08-25T00:00:00+00:00",
       "ingestedAt": "2026-08-25T00:00:00+00:00",
       "lateIngest": false,
-      "sourceUrl": "dividends/格力电器_2025年中期权益分派实施公告.pdf",
+      "sourceUrl": null,
       "relatedCount": 0,
       "relatedMaterials": [],
       "showOriginalTitle": true,

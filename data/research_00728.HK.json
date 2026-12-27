@@ -117,7 +117,7 @@
           "eventId": "local:中国电信_00728_2026年中期报告.pdf",
           "date": "09-21",
           "title": "半年度报告披露",
-          "sourceUrl": "中国电信_00728_2026年中期报告.pdf"
+          "sourceUrl": null
         }
       ]
     },
@@ -157,19 +157,19 @@
           "eventId": "local:中国电信HK_月报_2026年10月.pdf",
           "date": "11-02",
           "title": "中国电信 2026年10月跟踪月报",
-          "sourceUrl": "中国电信HK_月报_2026年10月.pdf"
+          "sourceUrl": null
         },
         {
           "eventId": "local:中国电信HK_月报_2026年9月.pdf",
           "date": "10-12",
           "title": "中国电信 2026年9月跟踪月报",
-          "sourceUrl": "中国电信HK_月报_2026年9月.pdf"
+          "sourceUrl": null
         },
         {
           "eventId": "local:中国电信HK_月报_2026年8月.pdf",
           "date": "09-21",
           "title": "中国电信 2026年8月跟踪月报",
-          "sourceUrl": "中国电信HK_月报_2026年8月.pdf"
+          "sourceUrl": null
         }
       ]
     }

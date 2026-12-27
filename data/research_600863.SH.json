@@ -182,19 +182,19 @@
           "eventId": "local:内蒙华电_月报_2026年10月.pdf",
           "date": "10-30",
           "title": "内蒙华电 2026年10月跟踪月报",
-          "sourceUrl": "内蒙华电_月报_2026年10月.pdf"
+          "sourceUrl": null
         },
         {
           "eventId": "local:内蒙华电_月报_2026年9月.pdf",
           "date": "10-12",
           "title": "内蒙华电 2026年9月跟踪月报",
-          "sourceUrl": "内蒙华电_月报_2026年9月.pdf"
+          "sourceUrl": null
         },
         {
           "eventId": "local:内蒙华电_月报_2026年8月.pdf",
           "date": "09-21",
           "title": "内蒙华电 2026年8月跟踪月报",
-          "sourceUrl": "内蒙华电_月报_2026年8月.pdf"
+          "sourceUrl": null
         }
       ]
     }
@@ -993,7 +993,7 @@
       "availableAt": "2026-10-30T10:47:30.265290+00:00",
       "ingestedAt": "2026-10-30T10:47:30.265290+00:00",
       "lateIngest": false,
-      "sourceUrl": "内蒙华电_月报_2026年10月.pdf",
+      "sourceUrl": null,
       "relatedCount": 0,
       "relatedMaterials": [],
       "showOriginalTitle": false,
@@ -1043,7 +1043,7 @@
       "availableAt": "2026-10-11T22:53:11.572741+00:00",
       "ingestedAt": "2026-10-11T22:53:11.572741+00:00",
       "lateIngest": false,
-      "sourceUrl": "内蒙华电_月报_2026年9月.pdf",
+      "sourceUrl": null,
       "relatedCount": 0,
       "relatedMaterials": [],
       "showOriginalTitle": false,
@@ -1068,7 +1068,7 @@
       "availableAt": "2026-09-21T12:36:16.434457+00:00",
       "ingestedAt": "2026-09-21T12:36:16.434457+00:00",
       "lateIngest": false,
-      "sourceUrl": "内蒙华电_月报_2026年8月.pdf",
+      "sourceUrl": null,
       "relatedCount": 0,
       "relatedMaterials": [],
       "showOriginalTitle": false,

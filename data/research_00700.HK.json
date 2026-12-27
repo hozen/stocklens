@@ -101,7 +101,7 @@
           "eventId": "local:腾讯控股_2025年报.pdf",
           "date": "09-21",
           "title": "年度报告披露",
-          "sourceUrl": "腾讯控股_2025年报.pdf"
+          "sourceUrl": null
         },
         {
           "eventId": "local:腾讯控股_00700_2026年中期报告.pdf",
@@ -147,19 +147,19 @@
           "eventId": "local:腾讯控股HK_月报_2026年10月.pdf",
           "date": "11-02",
           "title": "腾讯控股 2026年10月跟踪月报",
-          "sourceUrl": "腾讯控股HK_月报_2026年10月.pdf"
+          "sourceUrl": null
         },
         {
           "eventId": "local:腾讯控股HK_月报_2026年9月.pdf",
           "date": "10-12",
           "title": "腾讯控股 2026年9月跟踪月报",
-          "sourceUrl": "腾讯控股HK_月报_2026年9月.pdf"
+          "sourceUrl": null
         },
         {
           "eventId": "local:腾讯控股HK_月报_2026年8月.pdf",
           "date": "09-21",
           "title": "腾讯控股 2026年8月跟踪月报",
-          "sourceUrl": "腾讯控股HK_月报_2026年8月.pdf"
+          "sourceUrl": null
         }
       ]
     }
@@ -2541,7 +2541,7 @@
                     "value": 1642,
                     "unit": "人民币亿元",
                     "source_label": "腾讯 IR 公告 / 定期报告",
-                    "source_url": "annual_reports_2025/腾讯控股_2025年报.pdf",
+                    "source_url": null,
                     "source_page": "2025年管理層討論及分析 p.2（本土市場遊戲收入為人民幣1,642億元，同比增長18%）"
                   }
                 ],
@@ -2564,7 +2564,7 @@
                     "value": 774,
                     "unit": "人民币亿元",
                     "source_label": "腾讯 IR 公告 / 定期报告",
-                    "source_url": "annual_reports_2025/腾讯控股_2025年报.pdf",
+                    "source_url": null,
                     "source_page": "2025年管理層討論及分析 p.2（國際市場遊戲收入為人民幣774億元，同比增長33%，按固定匯率計算為32%）"
                   }
                 ],
@@ -2679,7 +2679,7 @@
                     "value": 1450,
                     "unit": "人民币亿元",
                     "source_label": "腾讯 IR 公告 / 定期报告",
-                    "source_url": "annual_reports_2025/腾讯控股_2025年报.pdf",
+                    "source_url": null,
                     "source_page": "2025年管理層討論及分析 p.2（營銷服務2025年收入同比增長19%至人民幣1,450億元）"
                   }
                 ],
@@ -2702,7 +2702,7 @@
                     "value": 2294,
                     "unit": "人民币亿元",
                     "source_label": "腾讯 IR 公告 / 定期报告",
-                    "source_url": "annual_reports_2025/腾讯控股_2025年报.pdf",
+                    "source_url": null,
                     "source_page": "2025年管理層討論及分析 p.2（金融科技及企業服務業務2025年收入同比增長8%至人民幣2,294億元）"
                   }
                 ],
@@ -2750,7 +2750,7 @@
                     "value": "接近 20%",
                     "unit": "% 同比",
                     "source_label": "腾讯 IR 公告 / 定期报告",
-                    "source_url": "annual_reports_2025/腾讯控股_2025年报.pdf",
+                    "source_url": null,
                     "source_page": "2025年管理層討論及分析 p.2（企業服務收入同比增長接近20%）"
                   }
                 ],
@@ -2768,7 +2768,7 @@
                     "value": "腾讯云实现规模化盈利，受益于企业 AI 需求上升、PaaS/SaaS 产品贡献增长、供应链优化",
                     "unit": "事实",
                     "source_label": "腾讯 IR 公告 / 定期报告",
-                    "source_url": "annual_reports_2025/腾讯控股_2025年报.pdf",
+                    "source_url": null,
                     "source_page": "2025年業務回顧 p.3（騰訊云）"
                   }
                 ],
