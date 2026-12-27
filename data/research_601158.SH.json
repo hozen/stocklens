@@ -13,11 +13,11 @@
     "lastViewedAt": null
   },
   "summary": {
-    "primaryEventCount": 34,
+    "primaryEventCount": 33,
     "dataChangeCount": 2,
     "latestUpdatedAt": "2026-12-23T09:17:36.844322+00:00"
   },
-  "headerText": "近 30 天研究动态：34 个独立事件 · 2 项数据更新",
+  "headerText": "近 30 天研究动态：33 个独立事件 · 2 项数据更新",
   "latestUpdatedText": "2026-12-23 17:17",
   "materialSummaries": [
     {
@@ -161,15 +161,9 @@
     {
       "id": "echo",
       "label": "ABC 材料",
-      "count": 4,
-      "moreCount": 1,
+      "count": 3,
+      "moreCount": 0,
       "items": [
-        {
-          "eventId": "local:重庆水务_月报_专题_重庆水务的管网，谁来买单？.html",
-          "date": "11-05",
-          "title": "管网投资的资本承担与股东回报",
-          "sourceUrl": null
-        },
         {
           "eventId": "local:重庆水务_月报_2026年10月.pdf",
           "date": "10-30",
@@ -181,11 +175,17 @@
           "date": "10-12",
           "title": "重庆水务 2026年9月跟踪月报",
           "sourceUrl": null
+        },
+        {
+          "eventId": "local:重庆水务_月报_2026年8月.pdf",
+          "date": "09-21",
+          "title": "重庆水务 2026年8月跟踪月报",
+          "sourceUrl": null
         }
       ]
     }
   ],
-  "supportingTotal": 35,
+  "supportingTotal": 34,
   "excludedMarketTrading": [
     "emnews:202612233961711486",
     "emnews:202612223960663598",
@@ -269,7 +269,7 @@
     {
       "id": "all",
       "name": "全部",
-      "count": 34
+      "count": 33
     },
     {
       "id": "filing",
@@ -289,7 +289,7 @@
     {
       "id": "echo",
       "name": "ABC",
-      "count": 4
+      "count": 3
     }
   ],
   "timeline": [
@@ -1137,31 +1137,6 @@
       "ingestedAt": "2026-12-23T09:17:36.844101+00:00",
       "lateIngest": true,
       "sourceUrl": "http://finance.eastmoney.com/a/202611113927718233.html",
-      "relatedCount": 0,
-      "relatedMaterials": [],
-      "showOriginalTitle": false,
-      "category": "research",
-      "topicIds": [],
-      "topics": []
-    },
-    {
-      "eventId": "local:重庆水务_月报_专题_重庆水务的管网，谁来买单？.html",
-      "clusterId": "cluster:重庆水务_月报_专题_重庆水务的管网，谁来买单？.html",
-      "isNew": false,
-      "sourceType": "echo",
-      "sourceLabel": "ABC",
-      "sourceName": "ABC 月报",
-      "title": "管网投资的资本承担与股东回报",
-      "originalTitle": "调查专题 · 重庆水务：管网投资的资本承担与股东回报",
-      "summary": "",
-      "summaryPeriod": "",
-      "body": "",
-      "date": "11-05",
-      "publishedAt": "2026-11-05T04:22:13.285043+00:00",
-      "availableAt": "2026-11-05T04:22:13.285043+00:00",
-      "ingestedAt": "2026-11-05T04:22:13.285043+00:00",
-      "lateIngest": false,
-      "sourceUrl": null,
       "relatedCount": 0,
       "relatedMaterials": [],
       "showOriginalTitle": false,

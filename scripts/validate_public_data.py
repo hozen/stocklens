@@ -3,6 +3,7 @@
 from pathlib import Path
 import json
 import re
+import hashlib
 
 root = Path(__file__).resolve().parents[1]
 js = (root / 'data.js').read_text(encoding='utf-8')
@@ -12,7 +13,17 @@ assert len({r['code'] for r in records}) == len(records)
 assert len({r['id'] for r in icp_index}) == len(icp_index)
 assert 'HOLDINGS_SNAPSHOT' not in js
 deny = {'personal_role','account_id','portfolio_weights','position_quantity','holding_cost','password','api_key','access_token','client_secret'}
+# Editorially excluded record identifiers/titles are stored as hashes so
+# validation does not itself republish excluded material.
+excluded_value_hashes = {
+    '5810267a46e42b997ae46fd89f06c88f5ef31828ce96657fc8fb94607943b7b1',
+    '15e3cdb8d58165b8acac1fc476333b65649cf464e9bd46c9a5aa0ec3332a1a60',
+    '7a257b2d0cfa379c32ca85c5601cede43de2010d539c45212b42efbae8b8bdbd',
+    'd04b8ff7eb2c306165e2a6195aa5f27e6c54b16faaac6609a4e58cbd070ece80',
+}
 def inspect(value, path):
+    if isinstance(value, str):
+        assert hashlib.sha256(value.encode('utf-8')).hexdigest() not in excluded_value_hashes, f'Excluded editorial record: {path}'
     if isinstance(value, dict):
         for k,v in value.items():
             assert k.lower() not in deny, f'Private field: {path}.{k}'
